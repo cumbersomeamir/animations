@@ -1,0 +1,45 @@
+{
+ "sfx_cues": [
+  [
+   2.05,
+   "offcuts settle (after \"room\", before \"One US maker\")"
+  ],
+  [
+   6.92,
+   "to the sorting bins (between lines)"
+  ],
+  [
+   10.42,
+   "oven line starts (between lines)"
+  ],
+  [
+   14.08,
+   "panel lands (between lines)"
+  ],
+  [
+   18.05,
+   "panel stack lands (between lines)"
+  ],
+  [
+   21.52,
+   "cost bar appears (between lines)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-16.96",
+  "input_tp": "-3.10",
+  "input_lra": "4.60",
+  "input_thresh": "-27.49",
+  "output_i": "-15.27",
+  "output_tp": "-1.50",
+  "output_lra": "4.20",
+  "output_thresh": "-25.79",
+  "normalization_type": "dynamic",
+  "target_offset": "0.27"
+ }
+}

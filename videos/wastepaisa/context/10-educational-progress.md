@@ -726,6 +726,34 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   - Down To Earth/CSE (straw up to 30 % moisture; ≈ ₹1 crore machinery per tonne-hour).
   - Episode record: `context/38-english-25-01.md`. No automation.
 
+## english-26 (2026-11-29-english-26) episode 01: COMPLETE (English)
+- **Topic kept with a different question:** denim offcuts torn back into fibre and bonded into acoustic panels. english-19 stitched denim
+  into bags and english-09 sold rags; neither made fibre or a building product.
+  - Spine: these denim scraps can quiet a room; a US maker turns denim into insulation (80 % recycled denim, NRC 1.0); why does it stop
+    echo? Keep ≥ 90 %-cotton denim, shred to fibre, add 15 % melt-fibre, bake at ≈ 100 °C; in the tangle, air rubs on fibres, turning
+    sound into heat.
+  - Assumed day: 100 panels × ₹180 = ₹18,000 (revenue). Denim ₹2,000 + binder ₹1,600 + power ₹2,400 + labour ₹3,000 + machines ₹3,000
+    = ₹12,000 (costs), leaving about ₹6,000 (profit before overheads).
+- **Start state:** batch 25 pushed (0619480); no batch 26 existed; batch 25 preserved; disk checked first (24 GB free).
+- **First-frame rule:** frame 0 shows sound rings from a speaker fading on a denim-blue panel, with the offcuts heaped below and "These
+  denim scraps can quiet a room." on screen. The thumbnail is the same composition with "THESE SCRAPS QUIET ROOMS".
+- **Output:** `videos/wastepaisa/production/30s/2026-11-29-english-26/wastepaisa-30s-english26-01.mp4`,
+  SHA-256 `96f3790c311edb194f07e9b44a6f28e48bfe597db8ab5c18f6f1ea9d47271f22`; thumbnail `wastepaisa-30s-english26-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.5 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 113.6–886.4, y 288.5–461.5; hook caption at frame 0.
+  - Timing within ±0.03 s.
+  - Vosk mean 0.948; Whisper word for word apart from the brand.
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - Henry UltraTouch product page, data sheet, EPD and FAQ.
+  - Rubino et al. 2023 (15 % binder, ≈ 100 °C oven, viscous and thermal friction).
+  - IIT Delhi Applied Acoustics 2020 abstract (denim shoddy beats glass wool).
+  - NRC Canada CBD-236 (NRC definition).
+  - IndiaMART asking prices.
+  - Episode record: `context/39-english-26-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

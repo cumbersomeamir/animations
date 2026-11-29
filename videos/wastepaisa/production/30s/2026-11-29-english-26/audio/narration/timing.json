@@ -1,0 +1,79 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 27.039,
+  "words": 74,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "These denim scraps can quiet a room.",
+      "start": 0.1,
+      "phonemes": "ðiːz dˈɛnɪm skɹˈæps kæn kwˈaɪət ɐ ɹˈuːm.",
+      "duration": 1.865,
+      "end": 1.965
+    },
+    {
+      "id": "L2",
+      "text": "One US maker turns denim into insulation. Why does it stop echo?",
+      "start": 2.24,
+      "phonemes": "wˈʌn jˌuːˈɛs mˈeɪkɚ tˈɜːnz dˈɛnɪm ˌɪntʊ ˌɪnsəlˈeɪʃən. wˌaɪ dˈʌz ɪt stˈɑːp ˈɛkoʊ?",
+      "duration": 4.565,
+      "end": 6.805
+    },
+    {
+      "id": "L3",
+      "text": "Keep mostly-cotton denim and shred it back into fibre.",
+      "tts": "Keep mostly cotton denim and shred it back into fiber.",
+      "start": 7.09,
+      "phonemes": "kˈiːp mˈoʊstli kˈɑːʔn dˈɛnɪm ænd ʃɹˈɛd ɪt bˈæk ˌɪntʊ fˈaɪbɚ.",
+      "duration": 3.253,
+      "end": 10.343
+    },
+    {
+      "id": "L4",
+      "text": "Add fifteen percent melt-fibre, then bake it into panels.",
+      "tts": "Add fifteen percent melt fiber, then bake it into panels.",
+      "start": 10.62,
+      "phonemes": "ˈæd fˈɪftiːn pɚsˈɛnt mˈɛlt fˈaɪbɚ, ðˈɛn bˈeɪk ɪɾ ˌɪntʊ pˈænəlz.",
+      "duration": 3.294,
+      "end": 13.914
+    },
+    {
+      "id": "L5",
+      "text": "In the tangle, air rubs on fibres, turning sound into heat.",
+      "tts": "In the tangle, air rubs on fibers, turning sound into heat.",
+      "start": 14.4,
+      "phonemes": "ɪnðə tˈæŋɡəl, ˈɛɹ ɹˈʌbz ˌɔn fˈaɪbɚz, tˈɜːnɪŋ sˈaʊnd ˌɪntʊ hˈiːt.",
+      "duration": 3.578,
+      "end": 17.978
+    },
+    {
+      "id": "L6",
+      "text": "Say a hundred panels sell for ₹18,000.",
+      "tts": "Say a hundred panels sell for eighteen thousand rupees.",
+      "start": 18.26,
+      "phonemes": "sˈeɪ ɐ hˈʌndɹɪd pˈænəlz sˈɛl fɔːɹ ˈeɪtiːn θˈaʊzənd ɹˈuːpiːz.",
+      "duration": 3.192,
+      "end": 21.452
+    },
+    {
+      "id": "L7",
+      "text": "After denim, binder, power, labour and machines, about ₹6,000 is left.",
+      "tts": "After denim, binder, power, labor and machines, about six thousand is left.",
+      "start": 21.73,
+      "phonemes": "ˈæftɚ dˈɛnɪm, bˈaɪndɚ, pˈaʊɚ, lˈeɪbɚɹ ænd məʃˈiːnz, ɐbˌaʊt sˈɪks θˈaʊzənd ɪz lˈɛft.",
+      "duration": 4.807,
+      "end": 26.537
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

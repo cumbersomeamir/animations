@@ -1,0 +1,109 @@
+{
+ "model": "vosk-model-en-us-0.22-lgraph",
+ "normalisation": "lowercase, punctuation removed, labour=labor, coloured=colored, colour=color, tonnes=tons (US spelling), 'per cent' = 'percent', reference = the TTS spelling (numbers as words); weight=wait counted as a homophone miss, WastePaisa compared as 'waste paisa'",
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "These denim scraps can quiet a room.",
+   "heard": "these denim scraps can quiet a room",
+   "word_acc": 1.0,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 1.965,
+   "heard_off": 1.95,
+   "missed": []
+  },
+  {
+   "id": "L2",
+   "ref": "One US maker turns denim into insulation. Why does it stop echo?",
+   "heard": "one u s maker turns denim into insulation why does it stop echo",
+   "word_acc": 0.917,
+   "plan_on": 2.24,
+   "heard_on": 2.21,
+   "plan_off": 6.805,
+   "heard_off": 6.8,
+   "missed": [
+    [
+     "us"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "Keep mostly cotton denim and shred it back into fiber.",
+   "heard": "keep mostly cotton denim and shred it back into fiber",
+   "word_acc": 1.0,
+   "plan_on": 7.09,
+   "heard_on": 7.09,
+   "plan_off": 10.343,
+   "heard_off": 10.36,
+   "missed": []
+  },
+  {
+   "id": "L4",
+   "ref": "Add fifteen percent melt fiber, then bake it into panels.",
+   "heard": "add fifteen per cent melt fiber then bake it into panels",
+   "word_acc": 1.0,
+   "plan_on": 10.62,
+   "heard_on": 10.65,
+   "plan_off": 13.914,
+   "heard_off": 13.92,
+   "missed": []
+  },
+  {
+   "id": "L5",
+   "ref": "In the tangle, air rubs on fibers, turning sound into heat.",
+   "heard": "in the tangle air rubs on fibers turning sound into heat",
+   "word_acc": 1.0,
+   "plan_on": 14.4,
+   "heard_on": 14.4,
+   "plan_off": 17.978,
+   "heard_off": 17.97,
+   "missed": []
+  },
+  {
+   "id": "L6",
+   "ref": "Say a hundred panels sell for eighteen thousand rupees.",
+   "heard": "say one hundred panel sell for eighteen thousand rupees",
+   "word_acc": 0.778,
+   "plan_on": 18.26,
+   "heard_on": 18.26,
+   "plan_off": 21.452,
+   "heard_off": 21.47,
+   "missed": [
+    [
+     "a"
+    ],
+    [
+     "panels"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "After denim, binder, power, labor and machines, about six thousand is left.",
+   "heard": "after denim binder power labor and machines about six thousand is left",
+   "word_acc": 1.0,
+   "plan_on": 21.73,
+   "heard_on": 21.73,
+   "plan_off": 26.537,
+   "heard_off": 26.53,
+   "missed": []
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

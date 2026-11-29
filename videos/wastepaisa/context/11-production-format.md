@@ -176,6 +176,8 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     grading and box reuse before; UP MSME 1-Connect, BioResources 2022 and Hartmann India proof; assumed shift with revenue vs profit).
     Paddy straw pelletised for coal power plants (english-25; replaced a proposed billboard-to-delivery-bag topic that repeated
     english-18's banner totes; Ministry of Power SOP and benchmark letter, Scientific Reports 2020; assumed per-tonne revenue vs profit).
+    Denim offcuts shredded and oven-bonded into acoustic panels (english-26; kept: english-19 stitched denim into bags, a different product
+    and mechanism; Henry UltraTouch, Rubino 2023, IIT Delhi 2020 proof; assumed day with revenue, costs and profit shown separately).
   - **Counters:** pop the final rounded figure (e.g. ≈3,000) instead of counting up, so no frame shows an invented exact number
     (english-16 '≈0 MILLION', english-19 '≈2,989').
   - **Never insert a `//` comment mid-line in scene code;** use `/* */` (english-14 and english-19 both broke a line this way).

@@ -1,0 +1,24 @@
+English intelligibility and timing evidence: wastepaisa-30s-english26-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 1.00 | onset plan 0.10 heard 0.09 | offset plan 1.97 heard 1.95 | heard: these denim scraps can quiet a room
+   L2 word acc 0.92 | onset plan 2.24 heard 2.21 | offset plan 6.80 heard 6.80 | heard: one u s maker turns denim into insulation why does it stop echo
+   L3 word acc 1.00 | onset plan 7.09 heard 7.09 | offset plan 10.34 heard 10.36 | heard: keep mostly cotton denim and shred it back into fiber
+   L4 word acc 1.00 | onset plan 10.62 heard 10.65 | offset plan 13.91 heard 13.92 | heard: add fifteen per cent melt fiber then bake it into panels
+   L5 word acc 1.00 | onset plan 14.40 heard 14.40 | offset plan 17.98 heard 17.97 | heard: in the tangle air rubs on fibers turning sound into heat
+   L6 word acc 0.78 | onset plan 18.26 heard 18.26 | offset plan 21.45 heard 21.47 | heard: say one hundred panel sell for eighteen thousand rupees
+   L7 word acc 1.00 | onset plan 21.73 heard 21.73 | offset plan 26.54 heard 26.53 | heard: after denim binder power labor and machines about six thousand is left
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.948; every onset/offset within 0.03 s of plan (full record in qa/asr-english-vosk.json)
+   Misses: "US" spelled as letters "u s", "a hundred" -> "one hundred", panels -> "panel"; the brand is out of vocabulary.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   These denim scraps can quiet a room. One US maker turns denim into insulation. Why does it stop echo? Keep mostly cotton denim and shred it back into fiber. Add 15% melt fiber, then bake it into panels. In the tangle, air rubs on fibers, turning sound into heat. Say 100 panels sell for 18,000 rupees. After denim, binder, power, labor and machines, about 6,000 is left. Join Waste PISAW and put your scrap to use.
+   Matches the script word for word apart from the brand spelling. US spellings (fiber, labor) are the engines' output; captions use fibre, labour.
+
+3) Draft-stage fix found by ASR: "…an oven bonds it into panels" was transcribed as "…and oven bonds it…"; reworded to "then bake it into panels".
+
+4) Levels (qa/loudness.txt, qa/clipping.txt): -15.0 LUFS integrated, true peak -1.5 dBFS, LRA 4.1 LU, sample peak -1.50 dBFS,
+   flat factor 0 (no clipped runs). The rustle, whoosh, line click, panel thuds and pops all sit between lines (audio/cues.json).
