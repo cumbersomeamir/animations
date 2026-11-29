@@ -56,5 +56,9 @@ The container restarted on 29 Nov (RAM disk empty) with the root disk at ~14.5 M
 or modified. As for batches 24–25, the episode is produced entirely in RAM: a sparse partial clone at /dev/shm/repo26 (context, assets,
 .claude, this folder), frames, audio, encode (CRF 20), QA and Git push from that clone; Chromium temp files in RAM.
 
-## QA / limits
-Pending — filled in after the render (details will be in the output folder's QA.md).
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 c872a2c24b8ea9793cf67fbba96be6cb8a825bfc07e1f24edf54a1c6c33d1a5a (30.8 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.1 LUFS / −1.9 dBTP; captions ink y 345–509,
+x 194–887; labels x 202–878, y 1342–1476; 0 violations; caption↔speech 10/10; Whisper per line 1.0 (single pass 0.988: a word-tally
+quirk on "3"); 14 chunk starts continuous. Thumbnail = frame 0 as JPEG (SHA-256 6717bea8…f808), mean abs diff vs encoded frame 0 =
+1.84/255. Limits: illustrative proportions and ×10 offset; generic paper models; not yet watched or listened to by a human.

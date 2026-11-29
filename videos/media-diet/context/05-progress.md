@@ -508,3 +508,15 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   sourcing; energy-density overlap with english-16). Record context/41; SOURCES.md; log row in context/11 (in progress).
 - Script 82 words / 27.5 s (Whisper-checked; ITER on screen only). Scene: paper tokamak pit (ring of 40° wedges, solenoid, crane rig);
   offset shown ×10 (labelled). Next: render (3 workers), chunk-start check, build, sheets, thumbnail, QA.md, commit, push, attach.
+
+## Checkpoint 2026-11-29 — english-26 / batch 26 delivered (produced and staged in RAM)
+- production/30s/2026-11-29-english-26/media-diet-30s-english26-01.mp4 (SHA-256 c872a2c24b8ea9793cf67fbba96be6cb8a825bfc07e1f24edf54a1c6c33d1a5a,
+  30.8 MB, CRF 20) + thumbnail-english26-01.jpg (= frame 0); record context/41; context/11 log row → delivered; QA.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.1 LUFS /
+  −1.9 dBTP; captions y 345–509, x 194–887; labels y 1342–1476; 0 violations; caption↔speech 10/10; Whisper per line 1.0 (single pass
+  0.988, tally quirk); 14 chunk starts continuous; contact sheets inspected (JPEG previews).
+- Commands (in /dev/shm/repo26/videos/media-diet/production/30s/2026-11-29-english-26): `TMPDIR=/dev/shm/md-e26/tmp bash build/render_chunks.sh …`
+  (3 workers) → `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs /dev/shm/md-e26/thumbnail-english26-01.png` → JPEG q2;
+  commits pushed from the RAM clone.
+- Unresolved: not yet watched or listened to by a human. Disk checkout /home/user/animations stays at 62dc6a7 (behind; ~14 MB free —
+  never fetch into it). /dev/shm is wiped on restart: resume by re-cloning (sparse, blob-less) into RAM. Earlier outputs and caches untouched.
