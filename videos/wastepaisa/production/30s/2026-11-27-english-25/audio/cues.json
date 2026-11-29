@@ -1,0 +1,45 @@
+{
+ "sfx_cues": [
+  [
+   1.62,
+   "bale settles, pellets roll (after \"straw\", before \"They mix\")"
+  ],
+  [
+   6.12,
+   "to the moisture meter (between lines)"
+  ],
+  [
+   9.93,
+   "line switches on (between lines)"
+  ],
+  [
+   13.44,
+   "die roller presses (between lines)"
+  ],
+  [
+   17.2,
+   "tonne bag lands (between lines)"
+  ],
+  [
+   21.3,
+   "cost bar appears (between lines)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.27",
+  "input_tp": "-3.07",
+  "input_lra": "3.00",
+  "input_thresh": "-27.88",
+  "output_i": "-15.29",
+  "output_tp": "-1.50",
+  "output_lra": "2.70",
+  "output_thresh": "-25.87",
+  "normalization_type": "dynamic",
+  "target_offset": "0.29"
+ }
+}

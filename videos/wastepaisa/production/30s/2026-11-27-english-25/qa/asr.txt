@@ -1,0 +1,23 @@
+English intelligibility and timing evidence: wastepaisa-30s-english25-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 1.00 | onset plan 0.10 heard 0.09 | offset plan 1.53 heard 1.50 | heard: power plants want this straw
+   L2 word acc 0.86 | onset plan 1.85 heard 1.82 | offset plan 6.04 heard 6.02 | heard: they make straw pellets into their coal how does damp fluffy strong get there
+   L3 word acc 1.00 | onset plan 6.36 heard 6.36 | offset plan 9.85 heard 9.84 | heard: test the moisture first buyers want under fourteen per cent
+   L4 word acc 1.00 | onset plan 10.17 heard 10.11 | offset plan 13.36 heard 13.35 | heard: dry it grind it and force it through a hot steel die
+   L5 word acc 0.80 | onset plan 13.68 heard 13.68 | offset plan 17.12 heard 17.10 | heard: heat softens the straws one lignin which glues each pellet
+   L6 word acc 1.00 | onset plan 17.44 heard 17.47 | offset plan 21.22 heard 21.22 | heard: a ton of pellets can sell for about seven thousand six hundred rupees
+   L7 word acc 0.92 | onset plan 21.54 heard 21.54 | offset plan 26.62 heard 26.61 | heard: after straw drying power labor and machine were about one thousand is left
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.934; every onset/offset within 0.06 s of plan (full record in qa/asr-english-vosk.json)
+   Misses are near-homophones: mix -> "make", straw -> "strong", "straw's own" -> "straws one", wear -> "were"; the brand is out of vocabulary.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   Power plants want this straw. They mix straw pellets into their coal. How does damp, fluffy straw get there? Test the moisture first. Buyers want under 14%. Dry it, grind it, and force it through a hot, steel dye. Heat softens the straw's own lignin, which glues each pellet. A ton of pellets can sell for about 7,600 rupees. After straw, drying, power, labor and machine wear about 1,000 is left. Join Waste Pisa and put your scrap to use.
+   Matches the script word for word except "die" written as its homophone "dye" (Vosk writes "die") and the brand spelling.
+   US spellings (ton, labor) are the engines' output; captions use tonne, labour.
+
+3) Levels (qa/loudness.txt, qa/clipping.txt): -15.0 LUFS integrated, true peak -1.5 dBFS, LRA 2.8 LU, sample peak -1.49 dBFS,
+   flat factor 0 (no clipped runs). The rustle, whoosh, line click, roller thud, bag thud and pops all sit between lines (audio/cues.json).

@@ -1,0 +1,114 @@
+{
+ "model": "vosk-model-en-us-0.22-lgraph",
+ "normalisation": "lowercase, punctuation removed, labour=labor, coloured=colored, colour=color, tonnes=tons (US spelling), 'per cent' = 'percent', reference = the TTS spelling (numbers as words); weight=wait counted as a homophone miss, WastePaisa compared as 'waste paisa'",
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Power plants want this straw.",
+   "heard": "power plants want this straw",
+   "word_acc": 1.0,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 1.529,
+   "heard_off": 1.5,
+   "missed": []
+  },
+  {
+   "id": "L2",
+   "ref": "They mix straw pellets into their coal. How does damp, fluffy straw get there?",
+   "heard": "they make straw pellets into their coal how does damp fluffy strong get there",
+   "word_acc": 0.857,
+   "plan_on": 1.85,
+   "heard_on": 1.82,
+   "plan_off": 6.04,
+   "heard_off": 6.02,
+   "missed": [
+    [
+     "mix"
+    ],
+    [
+     "straw"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "Test the moisture first: buyers want under fourteen percent.",
+   "heard": "test the moisture first buyers want under fourteen per cent",
+   "word_acc": 1.0,
+   "plan_on": 6.36,
+   "heard_on": 6.36,
+   "plan_off": 9.846,
+   "heard_off": 9.84,
+   "missed": []
+  },
+  {
+   "id": "L4",
+   "ref": "Dry it, grind it, and force it through a hot steel die.",
+   "heard": "dry it grind it and force it through a hot steel die",
+   "word_acc": 1.0,
+   "plan_on": 10.17,
+   "heard_on": 10.11,
+   "plan_off": 13.361,
+   "heard_off": 13.35,
+   "missed": []
+  },
+  {
+   "id": "L5",
+   "ref": "Heat softens the straw's own lignin, which glues each pellet.",
+   "heard": "heat softens the straws one lignin which glues each pellet",
+   "word_acc": 0.8,
+   "plan_on": 13.68,
+   "heard_on": 13.68,
+   "plan_off": 17.122,
+   "heard_off": 17.1,
+   "missed": [
+    [
+     "straw's",
+     "own"
+    ]
+   ]
+  },
+  {
+   "id": "L6",
+   "ref": "A ton of pellets can sell for about seven thousand six hundred rupees.",
+   "heard": "a ton of pellets can sell for about seven thousand six hundred rupees",
+   "word_acc": 1.0,
+   "plan_on": 17.44,
+   "heard_on": 17.47,
+   "plan_off": 21.216,
+   "heard_off": 21.22,
+   "missed": []
+  },
+  {
+   "id": "L7",
+   "ref": "After straw, drying, power, labor and machine wear, about one thousand is left.",
+   "heard": "after straw drying power labor and machine were about one thousand is left",
+   "word_acc": 0.923,
+   "plan_on": 21.54,
+   "heard_on": 21.54,
+   "plan_off": 26.617,
+   "heard_off": 26.61,
+   "missed": [
+    [
+     "wear"
+    ]
+   ]
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 27.076,
+  "words": 79,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Power plants want this straw.",
+      "start": 0.1,
+      "phonemes": "pˈaʊɚ plˈænts wˈɔnt ðɪs stɹˈɔː.",
+      "duration": 1.429,
+      "end": 1.529
+    },
+    {
+      "id": "L2",
+      "text": "They mix straw pellets into their coal. How does damp, fluffy straw get there?",
+      "start": 1.85,
+      "phonemes": "ðeɪ mˈɪks stɹˈɔː pˈɛlɪts ˌɪntʊ ðɛɹ kˈoʊl. hˌaʊ dˈʌz dˈæmp, flˈʌfi stɹˈɔː ɡɛt ðˈɛɹ?",
+      "duration": 4.19,
+      "end": 6.04
+    },
+    {
+      "id": "L3",
+      "text": "Test the moisture first: buyers want under fourteen percent.",
+      "tts": "Test the moisture first: buyers want under fourteen percent.",
+      "start": 6.36,
+      "phonemes": "tˈɛst ðə mˈɔɪstʃɚ fˈɜːst: bˈaɪɚz wˈɔnt ˌʌndɚ fˈɔːɹtiːn pɚsˈɛnt.",
+      "duration": 3.486,
+      "end": 9.846
+    },
+    {
+      "id": "L4",
+      "text": "Dry it, grind it, and force it through a hot steel die.",
+      "start": 10.17,
+      "phonemes": "dɹˈaɪ ɪt, ɡɹˈaɪnd ɪt, ænd fˈɔːɹs ɪt θɹuː ɐ hˈɑːt stˈiːl dˈaɪ.",
+      "duration": 3.191,
+      "end": 13.361
+    },
+    {
+      "id": "L5",
+      "text": "Heat softens the straw's own lignin, which glues each pellet.",
+      "start": 13.68,
+      "phonemes": "hˈiːt sˈɔfənz ðə stɹˈɔːz ˈoʊn lˈɪɡnɪn, wˌɪtʃ ɡlˈuːz ˈiːtʃ pˈɛlɪt.",
+      "duration": 3.442,
+      "end": 17.122
+    },
+    {
+      "id": "L6",
+      "text": "A tonne of pellets can sell for about ₹7,600.",
+      "tts": "A ton of pellets can sell for about seven thousand six hundred rupees.",
+      "start": 17.44,
+      "phonemes": "ɐ tˈʌn ʌv pˈɛlɪts kæn sˈɛl fɔːɹ ɐbˌaʊt sˈɛvən θˈaʊzənd sˈɪks hˈʌndɹɪd ɹˈuːpiːz.",
+      "duration": 3.776,
+      "end": 21.216
+    },
+    {
+      "id": "L7",
+      "text": "After straw, drying, power, labour and machine wear, about ₹1,000 is left.",
+      "tts": "After straw, drying, power, labor and machine wear, about one thousand is left.",
+      "start": 21.54,
+      "phonemes": "ˈæftɚ stɹˈɔː, dɹˈaɪɪŋ, pˈaʊɚ, lˈeɪbɚɹ ænd məʃˈiːn wˈɛɹ, ɐbˌaʊt wˈʌn θˈaʊzənd ɪz lˈɛft.",
+      "duration": 5.077,
+      "end": 26.617
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

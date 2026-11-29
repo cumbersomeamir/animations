@@ -174,6 +174,8 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     different question and mechanism; NITI Aayog 2026 and Gradeall proof; assumed 100-tile batch with revenue vs profit shown separately).
     Waste paper pulped, vacuum-formed and dried into moulded-fibre egg trays (english-24; kept: paper was only cup lining, cardboard
     grading and box reuse before; UP MSME 1-Connect, BioResources 2022 and Hartmann India proof; assumed shift with revenue vs profit).
+    Paddy straw pelletised for coal power plants (english-25; replaced a proposed billboard-to-delivery-bag topic that repeated
+    english-18's banner totes; Ministry of Power SOP and benchmark letter, Scientific Reports 2020; assumed per-tonne revenue vs profit).
   - **Counters:** pop the final rounded figure (e.g. ≈3,000) instead of counting up, so no frame shows an invented exact number
     (english-16 '≈0 MILLION', english-19 '≈2,989').
   - **Never insert a `//` comment mid-line in scene code;** use `/* */` (english-14 and english-19 both broke a line this way).

@@ -698,6 +698,34 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   - The newsprint was hidden under the cups, so the hook became a newspaper corner turning into cups.
   - Export: the empty start of the sales shot.
 
+## english-25 (2026-11-27-english-25) episode 01: COMPLETE (English)
+- **Topic replaced:** the brief's "used billboard into a delivery bag" repeated english-18 (flex banner cut and stitched into totes).
+  - Toner remanufacturing was checked and set aside: empty-cartridge listings are as costly as the remanufactured product.
+  - Chosen: paddy straw made into biomass pellets that coal power plants co-fire. The steps map onto the brief's: moisture test, dry,
+    grind, then press in a hot die.
+  - Spine: power plants want this straw; they blend pellets (5–10 %); how does damp, fluffy straw get there? Test moisture (under 14 %),
+    dry, grind, force through a hot die; heat softens the straw's own lignin, which glues each pellet.
+  - Assumed per tonne: sells for ≈ ₹7,600 (Ministry of Power benchmark, ex-GST). Straw ₹3,200 + drying ₹600 + power ₹900 + labour ₹600
+    + machine wear ₹1,300 = ₹6,600, leaving about ₹1,000.
+- **Start state:** english-24 complete and pushed (4ba2704); no batch 25 or 26 existed; nothing running; 25 GB free.
+- **First-frame rule:** frame 0 shows a straw bale in front of a power plant with pellets riding a conveyor into it, and "Power plants want
+  this straw." on screen. The thumbnail is the same composition with "POWER PLANTS WANT THIS STRAW".
+- **Output:** `videos/wastepaisa/production/30s/2026-11-27-english-25/wastepaisa-30s-english25-01.mp4`,
+  SHA-256 `e96eac9245389280c4e8a7447dc0ccff1f7f39087ff722006c39984acf9bd4dc`; thumbnail `wastepaisa-30s-english25-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.5 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 122.4–877.6, y 288.5–461.5; hook caption at frame 0.
+  - Timing within ±0.06 s.
+  - Vosk mean 0.934; Whisper word for word apart from "die" written as "dye" and the brand.
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - Ministry of Power National Biomass Mission SOPs (NTPC Dadri 5–10 % co-firing; pellets denser and drier).
+  - Ministry of Power benchmark letter, 8 Nov 2023 (moisture below 14 %; ₹2.24 per 1,000 kcal).
+  - Scientific Reports 2020 (lignin binds above 75–100 °C).
+  - Down To Earth/CSE (straw up to 30 % moisture; ≈ ₹1 crore machinery per tonne-hour).
+  - Episode record: `context/38-english-25-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts
