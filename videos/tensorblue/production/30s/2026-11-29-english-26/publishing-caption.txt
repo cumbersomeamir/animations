@@ -1,0 +1,17 @@
+PHONE DIED. STILL TYPING? Why "typing…" disappears by itself.
+
+Their phone died mid-sentence. Why did typing vanish? Discord has a started typing event, but no stopped one. Instead, the signal expires after ten seconds. To stay on, it has to be sent again. Stop or crash, and it runs out.
+
+Our test: fourteen seconds of typing, two signals. Four seconds after the phone died, it cleared. An on-off switch never did. Building chat? Make status expire, and resend it while it's true.
+
+Our test (our own Python model of the rule in Discord's API docs, not Discord's code): a friend types for 14 seconds, then their phone dies mid-sentence. With a typing signal that expires after 10 seconds and is re-sent every 8 seconds while typing, it took 2 signals, and "typing…" cleared 4 seconds after the phone died. An on/off design that waits for a "stopped typing" message was still showing a minute later, because a dead phone can't send it. The 8-second resend interval is our choice; Discord doesn't document how often its app re-sends.
+
+Note: the phones, chat and status chips in the video are our own illustration, not Discord's app.
+
+Sources:
+- Discord Developer Docs, Channel resource, "Trigger Typing Indicator" (expires after 10 seconds): https://docs.discord.com/developers/resources/channel
+- Discord Developer Docs, Gateway Events, "Typing Start" (no stop event in the list): https://docs.discord.com/developers/events/gateway-events
+
+Follow Tensorblue for software explained simply.
+
+#AppDevelopment #SystemDesign #SoftwareExplained

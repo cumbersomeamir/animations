@@ -1,0 +1,23 @@
+{
+ "what": "Our own model of an expiring typing signal (Discord docs: expires after 10 seconds; no stop event) vs an on/off switch; resend interval is our choice.",
+ "expires_after_s": 10.0,
+ "resend_every_s": 8.0,
+ "typing_from_s": 0.0,
+ "phone_dies_s": 14.0,
+ "signals_sent_at_s": [
+  0.0,
+  8.0
+ ],
+ "signals_sent": 2,
+ "expiring": {
+  "last_signal_s": 8.0,
+  "cleared_at_s": 18.0,
+  "stale_after_phone_died_s": 4.0
+ },
+ "on_off_switch": {
+  "still_showing_at_horizon": true,
+  "stale_seconds_in_horizon": 46.0,
+  "horizon_s": 60.0
+ },
+ "worst_case_stale_s": 10.0
+}

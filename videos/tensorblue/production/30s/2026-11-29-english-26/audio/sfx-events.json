@@ -1,0 +1,239 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "lo": true
+  },
+  {
+   "t": 0.05,
+   "type": "unpop"
+  },
+  {
+   "t": 3.311,
+   "type": "wipe"
+  },
+  {
+   "t": 3.341,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 3.791,
+   "type": "clack"
+  },
+  {
+   "t": 5.592,
+   "type": "pop"
+  },
+  {
+   "t": 5.967,
+   "type": "reject"
+  },
+  {
+   "t": 6.517,
+   "type": "fall",
+   "soft": true
+  },
+  {
+   "t": 6.861,
+   "type": "wipe"
+  },
+  {
+   "t": 8.042,
+   "type": "type"
+  },
+  {
+   "t": 8.102,
+   "type": "tick"
+  },
+  {
+   "t": 8.352,
+   "type": "tick"
+  },
+  {
+   "t": 8.602,
+   "type": "tick"
+  },
+  {
+   "t": 8.852,
+   "type": "tick"
+  },
+  {
+   "t": 9.102,
+   "type": "tick"
+  },
+  {
+   "t": 9.352,
+   "type": "tick"
+  },
+  {
+   "t": 9.868,
+   "type": "wipe"
+  },
+  {
+   "t": 10.995,
+   "type": "hop"
+  },
+  {
+   "t": 11.595,
+   "type": "slot"
+  },
+  {
+   "t": 11.67,
+   "type": "hop"
+  },
+  {
+   "t": 12.129,
+   "type": "wipe"
+  },
+  {
+   "t": 12.27,
+   "type": "slot"
+  },
+  {
+   "t": 12.279,
+   "type": "unpop"
+  },
+  {
+   "t": 13.969,
+   "type": "pop"
+  },
+  {
+   "t": 14.119,
+   "type": "wipe"
+  },
+  {
+   "t": 14.914,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 16.289,
+   "type": "tap"
+  },
+  {
+   "t": 16.539,
+   "type": "tap"
+  },
+  {
+   "t": 17.303,
+   "type": "wipe"
+  },
+  {
+   "t": 18.606,
+   "type": "reject"
+  },
+  {
+   "t": 19.356,
+   "type": "confirm"
+  },
+  {
+   "t": 20.119,
+   "type": "slide"
+  },
+  {
+   "t": 20.981,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 21.922,
+   "type": "wipe"
+  },
+  {
+   "t": 21.932,
+   "type": "pop"
+  },
+  {
+   "t": 22.082,
+   "type": "pop"
+  },
+  {
+   "t": 22.232,
+   "type": "pop"
+  },
+  {
+   "t": 23.71,
+   "type": "tap"
+  },
+  {
+   "t": 24.56,
+   "type": "tap"
+  },
+  {
+   "t": 25.994,
+   "type": "chime"
+  },
+  {
+   "t": 26.6,
+   "type": "wipe"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.182,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "died": 0.568,
+  "why": 1.831,
+  "typing1": 2.218,
+  "vanish": 2.568,
+  "discord": 3.431,
+  "started": 4.154,
+  "event": 4.942,
+  "no": 5.692,
+  "stopped": 5.917,
+  "instead": 6.981,
+  "expires": 8.102,
+  "ten": 8.952,
+  "seconds3": 9.202,
+  "stay": 10.082,
+  "sent": 11.345,
+  "again": 11.57,
+  "stop5": 12.279,
+  "crash": 12.63,
+  "runs": 13.317,
+  "out": 13.604,
+  "test": 14.377,
+  "fourteen": 15.014,
+  "typing6": 15.864,
+  "two": 16.339,
+  "signals": 16.552,
+  "four": 17.431,
+  "died7": 18.706,
+  "cleared": 19.206,
+  "onoff": 20.219,
+  "never": 21.031,
+  "building": 22.042,
+  "make": 23.233,
+  "expire8": 23.81,
+  "resend": 24.61,
+  "true8": 25.498,
+  "follow": 27,
+  "tb": 27.282,
+  "scenes": [
+   0,
+   3.311,
+   6.861,
+   9.868,
+   12.129000000000001,
+   14.119000000000002,
+   17.302999999999997,
+   21.922,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

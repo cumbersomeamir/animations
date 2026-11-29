@@ -1,0 +1,228 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "Their phone died",
+    "mid-sentence."
+   ],
+   "t0": 0.04,
+   "tEnd": 1.77,
+   "frame": 19,
+   "box": {
+    "x0": 281,
+    "x1": 717,
+    "y0": 312,
+    "y1": 417,
+    "n": 13399
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Why did “typing” vanish?"
+   ],
+   "t0": 1.77,
+   "tEnd": 3.37,
+   "frame": 71,
+   "box": {
+    "x0": 169,
+    "x1": 829,
+    "y0": 343,
+    "y1": 396,
+    "n": 11037
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Discord has a",
+    "“started typing” event,"
+   ],
+   "t0": 3.37,
+   "tEnd": 5.48,
+   "frame": 119,
+   "box": {
+    "x0": 205,
+    "x1": 793,
+    "y0": 311,
+    "y1": 428,
+    "n": 15513
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "but no “stopped” one."
+   ],
+   "t0": 5.48,
+   "tEnd": 6.92,
+   "frame": 182,
+   "box": {
+    "x0": 216,
+    "x1": 783,
+    "y0": 345,
+    "y1": 394,
+    "n": 8791
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Instead, the signal expires",
+    "after ten seconds."
+   ],
+   "t0": 6.92,
+   "tEnd": 9.93,
+   "frame": 226,
+   "box": {
+    "x0": 162,
+    "x1": 838,
+    "y0": 311,
+    "y1": 416,
+    "n": 19119
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "To stay on, it has",
+    "to be sent again."
+   ],
+   "t0": 9.93,
+   "tEnd": 12.19,
+   "frame": 316,
+   "box": {
+    "x0": 282,
+    "x1": 717,
+    "y0": 311,
+    "y1": 428,
+    "n": 13454
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Stop or crash,",
+    "and it runs out."
+   ],
+   "t0": 12.19,
+   "tEnd": 14.18,
+   "frame": 384,
+   "box": {
+    "x0": 306,
+    "x1": 691,
+    "y0": 315,
+    "y1": 417,
+    "n": 11561
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test: fourteen seconds",
+    "of typing, two signals."
+   ],
+   "t0": 14.18,
+   "tEnd": 17.36,
+   "frame": 443,
+   "box": {
+    "x0": 153,
+    "x1": 847,
+    "y0": 311,
+    "y1": 428,
+    "n": 20920
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Four seconds after the",
+    "phone died, it cleared."
+   ],
+   "t0": 17.36,
+   "tEnd": 19.91,
+   "frame": 539,
+   "box": {
+    "x0": 210,
+    "x1": 790,
+    "y0": 312,
+    "y1": 428,
+    "n": 18918
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "An on-off switch never did."
+   ],
+   "t0": 19.91,
+   "tEnd": 21.98,
+   "frame": 615,
+   "box": {
+    "x0": 146,
+    "x1": 850,
+    "y0": 349,
+    "y1": 390,
+    "n": 10950
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building chat?"
+   ],
+   "t0": 21.98,
+   "tEnd": 23.17,
+   "frame": 677,
+   "box": {
+    "x0": 319,
+    "x1": 681,
+    "y0": 343,
+    "y1": 396,
+    "n": 6753
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Make status expire, and",
+    "resend it while it’s true."
+   ],
+   "t0": 23.17,
+   "tEnd": 26.95,
+   "frame": 713,
+   "box": {
+    "x0": 193,
+    "x1": 807,
+    "y0": 312,
+    "y1": 417,
+    "n": 20048
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

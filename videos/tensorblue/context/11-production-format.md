@@ -237,6 +237,17 @@ Practical system design · useful new GitHub tools · research explained through
     - Check free disk at the start of a resumed session (27 GB here). Renders stream frames into ffmpeg, so no frame files are written.
   - Notes: `39-production-30s-english25-01.md`.
 
+- **2026-11-29 brief (batch26) — english-26:**
+  - **Topic replaced.** The proposal ("How a video app swaps quality midstream without restarting", HLS) is english-19's mechanism: adaptive bitrate, with renditions switched per segment by buffer level.
+  - **Chosen instead:** why "typing…" disappears by itself. Discord's API documents a Typing Start event, no stop event, and an indicator that expires after 10 s. Our model: 2 signals for 14 s of typing; it cleared 4 s after the phone died, while an on/off switch stayed on. Payoff: "make status expire, and resend it while it's true".
+  - **Frame zero:** **PHONE DIED. STILL TYPING?**
+  - **Practices added:**
+    - Draw symbols (✕, ✓) as shapes. Inter Display has no "✕"; it rendered as a fallback box.
+    - Give a spoken question its own TTS line with a ≥ 0.4 s pause. Otherwise "Building chat? Make…" ran together and ASR heard "makes".
+    - Present timelines as a **standing board** with lane labels facing the camera, not lying flat on the floor.
+    - Batch 25 was verified as committed and untouched before starting; no batch-26 folder existed locally or remotely.
+  - Notes: `40-production-30s-english26-01.md`.
+
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/
 - https://www.instagram.com/p/DfKmIL6C5vq/

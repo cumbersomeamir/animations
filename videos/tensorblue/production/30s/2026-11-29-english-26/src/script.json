@@ -1,0 +1,83 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)",
+  "Discord": "misaki gives dˈɪskˌɔɹd; no override needed"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "at": 0.1,
+   "text": "Their phone died mid-sentence. Why did typing vanish?",
+   "after": 0.3
+  },
+  {
+   "id": "L2",
+   "at": 0.0,
+   "text": "Discord has a started typing event, but no stopped one.",
+   "after": 0.3
+  },
+  {
+   "id": "L3",
+   "at": 0.0,
+   "text": "Instead, the signal expires after ten seconds.",
+   "after": 0.25
+  },
+  {
+   "id": "L4",
+   "at": 0.0,
+   "text": "To stay on, it has to be sent again.",
+   "after": 0.25
+  },
+  {
+   "id": "L5",
+   "at": 0.0,
+   "text": "Stop or crash, and it runs out.",
+   "after": 0.3
+  },
+  {
+   "id": "L6",
+   "at": 0.0,
+   "text": "Our test: fourteen seconds of typing, two signals.",
+   "after": 0.25
+  },
+  {
+   "id": "L7",
+   "at": 0.0,
+   "text": "Four seconds after the phone died, it cleared. An on-off switch never did.",
+   "after": 0.3
+  },
+  {
+   "id": "L8",
+   "at": 0.0,
+   "text": "Building chat?",
+   "after": 0.4
+  },
+  {
+   "id": "L8B",
+   "at": 0.0,
+   "text": "Make status expire, and resend it while it's true.",
+   "after": 0.3
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.",
+   "after": 0.3
+  }
+ ]
+}

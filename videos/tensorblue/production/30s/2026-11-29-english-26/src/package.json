@@ -1,0 +1,13 @@
+{
+  "name": "tensorblue-30s-english26-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Original Blue Receipt Theatre canvas renderer + toy3d depth module for Tensorblue 30s english-26 episode 01 (why a typing indicator expires by itself: Discord's Typing Start event and 10-second expiry).",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.1.0"
+  }
+}
