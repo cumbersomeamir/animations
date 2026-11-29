@@ -185,7 +185,7 @@ function drawScreen(t) {
     bg(g, SW, SH, '#0E1424'); g.textAlign = 'left';
     g.fillStyle = '#F4F7FB'; g.font = `800 50px ${HI}`; g.fillText('Settings', 34, 110);
     const rows = [['Google', 0], ['All services', 1], ['Theft protection', 2]];
-    rows.forEach(([txt, i]) => { const a = s.r[i + 1]; if (!(a > 0)) return; const y = 220 + i * 120; g.save(); g.globalAlpha = a; g.fillStyle = i === 2 ? '#1C2E4A' : '#16203A'; rr(g, 30 + i * 22, y - 46, SW - 60 - i * 22, 92, 22); g.fill();
+    rows.forEach(([txt, i]) => { const a = 0.3 + 0.7 * s.r[i + 1]; /* the path waits dimmed; each step lights as it is spoken */ const y = 220 + i * 120; g.save(); g.globalAlpha = a; g.fillStyle = i === 2 ? '#1C2E4A' : '#16203A'; rr(g, 30 + i * 22, y - 46, SW - 60 - i * 22, 92, 22); g.fill();
       g.fillStyle = '#F4F7FB'; g.font = `800 40px ${HI}`; g.fillText((i ? '› ' : '') + txt, 56 + i * 22, y + 2); g.restore(); });
     if (s.r[3] > 0) {
       const y = 640; g.save(); g.globalAlpha = s.r[3]; g.fillStyle = '#16203A'; rr(g, 30, y - 70, SW - 60, 140, 26); g.fill();

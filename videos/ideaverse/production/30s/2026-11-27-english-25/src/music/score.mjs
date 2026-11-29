@@ -65,7 +65,7 @@ const whoosh = (t, len, v = 1) => noise(SFX, t, len, (lt) => v * 0.2 * Math.sin(
 const tick2 = (t, f = 2400, v = 0.6) => add(SFX, t, 0.05, (lt) => v * 0.25 * Math.sin(TAU * f * lt) * Math.exp(-lt * 120), { gain: 0.6, pan: 0.2 });
 // A · hook: the grab (whoosh + clunk), running steps, the lock (clack + chime), "?" notes after "How?" (ends 3.84)
 tick2(0.02, 2400, 0.18); whoosh(H.yank[0], 0.4, 0.2); clunk(H.grab + 0.05, 0.3);
-for (let t = H.yank[1]; t < H.exit[1]; t += 0.26) thump(t, 0.07);
+for (let t = H.yank[1]; t < Math.min(H.exit[1], H.cut1); t += 0.26) thump(t, 0.07);
 clunk(H.lock1, 0.35); tick(SFX, H.lock1 + 0.01, 0.5, 2200, 0.1); bell(SFX, H.lock1 + 0.08, 76, 0.18, 0.2, 0.8); marimba(3.9, 62, 0.3); marimba(4.02, 67, 0.3);
 // B · card: the AI chip, the motion sensors wiggle
 paper(H.cut1, 0.15, 0.35); tick2(H.ai, 2600, 0.25); glideTone(SFX, H.motion, 0.5, 700, 900, 0.04);

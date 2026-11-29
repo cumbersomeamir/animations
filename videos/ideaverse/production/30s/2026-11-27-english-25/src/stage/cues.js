@@ -7,11 +7,11 @@ const CUES = {
   fps: 30, dur: 30,
   hits: {
     // A · hook: "A thief grabs your phone" 0.46 → the glove yanks it; "runs" 1.46 → it races off; "locks itself" 2.38 → lock
-    grab: 0.42, yank: [0.45, 1.1], lock1: 2.4, exit: [2.9, 4.0], how: 3.62,
+    grab: 0.42, yank: [0.45, 1.1], lock1: 2.4, exit: [3.9, 4.6], how: 3.62,
     // B · card: "uses AI" 6.25 → AI chip; "the motion sensors" 7.37–7.99 → motion axes wiggle
     cut1: 4.35, ai: 6.25, motion: 7.4,
     // C · card: "jolt of a grab" 9.67–10.43 → spike; "running" 11.19 · "biking" 11.81 · "driving away" 12.45
-    cut2: 8.6, trace: [8.8, 10.1], spike: 10.15, runs: [11.2, 11.82, 12.45],
+    cut2: 8.6, trace: [8.25, 10.1], spike: 10.15, runs: [11.2, 11.82, 12.45],
     // D · 3D: "That pattern locks the screen" 14.09–14.81 → lock slam on the running phone
     cut3: 13.55, lock2: 14.15,
     // E · card: "To avoid false alarms" 16.0–17.1 · "it may not trigger" 17.78–18.36 · "steady Wi-Fi" 18.88 · "Bluetooth" 19.84

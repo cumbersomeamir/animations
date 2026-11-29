@@ -54,5 +54,11 @@ Illustrative (not measured): the street, the snatch, all sensor traces and their
 7. 26.85–30 CTA "Download the / [icon] Ideaverse app."
 Thumbnail: the hook scene + "IT LOCKS / ITSELF?".
 
-## QA / status
-- IN PROGRESS (2026-11-27): stage, narration, score written; stills checked; full render running.
+## QA / status — DELIVERED 2026-11-29
+- Output: production/30s/2026-11-27-english-25/ideaverse-30s-english25-01.mp4 · sha256 bf251cb4…393b, plus
+  ideaverse-30s-english25-01-thumbnail.png ("IT LOCKS / ITSELF?"). QA.md in that folder.
+- 30.000 s, 900 frames, H.264 High yuv420p 1080x1920 30 fps, AAC-LC 48 kHz stereo; full decode clean; −15.0 LUFS / −2.1 dBTP.
+- English ASR on the final MP4: all seven lines MATCH, no word outside its caption; caption band SPEC PASS; text-free above the band.
+- Frames: 900 in 1208 s (3 workers) + re-renders 13–131, 258–320, 639–727; score re-mixed. Finished at the start of the batch26
+  session (the batch26 brief asked to preserve unfinished batch25 work; its own brief had asked for delivery).
+- Limitation: ASR-only listening check (no by-ear listen possible here).
