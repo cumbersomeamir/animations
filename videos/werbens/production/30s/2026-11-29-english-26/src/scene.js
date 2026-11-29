@@ -128,7 +128,7 @@ const starPin = new THREE.Group(); starPin.position.copy(STAR_AT); stage.add(sta
   const sh = new THREE.Shape(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 0.011 : 0.026, a = HALF + (i * Math.PI) / 5; if (i === 0) sh.moveTo(r * Math.cos(a), r * Math.sin(a)); else sh.lineTo(r * Math.cos(a), r * Math.sin(a)); } sh.closePath();
   const star = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.006, bevelEnabled: true, bevelThickness: 0.0015, bevelSize: 0.0015, bevelSegments: 2 }), M.star); star.position.set(0, 0.142, -0.003); star.castShadow = true; starPin.add(star); starPin.userData.star = star; }
 const starGlow = new THREE.Sprite(new THREE.SpriteMaterial({ map: GLOW_TEX, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 })); starGlow.scale.setScalar(0.16); starGlow.position.copy(STAR_AT).setY(0.145); starGlow.renderOrder = 6; stage.add(starGlow);
-// tyres: hero (wears) and spare (rolls in); axis along z (sidewall to camera), rolls along x
+// tyres: hero (wears) and spare (drops in); axis along z (sidewall to camera), rolls along x
 const TY_R = 0.105, TY_TUBE = 0.034, TREAD_N = 40;
 function makeTyre() { const g = new THREE.Group(), spin = new THREE.Group(); g.add(spin);
   const body = new THREE.Mesh(new THREE.TorusGeometry(TY_R, TY_TUBE, 24, 72), M.tyre); body.castShadow = true; spin.add(body);
@@ -185,13 +185,14 @@ const K = (p, t) => [p, t];
 const F0 = K([0.12, 0.62, 1.62], [0.2, 0.13, 0.25]), H1 = K([0.13, 0.61, 1.56], [0.2, 0.13, 0.25]);
 const C1 = K([-0.04, 0.42, 0.56], [0.0, 0.0, 0.2]), C1b = K([-0.04, 0.4, 0.53], [0.0, 0.0, 0.2]);
 const C2 = K([0.0, 0.88, 0.85], [0.0, 0, -0.22]);
+const CU = K([-0.02, 0.68, 1.12], [-0.03, 0.1, 0.12]); // the open guide and the first map panel swinging up out of it, both in frame
 const B1 = K([-0.1, 0.62, 0.8], [0.0, 0.0, -0.22]), B1b = K([0.06, 0.6, 0.78], [0.0, 0.0, -0.22]);
 const O1 = K([0.0, 1.45, 0.06], [0.0, 0, -0.26]), O1b = K([0.0, 1.4, 0.05], [0.0, 0, -0.26]);
 const TY = K([0.76, 0.62, 0.88], [0.3, 0.12, 0.27]), TYb = K([0.74, 0.6, 0.85], [0.3, 0.12, 0.27]);
 const O2 = K([-0.05, 0.95, 0.7], [0.05, 0, -0.45]), O2b = K([-0.04, 0.93, 0.67], [0.05, 0, -0.45]);
 const P1 = K([0.52, 0.52, 1.1], [0.28, 0.12, 0.25]), P1b = K([0.16, 1.15, 1.5], [0.12, 0.02, -0.1]);
 const CTAV = K([0, 0.28, 1.3], [0, 0.098, 0]), CTAV2 = K([0, 0.28, 1.26], [0, 0.098, 0]);
-const CAMS = [[0, ...F0], [2.8, ...H1], [3.6, ...C1], [6.2, ...C1b], [7.3, ...C2], [7.6, ...C2], [8.4, ...B1], [12.2, ...B1b], [12.9, ...O1], [14.3, ...O1b],
+const CAMS = [[0, ...F0], [2.8, ...H1], [3.6, ...C1], [6.15, ...C1b], [6.9, ...CU], [7.6, ...C2], [8.4, ...B1], [12.2, ...B1b], [12.9, ...O1], [14.3, ...O1b],
   [15.0, ...TY], [18.4, ...TYb], [19.2, ...O2], [21.9, ...O2b], [22.6, ...P1], [23.8, ...P1], [25.6, ...P1b], [26.75, ...CTAV], [30, ...CTAV2]];
 function cameraAt(t) { if (THUMB) return { pos: v3(...F0[0]), tgt: v3(...F0[1]) };
   let i = CAMS.findIndex((k) => k[0] > t); if (i < 0) i = CAMS.length; if (i === 0) i = 1;
@@ -220,7 +221,8 @@ function frame(t) {
     tagG.position.set(GB.x + 0.02 + 0.08 * off, lerp(GB.T + 0.006, 0.0025, off) + 0.006 * pulse(t, T.free, 0.4), GB.z + 0.03 + 0.06 * off); tagG.rotation.y = 0.25 - 0.4 * off; }
   // --- map: accordion unfold out of the open guide
   { const u0 = E.inOut(ramp(t, T.unfold[0], T.unfold[0] + 0.4)), u1 = E.inOut(ramp(t, T.unfold[0] + 0.3, T.unfold[0] + 0.7)), u2 = E.inOut(ramp(t, T.unfold[0] + 0.6, T.unfold[1]));
-    hinge0.visible = t >= T.unfold[0] - 0.05; hinge0.rotation.x = Math.PI * (1 - u0); hinge0.position.y = (GB.T + 0.004) * (1 - u0); hinge1.rotation.x = -Math.PI * (1 - u1); hinge1.position.y = 0.002 * (1 - u1); hinge2.rotation.x = Math.PI * (1 - u2); hinge2.position.y = 0.002 * (1 - u2); }
+    const ms = (0.3 + 0.7 * E.inOut(ramp(t, T.unfold[0], T.unfold[0] + 0.75))) * clamp((t - (T.unfold[0] - 0.15)) / 0.15); // folded map tucked in the guide, grows as it opens
+    hinge0.visible = ms > 0.001; hinge0.scale.setScalar(Math.max(0.001, ms)); hinge0.rotation.x = Math.PI * (1 - u0); hinge0.position.y = (GB.T + 0.004) * (1 - u0); hinge1.rotation.x = -Math.PI * (1 - u1); hinge1.position.y = 0.002 * (1 - u1); hinge2.rotation.x = Math.PI * (1 - u2); hinge2.position.y = 0.002 * (1 - u2); }
   // --- road draws itself; lane line; posts rise blank and flip to icons as the car passes
   { const rp = ramp(t, ...T.road, E.inOut), n = Math.floor(rp * ROAD_N) * 6; roadMesh.geometry.setDrawRange(0, n); lane.geometry.setDrawRange(0, n); roadMesh.visible = lane.visible = n > 0;
     const ep = ramp(t, ...T.ext, E.inOut), en = Math.floor(ep * EXT_N) * 6; extMesh.geometry.setDrawRange(0, en); extLane.geometry.setDrawRange(0, en); extMesh.visible = extLane.visible = en > 0;
@@ -244,12 +246,13 @@ function frame(t) {
   // --- star over the far restaurant
   { const sp = E.outBack(ramp(t, T.star, T.star + 0.35)); starPin.visible = sp > 0.01 || t >= T.star; starPin.scale.setScalar(Math.max(0.001, sp)); starPin.userData.star.rotation.y = 0.6 * Math.sin(t * 1.5);
     M.star.emissiveIntensity = 0.4 + 0.6 * pulse(t, T.star, 0.6) + 0.5 * pulse(t, T.reason, 0.8); starGlow.material.opacity = (0.5 + 0.3 * pulse(t, T.star, 0.6)) * sp * (1 - 0.6 * alone); starGlow.visible = sp > 0.01; }
-  // --- tyres: nudge on "tyre company"; spins as the miles roll; tread wears; worn tyre rolls out left, the spare rolls in from the right
-  { const sw = ramp(t, ...T.swap, E.inOut), wear = ramp(t, ...T.wear, E.inOut), roll = ramp(t, ...T.spin);
+  // --- tyres: nudge on "tyre company"; spins as the miles roll; tread wears; the worn tyre rolls out to the right while the new one drops in
+  // from just above the frame (no empty plinth; centres stay > 2 outer radii apart), landing with a squash on T.swap[1]
+  { const sw = ramp(t, T.swap[0], T.swap[0] + 0.4, E.inOut), wear = ramp(t, ...T.wear, E.inOut), roll = ramp(t, ...T.spin);
     const spinA = -(0.25 * pulse(t, T.tyreNudge, 0.5) + 26 * roll * roll + (t > T.spin[1] ? 0 : 0)), outX = 0.6 * sw;
     tyre.position.set(TYRE_AT.x + outX + 0.012 * pulse(t, T.tyreNudge, 0.5), TYRE_AT.y, TYRE_AT.z); tyre.userData.spin.rotation.z = spinA - outX / (TY_R + TY_TUBE); tyre.visible = sw < 0.999;
     tyre.userData.blocks.forEach((b) => { const s = 1 - 0.85 * wear; b.scale.y = Math.max(0.05, s); b.position.y = TY_R + TY_TUBE + 0.002 - 0.01 * (1 - s); });
-    const dropT = clamp((t - (T.swap[0] + 0.3)) / 0.4), dropY = t < T.swap[0] + 0.3 ? 0.4 : (dropT < 1 ? 0.4 * (1 - dropT * dropT) : 0) + 0.02 * squash(t, T.swap[0] + 0.7, 0.6); spare.position.set(TYRE_AT.x, TYRE_AT.y + dropY, TYRE_AT.z); spare.userData.spin.rotation.z = 0; spare.visible = t >= T.swap[0] + 0.3;
+    const d0 = T.swap[0] + 0.15, DH = 0.34, dropT = clamp((t - d0) / (T.swap[1] - d0)), dropY = t < d0 ? DH : (dropT < 1 ? DH * (1 - dropT * dropT) : 0) + 0.02 * squash(t, T.swap[1], 0.6); spare.position.set(TYRE_AT.x, TYRE_AT.y + dropY, TYRE_AT.z); spare.userData.spin.rotation.z = 0; spare.visible = t >= d0;
     placeShadow(tyreSh, tyre.position.x, TYRE_AT.z, 0, 0.11, 0.04, tyre.visible ? 0.9 : 0); placeShadow(spareSh, spare.position.x, TYRE_AT.z, 0, 0.11, 0.04, spare.visible ? 0.9 : 0); }
 
   // --- CTA tile (app.werbens.com logo): pops up as the stage sinks

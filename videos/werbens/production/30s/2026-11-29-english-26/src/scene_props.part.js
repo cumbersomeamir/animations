@@ -82,7 +82,7 @@ const starPin = new THREE.Group(); starPin.position.copy(STAR_AT); stage.add(sta
   const sh = new THREE.Shape(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 0.011 : 0.026, a = HALF + (i * Math.PI) / 5; if (i === 0) sh.moveTo(r * Math.cos(a), r * Math.sin(a)); else sh.lineTo(r * Math.cos(a), r * Math.sin(a)); } sh.closePath();
   const star = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.006, bevelEnabled: true, bevelThickness: 0.0015, bevelSize: 0.0015, bevelSegments: 2 }), M.star); star.position.set(0, 0.142, -0.003); star.castShadow = true; starPin.add(star); starPin.userData.star = star; }
 const starGlow = new THREE.Sprite(new THREE.SpriteMaterial({ map: GLOW_TEX, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 })); starGlow.scale.setScalar(0.16); starGlow.position.copy(STAR_AT).setY(0.145); starGlow.renderOrder = 6; stage.add(starGlow);
-// tyres: hero (wears) and spare (rolls in); axis along z (sidewall to camera), rolls along x
+// tyres: hero (wears) and spare (drops in); axis along z (sidewall to camera), rolls along x
 const TY_R = 0.105, TY_TUBE = 0.034, TREAD_N = 40;
 function makeTyre() { const g = new THREE.Group(), spin = new THREE.Group(); g.add(spin);
   const body = new THREE.Mesh(new THREE.TorusGeometry(TY_R, TY_TUBE, 24, 72), M.tyre); body.castShadow = true; spin.add(body);
