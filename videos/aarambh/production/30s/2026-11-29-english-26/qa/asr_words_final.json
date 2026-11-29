@@ -1,0 +1,406 @@
+{
+ "model": "faster-whisper tiny.en int8",
+ "words": [
+  {
+   "w": "Wilhelm",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "w": "Runtkin",
+   "start": 0.5,
+   "end": 1.1
+  },
+  {
+   "w": "saw",
+   "start": 1.1,
+   "end": 1.46
+  },
+  {
+   "w": "a",
+   "start": 1.46,
+   "end": 1.66
+  },
+  {
+   "w": "screen",
+   "start": 1.66,
+   "end": 1.96
+  },
+  {
+   "w": "glow",
+   "start": 1.96,
+   "end": 2.2
+  },
+  {
+   "w": "in",
+   "start": 2.2,
+   "end": 2.34
+  },
+  {
+   "w": "a",
+   "start": 2.34,
+   "end": 2.6
+  },
+  {
+   "w": "darkened",
+   "start": 2.6,
+   "end": 2.8
+  },
+  {
+   "w": "lab.",
+   "start": 2.8,
+   "end": 3.26
+  },
+  {
+   "w": "His",
+   "start": 3.6,
+   "end": 3.76
+  },
+  {
+   "w": "tube",
+   "start": 3.76,
+   "end": 3.98
+  },
+  {
+   "w": "was",
+   "start": 3.98,
+   "end": 4.22
+  },
+  {
+   "w": "wrapped",
+   "start": 4.22,
+   "end": 4.42
+  },
+  {
+   "w": "in",
+   "start": 4.42,
+   "end": 4.62
+  },
+  {
+   "w": "black",
+   "start": 4.62,
+   "end": 4.92
+  },
+  {
+   "w": "card,",
+   "start": 4.92,
+   "end": 5.36
+  },
+  {
+   "w": "so",
+   "start": 5.62,
+   "end": 5.78
+  },
+  {
+   "w": "what",
+   "start": 5.78,
+   "end": 5.96
+  },
+  {
+   "w": "got",
+   "start": 5.96,
+   "end": 6.18
+  },
+  {
+   "w": "through?",
+   "start": 6.18,
+   "end": 6.68
+  },
+  {
+   "w": "Paper,",
+   "start": 7.04,
+   "end": 7.4
+  },
+  {
+   "w": "a",
+   "start": 7.76,
+   "end": 7.8
+  },
+  {
+   "w": "thousand",
+   "start": 7.8,
+   "end": 8.14
+  },
+  {
+   "w": "page",
+   "start": 8.14,
+   "end": 8.48
+  },
+  {
+   "w": "book,",
+   "start": 8.48,
+   "end": 8.84
+  },
+  {
+   "w": "even",
+   "start": 9.08,
+   "end": 9.42
+  },
+  {
+   "w": "thick",
+   "start": 9.42,
+   "end": 9.66
+  },
+  {
+   "w": "would",
+   "start": 9.66,
+   "end": 9.88
+  },
+  {
+   "w": "let",
+   "start": 9.88,
+   "end": 10.0
+  },
+  {
+   "w": "it",
+   "start": 10.0,
+   "end": 10.16
+  },
+  {
+   "w": "through.",
+   "start": 10.16,
+   "end": 10.62
+  },
+  {
+   "w": "Led",
+   "start": 10.94,
+   "end": 11.14
+  },
+  {
+   "w": "blocked",
+   "start": 11.14,
+   "end": 11.46
+  },
+  {
+   "w": "it,",
+   "start": 11.46,
+   "end": 11.86
+  },
+  {
+   "w": "bones",
+   "start": 12.16,
+   "end": 12.18
+  },
+  {
+   "w": "cast",
+   "start": 12.18,
+   "end": 12.48
+  },
+  {
+   "w": "shadows.",
+   "start": 12.48,
+   "end": 12.96
+  },
+  {
+   "w": "Then",
+   "start": 13.46,
+   "end": 13.66
+  },
+  {
+   "w": "a",
+   "start": 13.66,
+   "end": 13.8
+  },
+  {
+   "w": "photo",
+   "start": 13.8,
+   "end": 13.94
+  },
+  {
+   "w": "plate",
+   "start": 13.94,
+   "end": 14.38
+  },
+  {
+   "w": "caught",
+   "start": 14.38,
+   "end": 14.54
+  },
+  {
+   "w": "his",
+   "start": 14.54,
+   "end": 14.82
+  },
+  {
+   "w": "wife's",
+   "start": 14.82,
+   "end": 15.1
+  },
+  {
+   "w": "hand,",
+   "start": 15.1,
+   "end": 15.52
+  },
+  {
+   "w": "bones",
+   "start": 15.82,
+   "end": 16.24
+  },
+  {
+   "w": "and",
+   "start": 16.24,
+   "end": 16.5
+  },
+  {
+   "w": "her",
+   "start": 16.5,
+   "end": 16.7
+  },
+  {
+   "w": "ring.",
+   "start": 16.7,
+   "end": 17.0
+  },
+  {
+   "w": "He",
+   "start": 17.44,
+   "end": 17.56
+  },
+  {
+   "w": "named",
+   "start": 17.56,
+   "end": 17.76
+  },
+  {
+   "w": "them",
+   "start": 17.76,
+   "end": 18.04
+  },
+  {
+   "w": "X",
+   "start": 18.04,
+   "end": 18.3
+  },
+  {
+   "w": "-rays",
+   "start": 18.3,
+   "end": 18.68
+  },
+  {
+   "w": "and",
+   "start": 18.68,
+   "end": 19.14
+  },
+  {
+   "w": "won",
+   "start": 19.14,
+   "end": 19.28
+  },
+  {
+   "w": "the",
+   "start": 19.28,
+   "end": 19.4
+  },
+  {
+   "w": "first",
+   "start": 19.4,
+   "end": 19.74
+  },
+  {
+   "w": "Nobel",
+   "start": 19.74,
+   "end": 20.02
+  },
+  {
+   "w": "Prize",
+   "start": 20.02,
+   "end": 20.6
+  },
+  {
+   "w": "in",
+   "start": 20.6,
+   "end": 20.82
+  },
+  {
+   "w": "physics.",
+   "start": 20.82,
+   "end": 21.24
+  },
+  {
+   "w": "Lesson,",
+   "start": 21.98,
+   "end": 22.4
+  },
+  {
+   "w": "when",
+   "start": 22.62,
+   "end": 22.7
+  },
+  {
+   "w": "something",
+   "start": 22.7,
+   "end": 22.98
+  },
+  {
+   "w": "surprises",
+   "start": 22.98,
+   "end": 23.5
+  },
+  {
+   "w": "you,",
+   "start": 23.5,
+   "end": 24.18
+  },
+  {
+   "w": "test",
+   "start": 24.24,
+   "end": 24.46
+  },
+  {
+   "w": "one",
+   "start": 24.46,
+   "end": 24.78
+  },
+  {
+   "w": "change",
+   "start": 24.78,
+   "end": 25.02
+  },
+  {
+   "w": "at",
+   "start": 25.02,
+   "end": 25.18
+  },
+  {
+   "w": "a",
+   "start": 25.18,
+   "end": 25.36
+  },
+  {
+   "w": "time.",
+   "start": 25.36,
+   "end": 25.86
+  },
+  {
+   "w": "Download",
+   "start": 25.86,
+   "end": 27.54
+  },
+  {
+   "w": "Rump",
+   "start": 27.54,
+   "end": 28.08
+  },
+  {
+   "w": "to",
+   "start": 28.08,
+   "end": 28.54
+  },
+  {
+   "w": "support",
+   "start": 28.54,
+   "end": 28.92
+  },
+  {
+   "w": "livelihood",
+   "start": 28.92,
+   "end": 29.32
+  },
+  {
+   "w": "tools.",
+   "start": 29.32,
+   "end": 29.8
+  }
+ ],
+ "text": "Wilhelm Runtkin saw a screen glow in a darkened lab. His tube was wrapped in black card, so what got through? Paper, a thousand page book, even thick would let it through. Led blocked it, bones cast shadows. Then a photo plate caught his wife's hand, bones and her ring. He named them X -rays and won the first Nobel Prize in physics. Lesson, when something surprises you, test one change at a time. Download Rump to support livelihood tools."
+}

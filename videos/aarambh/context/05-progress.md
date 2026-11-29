@@ -205,3 +205,13 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
 - **Open:** a human listen.
 - **Read first next time:** 25 (incl. both addenda), then 11 and 39.
+
+## 2026-11-29: english-26 #01 (English; seventh under the 2026-11-17 feedback addendum)
+- **Pre-flight:** batch 25 was complete and pushed (`7814c92`); no batch-26 folder existed locally or on the remote; 26 GB free disk; batch 25's local build files were left untouched.
+- **Topic replacement:** John Snow's Broad Street map (suggested) is episode 20's subject and mechanism, so, per the brief, the episode asks a substantially different question with a new person: what passed through Röntgen's black card in 1895. Reasoning in 40.
+- `videos/aarambh/production/30s/2026-11-29-english-26/aarambh-30s-english26-01.mp4` (sha256 `29ce3a170dc5f9cea8e8d77afc383b4ad81be4ec065f6c20de65575c74c8ed18`) and thumbnail = frame 0 (sha256 `f59ec33e94e4b1b8a7bd0c43b7c4d32af2e195b56ede1e61609e3e2058740010`).
+  - Frame 0: his real portrait beside the real 1895 radiograph of a hand with a ring, "INVISIBLE RAYS / VISIBLE BONES".
+  - Story: his real lab dims; a black card sleeve covers the tube; the screen still glows ("?") → paper, a thick book, wood slide into the beam (his own 1895 lines highlighted) → lead casts a dark shadow; a hand shows bones → a plate develops into the real print, 1895 / 22 DEC, the ring circled → his pamphlet, X-RAYS, 1901 NOBEL · PHYSICS → lesson notebook "one change at a time" → Aarambh CTA.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
+- **Open:** a human listen.
+- **Read first next time:** 25 (incl. both addenda), then 11 and 40.

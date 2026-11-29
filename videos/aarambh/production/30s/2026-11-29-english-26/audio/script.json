@@ -1,0 +1,58 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {
+  "ɹˈɜːntdʒən": "ɹˈʌntɡən",
+  "lˈiːd blˈɑːkt": "lˈɛd blˈɑːkt"
+ },
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Wilhelm Röntgen saw a screen glow in a darkened lab.",
+   "tts": "Wilhelm Röntgen saw a screen glow in a darkened lab."
+  },
+  {
+   "id": "S2",
+   "start": 3.5,
+   "text": "His tube was wrapped in black card. So what got through?",
+   "tts": "His tube was wrapped in black card. So what got through?"
+  },
+  {
+   "id": "S3",
+   "start": 6.95,
+   "text": "Paper, a thousand-page book, even thick wood let it through.",
+   "tts": "Paper, a thousand-page book, even thick wood let it through."
+  },
+  {
+   "id": "S4",
+   "start": 10.8,
+   "text": "Lead blocked it. Bones cast shadows.",
+   "tts": "Lead blocked it. Bones cast shadows."
+  },
+  {
+   "id": "S5",
+   "start": 13.4,
+   "text": "Then a photo plate caught his wife's hand: bones, and her ring.",
+   "tts": "Then a photo plate caught his wife's hand: bones, and her ring."
+  },
+  {
+   "id": "S6",
+   "start": 17.35,
+   "text": "He named them X-rays, and won the first Nobel Prize in Physics.",
+   "tts": "He named them X-rays, and won the first Nobel Prize in Physics."
+  },
+  {
+   "id": "S7",
+   "start": 21.8,
+   "text": "Lesson: when something surprises you, test one change at a time.",
+   "tts": "Lesson: when something surprises you, test one change at a time."
+  },
+  {
+   "id": "S8",
+   "start": 27.1,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}
