@@ -1,82 +1,76 @@
-// ------------------------------------------------------------------ camera: the eye's search (this episode's choreography): wide
-// on the cooler with a darting light → push to the labels → diagonal pull-back along the wall of coolers → shelf-by-shelf scan →
-// static stream of names in front of the lens → close on the friend's bottle → two-shot hand-over → CTA
+// ------------------------------------------------------------------ camera: map-table macro (this episode's choreography): 3/4 on
+// tyre + guide → close on the cover → pull back as the map unfolds → low 3/4 along the road → top-down laps → tread macro →
+// overview to the far star → payoff on the tyre, pull back → CTA
 const K = (p, t) => [p, t];
-const F0 = K([0.13, 0.44, 0.78], [0.0, 0.675, 0]), H1 = K([0.09, 0.45, 0.74], [0.0, 0.66, 0]); // frame 0: upper shelves big, dark space above the cooler for the headline
-const C1 = K([0.05, 0.4, 0.62], [0, 0.38, 0]), C1b = K([0.04, 0.4, 0.58], [0, 0.38, 0]);
-const W1 = K([-3.2, 1.0, 1.2], [-0.15, 0.6, 0]), W1b = K([-3.26, 1.02, 1.24], [-0.15, 0.6, 0]); // solved by projection: all six coolers in x 48–942, y 756–1769 (below the label)
-const S1 = K([0.0, 0.45, 1.12], [0, 0.42, 0]), S1b = K([0.0, 0.44, 1.06], [0, 0.42, 0]);
-const ST = K([0.0, 0.38, 0.95], [0, 0.36, 0.1]), STb = K([0.0, 0.38, 0.9], [0, 0.36, 0.1]);
-const G1 = K([0.08, 0.46, 0.8], [0.02, 0.4, 0.05]), G1b = K([0.07, 0.46, 0.75], [0.02, 0.4, 0.05]);
-const P1 = K([0.01, 0.32, 1.42], [0.01, 0.21, 0.32]), P1b = K([0.01, 0.32, 1.37], [0.01, 0.21, 0.32]);
+const F0 = K([0.12, 0.62, 1.62], [0.2, 0.13, 0.25]), H1 = K([0.13, 0.61, 1.56], [0.2, 0.13, 0.25]);
+const C1 = K([-0.04, 0.42, 0.56], [0.0, 0.0, 0.2]), C1b = K([-0.04, 0.4, 0.53], [0.0, 0.0, 0.2]);
+const C2 = K([0.0, 0.88, 0.85], [0.0, 0, -0.22]);
+const B1 = K([-0.1, 0.62, 0.8], [0.0, 0.0, -0.22]), B1b = K([0.06, 0.6, 0.78], [0.0, 0.0, -0.22]);
+const O1 = K([0.0, 1.45, 0.06], [0.0, 0, -0.26]), O1b = K([0.0, 1.4, 0.05], [0.0, 0, -0.26]);
+const TY = K([0.76, 0.62, 0.88], [0.3, 0.12, 0.27]), TYb = K([0.74, 0.6, 0.85], [0.3, 0.12, 0.27]);
+const O2 = K([-0.05, 0.95, 0.7], [0.05, 0, -0.45]), O2b = K([-0.04, 0.93, 0.67], [0.05, 0, -0.45]);
+const P1 = K([0.52, 0.52, 1.1], [0.28, 0.12, 0.25]), P1b = K([0.16, 1.15, 1.5], [0.12, 0.02, -0.1]);
 const CTAV = K([0, 0.28, 1.3], [0, 0.098, 0]), CTAV2 = K([0, 0.28, 1.26], [0, 0.098, 0]);
-const CAMS = [[0, ...F0], [2.9, ...H1], [3.9, ...C1], [5.9, ...C1b], [8.45, ...W1], [9.75, ...W1b], [10.8, ...S1], [12.95, ...S1b], [13.7, ...ST], [17.2, ...STb],
-  [18.2, ...G1], [20.6, ...G1b], [21.8, ...P1], [25.6, ...P1b], [26.75, ...CTAV], [30, ...CTAV2]];
+const CAMS = [[0, ...F0], [2.8, ...H1], [3.6, ...C1], [6.2, ...C1b], [7.3, ...C2], [7.6, ...C2], [8.4, ...B1], [12.2, ...B1b], [12.9, ...O1], [14.3, ...O1b],
+  [15.0, ...TY], [18.4, ...TYb], [19.2, ...O2], [21.9, ...O2b], [22.6, ...P1], [23.8, ...P1], [25.6, ...P1b], [26.75, ...CTAV], [30, ...CTAV2]];
 function cameraAt(t) { if (THUMB) return { pos: v3(...F0[0]), tgt: v3(...F0[1]) };
   let i = CAMS.findIndex((k) => k[0] > t); if (i < 0) i = CAMS.length; if (i === 0) i = 1;
   const a = CAMS[Math.min(i - 1, CAMS.length - 1)], b = CAMS[Math.min(i, CAMS.length - 1)], u = a === b ? 0 : E.inOut(clamp((t - a[0]) / (b[0] - a[0])));
   return { pos: v3(...a[1].map((v, k) => lerp(v, b[1][k], u))), tgt: v3(...a[2].map((v, k) => lerp(v, b[2][k], u))) }; }
-// search-light paths (hero cooler indices, row-major from the bottom shelf)
-const HOOK_PATH = [22, 18, 24, 15, 21, 17], SEARCH_PATH = [20, 21, 22, 23, 24, 19, 18, 17, 16, 15, 10];
-const labelFront = (i) => { const b = HERO_B[i]; return v3(b.userData.home.x, b.userData.home.y + 0.031, 0.04); };
-function pathAt(path, t, [t0, t1]) { const n = path.length, u = clamp((t - t0) / (t1 - t0)) * (n - 1), k = Math.min(n - 2, Math.floor(u)), f = E.inOut(u - k); return labelFront(path[k]).lerp(labelFront(path[k + 1]), f); }
-const checkedAt = (t) => { const u = clamp((t - T.search[0]) / (T.search[1] - T.search[0])) * (SEARCH_PATH.length - 1); return new Set(SEARCH_PATH.slice(0, Math.floor(u) + 1)); };
-const S_POS = [-0.13, 0, 0.45], F_POS = [0.155, 0, 0.45], SAM_OUT = v3(-0.07, SHELF0 + 2 * SHELF_DY + 0.01, 0.105), MIA_OUT = v3(0.07, SHELF0 + 3 * SHELF_DY + 0.01, 0.105);
-const SAM_HAND = v3(-0.075, 0.05, 0.47), GIFT_START = v3(-0.035, 0.05, 0.47), GIFT_END = v3(0.105, 0.05, 0.47);
+// car positions along the loop (u in laps); car 0 also drives the extension to the star
+function carU(k, t) { if (k === 0) { if (t < T.lap1[0]) return 0; if (t < T.lap1[1]) return (t - T.lap1[0]) / (T.lap1[1] - T.lap1[0]); if (t < T.laps[0]) return 1;
+    if (t < 18.3) return 1 + (t - T.laps[0]) / 1.0; return EXT_U; }
+  return (t - T.laps[0]) / 1.0 + k / 3; }
+const placeCar = (car, p, tn) => { car.position.set(p.x, 0.003, p.z); car.rotation.y = Math.atan2(-tn.z, tn.x); };
+const tmpV = new THREE.Vector3();
 
 // ------------------------------------------------------------------ frame
 function frame(t) {
   if (THUMB) t = 0; // the thumbnail IS frame 0
   const c = cameraAt(t); camera.position.copy(c.pos); camera.lookAt(c.tgt); camera.updateMatrixWorld();
-  key_.position.set(c.tgt.x - 0.95, 2.35, c.tgt.z + 1.75); key_.target.position.set(c.tgt.x, 0.2, c.tgt.z); key_.target.updateMatrixWorld();
-  const cl = ramp(t, ...T.ctaClear, E.inOut); stage.position.y = -0.9 * cl; stage.visible = cl < 0.999;
-  const streamDim = win(t, T.stream[0] - 0.2, T.stream[1], 0.4, 0.4); key_.intensity = 11 * (1 - 0.35 * streamDim);
-  M.back.emissiveIntensity = 0.16 * (1 - 0.5 * streamDim);
+  key_.position.set(c.tgt.x - 0.95, 2.35, c.tgt.z + 1.75); key_.target.position.set(c.tgt.x, 0.05, c.tgt.z); key_.target.updateMatrixWorld();
+  const cl = ramp(t, ...T.ctaClear, E.inOut); stage.position.y = -0.4 * cl; stage.visible = cl < 0.999;
+  const alone = win(t, T.alone[0], T.reason + 0.1, 0.35, 0.45); key_.intensity = 11 * (1 - 0.6 * alone);
+  hero.intensity = 3.4 * alone; hero.position.set(TYRE_AT.x + 0.15, 0.95, TYRE_AT.z + 0.45); hero.target.position.copy(TYRE_AT); hero.target.updateMatrixWorld(); heroC.intensity = 0;
 
-  // --- coolers: the five extra coolers rise on "150"; hero cooler always present
-  COOLERS.forEach((g, ci) => { if (ci === HERO) return; const d = Math.abs(ci - HERO) * 0.1, u = E.outBack(ramp(t, T.coolers[0] + d, T.coolers[0] + d + 0.45)), gone = ramp(t, T.search[0] - 0.4, T.search[0]);
-    g.visible = u > 0.01 && gone < 0.99; g.position.y = -CH * (1 - Math.min(1, u)) - 0.9 * gone; });
-
-  // --- hero labels: names at frame 0; spin to the plain logo on "Share a Coke"; spin back to names in a wave on "swapped … names"
-  const checked = t >= T.search[0] && t < T.search[1] + 0.6 ? checkedAt(t) : null;
-  HERO_B.forEach((b, i) => { const { r, c: col, lab, lm } = b.userData;
-    const lp = E.inOut(ramp(t, T.toLogo[0] + col * 0.05 + (4 - r) * 0.02, T.toLogo[0] + col * 0.05 + (4 - r) * 0.02 + 0.3)), sw = E.outBack(ramp(t, T.swap[0] + (col + (4 - r)) * 0.13, T.swap[0] + (col + (4 - r)) * 0.13 + 0.45));
-    lab.rotation.y = Math.PI * lp + Math.PI * sw;
-    const dim = checked && checked.has(i) && i !== SAM_I ? 0.55 : 1; lm.color.setScalar(dim * (1 - 0.3 * streamDim)); });
-  // --- the search light: darting in the hook, zigzag shelf by shelf in proof 1
-  { let p = null, o = 0; if (t >= T.scanHook[0] - 0.2 && t < T.scanHook[1] + 0.3) { p = pathAt(HOOK_PATH, t, T.scanHook); o = win(t, T.scanHook[0] - 0.4, T.scanHook[1] + 0.3, 0.2, 0.3); } // lit from frame 0
-    if (t >= T.search[0] - 0.2 && t < T.search[1] + 0.4) { p = pathAt(SEARCH_PATH, t, T.search); o = win(t, T.search[0] - 0.2, T.search[1] + 0.4, 0.2, 0.3); }
-    if (THUMB) { p = labelFront(HOOK_PATH[0]); o = 1; }
-    scanGlow.visible = scanRing.visible = o > 0.01; if (p) { scanGlow.position.copy(p); scanRing.position.copy(p).setZ(p.z + 0.005); }
-    scanGlow.material.opacity = 0.55 * o; scanRing.material.opacity = 0.9 * o; scanRing.scale.setScalar(0.05 + 0.006 * Math.sin(t * 9));
-    hero.intensity = 1.6 * o; if (p) { hero.position.set(p.x + 0.25, p.y + 0.7, p.z + 0.9); hero.target.position.copy(p); hero.target.updateMatrixWorld(); } heroC.intensity = 0; }
-
-  // --- name-card stream: cards rush past; SAM's card decelerates, stops centre and pops on "grabs attention"; others slip by dimmed
-  STREAM.forEach((m) => { const { i, sam } = m.userData; const mt = m.material;
-    if (sam) { const t0 = T.samPop - 0.34, u = E.out(ramp(t, t0, T.samPop)), pop = E.outBack(ramp(t, T.samPop, T.samPop + 0.3)), fly = ramp(t, ...T.foundSam, E.inOut);
-      const home = v3(0.3 * (1 - u), 0.36, 0.4); m.position.copy(home.lerp(SAM_OUT.clone().add(v3(0, 0.031, 0.02)), fly)); const sc = (1 + 0.45 * pop) * (1 - 0.75 * fly); m.scale.set(sc, sc, 1);
-      mt.opacity = t < t0 ? 0 : Math.min(ramp(t, t0, t0 + 0.12), 1 - ramp(t, T.foundSam[1] - 0.15, T.foundSam[1])); m.visible = mt.opacity > 0.01;
-      samCardGlow.position.copy(m.position).setZ(m.position.z - 0.005); samCardGlow.scale.set(0.24 * sc, 0.1 * sc, 1); samCardGlow.material.opacity = 0.7 * pop * mt.opacity; samCardGlow.visible = samCardGlow.material.opacity > 0.01; return; }
-    const t0 = T.stream[0] + i * 0.26, u = (t - t0) / 0.85, x = lerp(0.32, -0.32, u), after = ramp(t, T.samPop, T.samPop + 0.3);
-    m.position.set(x, 0.36 + 0.03 * ((i % 3) - 1), 0.37 - 0.012 * (i % 2)); m.scale.set(1 + 0.25 * after, 1, 1);
-    mt.opacity = u <= 0 || u >= 1 || t > T.stream[1] ? 0 : Math.min(clamp(u * 6), clamp((1 - u) * 6)) * (1 - 0.6 * after); m.visible = mt.opacity > 0.01; });
-
-  // --- found: SAM's bottle glows and slides out; the friend's (MIA) glows, slides out, gets a ribbon; payoff: both go to SAM's
-  // hands, a find ring pulses round SAM's bottle, the gift arcs to MIA
-  { const so = E.outBack(ramp(t, ...T.foundSam)), pay = ramp(t, T.payCam[0], T.payCam[1] - 0.1, E.inOut);
-    const sOut = SAM_B.userData.home.clone().lerp(SAM_OUT, Math.min(1, so)); SAM_B.position.copy(sOut.lerp(SAM_HAND, pay)); SAM_B.userData.lm.emissiveIntensity = 0;
-    SAM_B.userData.lab.material.emissive.set("#7FE7DC"); SAM_B.userData.lm.emissiveIntensity = 0.35 * win(t, T.foundSam[0], T.payCam[0] + 0.5, 0.2, 0.5) + 0.4 * pulse(t, T.findMark, 0.6);
-    const mo = E.outBack(ramp(t, ...T.pullMia)), hand = ramp(t, ...T.handOver, E.inOut), mStart = MIA_B.userData.home.clone().lerp(MIA_OUT, Math.min(1, mo)).lerp(GIFT_START, pay);
-    const arc = GIFT_START.clone().lerp(GIFT_END, hand); arc.y += 0.08 * Math.sin(Math.PI * hand); MIA_B.position.copy(hand > 0 ? arc : mStart);
-    MIA_B.userData.lm.emissiveIntensity = 0.45 * win(t, T.friend, T.giftLab[1], 0.15, 0.5) + 0.3 * pulse(t, T.handOver[1], 0.6);
-    const gs = E.outBack(ramp(t, T.gift - 0.15, T.gift + 0.2)); giftG.scale.setScalar(Math.max(0.001, gs)); giftG.visible = gs > 0.01;
-    M.ribbon.emissiveIntensity = 0.25 + 0.5 * pulse(t, T.gift, 0.5) + 0.4 * pulse(t, T.handOver[1], 0.6);
-    findRing.position.copy(SAM_B.position).add(v3(0, 0.042, 0.02)); const fr = pulse(t, T.findMark - 0.05, 0.9); findRing.material.opacity = 0.9 * fr; findRing.visible = fr > 0.01; findRing.scale.setScalar(0.07 + 0.05 * ramp(t, T.findMark - 0.05, T.findMark + 0.85)); }
-  // --- shoppers: SAM and MIA arrive for the payoff two-shot
-  { const sv = THUMB ? 0 : E.outBack(ramp(t, T.payCam[0] + 0.2, T.payCam[0] + 0.6)); // SAM appears for the payoff only (out of frame in the search shot)
-    shopper.visible = sv > 0.01; shopper.scale.setScalar(Math.max(0.001, Math.min(1.1, sv))); shopper.position.set(...S_POS); shopper.rotation.y = 0.25;
-    const fv = THUMB ? 0 : E.outBack(ramp(t, T.payCam[0] + 0.4, T.payCam[0] + 0.8)); friend.visible = fv > 0.01; friend.scale.setScalar(Math.max(0.001, fv)); friend.position.set(...F_POS); friend.rotation.y = -0.25;
-    M.pawn2.emissiveIntensity = 0.35 * pulse(t, T.handOver[1], 0.8); M.pawn.emissiveIntensity = 0.25 * pulse(t, T.findMark, 0.7); }
+  // --- guide: hop on "guidebook"; "1900" glows; FREE tag; cover opens
+  guide.position.y = 0.02 * pulse(t, T.guideHop, 0.35); coverHinge.userData.face.material.emissiveIntensity = 0.35 * win(t, T.year, T.year + 1.0, 0.2, 0.5);
+  coverHinge.rotation.z = Math.PI * E.inOut(ramp(t, ...T.open));
+  { const tp = E.outBack(ramp(t, T.free, T.free + 0.3)), off = ramp(t, T.open[0] - 0.1, T.open[0] + 0.3, E.inOut); tagG.visible = tp > 0.01; tagG.scale.setScalar(Math.max(0.001, tp));
+    tagG.position.set(GB.x + 0.02 + 0.08 * off, lerp(GB.T + 0.006, 0.0025, off) + 0.006 * pulse(t, T.free, 0.4), GB.z + 0.03 + 0.06 * off); tagG.rotation.y = 0.25 - 0.4 * off; }
+  // --- map: accordion unfold out of the open guide
+  { const u0 = E.inOut(ramp(t, T.unfold[0], T.unfold[0] + 0.4)), u1 = E.inOut(ramp(t, T.unfold[0] + 0.3, T.unfold[0] + 0.7)), u2 = E.inOut(ramp(t, T.unfold[0] + 0.6, T.unfold[1]));
+    hinge0.visible = t >= T.unfold[0] - 0.05; hinge0.rotation.x = Math.PI * (1 - u0); hinge0.position.y = (GB.T + 0.004) * (1 - u0); hinge1.rotation.x = -Math.PI * (1 - u1); hinge1.position.y = 0.002 * (1 - u1); hinge2.rotation.x = Math.PI * (1 - u2); hinge2.position.y = 0.002 * (1 - u2); }
+  // --- road draws itself; lane line; posts rise blank and flip to icons as the car passes
+  { const rp = ramp(t, ...T.road, E.inOut), n = Math.floor(rp * ROAD_N) * 6; roadMesh.geometry.setDrawRange(0, n); lane.geometry.setDrawRange(0, n); roadMesh.visible = lane.visible = n > 0;
+    const ep = ramp(t, ...T.ext, E.inOut), en = Math.floor(ep * EXT_N) * 6; extMesh.geometry.setDrawRange(0, en); extLane.geometry.setDrawRange(0, en); extMesh.visible = extLane.visible = en > 0;
+    laneMat.opacity = 0.85 * (1 - 0.6 * alone); }
+  const flipT = [T.fuel, T.garage, T.food, T.beds];
+  POSTS.forEach((p, i) => { const rise = E.outBack(ramp(t, T.posts[0] + i * 0.15, T.posts[0] + i * 0.15 + 0.35)); p.visible = rise > 0.01; p.scale.set(1, Math.max(0.001, rise), 1);
+    const fl = E.inOut(ramp(t, flipT[i], flipT[i] + 0.3)); p.userData.disc.rotation.set(-0.45, Math.PI * (1 - fl), 0); p.userData.disc.scale.setScalar(1 + 0.25 * pulse(t, flipT[i], 0.45)); });
+  // --- cars: car 0 appears at the start, laps once past the posts, laps faster with two more cars, then drives to the star
+  CARS.forEach((car, k) => { let vis, u = carU(k, t);
+    if (k === 0) { vis = t >= T.carIn; const s = E.outBack(ramp(t, T.carIn, T.carIn + 0.3)); car.scale.setScalar(Math.max(0.001, s));
+      if (t >= T.ext[0] - 0.2 && t < T.alone[0] + 0.4) { const e = ramp(t, ...T.drive, E.inOut); placeCar(car, EXT.getPointAt(Math.max(0.001, e * 0.97)), EXT.getTangentAt(Math.min(0.999, Math.max(0.001, e * 0.97)))); }
+      else placeCar(car, LOOP.getPointAt(((u % 1) + 1) % 1), LOOP.getTangentAt(((u % 1) + 1) % 1)); }
+    else { const pin = T.carsMore[0] + (k - 1) * 0.35, s = E.outBack(ramp(t, pin, pin + 0.3)); vis = t >= pin; car.scale.setScalar(Math.max(0.001, s)); const uu = ((u % 1) + 1) % 1; placeCar(car, LOOP.getPointAt(uu), LOOP.getTangentAt(uu)); }
+    car.visible = vis && cl < 1; car.position.y = 0.003 + (vis ? 0.002 * Math.abs(Math.sin(t * 22 + k)) : 0); });
+  // --- trip trail: brightens with each lap; a glow follows each car
+  { const col = trailGeo.attributes.color.array, base = 0.08 + 0.5 * ramp(t, ...T.laps) + 0.2 * ramp(t, T.reason, T.reason + 0.6) - 0.25 * alone, on = t >= T.lap1[0] ? 1 : 0;
+    const us = CARS.map((car, k) => (car.visible ? ((carU(k, t) % 1) + 1) % 1 : -9));
+    for (let i = 0; i < TRAIL_N; i++) { const s = i / TRAIL_N; let g = 0; for (const u of us) { const d = Math.min(Math.abs(s - u), 1 - Math.abs(s - u)); g = Math.max(g, Math.exp(-(d * d) / 0.0012)); }
+      const b = on * Math.max(0, Math.min(1, base * (t < T.laps[0] ? clamp((carU(0, t) - s) * 4 + 0.2) : 1) + 0.8 * g)); col[i * 3] = 0.5 * b; col[i * 3 + 1] = 0.9 * b; col[i * 3 + 2] = 0.86 * b; }
+    trailGeo.attributes.color.needsUpdate = true; trail.visible = on > 0 && cl < 1; }
+  // --- star over the far restaurant
+  { const sp = E.outBack(ramp(t, T.star, T.star + 0.35)); starPin.visible = sp > 0.01 || t >= T.star; starPin.scale.setScalar(Math.max(0.001, sp)); starPin.userData.star.rotation.y = 0.6 * Math.sin(t * 1.5);
+    M.star.emissiveIntensity = 0.4 + 0.6 * pulse(t, T.star, 0.6) + 0.5 * pulse(t, T.reason, 0.8); starGlow.material.opacity = (0.5 + 0.3 * pulse(t, T.star, 0.6)) * sp * (1 - 0.6 * alone); starGlow.visible = sp > 0.01; }
+  // --- tyres: nudge on "tyre company"; spins as the miles roll; tread wears; worn tyre rolls out left, the spare rolls in from the right
+  { const sw = ramp(t, ...T.swap, E.inOut), wear = ramp(t, ...T.wear, E.inOut), roll = ramp(t, ...T.spin);
+    const spinA = -(0.25 * pulse(t, T.tyreNudge, 0.5) + 26 * roll * roll + (t > T.spin[1] ? 0 : 0)), outX = 0.6 * sw;
+    tyre.position.set(TYRE_AT.x + outX + 0.012 * pulse(t, T.tyreNudge, 0.5), TYRE_AT.y, TYRE_AT.z); tyre.userData.spin.rotation.z = spinA - outX / (TY_R + TY_TUBE); tyre.visible = sw < 0.999;
+    tyre.userData.blocks.forEach((b) => { const s = 1 - 0.85 * wear; b.scale.y = Math.max(0.05, s); b.position.y = TY_R + TY_TUBE + 0.002 - 0.01 * (1 - s); });
+    const dropT = clamp((t - (T.swap[0] + 0.3)) / 0.4), dropY = t < T.swap[0] + 0.3 ? 0.4 : (dropT < 1 ? 0.4 * (1 - dropT * dropT) : 0) + 0.02 * squash(t, T.swap[0] + 0.7, 0.6); spare.position.set(TYRE_AT.x, TYRE_AT.y + dropY, TYRE_AT.z); spare.userData.spin.rotation.z = 0; spare.visible = t >= T.swap[0] + 0.3;
+    placeShadow(tyreSh, tyre.position.x, TYRE_AT.z, 0, 0.11, 0.04, tyre.visible ? 0.9 : 0); placeShadow(spareSh, spare.position.x, TYRE_AT.z, 0, 0.11, 0.04, spare.visible ? 0.9 : 0); }
 
   // --- CTA tile (app.werbens.com logo): pops up as the stage sinks
   const tu = clamp((t - T.tile[0]) / (T.tile[1] - T.tile[0])), ty = t < T.tile[0] ? 6 : tu < 1 ? lerp(0.03, 0, tu * tu) : 0, tg = Math.max(0.001, E.outBack(tu));
@@ -88,7 +82,7 @@ function frame(t) {
   // ------------------------------------------------------------------ HUD: frame-0 headline, then one big brief label at a time
   { const o = THUMB ? 1 : 1 - ramp(t, ...T.headline, E.in); $("thumb").style.display = o > 0.01 ? "block" : "none"; $("thumb").style.opacity = String(o); }
   const lab = (id, w, y = 630) => hudAt($(id), [500, y], THUMB ? 0 : win(t, ...w, 0.18, 0.15), 0.85 + 0.15 * Math.min(1, pop(t, w[0], 0.3)));
-  lab("l150", T.lab150); lab("lSearch", T.searchLab); lab("lPop", T.popLab); lab("lGift", T.giftLab); lab("lGive", T.giveLab);
+  lab("lTrips", T.tripsLab); lab("lWear", T.wearLab); lab("lJourney", T.journeyLab); lab("lReason", T.reasonLab);
   const wd = THUMB ? 0 : ramp(t, T.lockup - 0.35, T.lockup + 0.15); $("lockup").style.opacity = String(wd); $("lockup").style.transform = `translate(-50%, ${(1 - E.out(wd)) * 20}px)`;
   const tgl = THUMB ? 0 : ramp(t, T.lockup + 0.1, T.lockup + 0.5); $("tagline").style.opacity = String(tgl); $("tagline").style.transform = `translate(-50%, ${(1 - E.out(tgl)) * 14}px)`;
   captions(t);
