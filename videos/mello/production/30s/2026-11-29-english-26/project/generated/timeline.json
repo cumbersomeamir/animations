@@ -1,0 +1,118 @@
+{
+  "voice_mix": [
+    [
+      "af_bella",
+      0.7
+    ],
+    [
+      "am_puck",
+      0.3
+    ]
+  ],
+  "lang": "en-us",
+  "speed": 0.98,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Forgot the library book again?",
+      "start": 0.15,
+      "end": 1.661,
+      "pauses": []
+    },
+    {
+      "id": "super",
+      "text": "Often it's not the task we forget, but the moment.",
+      "start": 2.1,
+      "end": 4.853,
+      "pauses": [
+        [
+          3.859,
+          4.185
+        ]
+      ]
+    },
+    {
+      "id": "p1",
+      "text": "In experiments with over a thousand people, setting reminders helped people do what they'd planned.",
+      "start": 5.4,
+      "end": 10.921,
+      "pauses": [
+        [
+          6.721,
+          6.85
+        ],
+        [
+          7.686,
+          8.024
+        ],
+        [
+          9.236,
+          9.311
+        ],
+        [
+          10.093,
+          10.183
+        ]
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Distinctive cues, met right when you can act, worked especially well.",
+      "start": 11.8,
+      "end": 15.688,
+      "pauses": [
+        [
+          12.872,
+          13.035
+        ],
+        [
+          14.071,
+          14.171
+        ],
+        [
+          14.207,
+          14.447
+        ],
+        [
+          14.627,
+          14.709
+        ]
+      ]
+    },
+    {
+      "id": "limit",
+      "text": "You may remember less yourself, but the task gets done.",
+      "start": 16.3,
+      "end": 19.198,
+      "pauses": [
+        [
+          17.624,
+          17.923
+        ],
+        [
+          18.486,
+          18.572
+        ]
+      ]
+    },
+    {
+      "id": "payoff",
+      "text": "So tonight, put the book on top of your keys.",
+      "start": 20.2,
+      "end": 22.479,
+      "pauses": [
+        [
+          20.83,
+          21.05
+        ]
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Take a mindful break with Mello.",
+      "start": 26.6,
+      "end": 28.32,
+      "pauses": []
+    }
+  ]
+}
