@@ -1,0 +1,602 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1-hook",
+      "from": 0,
+      "to": 54,
+      "name": "Medium: the penguin star under the costume board; \"HOW MANY COSTUMES?\""
+    },
+    {
+      "id": "S2-theatre",
+      "from": 54,
+      "to": 108,
+      "name": "Wide: the theatre; the 4 hats glow, then the 5 scarves"
+    },
+    {
+      "id": "S3-nine",
+      "from": 108,
+      "to": 144,
+      "name": "Close: the star guesses nine — no! (head shake)"
+    },
+    {
+      "id": "S4-items",
+      "from": 144,
+      "to": 198,
+      "name": "Board: the 9 items bounce one by one — that only counts the things"
+    },
+    {
+      "id": "S5-tophat",
+      "from": 198,
+      "to": 360,
+      "name": "Top hat on; the turntable spins 5 times, one scarf each; flash; 5 photos fill row 1"
+    },
+    {
+      "id": "S6-row",
+      "from": 360,
+      "to": 432,
+      "name": "Close: one hat makes a row of five costumes"
+    },
+    {
+      "id": "S7-rows",
+      "from": 432,
+      "to": 558,
+      "name": "Wide: every hat gets all five scarves — rows fill 5, 10, 15, 20"
+    },
+    {
+      "id": "S8-payoff",
+      "from": 558,
+      "to": 666,
+      "name": "Hats (4 rows) pulse, scarves (5 columns) pulse; placard 4 × 5 = 20"
+    },
+    {
+      "id": "S9-showtime",
+      "from": 666,
+      "to": 810,
+      "name": "Not nine — twenty! The 20 photo penguins wave; spotlight, confetti, bow"
+    },
+    {
+      "id": "S10-cta",
+      "from": 810,
+      "to": 900,
+      "name": "Page turns to the TableVerse card"
+    }
+  ],
+  "vo": {
+    "v01": 2,
+    "v02": 112,
+    "v03": 204,
+    "c1": 270,
+    "c2": 288,
+    "c3": 306,
+    "c4": 324,
+    "c5": 342,
+    "v04": 364,
+    "v05": 426,
+    "r1": 486,
+    "r2": 504,
+    "r3": 522,
+    "r4": 542,
+    "v06": 570,
+    "v07": 676,
+    "v08": 838
+  },
+  "vo_clip": {},
+  "captions": [
+    [
+      [
+        "4 hats and 5 scarves!"
+      ],
+      46,
+      104
+    ],
+    [
+      [
+        "9? No! That just counts",
+        "the hats and scarves."
+      ],
+      112,
+      198
+    ],
+    [
+      [
+        "Try the top hat",
+        "with every scarf!"
+      ],
+      204,
+      264
+    ],
+    [
+      [
+        "1!"
+      ],
+      270,
+      288
+    ],
+    [
+      [
+        "1, 2!"
+      ],
+      288,
+      306
+    ],
+    [
+      [
+        "1, 2, 3!"
+      ],
+      306,
+      324
+    ],
+    [
+      [
+        "1, 2, 3, 4!"
+      ],
+      324,
+      342
+    ],
+    [
+      [
+        "1, 2, 3, 4, 5!"
+      ],
+      342,
+      358
+    ],
+    [
+      [
+        "One hat makes 5 costumes."
+      ],
+      364,
+      426
+    ],
+    [
+      [
+        "Every hat gets all 5 scarves:"
+      ],
+      426,
+      484
+    ],
+    [
+      [
+        "5!"
+      ],
+      486,
+      504
+    ],
+    [
+      [
+        "5, 10!"
+      ],
+      504,
+      522
+    ],
+    [
+      [
+        "5, 10, 15!"
+      ],
+      522,
+      540
+    ],
+    [
+      [
+        "5, 10, 15, 20!"
+      ],
+      540,
+      556
+    ],
+    [
+      [
+        "4 hats times 5 scarves",
+        "is 20 costumes!"
+      ],
+      570,
+      664
+    ],
+    [
+      [
+        "Not 9. 20! Showtime!"
+      ],
+      676,
+      770
+    ],
+    [
+      [
+        "Play and learn tables",
+        "with TableVerse."
+      ],
+      838,
+      900
+    ]
+  ],
+  "sfx": [
+    [
+      "flap",
+      32,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "tick",
+      50,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "tick",
+      53,
+      {
+        "pitch": 1.05
+      }
+    ],
+    [
+      "tick",
+      56,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "tick",
+      59,
+      {
+        "pitch": 1.15
+      }
+    ],
+    [
+      "tick",
+      69,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "tick",
+      73,
+      {
+        "pitch": 1.25
+      }
+    ],
+    [
+      "tick",
+      77,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "tick",
+      81,
+      {
+        "pitch": 1.35
+      }
+    ],
+    [
+      "tick",
+      85,
+      {
+        "pitch": 1.4
+      }
+    ],
+    [
+      "boing",
+      130,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "plop",
+      146,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "plop",
+      151,
+      {
+        "pitch": 0.96
+      }
+    ],
+    [
+      "plop",
+      156,
+      {
+        "pitch": 1.02
+      }
+    ],
+    [
+      "plop",
+      161,
+      {
+        "pitch": 1.08
+      }
+    ],
+    [
+      "plop",
+      166,
+      {
+        "pitch": 1.1400000000000001
+      }
+    ],
+    [
+      "plop",
+      171,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "plop",
+      176,
+      {
+        "pitch": 1.26
+      }
+    ],
+    [
+      "plop",
+      181,
+      {
+        "pitch": 1.32
+      }
+    ],
+    [
+      "plop",
+      186,
+      {
+        "pitch": 1.38
+      }
+    ],
+    [
+      "pop",
+      222,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "whoosh",
+      258,
+      {
+        "dur": 12
+      }
+    ],
+    [
+      "shutter",
+      270,
+      {}
+    ],
+    [
+      "flap",
+      280,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "whoosh",
+      276,
+      {
+        "dur": 12
+      }
+    ],
+    [
+      "shutter",
+      288,
+      {}
+    ],
+    [
+      "flap",
+      298,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "whoosh",
+      294,
+      {
+        "dur": 12
+      }
+    ],
+    [
+      "shutter",
+      306,
+      {}
+    ],
+    [
+      "flap",
+      316,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "whoosh",
+      312,
+      {
+        "dur": 12
+      }
+    ],
+    [
+      "shutter",
+      324,
+      {}
+    ],
+    [
+      "flap",
+      334,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "whoosh",
+      330,
+      {
+        "dur": 12
+      }
+    ],
+    [
+      "shutter",
+      342,
+      {}
+    ],
+    [
+      "flap",
+      352,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "light",
+      381,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "light",
+      486,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "zip",
+      498,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "zip",
+      516,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "zip",
+      534,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "light",
+      570,
+      {
+        "step": 2
+      }
+    ],
+    [
+      "light",
+      590,
+      {
+        "step": 3
+      }
+    ],
+    [
+      "flap",
+      614,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "chime",
+      622,
+      {
+        "step": 2
+      }
+    ],
+    [
+      "tick",
+      676,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "plop",
+      699,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "plop",
+      702,
+      {
+        "pitch": 1.08
+      }
+    ],
+    [
+      "plop",
+      705,
+      {
+        "pitch": 1.16
+      }
+    ],
+    [
+      "plop",
+      708,
+      {
+        "pitch": 1.24
+      }
+    ],
+    [
+      "plop",
+      711,
+      {
+        "pitch": 1.32
+      }
+    ],
+    [
+      "shutter",
+      712,
+      {}
+    ],
+    [
+      "sparkle",
+      714,
+      {}
+    ],
+    [
+      "confetti",
+      716,
+      {
+        "dur": 60
+      }
+    ],
+    [
+      "page",
+      810,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      822,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "sparkle",
+      826,
+      {}
+    ]
+  ],
+  "pause": [
+    0,
+    0
+  ]
+}

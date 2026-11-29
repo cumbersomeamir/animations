@@ -346,7 +346,35 @@ sources: 23-episode-whens-the-big-boom.md.
 - QA fixes: v03 moved 4 frames; overlapping hit rings → dot rows; count captions update in place; reframed wide shots,
   hook and beat-line close-up (dots higher in frame); drums −2–3 dB; payoff caption condensed to fit the box.
 
+## 2026-11-29 batch english-26 — "How Many Costumes?" (delivered)
+Brief (verbatim essentials), duplicate/disk check, topic decision, history table with core questions and settings,
+script, sources: 24-episode-how-many-costumes.md.
+- Session check first: remote = local 7b067aa (batch 25 delivered; its files left untouched); no 2026-11-29-english-26
+  path locally or remotely; disk 27 GB free (frames stream into ffmpeg; no temp-space workaround needed).
+- Topic decision: proposal "ten lanterns in two rows of five, regrouped into five pairs as the stage turns" = the same
+  objects regrouped into swapped equal groups (feedback-01; batch 20) → substantially different question in the genre:
+  a correspondence problem (England NC Y3/Y4) "How many different costumes from 4 hats and 5 scarves?" — not 4 + 5 = 9;
+  each hat goes with every scarf: 4 rows of 5 = 20. Differs from batch 25 in core question, setting (penguin theatre vs
+  frog pond) and mechanism (hat-row × scarf-column pairing vs multiples on a beat line). Kept: penguins (star + tiny crew
+  photographer), stage, turning stage with lantern rim lights. Frame-0 words "HOW MANY COSTUMES?".
+- Facts: England NC Y3 statutory + note ("3 hats and 4 coats, how many different outfits?"), Y4 statutory, Y2 tables;
+  CCSS 3.OA.A.1, 3.OA.C.7. Arithmetic checked.
+- Creative (entertainment first): cut-paper penguin with front/edge/back turning views (src/penguin.mjs); theatre page
+  with costume board; the revolving stage, star, crew camera and placard stand on the flat floor page; "?" hook; "Nine?
+  No!" head shake + the nine things bounce; five spins ending on the beat with flash and flying photos; rows zip on 5,
+  10, 15, 20; row/column pulses; placard 4 × 5 = 20; photo wave, spotlight, confetti, bow; floor puppets fold at the CTA;
+  G-major score with a pickup so snap 1 and the row count land on downbeats; shutter/zip/confetti foley.
+- Commands: see production/30s/2026-11-29-english-26/README.md (render ≈ 85 s).
+- Paths: production/30s/2026-11-29-english-26/ — tableverse-30s-english26-01.mp4 (sha256 40d36aa7a12be4a6a53e53212564b7873839da69a8d404d7d75655b75f2951b6) +
+  tableverse-30s-english26-01-thumbnail.png (= frame 0); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p, AAC 48 kHz, 0 decode errors, −16.9 LUFS, −2.2 dBTP; whole-file
+  ASR matches the script except the homophone "No" → "know" (same on the isolated VO stem; mixed window and clip give
+  "No"); ten window ASR cuts match; VO stem silent in all 18 gaps; captions x 126–874 / y 294–450; costume grid checked
+  on contact sheet + 63 frames + stills. Machine-only listening; frame-based viewing.
+- QA fixes: floor-page relayout (bigger star and board); floor puppets fold at the CTA; v06 spaced from "Twenty!"; boing
+  moved off "No!"; spins end facing front on the beat.
+
 ## Unresolved / next
-- Await user review of english20-01 … english25-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–25 each repeated covered maths; replacements are documented in context/18–23. Any next brief must also differ
-  from batch 25's common-multiples/frog-pond subject (core question, setting, mechanism).
+- Await user review of english20-01 … english26-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–26 each repeated covered maths; replacements are documented in context/18–24. Any next brief must also differ
+  from batch 26's correspondence/penguin-theatre subject (core question, setting, mechanism).
