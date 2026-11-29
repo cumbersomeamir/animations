@@ -1,0 +1,479 @@
+{
+ "fps": 30,
+ "frames": 900,
+ "duration": 30.0,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l01",
+   "start": 0.05
+  },
+  {
+   "id": "l02",
+   "start": 2.3
+  },
+  {
+   "id": "l03",
+   "start": 4.95
+  },
+  {
+   "id": "l04",
+   "start": 7.55
+  },
+  {
+   "id": "l05",
+   "start": 10.2
+  },
+  {
+   "id": "l06",
+   "start": 13.2
+  },
+  {
+   "id": "l07",
+   "start": 17.25
+  },
+  {
+   "id": "l08",
+   "start": 22.15
+  },
+  {
+   "id": "l09",
+   "start": 26.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook_giant",
+   "t0": 0,
+   "t1": 2.1
+  },
+  {
+   "id": "pen_react",
+   "t0": 2.1,
+   "t1": 4.8
+  },
+  {
+   "id": "giant_spring",
+   "t0": 4.8,
+   "t1": 7.4
+  },
+  {
+   "id": "giant_press",
+   "t0": 7.4,
+   "t1": 10.0
+  },
+  {
+   "id": "giant_turn",
+   "t0": 10.0,
+   "t1": 13.0
+  },
+  {
+   "id": "giant_ledge",
+   "t0": 13.0,
+   "t1": 15.649999999999999
+  },
+  {
+   "id": "tip_out",
+   "t0": 15.649999999999999,
+   "t1": 17.1
+  },
+  {
+   "id": "giant_channel",
+   "t0": 17.1,
+   "t1": 19.88
+  },
+  {
+   "id": "giant_retract",
+   "t0": 19.88,
+   "t1": 21.6
+  },
+  {
+   "id": "path_trail",
+   "t0": 21.6,
+   "t1": 23.709999999999997
+  },
+  {
+   "id": "pen_click",
+   "t0": 23.709999999999997,
+   "t1": 26.45
+  },
+  {
+   "id": "cafe_cta",
+   "t0": 26.45,
+   "t1": 30.0
+  }
+ ],
+ "cues": {
+  "click1": 0.19,
+  "out1": 0.45,
+  "click2": 1.15,
+  "in1": 1.41,
+  "push": 2.5,
+  "so": 3.2,
+  "know": 3.88,
+  "spring": 5.65,
+  "pushes": 5.85,
+  "up": 6.79,
+  "drives": 7.79,
+  "cam4": 8.29,
+  "past": 8.71,
+  "ridges": 8.99,
+  "slanted": 10.2,
+  "turn": 10.78,
+  "little": 11.76,
+  "letgo": 13.32,
+  "catches": 14.12,
+  "ledge": 14.82,
+  "tip": 15.7,
+  "out6": 16.12,
+  "again": 17.35,
+  "turns": 18.05,
+  "long": 18.73,
+  "channel": 18.91,
+  "and7": 19.93,
+  "spring7": 20.11,
+  "in7": 21.11,
+  "ledgeA": 22.15,
+  "chanA": 22.39,
+  "ledgeB": 22.87,
+  "chanB": 23.07,
+  "outA": 23.81,
+  "inA": 24.07,
+  "outB": 24.27,
+  "inB": 24.47,
+  "cta": 26.45,
+  "smile2": 27.0,
+  "end": 29.0
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "lines": [
+    [
+     [
+      "ONE CLICK OUT.",
+      0
+     ]
+    ],
+    [
+     [
+      "NEXT CLICK IN.",
+      1
+     ]
+    ]
+   ],
+   "title": true
+  },
+  {
+   "start": 2.3,
+   "end": 3.2,
+   "lines": [
+    [
+     [
+      "Same push.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 3.2,
+   "end": 4.8,
+   "lines": [
+    [
+     [
+      "So how does",
+      0
+     ]
+    ],
+    [
+     [
+      "the pen ",
+      0
+     ],
+     [
+      "know?",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 4.95,
+   "end": 7.4,
+   "lines": [
+    [
+     [
+      "Inside, a ",
+      0
+     ],
+     [
+      "spring",
+      1
+     ],
+     [
+      " pushes",
+      0
+     ]
+    ],
+    [
+     [
+      "the ink tube up.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 7.55,
+   "end": 10.0,
+   "lines": [
+    [
+     [
+      "A click drives a ",
+      0
+     ],
+     [
+      "cam",
+      1
+     ]
+    ],
+    [
+     [
+      "down past ",
+      0
+     ],
+     [
+      "ridges.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 10.2,
+   "end": 13.0,
+   "lines": [
+    [
+     [
+      "Slanted teeth",
+      1
+     ],
+     [
+      " turn",
+      0
+     ]
+    ],
+    [
+     [
+      "the cam a little each time.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 13.2,
+   "end": 15.7,
+   "lines": [
+    [
+     [
+      "Let go, and the cam",
+      0
+     ]
+    ],
+    [
+     [
+      "catches on a ",
+      0
+     ],
+     [
+      "ledge.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 15.7,
+   "end": 17.1,
+   "lines": [
+    [
+     [
+      "The tip ",
+      0
+     ],
+     [
+      "stays out.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 17.25,
+   "end": 19.93,
+   "lines": [
+    [
+     [
+      "Click again, it turns",
+      0
+     ]
+    ],
+    [
+     [
+      "into a ",
+      0
+     ],
+     [
+      "long channel,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 19.93,
+   "end": 21.6,
+   "lines": [
+    [
+     [
+      "and the spring",
+      0
+     ]
+    ],
+    [
+     [
+      "pushes it ",
+      0
+     ],
+     [
+      "back in.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 22.15,
+   "end": 23.81,
+   "lines": [
+    [
+     [
+      "Ledge, channel,",
+      0
+     ]
+    ],
+    [
+     [
+      "ledge, channel:",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 23.81,
+   "end": 26.45,
+   "lines": [
+    [
+     [
+      "out, in, out, in.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 26.45,
+   "end": 30.0,
+   "lines": [
+    [
+     [
+      "Download ",
+      0
+     ],
+     [
+      "Recall",
+      1
+     ],
+     [
+      " to turn your",
+      0
+     ]
+    ],
+    [
+     [
+      "study material into lessons.",
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "music_sections": [
+  [
+   0,
+   4.8,
+   [
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   4.8,
+   10.0,
+   [
+    50,
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   10.0,
+   17.1,
+   [
+    48,
+    53,
+    55,
+    58
+   ]
+  ],
+  [
+   17.1,
+   21.6,
+   [
+    46,
+    50,
+    53,
+    57
+   ]
+  ],
+  [
+   21.6,
+   26.45,
+   [
+    45,
+    48,
+    52,
+    57
+   ]
+  ],
+  [
+   26.45,
+   30.0,
+   [
+    46,
+    50,
+    53,
+    55,
+    62
+   ]
+  ]
+ ]
+}

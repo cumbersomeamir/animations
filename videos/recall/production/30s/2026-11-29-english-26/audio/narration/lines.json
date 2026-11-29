@@ -1,0 +1,79 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "One click out. Next click in.",
+      "file": "l01.wav",
+      "duration": 1.764,
+      "sr": 24000,
+      "words_per_s": 3.4
+    },
+    {
+      "id": "l02",
+      "text": "Same push. So how does the pen know?",
+      "file": "l02.wav",
+      "duration": 2.077,
+      "sr": 24000,
+      "words_per_s": 3.85
+    },
+    {
+      "id": "l03",
+      "text": "Inside, a spring pushes the ink tube up.",
+      "file": "l03.wav",
+      "duration": 2.24,
+      "sr": 24000,
+      "words_per_s": 3.57
+    },
+    {
+      "id": "l04",
+      "text": "A click drives a cam down past ridges.",
+      "file": "l04.wav",
+      "duration": 2.191,
+      "sr": 24000,
+      "words_per_s": 3.65
+    },
+    {
+      "id": "l05",
+      "text": "Slanted teeth turn the cam a little each time.",
+      "file": "l05.wav",
+      "duration": 2.467,
+      "sr": 24000,
+      "words_per_s": 3.65
+    },
+    {
+      "id": "l06",
+      "text": "Let go, and the cam catches on a ledge. The tip stays out.",
+      "file": "l06.wav",
+      "duration": 3.433,
+      "sr": 24000,
+      "words_per_s": 3.79
+    },
+    {
+      "id": "l07",
+      "text": "Click again, it turns into a long channel, and the spring pushes it back in.",
+      "file": "l07.wav",
+      "duration": 4.312,
+      "sr": 24000,
+      "words_per_s": 3.48
+    },
+    {
+      "id": "l08",
+      "text": "Ledge, channel, ledge, channel: out, in, out, in.",
+      "file": "l08.wav",
+      "duration": 2.649,
+      "sr": 24000,
+      "words_per_s": 3.02
+    },
+    {
+      "id": "l09",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l09.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}
