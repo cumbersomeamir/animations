@@ -499,3 +499,12 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
 - Unresolved: not yet watched or listened to by a human. The disk checkout /home/user/animations stays at 62dc6a7 (behind the remote;
   root disk ~17 MB free; never fetch into it — a fetch fills the disk). /dev/shm is wiped on restart: resume by re-cloning (sparse,
   blob-less) into RAM. Earlier outputs and caches untouched.
+
+## Checkpoint 2026-11-29 — english-26 / batch 26 (authorised 29 Nov; topic + sources recorded; rendering in RAM)
+- Start state: container restarted (RAM empty), root disk ~14.5 MB; remote tip b794264 (batch 25 delivered: all files present; no
+  unfinished batch-25 assets beyond cleared RAM scratch); no batch-26 output anywhere. Disk checkout untouched (not fetched into).
+- Candidates: ITER 7th sector module lift (ITER Newsline, operation 25–26 Nov 2026) → chosen (primary source with measurements; wedge
+  geometry 140 mm × sin 20° ≈ 48 mm + sway damping); metal-powder afterburner ground test (reported 28 Nov) → rejected (thin primary
+  sourcing; energy-density overlap with english-16). Record context/41; SOURCES.md; log row in context/11 (in progress).
+- Script 82 words / 27.5 s (Whisper-checked; ITER on screen only). Scene: paper tokamak pit (ring of 40° wedges, solenoid, crane rig);
+  offset shown ×10 (labelled). Next: render (3 workers), chunk-start check, build, sheets, thumbnail, QA.md, commit, push, attach.

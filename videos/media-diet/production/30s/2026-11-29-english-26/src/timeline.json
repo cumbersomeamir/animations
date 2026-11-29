@@ -1,0 +1,198 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "Fourteen hundred tonnes. Five centimeters to spare.",
+   "cues": [
+    [
+     "1,400 TONNES.",
+     "5 CM TO SPARE."
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 3.34,
+   "say": "This week, fusion engineers lowered this between two others.",
+   "cues": [
+    [
+     "This week, fusion engineers",
+     "lowered this between two others."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 6.92,
+   "say": "So how do you squeeze a wedge between two wedges?",
+   "cues": [
+    [
+     "So how do you squeeze a",
+     "wedge between two wedges?"
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 9.62,
+   "say": "Ring slices narrow toward the middle.",
+   "cues": [
+    [
+     "Ring slices narrow",
+     "toward the middle."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 11.73,
+   "say": "So they lowered it 14 centimeters outward, opening about 5 on each side.",
+   "cues": [
+    [
+     "So they lowered it 14 cm outward,",
+     "opening about 5 on each side."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 16.57,
+   "say": "They paused to stop the swing, and the gap never dropped below 3 centimeters.",
+   "cues": [
+    [
+     "They paused to stop the swing,"
+    ],
+    [
+     "and the gap never dropped",
+     "below 3 cm."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 21.32,
+   "say": "Geometry made the room. Then tables nudge it into place, within half a millimeter.",
+   "cues": [
+    [
+     "Geometry made the room."
+    ],
+    [
+     "Then tables nudge it into place,",
+     "within half a millimeter."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 26.31,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 3.24,
+   "beat": "first frame / hook: low angle from the tokamak pit — the 1,400-tonne wedge module hangs from the crane rig above the narrow slot between two installed modules, gaps glowing; \"1,400 TONNES. / 5 CM TO SPARE.\""
+  },
+  {
+   "id": "S2",
+   "in": 3.24,
+   "out": 6.82,
+   "beat": "wide: the crane carries the module over the ring of six installed modules and the central solenoid; \"7th of 9 sector modules\" + ITER date chip"
+  },
+  {
+   "id": "S3",
+   "in": 6.82,
+   "out": 9.52,
+   "beat": "top view: the module turns to line up with the 40° slot between two neighbours; \"a wedge into a wedge\""
+  },
+  {
+   "id": "S4",
+   "in": 9.52,
+   "out": 11.63,
+   "beat": "plan geometry: gold radial lines show the slices converging on the centre; \"slices narrow inward\""
+  },
+  {
+   "id": "S5",
+   "in": 11.63,
+   "out": 16.47,
+   "beat": "mechanism: the module shifts outward (shown ×10) and a gap opens on both sides; lowering begins; \"14 cm out → ≈ 5 cm each side\""
+  },
+  {
+   "id": "S6",
+   "in": 16.47,
+   "out": 18.3,
+   "beat": "side view: the hanging module sways; arrows; the descent pauses until the swing dies; \"swing: 10–15 mm\""
+  },
+  {
+   "id": "S7",
+   "in": 18.3,
+   "out": 21.22,
+   "beat": "descent to the floor with glowing gaps; \"never below 3 cm\""
+  },
+  {
+   "id": "S8",
+   "in": 21.22,
+   "out": 22.91,
+   "beat": "wide top view: seven of nine modules in place (280°); \"7 of 9 in place · 280°\""
+  },
+  {
+   "id": "S9",
+   "in": 22.91,
+   "out": 26.21,
+   "beat": "payoff: in-pit tables slide the module the last 14 cm inward into its final position; \"within 0.5 mm\""
+  },
+  {
+   "id": "S10",
+   "in": 26.21,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up in front of the pit"
+  }
+ ],
+ "events": {
+  "labMod": 5.0,
+  "align": 9.0,
+  "labWedge": 8.0,
+  "rays": 10.0,
+  "offset": 13.2,
+  "descend": 14.9,
+  "labOff": 14.9,
+  "swing0": 16.4,
+  "pause": 17.5,
+  "labSwing": 17.6,
+  "lab3": 19.9,
+  "land": 21.0,
+  "nudge": 23.4,
+  "labHalf": 25.1,
+  "sign": 26.35
+ }
+}
