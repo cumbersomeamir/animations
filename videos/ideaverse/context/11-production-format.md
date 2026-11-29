@@ -310,3 +310,11 @@ Episodes 09–11 were already in production before this note and keep the earlie
   unrelated everyday subject: Android Theft Detection Lock (context/40). Treat any future object-removal / Magic Eraser proposal
   as covered.
 - Free disk is checked before rendering (each 900-frame render ≈ 0.6 GB in build/frames; builds are gitignored).
+
+## Batch 2026-11-29-english-26 (batch26) — 2026-11-29 brief
+- Unfinished batch25 was finished and committed separately first (its own brief had asked for delivery; batch26 asked to
+  preserve it).
+- Proposed fake-citation / DOI-check topic repeats pilot-01's lesson (confident ≠ evidence; check the source) and is an AI-usage
+  tip → replaced with autocorrect (touch model + language model; backspace to undo; add to dictionary) — context/41. Treat future
+  hallucination / "check the source" proposals as covered.
+- tools/asr_check.py now strips accents before comparing (café ↔ cafe).
