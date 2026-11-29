@@ -1,0 +1,72 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  3.98,
+  8.6,
+  11.0,
+  14.35,
+  18.62,
+  22.6,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_salt": [
+   0.0,
+   3.7
+  ],
+  "B_survey": [
+   3.7,
+   8.3
+  ],
+  "C_question": [
+   8.3,
+   10.72
+  ],
+  "D_thyroid": [
+   10.72,
+   14.08
+  ],
+  "E_pregnancy": [
+   14.08,
+   18.35
+  ],
+  "F_law": [
+   18.35,
+   22.3
+  ],
+  "G_payoff": [
+   22.3,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "pradesh": 4.3,
+  "fewer": 5.16,
+  "survey": 7.5,
+  "q": 8.6,
+  "pinch": 9.18,
+  "iodine": 9.6,
+  "thyroid": 11.1,
+  "iodine2": 12.06,
+  "hormones": 13.17,
+  "pregnancy": 14.94,
+  "brain": 17.55,
+  "common": 20.28,
+  "iodised2": 21.24,
+  "pack": 22.98,
+  "check": 24.24,
+  "says": 24.96,
+  "iodised3": 25.2,
+  "done": 26.3,
+  "logo": 27.0,
+  "lucknow": 28.2,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Replacement topic (proposal = pooled blanket deliveries; covered by round-02 + hindi-03 logistics and english-24 winter donations): iodised salt in ration kits. frame0 = an open ration kit (atta, dal, oil) with a salt packet under a magnifier + IS THE SALT IODISED?, lamps full, voice at 0.1 s; 0-3.7 hook, 3.7-8.3 superhook (UP: fewer homes than last survey, 92.2 -> 86.5%), 8.3-10.72 question, 10.72-22.3 proof (thyroid needs iodine; pregnancy and a baby's brain; food law: common salt must be iodised), 22.3-26.9 payoff (check the salt says iodised), 26.9-30 CTA. Setting: a ration-kit packing table (not english-25's kitchen)."
+}

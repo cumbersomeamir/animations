@@ -376,3 +376,11 @@ icon should be taken from play store or app store"
 - Names outside the ASR vocabulary (Dihadi, langar) need a phoneme check and voice-only spellings ("Dee-haa-dee", "lunger").
 - "X lasts years" can be misheard ("apart last year's"); give the subject a determiner ("The pot lasts for years").
 
+## Update 2026-11-29 (batch 26) — english-26 lessons
+- Topic gate: delivery logistics (pooled pickups/routes, vehicles, warehouses) is covered by round-02 (record 15) and hindi-03 (record 16); winter
+  blankets by english-24 — replace "pooled delivery" proposals. Iodised salt in ration kits now covered by english-26.
+- Numbers: Kokoro/ASR garble spoken ranges like "92 to under 87 percent" — put precise figures on the chart and keep the narration qualitative.
+- Data slides need their anchor from the first frame of the slide (axis + dashed bar outlines); the batch-19 empty-boundary rule caught a 3.7 s gap.
+- When a figure has a body-state cue (pregnancy), draw it explicitly but gently (a soft bump + glow), never as distress.
+- Check disk early (27 GB free this batch; production tree 1.8 GB); no temporary space needed.
+

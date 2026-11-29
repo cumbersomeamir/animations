@@ -191,3 +191,7 @@ approval, research + storyboard episode 02 from the list in `08` (suggested: "Re
 - Output `videos/help/production/30s/2026-11-27-english-25/help-30s-english25-01.mp4`, SHA-256 `542e143b183bd8c5cae216ce8a45a597cb190c098dd539baacdb6c60d7243245`; thumbnail `help-30s-english25-thumbnail.png`.
 - Topic + production notes (incl. the brief and duplicate check): `38-production-30s-english25-01.md`; lessons in `11-production-format.md` (Update 2026-11-27). No automation created.
 
+## 2026-11-29 (batch 26) — english-26, 30 s #01 (English; "Is the salt iodised?" — proposal (pooled blanket deliveries) replaced as a repeat of round-02/hindi-03 logistics + english-24 blankets; iodised salt: UP households 92.2% → 86.5% (NFHS-5 → NFHS-6, provisional); thyroid needs iodine; pregnancy and a baby's brain; the food law; payoff: check the salt says iodised) — DONE
+- Output `videos/help/production/30s/2026-11-29-english-26/help-30s-english26-01.mp4`, SHA-256 `f2dd22419efc41624ef6df35a3c76093f26a8f58ceecf450fbe00c04d162d88c`; thumbnail `help-30s-english26-thumbnail.png`.
+- Topic + production notes (incl. the brief and the replacement reason): `39-production-30s-english26-01.md`; lessons in `11-production-format.md` (Update 2026-11-29). No automation created.
+
