@@ -15,8 +15,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
   infant-food / medical distinction), so a substantially different question was chosen:
   - Good Samaritan protections when you take a road-accident victim to hospital
   - record: `context/episodes/2026-11-29-english26-good-samaritan-hospital.md`
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and thumbnail are
-  committed.
+- CHECKPOINT (before the full render, commit 5feb503): sources, narration, audio lines, timeline, scene, notes and
+  thumbnail were committed.
+- DELIVERED:
+  - `production/30s/2026-11-29-english-26/courtlens-30s-english26-01.mp4`
+    sha256 `8a022dbe55bc6dc14b4b030d64743ccfab38eab95da2e7b118ea3c73abfc8102`
+  - `courtlens-30s-english26-01-thumbnail.png`
+    sha256 `7ef8770248c9e5b24b36bd575a6938f9917439d52a58dd30bd900cb315f1d611`
+  - QA: `production/30s/2026-11-29-english-26/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-11-29-english-26/notes/LEGAL-SOURCES.md`)
 - **CMVR Chapter IX** (G.S.R. 594(E), 29 Sep 2020, under MV Act s.134A; Gazette scan annexed to MoRTH letter
@@ -61,8 +67,27 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english26-01.mp4 ../courtlens-30s-english26-01-thumbnail.png ../qa/frame-zero.jpg 230 470 470 545
 ```
 
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.0 LUFS, true peak −2.4 dBFS; 9/9 lines at +3 ms; CTA 26.95–29.90 s.
+- ASR WER 0.012 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Caption ink x 117..884, y 285..449; y<280 clear.
+- Frame 0 vs thumbnail mean abs diff 1.55/255.
+- Render: 900/900 frames in one pass, no retries. Frame review found no defect needing a re-render.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **MV Act s.134A text:** not read from India Code or the Gazette (403 / 503 / TLS). The liability line rests on PIB's
+  official statement of s.134A. Re-read the Act, including the Explanation defining "Good Samaritan", when reachable.
+- The rules were read from the Gazette scan annexed to a MoRTH letter on a state portal; the MoRTH-hosted PDF
+  returned HTML here.
+- Batch-25 checkpoints (DGCA Part II final 2026 text) remain open.
+- The desktop review folder is not reachable from this environment. The MP4 is delivered in the repo and attached in
+  chat.
+
 ### Next
-- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build26/frames` is deleted
+  after delivery.
 
 ## Round 2026-11-27 (english-25, batch 25): "Flight cancelled. Voucher only?": DGCA refunds vs vouchers
 
