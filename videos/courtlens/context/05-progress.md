@@ -4,6 +4,66 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-11-29 (english-26, batch 26): "You helped. Now you pay?": Good Samaritan rights at the hospital
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md, START_HERE, context 00–05, 08–10 and the animation skill reread
+  - remote fetched; clean and in sync at a35502c
+  - **no batch-26 folder or file locally or remotely**; disk 26 GB free
+- **Topic:** the proposed cinema outside-food question is **already episode 18** (same SC judgment, same water /
+  infant-food / medical distinction), so a substantially different question was chosen:
+  - Good Samaritan protections when you take a road-accident victim to hospital
+  - record: `context/episodes/2026-11-29-english26-good-samaritan-hospital.md`
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and thumbnail are
+  committed.
+
+### Verified facts (details: `production/30s/2026-11-29-english-26/notes/LEGAL-SOURCES.md`)
+- **CMVR Chapter IX** (G.S.R. 594(E), 29 Sep 2020, under MV Act s.134A; Gazette scan annexed to MoRTH letter
+  RT-25050/03/2020-RS, sha256 f74f2ad7…21f56):
+  - r.168(2) no further requirements by police or hospital; permitted to leave immediately
+  - r.168(3) no one may compel name, identity or address; becoming an eye-witness is solely their choice
+  - r.168(4) the hospital can't force (a) personal info incl. for the MLC form, (b) admission procedure, (c) medical
+    expenses
+  - r.169(2) examination at a time and place of their convenience
+- **s.134A(1):** no civil or criminal liability for the victim's injury or death from negligence while helping (PIB
+  1 Oct 2020, Release 1660551). **The Act text itself was not retrieved** (India Code 403; eGazette 503/TLS):
+  checkpoint.
+
+### Creative decisions
+- **Frame zero = thumbnail:** a night emergency entrance (glowing EMERGENCY sign, glass doors, a stretcher at the
+  edge) with the ADMISSION form (NAME / PHONE / red DEPOSIT ₹) in front; "YOU HELPED. NOW YOU PAY?"
+- **One object transformation:** the form's demands are struck out one by one (DEPOSIT struck → NOT YOUR BILL;
+  NAME/PHONE padlocked → NAME? OPTIONAL).
+- **Then:**
+  - WITNESS? YES/NO card with your finger choosing, then calendar + house (YOUR CHOICE)
+  - gavel bouncing off a shield over a first-aid kit (NOT LIABLE)
+  - payoff map: scooter → route to hospital → walk out (FREE TO LEAVE)
+  - unchanged CTA
+- **Narration:** 22.8 s of speech; no trims needed. Mix gain 6.0 dB (the pre-render mix measured −15.4 LUFS at
+  6.6 dB).
+- **Stills fixes:**
+  - the hook → stamp blank beat was removed (the hook now fades out to v3+0.2; the stamp is at 6.0)
+  - the witness card now starts larger
+  - the finger withdraws before the calendar appears
+  - the name-scene form scale was reduced so it clears the pill
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-11-29-english-26/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+node render.cjs stills $S/st26 <times>
+node render.cjs thumb .. courtlens-30s-english26-01-thumbnail.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build26 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english26-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english26-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english26-01.mp4 ../courtlens-30s-english26-01-thumbnail.png ../qa/frame-zero.jpg 230 470 470 545
+```
+
+### Next
+- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+
 ## Round 2026-11-27 (english-25, batch 25): "Flight cancelled. Voucher only?": DGCA refunds vs vouchers
 
 ### Status
