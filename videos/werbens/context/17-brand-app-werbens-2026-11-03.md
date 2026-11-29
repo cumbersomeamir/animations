@@ -144,3 +144,9 @@ Re-loaded again (HTTP 200 → /app, scratchpad `appweb-dl-1127`): top-40 compute
 wordmark styling unchanged (Space Grotesk 700, 30.4 px, 135° #7FE7DC→#316879); logo SVG sha256 816c1761… unchanged. Live
 feedback "only color theme and logo needs to be changed, take from app.werbens.com" applied: dark-navy hero theme, app palette
 on the cooler, bottles and labels, the unchanged logo SVG on the CTA tile and the thumbnail (context/41 §3).
+
+## Re-check for english-26 (batch26, 2026-11-29)
+Re-loaded again (HTTP 200 → /app, scratchpad `appweb-dl-1129`): top-40 computed colour list identical to the batch-25 check;
+wordmark styling unchanged (Space Grotesk 700, 30.4 px, 135° #7FE7DC→#316879); logo SVG sha256 816c1761… unchanged. Live
+feedback "only color theme and logo needs to be changed, take from app.werbens.com" applied: dark-navy hero theme, app palette
+on the guide, map, road, cars, tyre and labels, the unchanged logo SVG on the CTA tile and the thumbnail (context/42 §3).

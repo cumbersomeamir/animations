@@ -111,8 +111,9 @@
   before — scoped to the shelf purchase mechanism; Coca-Cola history page + 2014/2015/2025 releases, Shapiro et al. 1997; original
   generic bottles, no figures; render 2 after a review (continuous pull-back), completed 2026-11-29 while batch 26 was in
   progress; sha256 498f69d9; context/41).
-- English-26 (batch26 2026-11-29-english-26) IN PROGRESS `production/30s/2026-11-29-english-26/werbens-30s-english26-01.mp4`
+- English-26 (batch26 2026-11-29-english-26) DELIVERED `production/30s/2026-11-29-english-26/werbens-30s-english26-01.mp4`
   + thumbnail (the Michelin Guide: a free 1900 guide for motorists on unsigned roads → easier trips → more trips → more miles →
-  tyres wear out; stars "worth a special journey"; Michelin-owned pages only, unverifiable figures excluded; original map-table
-  props; context/42). Done: research, brand re-check, script, narration + timing, audio, scene, stills, thumbnail, DOM QA 0
-  issues, checkpoint ec1e202. Next: full render (running), frame review, QA.md, push.
+  tyres wear out; stars "worth a special journey"; "WHY GIVE IT AWAY?"; not covered before; Michelin-owned pages only,
+  unverifiable figures excluded, no campaign results; original map-table props; new camera grammar: map-table macro; frame 0 =
+  thumbnail; render 2 after a review (map grows out of the guide; continuous tyre swap); sha256 c5276aef; context/42).
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.

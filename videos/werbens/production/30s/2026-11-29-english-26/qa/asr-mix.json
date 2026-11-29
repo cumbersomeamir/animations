@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        2.7
+      ],
+      "script": "Why did a tyre company give away a guidebook?",
+      "heard": "Why did a tire company give away a guidebook?",
+      "words": "8/9"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        2.75,
+        7.33
+      ],
+      "script": "In 1900, the Michelin brothers made one free for motorists.",
+      "heard": "In 1900, the Michelin brothers made one free for motorists.",
+      "words": "9/9"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7.35,
+        12.39
+      ],
+      "script": "Roads were rough and unsigned, so it listed fuel, garages, food and beds.",
+      "heard": "Roads were rough and unsigned, so it listed fuel, garages, food and beds.",
+      "words": "13/13"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        12.4,
+        14.38
+      ],
+      "script": "Easier trips mean more trips.",
+      "heard": "Easier trips mean more trips.",
+      "words": "5/5"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        14.4,
+        18.38
+      ],
+      "script": "And for tyre makers, more miles mean more tyres wearing out.",
+      "heard": "And for tire makers, more miles mean more tires wearing out.",
+      "words": "9/11"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        18.45,
+        21.99
+      ],
+      "script": "Later, stars marked restaurants worth a special journey.",
+      "heard": "Later, stars marked restaurants worth a special journey.",
+      "words": "8/8"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        22.05,
+        25.81
+      ],
+      "script": "Don't just sell the product. Give people a reason to use it.",
+      "heard": "Don't just sell the product, give people a reason to use it.",
+      "words": "12/12"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Why did a tire company give away a guidebook? In 1900, the Michelin brothers made one free for motorists. Roads were rough and unsigned, so it listed fuel, garages, food, and beds. Easier trips mean more trips. And for tire makers, more miles mean more tires wearing out. Later, stars marked restaurants worth a special journey. Don't just sell the product, give people a reason to use it. Follow Warbins to decode how brands sell."
+}
