@@ -106,11 +106,13 @@
   original miniature store with pop-up rooms, no numbers; new camera grammar: follow-cam along a store path; frame 0 =
   thumbnail; captions y 293–447; render 2 after a review (SHOWROOM FIRST label moved off a light floor plate); sha256 1835159a;
   context/40).
-- English-25 (batch25 2026-11-27-english-25) IN PROGRESS `production/30s/2026-11-27-english-25/werbens-30s-english25-01.mp4`
+- English-25 (batch25 2026-11-27-english-25) DELIVERED `production/30s/2026-11-27-english-25/werbens-30s-english25-01.mp4`
   + thumbnail (Share a Coke: the cooler became a search for your name, a friend's name a gift, "FIND YOUR NAME?"; not covered
-  before — scoped to the shelf purchase mechanism to stay distinct from #25 Spotify Wrapped; Coca-Cola history page + 2014/2015/
-  2025 releases, Shapiro et al. 1997; original generic bottles, illustrative names, no figures; context/41). Done: existence
-  check (no prior batch-25 work), research, brand re-check, script, narration + timing, audio mix (0 NaN/Inf), scene (cooler of
-  150 named bottles, label flip wave, wall of six coolers, search light, name stream, find + gift + hand-over), 6 stills passes
-  (wall + frame-0 framings solved by projection; labels get a dark halo over the busy cooler), thumbnail,
-  `node src/qa_dom.mjs 3` = 0 issues; checkpoint commit. Next: full render, mux, qa.sh, frame review, ASR, docs, push, attach.
+  before — scoped to the shelf purchase mechanism; Coca-Cola history page + 2014/2015/2025 releases, Shapiro et al. 1997; original
+  generic bottles, no figures; render 2 after a review (continuous pull-back), completed 2026-11-29 while batch 26 was in
+  progress; sha256 498f69d9; context/41).
+- English-26 (batch26 2026-11-29-english-26) IN PROGRESS `production/30s/2026-11-29-english-26/werbens-30s-english26-01.mp4`
+  + thumbnail (the Michelin Guide: a free 1900 guide for motorists on unsigned roads → easier trips → more trips → more miles →
+  tyres wear out; stars "worth a special journey"; Michelin-owned pages only, unverifiable figures excluded; original map-table
+  props; context/42). Done: research, brand re-check, script, narration + timing, audio, scene, stills, thumbnail, DOM QA 0
+  issues, checkpoint ec1e202. Next: full render (running), frame review, QA.md, push.

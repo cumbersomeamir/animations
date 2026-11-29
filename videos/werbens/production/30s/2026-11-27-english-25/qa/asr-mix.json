@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        2.75
+      ],
+      "script": "Why did people search the cooler for one bottle?",
+      "heard": "Why did people search the cooler for one bottle?",
+      "words": "9/9"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        2.8,
+        6.16
+      ],
+      "script": "Share a Coke swapped the logo for popular first names.",
+      "heard": "Share a Coke swap the logo for popular first names.",
+      "words": "9/10"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        6.21,
+        9.79
+      ],
+      "script": "It started in Australia, with 150 names.",
+      "heard": "It started in Australia with 150 names.",
+      "words": "6/6"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        9.8,
+        13.24
+      ],
+      "script": "So every cooler became a search: is my name here?",
+      "heard": "So every cooler became a search. Is my name here?",
+      "words": "10/10"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        13.25,
+        17.83
+      ],
+      "script": "Research suggests our own name grabs attention when others slip by.",
+      "heard": "Research suggests our own name grabs attention when others slip by.",
+      "words": "11/11"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        17.85,
+        20.74
+      ],
+      "script": "Spot a friend's name, and it becomes a gift.",
+      "heard": "spot a friend's name, and it becomes a gift.",
+      "words": "9/9"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        20.8,
+        24.42
+      ],
+      "script": "Give shoppers something to find, and someone to give it to.",
+      "heard": "Give shoppers something to find, and someone to give it to.",
+      "words": "11/11"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Why did people search the cooler for one bottle? Share a Coke swap the logo for popular first names. It started in Australia with 150 names. So every cooler became a search. Is my name here? Research suggests our own name grabs attention when others slip by. Spot a friend's name and it becomes a gift. Give shoppers something to find and someone to give it to. Follow Warbins to decode how brands sell."
+}
