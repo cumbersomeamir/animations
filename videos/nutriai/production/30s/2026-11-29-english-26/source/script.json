@@ -1,0 +1,40 @@
+[
+ {
+  "id": "T0",
+  "text": "Why would a mushroom sunbathe? It's not for the tan."
+ },
+ {
+  "id": "T1",
+  "text": "UV light boosts its vitamin D."
+ },
+ {
+  "id": "T2",
+  "text": "A hundred grams of regular portabella has almost none.",
+  "phonemes": "ɐ hˈʌndɹɪd ɡɹˈæmz ʌv ɹˈɛɡjʊlɚ pˌɔːɹtəbˈɛlə hɐz ˈɔːlmoʊst nˈʌn.",
+  "_note": "Kokoro's phonemizer said 'por-tay-bella' (both ASR models misheard it); only that word's phonemes changed to pˌɔːɹtəbˈɛlə, the spoken words equal 'text'"
+ },
+ {
+  "id": "T3",
+  "text": "After UV light, the same hundred grams has about twenty-eight micrograms."
+ },
+ {
+  "id": "T4",
+  "text": "That's nearly a hundred times more."
+ },
+ {
+  "id": "T5",
+  "text": "And vitamin D helps your body absorb calcium."
+ },
+ {
+  "id": "T6",
+  "text": "So one UV-exposed portabella cap gives more than a day's vitamin D.",
+  "phonemes": "sˌoʊ wˈʌn jˌuːvˈiːɛkspˈoʊzd pˌɔːɹtəbˈɛlə kˈæp ɡˈɪvz mˈɔːɹ ðˌænə dˈeɪz vˈaɪɾəmɪn dˈiː.",
+  "_note": "same one-word phoneme fix as T2; the 84 g cap weight is shown on screen, not spoken, to land the payoff by 25 s"
+ },
+ {
+  "id": "T9",
+  "text": "Track your nutrition with CalMeter.",
+  "phonemes": "tɹˈæk jʊɹ njuːtɹˈɪʃən wɪð kˈælmˌiːtɚ.",
+  "_note": "cached CTA take from english-22/24/25 (byte-identical)"
+ }
+]

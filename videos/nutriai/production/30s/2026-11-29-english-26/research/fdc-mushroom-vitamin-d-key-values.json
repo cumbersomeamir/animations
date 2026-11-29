@@ -1,0 +1,344 @@
+{
+ "source": "FoodData_Central_sr_legacy_food_json_2021-10-28.zip (sha256 789240d42d51640b931782310403c415eb4aa03383d8f0a52f6315db80f96bc7), https://fdc.nal.usda.gov/download-datasets",
+ "extracted": "2026-11-29 (bulk file downloaded 2026-11-18)",
+ "foods": [
+  {
+   "fdcId": 168434,
+   "ndbNumber": 11266,
+   "description": "Mushrooms, brown, italian, or crimini, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy": {
+     "amount": 22.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Vitamin D (D2 + D3)": {
+     "amount": 0.1,
+     "unit": "\u00b5g",
+     "dataPoints": 4
+    },
+    "Vitamin D (D2 + D3), International Units": {
+     "amount": 3.0,
+     "unit": "IU",
+     "dataPoints": 4
+    },
+    "Protein": {
+     "amount": 2.5,
+     "unit": "g",
+     "dataPoints": 1
+    },
+    "Water": {
+     "amount": 92.1,
+     "unit": "g",
+     "dataPoints": 5
+    },
+    "Vitamin D2 (ergocalciferol)": {
+     "amount": 0.1,
+     "unit": "\u00b5g",
+     "dataPoints": 4
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup sliced",
+     "gramWeight": 72.0
+    },
+    {
+     "modifier": "cup whole",
+     "gramWeight": 87.0
+    },
+    {
+     "modifier": "piece whole",
+     "gramWeight": 20.0
+    }
+   ]
+  },
+  {
+   "fdcId": 168557,
+   "ndbNumber": 11936,
+   "description": "Mushrooms, brown, italian, or crimini, exposed to ultraviolet light, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Protein": {
+     "amount": 2.5,
+     "unit": "g",
+     "dataPoints": 1
+    },
+    "Energy": {
+     "amount": 22.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Vitamin D (D2 + D3)": {
+     "amount": 31.9,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 92.1,
+     "unit": "g",
+     "dataPoints": 5
+    },
+    "Vitamin D (D2 + D3), International Units": {
+     "amount": 1280.0,
+     "unit": "IU",
+     "dataPoints": 6
+    },
+    "Vitamin D2 (ergocalciferol)": {
+     "amount": 31.9,
+     "unit": "\u00b5g",
+     "dataPoints": 6
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup sliced",
+     "gramWeight": 72.0
+    },
+    {
+     "modifier": "piece whole",
+     "gramWeight": 20.0
+    },
+    {
+     "modifier": "cup whole",
+     "gramWeight": 87.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169251,
+   "ndbNumber": 11260,
+   "description": "Mushrooms, white, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Protein": {
+     "amount": 3.09,
+     "unit": "g",
+     "dataPoints": 33
+    },
+    "Energy": {
+     "amount": 22.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Vitamin D (D2 + D3)": {
+     "amount": 0.2,
+     "unit": "\u00b5g",
+     "dataPoints": 5
+    },
+    "Vitamin D (D2 + D3), International Units": {
+     "amount": 7.0,
+     "unit": "IU",
+     "dataPoints": 5
+    },
+    "Vitamin D2 (ergocalciferol)": {
+     "amount": 0.2,
+     "unit": "\u00b5g",
+     "dataPoints": 5
+    },
+    "Water": {
+     "amount": 92.4,
+     "unit": "g",
+     "dataPoints": 56
+    }
+   },
+   "portions": [
+    {
+     "modifier": "small",
+     "gramWeight": 10.0
+    },
+    {
+     "modifier": "cup, pieces or slices",
+     "gramWeight": 70.0
+    },
+    {
+     "modifier": "slice",
+     "gramWeight": 6.0
+    },
+    {
+     "modifier": "cup, whole",
+     "gramWeight": 96.0
+    },
+    {
+     "modifier": "medium",
+     "gramWeight": 18.0
+    },
+    {
+     "modifier": "large",
+     "gramWeight": 23.0
+    },
+    {
+     "modifier": "cup pieces",
+     "gramWeight": 35.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169255,
+   "ndbNumber": 11265,
+   "description": "Mushrooms, portabella, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Protein": {
+     "amount": 2.11,
+     "unit": "g",
+     "dataPoints": 5
+    },
+    "Vitamin D2 (ergocalciferol)": {
+     "amount": 0.3,
+     "unit": "\u00b5g",
+     "dataPoints": 4
+    },
+    "Water": {
+     "amount": 92.8,
+     "unit": "g",
+     "dataPoints": 9
+    },
+    "Vitamin D (D2 + D3)": {
+     "amount": 0.3,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    },
+    "Energy": {
+     "amount": 22.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Vitamin D (D2 + D3), International Units": {
+     "amount": 10.0,
+     "unit": "IU",
+     "dataPoints": 4
+    }
+   },
+   "portions": [
+    {
+     "modifier": "piece whole",
+     "gramWeight": 84.0
+    },
+    {
+     "modifier": "cup diced",
+     "gramWeight": 86.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169376,
+   "ndbNumber": 11938,
+   "description": "Mushroom, white, exposed to ultraviolet light, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy": {
+     "amount": 93.0,
+     "unit": "kJ",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 92.4,
+     "unit": "g",
+     "dataPoints": 56
+    },
+    "Vitamin D (D2 + D3), International Units": {
+     "amount": 1050.0,
+     "unit": "IU",
+     "dataPoints": 8
+    },
+    "Vitamin D2 (ergocalciferol)": {
+     "amount": 26.2,
+     "unit": "\u00b5g",
+     "dataPoints": 8
+    },
+    "Protein": {
+     "amount": 3.09,
+     "unit": "g",
+     "dataPoints": 33
+    },
+    "Vitamin D (D2 + D3)": {
+     "amount": 26.2,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "modifier": "slice",
+     "gramWeight": 6.0
+    },
+    {
+     "modifier": "small",
+     "gramWeight": 10.0
+    },
+    {
+     "modifier": "cup whole",
+     "gramWeight": 96.0
+    },
+    {
+     "modifier": "large",
+     "gramWeight": 23.0
+    },
+    {
+     "modifier": "cup pieces or slices",
+     "gramWeight": 70.0
+    },
+    {
+     "modifier": "medium",
+     "gramWeight": 18.0
+    }
+   ]
+  },
+  {
+   "fdcId": 170143,
+   "ndbNumber": 11998,
+   "description": "Mushrooms, portabella, exposed to ultraviolet light, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Vitamin D (D2 + D3)": {
+     "amount": 28.4,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    },
+    "Vitamin D (D2 + D3), International Units": {
+     "amount": 1140.0,
+     "unit": "IU",
+     "dataPoints": 13
+    },
+    "Vitamin D2 (ergocalciferol)": {
+     "amount": 28.4,
+     "unit": "\u00b5g",
+     "dataPoints": 13
+    },
+    "Water": {
+     "amount": 92.8,
+     "unit": "g",
+     "dataPoints": 9
+    },
+    "Protein": {
+     "amount": 2.11,
+     "unit": "g",
+     "dataPoints": 5
+    },
+    "Energy": {
+     "amount": 92.0,
+     "unit": "kJ",
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "modifier": "piece whole",
+     "gramWeight": 84.0
+    },
+    {
+     "modifier": "cup diced",
+     "gramWeight": 86.0
+    }
+   ]
+  }
+ ]
+}

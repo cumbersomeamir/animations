@@ -1,0 +1,30 @@
+USDA SR28 ASCII release (sr28asc.zip, sha256 8308fd1d…ee70a), extracted 2026-11-29 from FOOD_DES.txt, WEIGHT.txt and NUT_DATA.txt.
+NUT_DATA fields: NDB, nutrient (324 = vitamin D, IU; 328 = vitamin D (D2 + D3), µg), value per 100 g, n, std error, source code, ..., min, max.
+
+FOOD_DES:
+~11260~^~1100~^~Mushrooms, white, raw~^~MUSHROOMS,WHITE,RAW~^~~^~~^~Y~^~Trimmings~^3^~Agaricus bisporus~^6.25^2.62^8.37^3.48
+~11265~^~1100~^~Mushrooms, portabella, raw~^~MUSHROOMS,PORTABELLA,RAW~^~Portabello~^~~^~~^~Trimmings~^3^~Agaricus bisporus~^6.25^2.62^8.37^3.48
+~11266~^~1100~^~Mushrooms, brown, italian, or crimini, raw~^~MUSHROOMS,BROWN,ITALIAN,OR CRIMINI,RAW~^~~^~~^~~^~Trimmings~^3^~Agaricus bisporus~^6.25^2.62^8.37^3.48
+~11936~^~1100~^~Mushrooms, brown, italian, or crimini, exposed to ultraviolet light, raw~^~MUSHROOMS,BROWN,ITALIAN,OR CRIMINI,EXPOSED TO UV LT,RAW~^~~^~~^~~^~~^0^~Agaricus bisporus~^6.25^2.62^8.37^3.48
+~11938~^~1100~^~Mushroom, white, exposed to ultraviolet light, raw~^~MUSHROOM,WHITE,EXPOSED TO UV LT,RAW~^~~^~~^~~^~~^0^~~^6.25^2.62^8.37^3.48
+~11998~^~1100~^~Mushrooms, portabella, exposed to ultraviolet light, raw~^~MUSHROOMS,PORTABELLA,EXPOSED TO UV LT,RAW~^~portobella~^~~^~~^~Trimmings~^3^~Agaricus bisporus~^6.25^2.62^8.37^3.48
+
+NUT_DATA (324, 328):
+~11260~^~324~^7^5^2.973^~11~^~JO~^~~^~~^2^2^18^4^-1.085^15.421^~4~^08/2009^
+~11260~^~328~^0.2^5^^~1~^~AS~^~~^~~^^^^^^^~~^05/2010^
+~11265~^~324~^10^4^6.984^~1~^~A~^~~^~~^1^2^31^3^-12.153^32.303^~2, 3~^08/2010^
+~11265~^~328~^0.3^0^^~1~^~AS~^~~^~~^^^^^^^~~^08/2010^
+~11266~^~324~^3^4^1.296^~1~^~A~^~~^~~^1^^^^^^~~^05/2010^
+~11266~^~328~^0.1^4^^~1~^~AS~^~~^~~^^^^^^^~~^05/2010^
+~11936~^~324~^1276^6^245.123^~1~^~A~^~~^~~^4^744^2360^5^645.959^1906.174^~4~^04/2015^
+~11936~^~328~^31.9^0^^~1~^~AS~^~~^~~^^^^^^^~~^04/2015^
+~11938~^~324~^1046^8^285.842^~1~^~A~^~~^~~^3^607^3008^7^370.215^1722.035^~4~^04/2015^
+~11938~^~328~^26.2^0^^~1~^~AS~^~~^~~^^^^^^^~~^04/2015^
+~11998~^~324~^1135^13^284.467^~1~^~A~^~~^~~^5^134^2566^4^345.466^1925.080^~2~^04/2015^
+~11998~^~328~^28.4^0^^~1~^~AS~^~~^~~^^^^^^^~~^04/2015^
+
+WEIGHT:
+~11265~^1^1^~cup diced~^86^2^
+~11265~^2^1^~piece whole~^84^20^26.751
+~11998~^1^1^~cup diced~^86^2^
+~11998~^2^1^~piece whole~^84^20^26.751

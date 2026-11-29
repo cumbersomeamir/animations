@@ -1,0 +1,33 @@
+Why would a mushroom         caption   0.17s  speech   0.00s  diff +0.17
+sunbathe?                    caption   0.77s  speech   0.74s  diff +0.03
+It's not for the tan.        caption   1.87s  speech   1.88s  diff -0.01
+UV light                     caption   3.37s  speech   3.50s  diff -0.13
+boosts its vitamin D.        caption   4.10s  speech   3.82s  diff +0.28
+100 g of regular             caption   5.83s  speech   6.18s  diff -0.35
+portabella                   caption   7.30s  speech    n/as  diff n/a
+has almost none.             caption   8.23s  speech   7.74s  diff +0.49
+After UV light,              caption   9.73s  speech   9.62s  diff +0.11
+the same 100 g               caption  11.13s  speech  11.02s  diff +0.11
+has about 28 µg.             caption  12.13s  speech  12.10s  diff +0.03
+That's nearly                caption  14.80s  speech  14.76s  diff +0.04
+100 times more.              caption  15.17s  speech  15.14s  diff +0.03
+And vitamin D                caption  16.90s  speech  16.92s  diff -0.02
+helps your body              caption  18.13s  speech  17.66s  diff +0.47
+absorb calcium.              caption  18.67s  speech  18.64s  diff +0.03
+So one UV-exposed            caption  20.53s  speech  20.58s  diff -0.05
+portabella cap               caption  22.00s  speech    n/as  diff n/a
+gives more than              caption  23.10s  speech  22.58s  diff +0.52
+a day's vitamin D.           caption  23.70s  speech  23.66s  diff +0.04
+Track your nutrition         caption  27.10s  speech  24.98s  diff +2.12
+with CalMeter                caption  27.73s  speech  27.69s  diff +0.04
+14 of 22 caption lines within ±0.25 s of the spoken word (base.en word timestamps)
+
+Voice-stem check (build/voice.wav, 10 ms RMS, speech = above -40 dBFS):
+  boosts its vitamin D.    caption  4.10s  stem onset  4.10s (silence 3.95-4.10s)  diff +0.00
+  100 g of regular         caption  5.83s  stem onset  5.84s (silence 5.45-5.84s)  diff -0.01
+  has almost none.         caption  8.23s  stem onset  8.22s (silence 7.90-8.22s)  diff +0.01
+  helps your body          caption 18.13s  stem onset 18.13s (silence 17.85-18.13s)  diff +0.00
+  gives more than          caption 23.10s  stem onset 23.10s (silence 22.70-23.10s)  diff +0.00
+  Track your nutrition     caption 27.10s  stem onset 27.14s (silence 26.00-27.14s)  diff -0.04
+  portabella (line 2, inside continuous speech): caption 7.30 s; 20 ms energy shows the /p/ closure ending at 7.30-7.32 s
+  portabella cap: caption 22.00 s; 20 ms energy shows the /d/+/p/ closure 21.94-22.00 s (base.en placed 'portobella' at 21.70 s)

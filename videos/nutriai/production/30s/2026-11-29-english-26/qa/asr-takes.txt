@@ -1,0 +1,21 @@
+T0.wav Why would a mushroom sunbathe? It's not for the tan.
+    [('Why', 0.0, 0.16), ('would', 0.16, 0.28), ('a', 0.28, 0.36), ('mushroom', 0.36, 0.58), ('sunbathe?', 0.58, 1.4), ("It's", 1.72, 1.88), ('not', 1.88, 2.0), ('for', 2.0, 2.2), ('the', 2.2, 2.28), ('tan.', 2.28, 2.46)]
+T1.wav UV light boosts its vitamin D.
+    [('UV', 0.0, 0.16), ('light', 0.16, 0.48), ('boosts', 0.48, 0.82), ('its', 0.82, 1.08), ('vitamin', 1.08, 1.44), ('D.', 1.44, 1.78)]
+T2.wav 100 grams of regular portabella has almost none.
+    [('100', 0.0, 0.4), ('grams', 0.4, 0.7), ('of', 0.7, 1.06), ('regular', 1.06, 1.36), ('portabella', 1.36, 1.88), ('has', 1.88, 2.46), ('almost', 2.46, 2.74), ('none.', 2.74, 3.08)]
+T3.wav After UV light, the same 100 grams has about 28 micrograms.
+    [('After', 0.0, 0.26), ('UV', 0.26, 0.44), ('light,', 0.44, 0.92), ('the', 1.38, 1.48), ('same', 1.48, 1.66), ('100', 1.66, 2.08), ('grams', 2.08, 2.38), ('has', 2.38, 2.8), ('about', 2.8, 3.02), ('28', 3.02, 3.5), ('micrograms.', 3.5, 4.56)]
+T4.wav That's nearly a hundred times more.
+    [("That's", 0.0, 0.22), ('nearly', 0.22, 0.4), ('a', 0.4, 0.6), ('hundred', 0.6, 0.8), ('times', 0.8, 1.12), ('more.', 1.12, 1.42)]
+T5.wav And vitamin D helps your body absorb calcium.
+    [('And', 0.0, 0.1), ('vitamin', 0.1, 0.34), ('D', 0.34, 0.82), ('helps', 0.82, 1.3), ('your', 1.3, 1.54), ('body', 1.54, 1.8), ('absorb', 1.8, 2.16), ('calcium.', 2.16, 2.58)]
+T6.wav So one UV -exposed portobello cap gives more than a day's vitamin D.
+    [('So', 0.0, 0.14), ('one', 0.14, 0.36), ('UV', 0.36, 0.6), ('-exposed', 0.6, 1.34), ('portobello', 1.34, 1.82), ('cap', 1.82, 2.18), ('gives', 2.18, 2.68), ('more', 2.68, 2.98), ('than', 2.98, 3.18), ('a', 3.18, 3.26), ("day's", 3.26, 3.68), ('vitamin', 3.68, 3.96), ('D.', 3.96, 4.44)]
+T0.wav Why would a mushroom sunbathe? It's not for the tan.
+T1.wav UV light boosts its vitamin D.
+T2.wav A hundred grams of regular portobello has almost none.
+T3.wav After UV light, the same 100 grams has about 28 micrograms.
+T4.wav That's nearly a hundred times more.
+T5.wav and vitamin D helps your body absorb calcium.
+T6.wav So one UV-exposed portabella cap gives more than a day's vitamin D.

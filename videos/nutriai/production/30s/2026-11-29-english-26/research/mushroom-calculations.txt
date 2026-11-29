@@ -1,0 +1,13 @@
+Mushrooms and UV light: calculations (2026-11-29). Inputs: USDA SR Legacy per 100 g edible portion (research/fdc-mushroom-vitamin-d-key-values.json, research/sr28-mushroom-vitamin-d-rows.txt); US Daily Value for vitamin D 20 µg (21 CFR 101.9(c)(8)(iv), research/ecfr-21cfr101.9-vitamin-d-daily-value-2026-11-25.txt).
+
+Vitamin D (D2 + D3), µg / 100 g            regular      exposed to UV light
+  portabella  (FDC 169255 / 170143)          0.3 (IU n = 4)    28.4 (n = 13; IU range 134-2566 = 3.4-64 µg)
+  white       (FDC 169251 / 169376)          0.2               26.2
+  crimini     (FDC 168434 / 168557)          0.1               31.9
+Equal weights (100 g portabella): 28.4 / 0.3 = 94.7x -> "nearly a hundred times more" ("≈100×"); 0.3 µg -> "almost none" (1.5 % of the DV)
+Tokens drawn to scale: 1 token = 1 µg; regular = 0.3 of a token (a wedge); UV = 28 tokens + a 0.4 wedge.
+
+One UV-exposed portabella cap (USDA household measure "piece whole" = 84 g, n = 20):
+  84 g x 28.4 / 100 = 23.9 µg -> 23.9 / 20 = 119 % of the US Daily Value -> "more than a day's vitamin D" ("OVER 100% OF A DAY"; the ring fills to 119 %)
+  (a regular 84 g cap: 0.25 µg = 1.3 % of the DV)
+Caveats: USDA averages; UV-exposed values vary a lot between samples and products (the portabella IU range spans 3.4-64 µg / 100 g); the vitamin D in mushrooms is D2 (ergocalciferol); "a day's" = the US Daily Value.

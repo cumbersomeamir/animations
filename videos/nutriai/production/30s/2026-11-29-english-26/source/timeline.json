@@ -1,0 +1,352 @@
+{
+ "_doc": "CalMeter English 30 s english-26 (batch 26, 2026-11-29): mushrooms and UV light, 'MUSHROOMS SUNBATHE?'. The requested 'why a handful of raisins packs more sugar than the same weight of grapes' is english-08 (raisins vs grapes, the same 30 g, drying concentrates sugar) and raisins returned in english-17, so an unrelated same-genre question was chosen (context/41): UV light raises a mushroom's vitamin D (USDA SR Legacy FDC 169255 portabella raw 0.3 ug / 100 g vs FDC 170143 portabella exposed to UV, raw 28.4 ug; one 84 g cap -> 23.9 ug = 119 % of the 20 ug US DV; MedlinePlus Vitamin D). Beach, UV studio with D-token towers, gut gates, picnic payoff; captions 80 px in y 280-460; one headline at a time. 30 fps, 900 frames. Caption frames from the take pauses (voice RMS) plus ASR word times (qa/asr-takes.txt). Line 'portabella' retimed 206 -> 219 from the voice stem (the /p/ closure ends at ~7.30 s; take-level ASR had placed the word 0.4 s early).",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 3.35
+  },
+  {
+   "id": "T2",
+   "at": 5.8
+  },
+  {
+   "id": "T3",
+   "at": 9.7
+  },
+  {
+   "id": "T4",
+   "at": 14.75
+  },
+  {
+   "id": "T5",
+   "at": 16.85
+  },
+  {
+   "id": "T6",
+   "at": 20.5
+  },
+  {
+   "id": "T9",
+   "at": 27.1
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 52,
+   "lines": [
+    [
+     "Why would a mushroom",
+     5
+    ],
+    [
+     "sunbathe?",
+     23
+    ]
+   ]
+  },
+  {
+   "in": 54,
+   "out": 96,
+   "lines": [
+    [
+     "It's not for the tan.",
+     56
+    ]
+   ]
+  },
+  {
+   "in": 99,
+   "out": 160,
+   "lines": [
+    [
+     "UV light",
+     101
+    ],
+    [
+     "boosts its vitamin D.",
+     123
+    ]
+   ]
+  },
+  {
+   "in": 171,
+   "out": 240,
+   "lines": [
+    [
+     "100 g of regular",
+     175
+    ],
+    [
+     "portabella",
+     219
+    ]
+   ]
+  },
+  {
+   "in": 244,
+   "out": 286,
+   "lines": [
+    [
+     "has almost none.",
+     247
+    ]
+   ]
+  },
+  {
+   "in": 289,
+   "out": 330,
+   "lines": [
+    [
+     "After UV light,",
+     292
+    ]
+   ]
+  },
+  {
+   "in": 332,
+   "out": 432,
+   "lines": [
+    [
+     "the same 100 g",
+     334
+    ],
+    [
+     "has about 28 µg.",
+     364
+    ]
+   ]
+  },
+  {
+   "in": 441,
+   "out": 500,
+   "lines": [
+    [
+     "That's nearly",
+     444
+    ],
+    [
+     "100 times more.",
+     455
+    ]
+   ]
+  },
+  {
+   "in": 504,
+   "out": 540,
+   "lines": [
+    [
+     "And vitamin D",
+     507
+    ]
+   ]
+  },
+  {
+   "in": 542,
+   "out": 606,
+   "lines": [
+    [
+     "helps your body",
+     544
+    ],
+    [
+     "absorb calcium.",
+     560
+    ]
+   ]
+  },
+  {
+   "in": 613,
+   "out": 690,
+   "lines": [
+    [
+     "So one UV-exposed",
+     616
+    ],
+    [
+     "portabella cap",
+     660
+    ]
+   ]
+  },
+  {
+   "in": 691,
+   "out": 762,
+   "lines": [
+    [
+     "gives more than",
+     693
+    ],
+    [
+     "a day's vitamin D.",
+     711
+    ]
+   ]
+  },
+  {
+   "in": 811,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     813
+    ],
+    [
+     "with CalMeter",
+     832
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "wink": 56,
+  "uv1": 100,
+  "boost": 123,
+  "whipAB": 160,
+  "none": 247,
+  "uvOn": 292,
+  "stack": 334,
+  "k28": 383,
+  "x100": 455,
+  "dive": 500,
+  "dock": 518,
+  "gates": 544,
+  "calcium": 560,
+  "sunWipe": 612,
+  "cap": 616,
+  "flag": 660,
+  "ring": 693,
+  "over": 708,
+  "cta": 800,
+  "ctaWord": 841,
+  "sWink": 58,
+  "sBuzz1": 100,
+  "sSpark": 124,
+  "sTick0": 280,
+  "sBuzz": 292,
+  "sClack": 334,
+  "sTick28": 432,
+  "sChime": 494,
+  "sCreak": 544,
+  "sPatter": 562,
+  "sThud": 630,
+  "sPop": 661,
+  "sTicks": 693,
+  "sChime2": 760,
+  "sBoing": 858
+ },
+ "sfx": [
+  {
+   "ev": "sWink",
+   "type": "pop",
+   "gain": -31
+  },
+  {
+   "ev": "sBuzz1",
+   "type": "buzz",
+   "dur": 0.7,
+   "gain": -33
+  },
+  {
+   "ev": "sSpark",
+   "type": "sprinkle",
+   "dur": 0.4,
+   "gain": -33
+  },
+  {
+   "ev": "whipAB",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sTick0",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "sBuzz",
+   "type": "buzz",
+   "dur": 0.9,
+   "gain": -32
+  },
+  {
+   "ev": "sClack",
+   "type": "clack",
+   "dur": 1.4,
+   "gain": -33
+  },
+  {
+   "ev": "sTick28",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -31
+  },
+  {
+   "ev": "dive",
+   "type": "whoosh",
+   "dur": 0.6,
+   "gain": -28
+  },
+  {
+   "ev": "sCreak",
+   "type": "creak",
+   "gain": -34
+  },
+  {
+   "ev": "sPatter",
+   "type": "patter",
+   "dur": 0.6,
+   "gain": -34
+  },
+  {
+   "ev": "sunWipe",
+   "type": "swish",
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "ev": "sThud",
+   "type": "thud",
+   "gain": -29
+  },
+  {
+   "ev": "sPop",
+   "type": "pop",
+   "gain": -31
+  },
+  {
+   "ev": "sTicks",
+   "type": "ticks",
+   "dur": 0.8,
+   "gain": -34
+  },
+  {
+   "ev": "sChime2",
+   "type": "chime",
+   "gain": -30
+  },
+  {
+   "ev": "cta",
+   "type": "swish",
+   "dur": 0.7,
+   "gain": -26
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "no foley lands on a spoken number: the coin clack ends before '28', the ticks and chime follow '28 micrograms' and 'a hundred times more'"
+}
