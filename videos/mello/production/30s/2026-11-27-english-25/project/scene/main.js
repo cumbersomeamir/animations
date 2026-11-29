@@ -640,11 +640,11 @@ const CAPS = [
   { a: TL.p2.start - 0.06, b: 10.72, size: C1, lines: [[sg('Other studies found')]] },
   { a: 10.78, b: 12.22, size: C1, lines: [[sg('people stuck with goals more')]] },
   { a: 12.28, b: TL.why.start - 0.12, size: C2, lines: [[sg('when they watched')], [sg(`${hl('the smaller number')}.`, 13.1)]] },
-  { a: TL.why.start - 0.06, b: whyP - 0.12, size: C1, lines: [[sg(`Early on, that's ${hl("what's done")}.`)]] },
-  { a: whyP - 0.06, b: whyQ - 0.12, size: C1, lines: [[sg(`Near the end, it's ${hl("what's left")}.`)]] },
+  { a: TL.why.start - 0.06, b: whyP - 0.12, size: C2, lines: [[sg('Early on,')], [sg(`that's ${hl("what's done")}.`, 15.05)]] },
+  { a: whyP - 0.06, b: whyQ - 0.12, size: C2, lines: [[sg('Near the end,')], [sg(`it's ${hl("what's left")}.`, 16.8)]] },
   { a: whyQ - 0.06, b: TL.payoff.start - 0.12, size: C1, lines: [[sg(`Progress feels ${hl('faster')}.`)]] },
-  { a: TL.payoff.start - 0.06, b: payP - 0.12, size: C1, lines: [[sg(`So at first, count ${hl("what you've done")}.`)]] },
-  { a: payP - 0.06, b: TL.payoff.end + 0.4, size: C1, lines: [[sg(`Past halfway, count ${hl("what's left")}.`)]] },
+  { a: TL.payoff.start - 0.06, b: payP - 0.12, size: C2, lines: [[sg('So at first,')], [sg(`count ${hl("what you've done")}.`, 20.95)]] },
+  { a: payP - 0.06, b: TL.payoff.end + 0.4, size: C2, lines: [[sg('Past halfway,')], [sg(`count ${hl("what's left")}.`, 23.05)]] },
   { a: TL.cta.start - 0.1, b: 99, size: C2, lines: [[sg('Take a mindful break')], [sg('with Mello.')]] },
 ];
 
