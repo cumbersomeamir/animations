@@ -1,0 +1,51 @@
+{
+ "reference": "Turn one radio sideways, and the other may barely hear it. Why? Radio waves wiggle one way, set by the antenna. A matching antenna catches it fully. At forty-five degrees, about half. At ninety degrees, only a small leak gets through. Indoors, reflections twist the wave, so crossed radios still hear some. So if a nearby link is weak, try turning your device. Download Meshline for private nearby messages, even offline.",
+ "asr": "Turn one radio sideways, and the other may barely hear it. Why? Radio waves wiggle one way, set by the antenna. A matching antenna catches it fully, at 45 degrees, about half. At 90 degrees, only a small leak gets through. Indoors, reflections twist the wave, so crossed radios still hear some. So if a nearby link is weak, try turning your device. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.042,
+ "segments": [
+  [
+   0.0,
+   3.56,
+   "Turn one radio sideways, and the other may barely hear it."
+  ],
+  [
+   3.56,
+   4.66,
+   "Why?"
+  ],
+  [
+   4.66,
+   8.3,
+   "Radio waves wiggle one way, set by the antenna."
+  ],
+  [
+   8.3,
+   13.3,
+   "A matching antenna catches it fully, at 45 degrees, about half."
+  ],
+  [
+   13.3,
+   16.72,
+   "At 90 degrees, only a small leak gets through."
+  ],
+  [
+   16.72,
+   21.76,
+   "Indoors, reflections twist the wave, so crossed radios still hear some."
+  ],
+  [
+   21.76,
+   25.46,
+   "So if a nearby link is weak, try turning your device."
+  ],
+  [
+   25.46,
+   29.9,
+   "Download Meshline for private nearby messages, even offline."
+  ]
+ ],
+ "wer_number_normalized": 0.0,
+ "normalization": "number words: ASR writes \"45\" for \"forty-five\" and \"90\" for \"ninety\" (3 tokens); with those mapped, no differences remain",
+ "remaining_diffs": [],
+ "audio_pcm_sha256_prefix": "f2cde567155ae025"
+}

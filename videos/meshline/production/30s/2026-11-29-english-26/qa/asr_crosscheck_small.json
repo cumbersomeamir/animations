@@ -1,0 +1,8 @@
+{
+ "model": "whisper-small",
+ "asr": "Turn one radio sideways and the other may barely hear it, why? Radio waves wiggle one way, set by the antenna. A matching antenna catches it fully, at 45 degrees about half. At 90 degrees, only a small leak gets through. Indoors reflections twist the wave, so crossed radios still hear some. So if a nearby link is weak, try turning your device. Download MeshLine for private nearby messages, even offline.",
+ "wer_normalized": 0.042,
+ "audio_pcm_sha256_prefix": "f2cde567155ae025",
+ "wer_number_normalized": 0.0,
+ "note": "only differences: 45 vs forty-five, 90 vs ninety"
+}

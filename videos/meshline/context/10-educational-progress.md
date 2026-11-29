@@ -137,3 +137,6 @@
 
 ## Production 2026-11-27-english-25 (English, why a radio can send farther by slowing down): complete
 - See `38-production-30s-english25-01.md`; output sha256 `f40fcc89e5479d68568739c1e2c9e77df0f2033f5a9d21d2ecf308e0730f9f4a`; thumbnail = frame-zero composition.
+
+## Production 2026-11-29-english-26 (English, why a sideways antenna can make someone harder to hear): complete
+- See `39-production-30s-english26-01.md`; output sha256 `98061a18ea4696e35dc4736e629cc1d7b9cdd467a8a7e815e538c63eae27d5bc`; thumbnail = frame-zero composition.

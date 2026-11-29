@@ -100,3 +100,6 @@
 
 ## Production 2026-11-27-english-25 (English, slowing down to reach farther: Bluetooth LE Coded; kept, adjacency with batch 24 noted)
 - Done. Output `production/30s/2026-11-27-english-25/meshline-30s-english25-01.mp4`, sha256 `f40fcc89…9f4a`, plus a thumbnail equal to frame zero. CTA format kept (action verb + button). Details are in `38-production-30s-english25-01.md`.
+
+## Production 2026-11-29-english-26 (English, antenna polarization: aligned vs crossed, indoor reflections; kept, never covered)
+- Done. Output `production/30s/2026-11-29-english-26/meshline-30s-english26-01.mp4`, sha256 `98061a18…d5bc`, plus a thumbnail equal to frame zero. CTA format kept (action verb + button). Details are in `39-production-30s-english26-01.md`.

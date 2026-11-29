@@ -1,0 +1,49 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "Turn one radio sideways, and the other may barely hear it. Why?"
+  },
+  {
+   "id": "l2",
+   "start": 4.76,
+   "text": "Radio waves wiggle one way, set by the antenna."
+  },
+  {
+   "id": "l3",
+   "start": 8.43,
+   "text": "A matching antenna catches it fully. At forty-five degrees, about half."
+  },
+  {
+   "id": "l4",
+   "start": 13.47,
+   "text": "At ninety degrees, only a small leak gets through."
+  },
+  {
+   "id": "l5",
+   "start": 16.85,
+   "text": "Indoors, reflections twist the wave, so crossed radios still hear some."
+  },
+  {
+   "id": "l6",
+   "start": 21.89,
+   "text": "So if a nearby link is weak, try turning your device."
+  },
+  {
+   "id": "l7",
+   "start": 25.61,
+   "text": "Download Meshline for private nearby messages, even offline."
+  }
+ ]
+}
