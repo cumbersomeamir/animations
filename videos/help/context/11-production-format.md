@@ -384,3 +384,15 @@ icon should be taken from play store or app store"
 - When a figure has a body-state cue (pregnancy), draw it explicitly but gently (a soft bump + glow), never as distress.
 - Check disk early (27 GB free this batch; production tree 1.8 GB); no temporary space needed.
 
+
+## Update 2026-11-30 (batch 27) — english-27 lessons
+- Topic gate: used-clothes sorting (size, condition, demand; piles of unsorted donations) is covered by record 12 (clothes: need/size/weather),
+  english-09 (record 22, shoe sorting) and hindi-03 (record 16, unrequested goods) — replace such proposals. Stored water and dengue mosquitoes
+  (eggs in containers, daytime biting, cover/empty/scrub weekly, the weekly dry day, tight lids) now covered by english-27.
+- A prop's silhouette must read as its object at thumbnail size: the first water drum read as a screen/tablet; a barrel needs bulging sides,
+  hoops and a rim ellipse. Show inside detail (water, larvae, eggs) in an inset cut-away, not by making the body transparent.
+- Moving props must not cross other scene elements: time a second element (the week strip) to appear only when it is spoken, after the motion ends.
+- Vosk's full pass can drop the first word of the CTA even when the audio is unchanged: confirm it with an ASR pass on the CTA window cut from the
+  final MP4 audio (`qa/asr-cta-window.txt`) rather than changing the mix.
+- Medical terms outside the small ASR vocabulary ("dengue" → "dang") are not a voice fault if Kokoro's phonemes are right (dˈɛŋɡi); record it.
+- Fixed the README record pointers of english-21…26 (they all said `33-…`); each README now points to its own record (34–39).

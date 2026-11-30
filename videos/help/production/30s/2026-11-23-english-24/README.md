@@ -2,7 +2,7 @@
 
 **Final:** `help-30s-english24-01.mp4` — 30.000 s · 1080×1920 · H.264 High yuv420p · 30 fps (900 frames) · AAC-LC 48 kHz stereo · SHA-256 `e16c983d4cb54474b45a785c02733cc51016fbaddf5bddc01912a11661f52dc2`.
 **Thumbnail:** `help-30s-english24-thumbnail.png` (= frame 0 + "WHICH IS WARMER?").
-Rules: `../../../context/11-production-format.md`. Record: `../../../context/33-production-30s-english24-01.md`. Post copy: `publishing-caption.txt`. QA: `QA.md`.
+Rules: `../../../context/11-production-format.md`. Record: `../../../context/37-production-30s-english24-01.md`. Post copy: `publishing-caption.txt`. QA: `QA.md`.
 
 ## Rebuild
 ```bash

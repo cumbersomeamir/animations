@@ -2,7 +2,7 @@
 
 **Final:** `help-30s-english25-01.mp4` — 30.000 s · 1080×1920 · H.264 High yuv420p · 30 fps (900 frames) · AAC-LC 48 kHz stereo · SHA-256 `542e143b183bd8c5cae216ce8a45a597cb190c098dd539baacdb6c60d7243245`.
 **Thumbnail:** `help-30s-english25-thumbnail.png` (= frame 0 + "ONE POT. NO MEAL.").
-Rules: `../../../context/11-production-format.md`. Record: `../../../context/33-production-30s-english25-01.md`. Post copy: `publishing-caption.txt`. QA: `QA.md`.
+Rules: `../../../context/11-production-format.md`. Record: `../../../context/38-production-30s-english25-01.md`. Post copy: `publishing-caption.txt`. QA: `QA.md`.
 
 ## Rebuild
 ```bash

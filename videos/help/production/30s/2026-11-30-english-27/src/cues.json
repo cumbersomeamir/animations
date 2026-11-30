@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  4.0,
+  8.35,
+  10.65,
+  12.7,
+  16.45,
+  19.9,
+  22.6,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_drum": [
+   0.0,
+   3.7
+  ],
+  "B_eggs": [
+   3.7,
+   8.05
+  ],
+  "C_daytime": [
+   8.05,
+   10.35
+  ],
+  "D_question": [
+   10.35,
+   12.4
+  ],
+  "E_weekly": [
+   12.4,
+   16.15
+  ],
+  "F_dryday": [
+   16.15,
+   19.6
+  ],
+  "G_lid": [
+   19.6,
+   22.3
+  ],
+  "H_payoff": [
+   22.3,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "breed": 0.96,
+  "home": 3.0,
+  "eggs": 5.67,
+  "containers": 6.96,
+  "bites": 8.55,
+  "daytime": 9.42,
+  "stop": 11.19,
+  "cover": 12.66,
+  "empty": 14.17,
+  "scrub": 14.67,
+  "week": 15.48,
+  "dryday": 18.57,
+  "lid": 20.28,
+  "fresh": 20.85,
+  "laid": 21.6,
+  "donate": 23.01,
+  "drums": 24.84,
+  "lids": 25.77,
+  "done": 26.45,
+  "logo": 27.0,
+  "lucknow": 28.2,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Replacement topic (proposal = used clothes piling unsorted; covered by record 12 clothes, english-09 shoes, hindi-03 unrequested goods): stored water and dengue mosquitoes. frame0 = an open water drum in a home corner, larvae wriggling under the surface, a striped mosquito at the rim + WHAT'S BREEDING HERE?, lamps full, voice at 0.1 s; 0-3.7 hook, 3.7-10.35 superhook (eggs in water-filled containers; bites by day), 10.35-12.4 question, 12.4-22.3 proof (cover, empty, scrub weekly; weekly dry day; a tight lid stops fresh eggs), 22.3-26.9 payoff (donate drums with tight lids), 26.9-30 CTA. Setting: a home water corner (not english-26's packing table)."
+}

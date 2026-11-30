@@ -195,3 +195,7 @@ approval, research + storyboard episode 02 from the list in `08` (suggested: "Re
 - Output `videos/help/production/30s/2026-11-29-english-26/help-30s-english26-01.mp4`, SHA-256 `f2dd22419efc41624ef6df35a3c76093f26a8f58ceecf450fbe00c04d162d88c`; thumbnail `help-30s-english26-thumbnail.png`.
 - Topic + production notes (incl. the brief and the replacement reason): `39-production-30s-english26-01.md`; lessons in `11-production-format.md` (Update 2026-11-29). No automation created.
 
+
+## 2026-11-30 (batch 27) — english-27, 30 s #01 (English; "What's breeding here?" — proposal (used clothes piling up unsorted) replaced as a repeat of record 12 clothes / english-09 sorting / hindi-03 unrequested goods; stored water and dengue mosquitoes: eggs in water-filled containers, daytime biting, cover-empty-scrub weekly, India's weekly dry day, a tight lid stops fresh eggs; payoff: donate drums with tight lids) — DONE
+- Output `videos/help/production/30s/2026-11-30-english-27/help-30s-english27-01.mp4`, SHA-256 `66d34848b3dafbff56cbbe02d45b5e51b4565f9049626ae23b41fae0e71af235`; thumbnail `help-30s-english27-thumbnail.png`.
+- Topic + production notes (incl. the brief and the replacement reason): `40-production-30s-english27-01.md`; lessons in `11-production-format.md` (Update 2026-11-30). No automation created.

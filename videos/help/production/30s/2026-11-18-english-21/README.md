@@ -2,7 +2,7 @@
 
 **Final:** `help-30s-english21-01.mp4` — 30.000 s · 1080×1920 · H.264 High yuv420p · 30 fps (900 frames) · AAC-LC 48 kHz stereo · SHA-256 `b0fde7277ccc8099f332dd12a2f9d9f4eaef81f4dbedd6765aea9eb53b14750a`.
 **Thumbnail:** `help-30s-english21-thumbnail.png` (= frame 0 + "FREE FOR 21 DAYS.").
-Rules: `../../../context/11-production-format.md`. Record: `../../../context/33-production-30s-english21-01.md`. Post copy: `publishing-caption.txt`. QA: `QA.md`.
+Rules: `../../../context/11-production-format.md`. Record: `../../../context/34-production-30s-english21-01.md`. Post copy: `publishing-caption.txt`. QA: `QA.md`.
 
 ## Rebuild
 ```bash

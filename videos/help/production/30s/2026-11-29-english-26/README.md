@@ -2,7 +2,7 @@
 
 **Final:** `help-30s-english26-01.mp4` — 30.000 s · 1080×1920 · H.264 High yuv420p · 30 fps (900 frames) · AAC-LC 48 kHz stereo · SHA-256 `f2dd22419efc41624ef6df35a3c76093f26a8f58ceecf450fbe00c04d162d88c`.
 **Thumbnail:** `help-30s-english26-thumbnail.png` (= frame 0 + "IS THE SALT IODISED?").
-Rules: `../../../context/11-production-format.md`. Record: `../../../context/33-production-30s-english26-01.md`. Post copy: `publishing-caption.txt`. QA: `QA.md`.
+Rules: `../../../context/11-production-format.md`. Record: `../../../context/39-production-30s-english26-01.md`. Post copy: `publishing-caption.txt`. QA: `QA.md`.
 
 ## Rebuild
 ```bash

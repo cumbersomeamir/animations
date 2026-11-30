@@ -1,0 +1,72 @@
+{
+ "engine": "kokoro-onnx 0.6.1 / kokoro-v1.0.onnx",
+ "voice": "af_bella*0.7+am_puck*0.3",
+ "speed": 0.98,
+ "lang": "en-us",
+ "sentences": [
+  {
+   "i": 0,
+   "say": "Stored water can breed dengue mosquitoes, right at home.",
+   "dur": 3.31,
+   "file": "audio/voice/s00.wav",
+   "sr": 24000
+  },
+  {
+   "i": 1,
+   "say": "The dengue mosquito lays its eggs in water-filled containers.",
+   "dur": 3.75,
+   "file": "audio/voice/s01.wav",
+   "sr": 24000
+  },
+  {
+   "i": 2,
+   "say": "And it bites mostly in the daytime.",
+   "dur": 1.699,
+   "file": "audio/voice/s02.wav",
+   "sr": 24000
+  },
+  {
+   "i": 3,
+   "say": "So how do you stop it breeding?",
+   "dur": 1.446,
+   "file": "audio/voice/s03.wav",
+   "sr": 24000
+  },
+  {
+   "i": 4,
+   "say": "Cover water drums, and empty and scrub them every week.",
+   "dur": 3.15,
+   "file": "audio/voice/s04.wav",
+   "sr": 24000
+  },
+  {
+   "i": 5,
+   "say": "India's dengue programme calls it a weekly dry day.",
+   "tts": "India's dengue program calls it a weekly dry day.",
+   "dur": 2.829,
+   "file": "audio/voice/s05.wav",
+   "sr": 24000
+  },
+  {
+   "i": 6,
+   "say": "A tight lid stops fresh eggs being laid.",
+   "dur": 2.094,
+   "file": "audio/voice/s06.wav",
+   "sr": 24000
+  },
+  {
+   "i": 7,
+   "say": "So if you donate water storage, give drums with tight lids.",
+   "dur": 3.619,
+   "file": "audio/voice/s07.wav",
+   "sr": 24000
+  },
+  {
+   "i": 8,
+   "say": "To donate essentials in Lucknow, download Help.",
+   "dur": 2.568,
+   "file": "audio/voice/s08.wav",
+   "sr": 24000
+  }
+ ]
+}
