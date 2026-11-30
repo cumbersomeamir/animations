@@ -1,0 +1,197 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l1",
+   "start": 0.05
+  },
+  {
+   "id": "l2",
+   "start": 2.65
+  },
+  {
+   "id": "l3",
+   "start": 6.35
+  },
+  {
+   "id": "l4",
+   "start": 8.3
+  },
+  {
+   "id": "l5",
+   "start": 12.25
+  },
+  {
+   "id": "l6",
+   "start": 15.6
+  },
+  {
+   "id": "l7",
+   "start": 18.0
+  },
+  {
+   "id": "l8",
+   "start": 22.4
+  },
+  {
+   "id": "l9",
+   "start": 26.95
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 2.5,
+   "text": "YOUR BALANCE: −₹500?",
+   "hl": [
+    "−₹500?"
+   ],
+   "hook": true
+  },
+  {
+   "start": 2.5,
+   "end": 4.75,
+   "text": "Your bank fined you for a low balance,",
+   "hl": [
+    "fined"
+   ]
+  },
+  {
+   "start": 4.75,
+   "end": 6.2,
+   "text": "and pushed you below zero.",
+   "hl": [
+    "below",
+    "zero."
+   ]
+  },
+  {
+   "start": 6.2,
+   "end": 8.15,
+   "text": "RBI's rules for banks say:",
+   "hl": [
+    "RBI's"
+   ]
+  },
+  {
+   "start": 8.15,
+   "end": 9.2,
+   "text": "that fine alone",
+   "hl": [
+    "fine",
+    "alone"
+   ]
+  },
+  {
+   "start": 9.2,
+   "end": 11.95,
+   "text": "can't take your savings account below zero.",
+   "hl": [
+    "below",
+    "zero."
+   ]
+  },
+  {
+   "start": 11.95,
+   "end": 13.6,
+   "text": "First, they must warn you,",
+   "hl": [
+    "warn"
+   ]
+  },
+  {
+   "start": 13.6,
+   "end": 15.5,
+   "text": "by SMS, email or letter,",
+   "hl": [
+    "SMS,",
+    "email",
+    "letter,"
+   ]
+  },
+  {
+   "start": 15.5,
+   "end": 17.85,
+   "text": "and give you at least a month to top up.",
+   "hl": [
+    "a",
+    "month"
+   ]
+  },
+  {
+   "start": 17.85,
+   "end": 19.8,
+   "text": "Even then, the fine must be",
+   "hl": []
+  },
+  {
+   "start": 19.8,
+   "end": 22.2,
+   "text": "in proportion to the shortfall.",
+   "hl": [
+    "proportion"
+   ]
+  },
+  {
+   "start": 22.2,
+   "end": 23.95,
+   "text": "Pushed into minus by it?",
+   "hl": [
+    "minus"
+   ]
+  },
+  {
+   "start": 23.95,
+   "end": 26.75,
+   "text": "Ask your bank to reverse it.",
+   "hl": [
+    "reverse",
+    "it."
+   ]
+  },
+  {
+   "start": 26.75,
+   "end": 30.0,
+   "text": "Follow Courtlens for everyday Indian law, explained.",
+   "hl": [
+    "Courtlens"
+   ]
+  }
+ ],
+ "events": {
+  "v2c": 2.5,
+  "rewind": 2.55,
+  "fine": 3.05,
+  "drop": 4.85,
+  "v3": 6.2,
+  "stamp": 6.45,
+  "v4": 8.15,
+  "brick": 8.55,
+  "land": 9.35,
+  "floor": 10.95,
+  "floorLab": 11.35,
+  "v5": 11.95,
+  "alert": 12.85,
+  "sms": 13.7,
+  "email": 14.6,
+  "letter": 15.1,
+  "warnLab": 14.2,
+  "v6": 15.5,
+  "days": 15.9,
+  "topup": 16.95,
+  "monthLab": 17.15,
+  "v7": 17.85,
+  "grow": 18.9,
+  "prop": 19.95,
+  "propLab": 20.5,
+  "v8": 22.2,
+  "ask": 24.05,
+  "reverse": 24.85,
+  "revLab": 25.35,
+  "v9": 26.75
+ }
+}

@@ -1,0 +1,475 @@
+{
+ "l1": {
+  "script": "Your balance: minus five hundred rupees?",
+  "heard": "Your balance, minus 500 rupees.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Your",
+    0.0,
+    0.26
+   ],
+   [
+    "balance,",
+    0.26,
+    0.7
+   ],
+   [
+    "minus",
+    1.08,
+    1.28
+   ],
+   [
+    "500",
+    1.28,
+    1.76
+   ],
+   [
+    "rupees.",
+    1.76,
+    2.1
+   ]
+  ]
+ },
+ "l2": {
+  "script": "Your bank fined you for a low balance, and pushed you below zero.",
+  "heard": "Your bank fined you for a low balance and pushed you below zero.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Your",
+    0.0,
+    0.24
+   ],
+   [
+    "bank",
+    0.24,
+    0.46
+   ],
+   [
+    "fined",
+    0.46,
+    0.8
+   ],
+   [
+    "you",
+    0.8,
+    0.94
+   ],
+   [
+    "for",
+    0.94,
+    1.08
+   ],
+   [
+    "a",
+    1.08,
+    1.26
+   ],
+   [
+    "low",
+    1.26,
+    1.38
+   ],
+   [
+    "balance",
+    1.38,
+    1.84
+   ],
+   [
+    "and",
+    1.84,
+    2.28
+   ],
+   [
+    "pushed",
+    2.28,
+    2.52
+   ],
+   [
+    "you",
+    2.52,
+    2.7
+   ],
+   [
+    "below",
+    2.7,
+    2.92
+   ],
+   [
+    "zero.",
+    2.92,
+    3.28
+   ]
+  ]
+ },
+ "l3": {
+  "script": "RBI's rules for banks say:",
+  "heard": "RBI's rules for banks say.",
+  "wer": 0.0,
+  "words": [
+   [
+    "RBI's",
+    0.0,
+    0.7
+   ],
+   [
+    "rules",
+    0.7,
+    0.9
+   ],
+   [
+    "for",
+    0.9,
+    1.14
+   ],
+   [
+    "banks",
+    1.14,
+    1.4
+   ],
+   [
+    "say.",
+    1.4,
+    1.68
+   ]
+  ]
+ },
+ "l4": {
+  "script": "that fine alone can't take your savings account below zero.",
+  "heard": "That fine alone can't take your savings account below zero.",
+  "wer": 0.0,
+  "words": [
+   [
+    "That",
+    0.0,
+    0.3
+   ],
+   [
+    "fine",
+    0.3,
+    0.56
+   ],
+   [
+    "alone",
+    0.56,
+    0.98
+   ],
+   [
+    "can't",
+    0.98,
+    1.62
+   ],
+   [
+    "take",
+    1.62,
+    1.72
+   ],
+   [
+    "your",
+    1.72,
+    1.98
+   ],
+   [
+    "savings",
+    1.98,
+    2.26
+   ],
+   [
+    "account",
+    2.26,
+    2.66
+   ],
+   [
+    "below",
+    2.66,
+    2.98
+   ],
+   [
+    "zero.",
+    2.98,
+    3.32
+   ]
+  ]
+ },
+ "l5": {
+  "script": "First, they must warn you, by SMS, email or letter,",
+  "heard": "First, they must warn you by SMS, email, or letter.",
+  "wer": 0.0,
+  "words": [
+   [
+    "First,",
+    0.0,
+    0.34
+   ],
+   [
+    "they",
+    0.46,
+    0.48
+   ],
+   [
+    "must",
+    0.48,
+    0.72
+   ],
+   [
+    "warn",
+    0.72,
+    0.94
+   ],
+   [
+    "you",
+    0.94,
+    1.18
+   ],
+   [
+    "by",
+    1.18,
+    1.5
+   ],
+   [
+    "SMS,",
+    1.5,
+    2.0
+   ],
+   [
+    "email,",
+    2.38,
+    2.62
+   ],
+   [
+    "or",
+    2.74,
+    2.86
+   ],
+   [
+    "letter.",
+    2.86,
+    3.06
+   ]
+  ]
+ },
+ "l6": {
+  "script": "and give you at least a month to top up.",
+  "heard": "and give you at least a month to top up.",
+  "wer": 0.0,
+  "words": [
+   [
+    "and",
+    0.0,
+    0.22
+   ],
+   [
+    "give",
+    0.22,
+    0.34
+   ],
+   [
+    "you",
+    0.34,
+    0.5
+   ],
+   [
+    "at",
+    0.5,
+    0.6
+   ],
+   [
+    "least",
+    0.6,
+    0.8
+   ],
+   [
+    "a",
+    0.8,
+    0.98
+   ],
+   [
+    "month",
+    0.98,
+    1.14
+   ],
+   [
+    "to",
+    1.14,
+    1.38
+   ],
+   [
+    "top",
+    1.38,
+    1.58
+   ],
+   [
+    "up.",
+    1.58,
+    1.8
+   ]
+  ]
+ },
+ "l7": {
+  "script": "Even then, the fine must be in proportion to the shortfall.",
+  "heard": "Even then, the fine must be in proportion to the shortfall.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Even",
+    0.0,
+    0.36
+   ],
+   [
+    "then,",
+    0.36,
+    0.74
+   ],
+   [
+    "the",
+    1.04,
+    1.2
+   ],
+   [
+    "fine",
+    1.2,
+    1.44
+   ],
+   [
+    "must",
+    1.44,
+    1.66
+   ],
+   [
+    "be",
+    1.66,
+    1.86
+   ],
+   [
+    "in",
+    1.86,
+    2.02
+   ],
+   [
+    "proportion",
+    2.02,
+    2.36
+   ],
+   [
+    "to",
+    2.36,
+    2.6
+   ],
+   [
+    "the",
+    2.6,
+    2.76
+   ],
+   [
+    "shortfall.",
+    2.76,
+    3.2
+   ]
+  ]
+ },
+ "l8": {
+  "script": "Pushed into minus by it? Ask your bank to reverse it.",
+  "heard": "pushed into minus by it, ask your bank to reverse it.",
+  "wer": 0.0,
+  "words": [
+   [
+    "pushed",
+    0.0,
+    0.26
+   ],
+   [
+    "into",
+    0.26,
+    0.52
+   ],
+   [
+    "minus",
+    0.52,
+    0.84
+   ],
+   [
+    "by",
+    0.84,
+    1.16
+   ],
+   [
+    "it,",
+    1.16,
+    1.42
+   ],
+   [
+    "ask",
+    1.72,
+    1.84
+   ],
+   [
+    "your",
+    1.84,
+    2.06
+   ],
+   [
+    "bank",
+    2.06,
+    2.24
+   ],
+   [
+    "to",
+    2.24,
+    2.48
+   ],
+   [
+    "reverse",
+    2.48,
+    2.78
+   ],
+   [
+    "it.",
+    2.78,
+    2.98
+   ]
+  ]
+ },
+ "l9": {
+  "script": "Follow Courtlens for everyday Indian law explained.",
+  "heard": "Follow Courtlands for everyday Indian law explained.",
+  "wer": 0.143,
+  "words": [
+   [
+    "Follow",
+    0.0,
+    0.44
+   ],
+   [
+    "Courtlands",
+    0.44,
+    0.92
+   ],
+   [
+    "for",
+    0.92,
+    1.24
+   ],
+   [
+    "everyday",
+    1.24,
+    1.68
+   ],
+   [
+    "Indian",
+    1.68,
+    2.04
+   ],
+   [
+    "law",
+    2.04,
+    2.32
+   ],
+   [
+    "explained.",
+    2.32,
+    2.92
+   ]
+  ]
+ }
+}

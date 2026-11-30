@@ -4,6 +4,71 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-11-30 (english-27, batch 27): "Your balance: −₹500?": a minimum-balance fine can't push you below zero
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at 1de908f
+  - **no batch-27 folder or file locally or remotely**; disk 26 GB free
+- **Batch 26 checkpoint first (MV Act s.134A text):** retried and **still blocked**:
+  - India Code returns 403 / an edge error
+  - eGazette fails TLS verification (curl 60, also with the proxy CA bundle)
+  - the MoRTH "Motor Vehicles (Amendment) Act 2019.pdf" path serves its web app (HTML)
+  - The PIB 2019 commencement summary (static.pib.gov.in/WriteReadData/userfiles/MVA.pdf, sha256 bfde83e7…db33a5)
+    does not list s.134A among the sections in force from 1 Sep 2019.
+  - The batch 26 delivery stands on PIB's 1 Oct 2020 statement; the checkpoint stays open.
+- **Topic:** the proposed cinema / above-MRP question **duplicates episode 02** (r.18(2) + the SC 2017 FHRAI
+  shop-vs-service split; its notes also cover r.18(2A) dual MRP) in **episode 18's** cinema setting. Replaced by
+  minimum-balance fines on savings accounts (RBI); record:
+  `context/episodes/2026-11-30-english27-min-balance-below-zero.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and thumbnail are
+  committed.
+
+### Verified facts (details: `production/30s/2026-11-30-english-27/notes/LEGAL-SOURCES.md`)
+- **RBI (Commercial Banks – RBC) Directions 2025** (RBI/2025-26/170, updated as on 1 Oct 2026; re-fetched 30 Nov,
+  sha256 5b88cc0a…68cda84f):
+  - para 160(1) notify the shortfall by SMS / email / letter; charges apply only if not restored within a month
+  - 160(2) not less than one month from the notice
+  - 160(4) charges proportionate to the shortfall (a fixed % of the difference; slabs allowed)
+  - 160(6) the savings balance must not turn negative solely because of these charges
+  - Notes: 159 disclosure; 160(5) reasonable; 209 none on inoperative accounts; BSBD needs no minimum.
+  - Applies to commercial banks (para 3).
+
+### Creative decisions
+- **Frame zero = thumbnail:** a phone banking app (SAVINGS A/C) with a big red −₹500, a zero-line marker in the red,
+  a "MIN BAL. FINE −₹500" row and a pulsing red ↓ badge; "YOUR BALANCE: −₹500?"
+- **Mechanism:** a glass balance gauge (₹200, illustrative) pressed by a FINE brick down to a hard steel floor at ₹0,
+  where it stops with a clang and cracks (NEVER BELOW ₹0).
+- **Then:**
+  - LOW BALANCE alert + SMS/email/letter (WARNED FIRST)
+  - a 1 MONTH calendar filling + a ₹ coin (AT LEAST A MONTH)
+  - linked SHORTFALL/FINE bars (IN PROPORTION)
+  - payoff: tap, reverse arrow, −₹500 → ₹0 (ASK TO REVERSE)
+  - unchanged CTA
+- **Narration:** 25.0 s of speech. Mix gain 6.4 dB (the pre-render mix measured −16.4 LUFS at 6.0 dB).
+- **Stills fixes:**
+  - the bell overlapped LOW BALANCE
+  - the fine-row label was cramped (now "MIN BAL. FINE")
+  - the reverse arrow and tick collided with the phone top
+  - the warn card arrived 0.5 s into its scene (now springs at the cut)
+  - the thumbnail was strengthened (red ↓ badge, stronger glow)
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-11-30-english-27/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+node render.cjs stills $S/st27 <times>
+node render.cjs thumb .. courtlens-30s-english27-01-thumbnail.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build27 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english27-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english27-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english27-01.mp4 ../courtlens-30s-english27-01-thumbnail.png ../qa/frame-zero.jpg 230 470 470 545
+```
+
+### Next
+- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+
 ## Round 2026-11-29 (english-26, batch 26): "You helped. Now you pay?": Good Samaritan rights at the hospital
 
 ### Status
