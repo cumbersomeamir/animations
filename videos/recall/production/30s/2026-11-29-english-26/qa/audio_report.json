@@ -1,0 +1,258 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.59,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.814,
+      "text": "One click out. Next click in.",
+      "words": 6,
+      "words_per_s": 3.4,
+      "voice_over_bed_db": 16.6
+    },
+    {
+      "id": "l02",
+      "start": 2.3,
+      "end": 4.377,
+      "text": "Same push. So how does the pen know?",
+      "words": 8,
+      "words_per_s": 3.85,
+      "voice_over_bed_db": 17.5
+    },
+    {
+      "id": "l03",
+      "start": 4.95,
+      "end": 7.19,
+      "text": "Inside, a spring pushes the ink tube up.",
+      "words": 8,
+      "words_per_s": 3.57,
+      "voice_over_bed_db": 18.2
+    },
+    {
+      "id": "l04",
+      "start": 7.55,
+      "end": 9.741,
+      "text": "A click drives a cam down past ridges.",
+      "words": 8,
+      "words_per_s": 3.65,
+      "voice_over_bed_db": 19.0
+    },
+    {
+      "id": "l05",
+      "start": 10.2,
+      "end": 12.667,
+      "text": "Slanted teeth turn the cam a little each time.",
+      "words": 9,
+      "words_per_s": 3.65,
+      "voice_over_bed_db": 17.7
+    },
+    {
+      "id": "l06",
+      "start": 13.2,
+      "end": 16.633,
+      "text": "Let go, and the cam catches on a ledge. The tip stays out.",
+      "words": 13,
+      "words_per_s": 3.79,
+      "voice_over_bed_db": 16.3
+    },
+    {
+      "id": "l07",
+      "start": 17.25,
+      "end": 21.562,
+      "text": "Click again, it turns into a long channel, and the spring pushes it back in.",
+      "words": 15,
+      "words_per_s": 3.48,
+      "voice_over_bed_db": 16.6
+    },
+    {
+      "id": "l08",
+      "start": 22.15,
+      "end": 24.799,
+      "text": "Ledge, channel, ledge, channel: out, in, out, in.",
+      "words": 8,
+      "words_per_s": 3.02,
+      "voice_over_bed_db": 16.5
+    },
+    {
+      "id": "l09",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 84,
+  "speech_s": 24.42,
+  "overall_words_per_s": 2.8,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.2,
+      "beat": 0.4,
+      "sfx": "giant press (frame 0, click out)"
+    },
+    {
+      "t": 0.52,
+      "beat": 1.04,
+      "sfx": "lugs catch on the ledges (tip out)"
+    },
+    {
+      "t": 1.15,
+      "beat": 2.3,
+      "sfx": "giant press (next click in)"
+    },
+    {
+      "t": 1.36,
+      "beat": 2.72,
+      "sfx": "spring returns"
+    },
+    {
+      "t": 1.55,
+      "beat": 3.1,
+      "sfx": "lugs top out in the long channels (tip in)"
+    },
+    {
+      "t": 1.8,
+      "beat": 3.6,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.35,
+      "beat": 4.7,
+      "sfx": "caf\u00e9 pen click (out)"
+    },
+    {
+      "t": 2.8,
+      "beat": 5.6,
+      "sfx": "caf\u00e9 pen click (in)"
+    },
+    {
+      "t": 4.55,
+      "beat": 9.1,
+      "sfx": "cut to the giant spring (ends before l03)"
+    },
+    {
+      "t": 5.0,
+      "beat": 10.0,
+      "sfx": "partial press"
+    },
+    {
+      "t": 5.7,
+      "beat": 11.4,
+      "sfx": "spring tag"
+    },
+    {
+      "t": 5.87,
+      "beat": 11.74,
+      "sfx": "spring pushes the tube up"
+    },
+    {
+      "t": 7.85,
+      "beat": 15.7,
+      "sfx": "slow press: cam driven down"
+    },
+    {
+      "t": 8.34,
+      "beat": 16.68,
+      "sfx": "cam tag"
+    },
+    {
+      "t": 9.04,
+      "beat": 18.08,
+      "sfx": "ridges tag / lugs clear the ridges"
+    },
+    {
+      "t": 10.35,
+      "beat": 20.7,
+      "sfx": "slanted teeth tag"
+    },
+    {
+      "t": 10.88,
+      "beat": 21.76,
+      "sfx": "cam turns a step"
+    },
+    {
+      "t": 13.37,
+      "beat": 26.74,
+      "sfx": "let go"
+    },
+    {
+      "t": 13.67,
+      "beat": 27.34,
+      "sfx": "lug slides along the slanted end"
+    },
+    {
+      "t": 14.77,
+      "beat": 29.54,
+      "sfx": "catches on the ledge"
+    },
+    {
+      "t": 15.45,
+      "beat": 30.9,
+      "sfx": "cut to the tip"
+    },
+    {
+      "t": 17.5,
+      "beat": 35.0,
+      "sfx": "click again"
+    },
+    {
+      "t": 17.92,
+      "beat": 35.84,
+      "sfx": "turns"
+    },
+    {
+      "t": 18.5,
+      "beat": 37.0,
+      "sfx": "slides into the long channel"
+    },
+    {
+      "t": 18.96,
+      "beat": 37.92,
+      "sfx": "long channel tag"
+    },
+    {
+      "t": 20.01,
+      "beat": 40.02,
+      "sfx": "spring pushes it back in"
+    },
+    {
+      "t": 20.96,
+      "beat": 41.92,
+      "sfx": "tops out: tip in"
+    },
+    {
+      "t": 21.88,
+      "beat": 43.76,
+      "sfx": "path-trace clicks"
+    },
+    {
+      "t": 23.81,
+      "beat": 47.62,
+      "sfx": "caf\u00e9 pen: out, in, out, in"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.531,
+  "voice_gain": 1.0
+}

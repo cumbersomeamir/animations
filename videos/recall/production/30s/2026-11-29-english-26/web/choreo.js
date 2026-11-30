@@ -98,7 +98,7 @@ export function makeChoreo(tl) {
   /** where the café pen is held (world) */
   function penPos(t) {
     const held = V(0.2, 1.47, -0.28), low = V(0.14, 1.1, -0.22);
-    const k = key(t, [[0, 1], [25.6, 1], [26.6, 0.35, E.io], [30, 0.35]]);
+    const k = key(t, [[0, 1], [26.45, 1], [27.3, 0.35, E.io], [30, 0.35]]);
     const bob = -0.006 * smallPen(t).press;
     return low.clone().lerp(held, k).add(V(0, bob, 0));
   }
@@ -120,7 +120,7 @@ export function makeChoreo(tl) {
       case 'giant_channel': return orbit(0.42, 5.8 - 0.3 * ee, 1.4, 0.75, 44);
       case 'giant_retract': return orbit(0.3, 11.0 - 0.6 * ee, 0.4, -0.5, 46);
       case 'path_trail': return orbit(-0.45 + 1.25 * ee, 5.4, 1.5, 0.6, 44);
-      case 'pen_click': return mixC({ pos: V(0.14, 1.6, 0.6), target: V(0.17, 1.6, -0.3), fov: 44 }, { pos: V(0.14, 1.6, 0.5), target: V(0.17, 1.6, -0.3), fov: 44 }, ee);
+      case 'pen_click': return mixC({ pos: V(0.06, 1.63, 0.84), target: V(0.14, 1.61, -0.3), fov: 46 }, { pos: V(0.06, 1.63, 0.74), target: V(0.14, 1.61, -0.3), fov: 46 }, ee);
       case 'cafe_cta': return { pos: Lp(V(0.0, 1.72, 2.4), V(0.02, 1.82, 2.8)), target: Lp(V(-0.02, 1.36, -0.35), V(0.0, 1.4, -0.42)), fov: 46 };
       default: return { pos: V(0, 1.5, 1.5), target: V(0, 1.2, 0), fov: 35 };
     }

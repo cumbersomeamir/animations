@@ -76,10 +76,17 @@ Same verified wording as E13–E25: "Download Recall to turn your study material
 ## Progress
 - 2026-11-29: setup + disk check; topic kept; sources verified; narration (ASR matched); timeline; giant click-pen cut-away + café pen;
   four preview passes; mix −14.59 LUFS, −1.6 dBTP, voice +16.3…+19.0 dB; checkpoint pushed.
-- 2026-11-30: full render from the checkpoint.
+- 2026-11-30: full render from the checkpoint (all checks passed); visual review → one framing fix via partial re-render; final QA
+  passed; committed and pushed.
 
 ## QA summary (verification results; details in the output folder's qa/QA.md)
-- (filled in after the full render)
+- Final MP4 sha256 `9d7c20cc…0b57`, 10,566,660 bytes; thumbnail sha256 `0271a420…8dae`.
+- 25/25 automated checks pass; narration sync (all 9 lines within 0.1 ms) and caption sync (13 groups, −0.02…+0.05 s) pass.
+- H.264 High 1080x1920 yuv420p 30 fps, 900 decoded frames, video/audio/container 30.000000 s, full decode clean; AAC-LC 48 kHz stereo.
+- −14.6 LUFS, −1.5 dBTP, LRA 2.3, 0 clipped samples; ASR WER 0.0; caption ink x 207–873, y 342–558; longest static run 26 frames.
+- Frame 0 = thumbnail (pill rows excluded: mean abs diff 1.51/255).
+- Visual review fix: `pen_click` caption touching the hair and the pen leaving the frame before the cut (camera pulled back; pen lowers
+  in the CTA shot); partial re-render of frames 712–822, untouched neighbours md5-identical, re-mux, QA re-run.
 
 ## Publishing caption
 `production/30s/2026-11-29-english-26/publishing-caption.txt` (from `script.json`; exact transcript + illustration note + 2 sources +

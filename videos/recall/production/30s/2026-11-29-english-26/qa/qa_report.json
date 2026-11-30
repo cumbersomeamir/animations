@@ -1,0 +1,429 @@
+{
+  "file": "production/30s/2026-11-29-english-26/recall-30s-english26-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "2615843"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "192648"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 10566660,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 2.3,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8354731202125549,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "One click out, next click in. Same push, so how does the pen know? Inside, a spring pushes the ink tube up. A click drives a cam down past ridges. Slanted teeth turn the cam a little each time. Let go and the cam catches on a ledge. The tip stays out. Click again, it turns into a long channel, and the spring pushes it back in. Ledge channel, ledge channel, out in, out in. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "One",
+        "t": 0.0
+      },
+      {
+        "w": "click",
+        "t": 0.18
+      },
+      {
+        "w": "out,",
+        "t": 0.44
+      },
+      {
+        "w": "next",
+        "t": 0.96
+      },
+      {
+        "w": "click",
+        "t": 1.14
+      },
+      {
+        "w": "in.",
+        "t": 1.44
+      },
+      {
+        "w": "Same",
+        "t": 2.32
+      },
+      {
+        "w": "push,",
+        "t": 2.5
+      },
+      {
+        "w": "so",
+        "t": 3.2
+      },
+      {
+        "w": "how",
+        "t": 3.36
+      },
+      {
+        "w": "does",
+        "t": 3.52
+      },
+      {
+        "w": "the",
+        "t": 3.64
+      },
+      {
+        "w": "pen",
+        "t": 3.76
+      },
+      {
+        "w": "know?",
+        "t": 3.88
+      },
+      {
+        "w": "Inside,",
+        "t": 4.88
+      },
+      {
+        "w": "a",
+        "t": 5.6
+      },
+      {
+        "w": "spring",
+        "t": 5.66
+      },
+      {
+        "w": "pushes",
+        "t": 5.84
+      },
+      {
+        "w": "the",
+        "t": 6.18
+      },
+      {
+        "w": "ink",
+        "t": 6.4
+      },
+      {
+        "w": "tube",
+        "t": 6.56
+      },
+      {
+        "w": "up.",
+        "t": 6.82
+      },
+      {
+        "w": "A",
+        "t": 7.6
+      },
+      {
+        "w": "click",
+        "t": 7.6
+      },
+      {
+        "w": "drives",
+        "t": 7.76
+      },
+      {
+        "w": "a",
+        "t": 8.06
+      },
+      {
+        "w": "cam",
+        "t": 8.32
+      },
+      {
+        "w": "down",
+        "t": 8.46
+      },
+      {
+        "w": "past",
+        "t": 8.7
+      },
+      {
+        "w": "ridges.",
+        "t": 8.96
+      },
+      {
+        "w": "Slanted",
+        "t": 10.36
+      },
+      {
+        "w": "teeth",
+        "t": 10.48
+      },
+      {
+        "w": "turn",
+        "t": 10.76
+      },
+      {
+        "w": "the",
+        "t": 11.04
+      },
+      {
+        "w": "cam",
+        "t": 11.18
+      },
+      {
+        "w": "a",
+        "t": 11.36
+      },
+      {
+        "w": "little",
+        "t": 11.76
+      },
+      {
+        "w": "each",
+        "t": 11.88
+      },
+      {
+        "w": "time.",
+        "t": 12.08
+      },
+      {
+        "w": "Let",
+        "t": 13.3
+      },
+      {
+        "w": "go",
+        "t": 13.3
+      },
+      {
+        "w": "and",
+        "t": 13.52
+      },
+      {
+        "w": "the",
+        "t": 13.78
+      },
+      {
+        "w": "cam",
+        "t": 13.88
+      },
+      {
+        "w": "catches",
+        "t": 14.14
+      },
+      {
+        "w": "on",
+        "t": 14.52
+      },
+      {
+        "w": "a",
+        "t": 14.76
+      },
+      {
+        "w": "ledge.",
+        "t": 14.82
+      },
+      {
+        "w": "The",
+        "t": 15.7
+      },
+      {
+        "w": "tip",
+        "t": 15.7
+      },
+      {
+        "w": "stays",
+        "t": 15.84
+      },
+      {
+        "w": "out.",
+        "t": 16.08
+      },
+      {
+        "w": "Click",
+        "t": 17.24
+      },
+      {
+        "w": "again,",
+        "t": 17.36
+      },
+      {
+        "w": "it",
+        "t": 17.64
+      },
+      {
+        "w": "turns",
+        "t": 18.06
+      },
+      {
+        "w": "into",
+        "t": 18.3
+      },
+      {
+        "w": "a",
+        "t": 18.56
+      },
+      {
+        "w": "long",
+        "t": 18.74
+      },
+      {
+        "w": "channel,",
+        "t": 18.92
+      },
+      {
+        "w": "and",
+        "t": 19.82
+      },
+      {
+        "w": "the",
+        "t": 20.0
+      },
+      {
+        "w": "spring",
+        "t": 20.1
+      },
+      {
+        "w": "pushes",
+        "t": 20.34
+      },
+      {
+        "w": "it",
+        "t": 20.68
+      },
+      {
+        "w": "back",
+        "t": 20.96
+      },
+      {
+        "w": "in.",
+        "t": 21.12
+      },
+      {
+        "w": "Ledge",
+        "t": 22.22
+      },
+      {
+        "w": "channel,",
+        "t": 22.36
+      },
+      {
+        "w": "ledge",
+        "t": 22.86
+      },
+      {
+        "w": "channel,",
+        "t": 22.94
+      },
+      {
+        "w": "out",
+        "t": 23.84
+      },
+      {
+        "w": "in,",
+        "t": 23.9
+      },
+      {
+        "w": "out",
+        "t": 24.28
+      },
+      {
+        "w": "in.",
+        "t": 24.4
+      },
+      {
+        "w": "Download",
+        "t": 25.88
+      },
+      {
+        "w": "recall",
+        "t": 26.66
+      },
+      {
+        "w": "to",
+        "t": 27.08
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.92
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.76
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 206.63800048828125,
+    "right": 873.3619995117188,
+    "top": 341.5,
+    "bottom": 557.62
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 2.917,
+    "min_frame_diff": 0.0,
+    "longest_static_run_frames": 26,
+    "max_frame_diff": 83.35,
+    "max_diff_at_s": 2.1
+  },
+  "luma_min_mean_max": [
+    43.6,
+    92.2,
+    123.1
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}
