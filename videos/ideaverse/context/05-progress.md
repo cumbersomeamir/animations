@@ -254,7 +254,8 @@
 - Checks: full decode OK; ASR all 7 lines MATCH, no word outside its caption; caption SPEC PASS; earlier MP4s unchanged.
 
 ---
-# CURRENT — english-26 (2026-11-29, batch26) — IN PROGRESS
-- Proposed fake-citation topic = repeat of pilot-01's lesson (+ AI-usage tip) → autocorrect (record context/41). Stage
-  src/stage/autocorrect.js; 7 narration clips ASR-verified; score written; icon re-checked; full render running.
-- Next: encode, caplog, thumb, mix/master/mux, qa.sh, review, QA.md, commit, push, attach.
+# CURRENT — english-26 (2026-11-29 batch26, finished 2026-11-30) — DELIVERED
+- Proposed fake-citation topic = repeat of pilot-01's lesson → autocorrect (record context/41).
+  production/30s/2026-11-29-english-26/ideaverse-30s-english26-01.mp4 (sha256 0ad3f43a…e2c2) + thumbnail; QA.md + qa/.
+- Frames: 900 in 922 s + re-renders 15–112, 200–212, 307–320; score re-mixed.
+- Checks: full decode OK; ASR all 7 lines MATCH, no word outside its caption; caption SPEC PASS; earlier MP4s unchanged.

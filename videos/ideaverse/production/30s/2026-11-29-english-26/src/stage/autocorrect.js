@@ -311,7 +311,7 @@ const onPhone = (x, y, z = 0.02) => phone.localToWorld(V(x, y, z));
 // the fingertip: hook = presses space (frame 0) then lifts away; build = lands between O and P and hovers
 function fingerAt(t) {
   if (t < Hh.cut1) { const sp = keyPos(' ').clone().add(V(0.06, 0, 0)), press = t < Hh.space + 0.12 ? E.inOutSine(inv(-0.05, Hh.space, t)) : 1 - E.inOutCubic(inv(Hh.space + 0.12, Hh.space + 0.6, t));
-    return { p: sp.add(V(0.05 * inv(0.6, 2.0, t), lerp(0.09, -0.004, press) + 0.12 * inv(0.7, 2.0, t), -0.02 * inv(0.7, 2.0, t))), press: t < Hh.space + 0.3 && press > 0.6 ? ' ' : null }; }
+    const out = E.inOutCubic(inv(0.55, 1.5, t)); return { p: sp.add(V(0.42 * out, lerp(0.09, -0.004, press) + 0.04 * out, 0.06 * out)), /* exits right, clear of the text */ press: t < Hh.space + 0.3 && press > 0.6 ? ' ' : null }; }
   if (t < Hh.cut3) { const k = E.inOutSine(inv(Hh.tap - 0.6, Hh.tap, t)), up = E.inOutCubic(inv(Hh.tap + 0.35, Hh.tap + 0.9, t)), away = E.inOutCubic(inv(6.6, 7.4, t));
     const y = lerp(0.14, -0.004, k) + 0.11 * up + 0.5 * away; return { p: V(TAPX + 0.004 * Math.sin(t * 2) - 0.25 * away, y + KTOP, TAPZ + 0.006 + 0.06 * up), press: k > 0.95 && up < 0.2 ? 'op' : null }; }
   return null;

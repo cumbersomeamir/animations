@@ -13,7 +13,7 @@ const CUES = {
     // C · "weighs" 7.56 → columns rise on O and P; "the keys around your fingertip" 7.96–9.56 → smaller columns on L, I, K
     cols: [7.55, 8.2], near: [8.4, 9.4],
     // D · card: "language model" 10.58–11.34 → chip; "asks which word" 11.34–12.34 → LUMO / LUMP rows; "most likely" 12.54–13.0 → bars
-    cut3: 10.25, lm: 10.6, rows: 11.4, likely: [12.5, 13.1],
+    cut3: 10.25, lm: 10.1, rows: 11.4, likely: [12.5, 13.1],
     // E · the text field: "isn't in its dictionary" 15.02–16.26 → LUMO ✗; "A common word is" 16.88–17.72 → LUMP ✓; "wins" 18.12
     cut4: 14.05, notDict: 15.1, common: 16.9, wins: 18.1, reply: 19.3,
     // F · DOCKET's phone: "Backspace" 21.42 · "undo it" 22.8 → revert; "add the word to your dictionary" 23.86–24.92 → add
@@ -28,8 +28,8 @@ const CUES = {
     { t0: 0.15, t1: 1.1, lines: [[['You typed it ', 0], ['right,', 1]]] },
     { t0: 1.1, t1: 3.7, lines: [[['so why did', 0]], [['autocorrect', 2], [' change it?', 0]]] },
     { t0: 3.8, t1: 5.14, lines: [[['Your keyboard treats', 0]], [['every tap', 1]]] },
-    { t0: 5.14, t1: 6.9, lines: [[['as a ', 0], ['fuzzy guess.', 2]]] },
-    { t0: 6.95, t1: 8.0, lines: [[['A ', 0], ['touch model', 1], [' weighs', 0]]] },
+    { t0: 5.14, t1: 6.88, lines: [[['as a ', 0], ['fuzzy guess.', 2]]] },
+    { t0: 6.88, t1: 8.0, lines: [[['A ', 0], ['touch model', 1], [' weighs', 0]]] },
     { t0: 8.0, t1: 10.2, lines: [[['the keys around', 0]], [['your fingertip.', 0]]] },
     { t0: 10.3, t1: 11.36, lines: [[['Then a ', 0], ['language model', 1]]] },
     { t0: 11.36, t1: 14.0, lines: [[['asks which word', 0]], [['is ', 0], ['most likely.', 1]]] },

@@ -54,5 +54,11 @@ Illustrative (not measured): the café name, the message, the touch cloud, colum
 7. 26.85–30 CTA "Download the / [icon] Ideaverse app."
 Thumbnail: the hook scene after the swap + "SPELLED / RIGHT?".
 
-## QA / status
-- IN PROGRESS (2026-11-29): stage, narration, score written; stills checked; full render running.
+## QA / status — DELIVERED 2026-11-30
+- Output: production/30s/2026-11-29-english-26/ideaverse-30s-english26-01.mp4 · sha256 0ad3f43a…e2c2, plus
+  ideaverse-30s-english26-01-thumbnail.png ("SPELLED / RIGHT?"). QA.md in that folder.
+- 30.000 s, 900 frames, H.264 High yuv420p 1080x1920 30 fps, AAC-LC 48 kHz stereo; full decode clean; −15.0 LUFS / −1.8 dBTP.
+- English ASR on the final MP4: all seven lines MATCH, no word outside its caption; caption band SPEC PASS; text-free above the band.
+- Frames: 900 in 922 s (verified intact after a container restart) + re-renders 15–112, 200–212, 307–320; score re-mixed.
+  Finished at the start of the batch27 session (batch27's brief: finish and push batch26 first).
+- Limitation: ASR-only listening check (no by-ear listen possible here).

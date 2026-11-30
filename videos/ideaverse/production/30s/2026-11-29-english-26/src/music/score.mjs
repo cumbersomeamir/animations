@@ -72,7 +72,7 @@ thump(H.cut1, 0.1); clack(H.tap, 1.0); glideTone(SFX, H.cloud[0], H.cloud[1] - H
 for (let i = 0; i < 6; i++) tick2(H.cols[0] + i * (H.cols[1] - H.cols[0]) / 6, 1800 + i * 160, 0.16);
 for (let i = 0; i < 3; i++) tick2(H.near[0] + i * 0.35, 1500 + i * 120, 0.12);
 // D · card: the chip, the two rows, the likelihood bars (glide) and the ✓
-paper(H.cut3, 0.15, 0.35); tick2(H.lm, 2400, 0.22); tick2(H.rows, 2000, 0.18); tick2(H.rows + 0.25, 2200, 0.18); glideTone(SFX, H.likely[0], H.likely[1] - H.likely[0], 600, 1000, 0.045); bell(SFX, H.likely[1] + 0.05, 76, 0.18, 0.2, 0.8);
+paper(H.cut3, 0.15, 0.35); tick2(10.6, 2400, 0.22);   // accent on the spoken "language model" tick2(H.rows, 2000, 0.18); tick2(H.rows + 0.25, 2200, 0.18); glideTone(SFX, H.likely[0], H.likely[1] - H.likely[0], 600, 1000, 0.045); bell(SFX, H.likely[1] + 0.05, 76, 0.18, 0.2, 0.8);
 // E · the text field: Lumo struck (low two-note), Lump ✓ (tick), Lump wins and lands (whoosh + clack), the friend's reply (pop)
 thump(H.cut4, 0.1); marimba(H.notDict + 0.05, 57, 0.26); marimba(H.notDict + 0.18, 56, 0.24); tick2(H.common, 2700, 0.24); whoosh(H.wins, 0.45, 0.14); clack(H.wins + 0.45, 0.7); tick2(H.reply, 3000, 0.22);
 // F · phone: backspace (clack), revert (rising two-note), the menu (tick), Add (tap + chime), a chime after "dictionary." (ends 25.32)
