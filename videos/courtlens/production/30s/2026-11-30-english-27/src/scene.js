@@ -175,7 +175,7 @@
     ctx.strokeStyle = 'rgba(122,82,48,0.35)'; ctx.lineWidth = 4; rr(ctx, -26, -10, 52, 150, 26); ctx.stroke();
     ctx.restore();
   }
-  const money = v => (v < -0.5 ? '−₹' : '₹') + Math.round(Math.abs(v) / 10) * 10;
+  const money = v => { const m = Math.round(Math.abs(v) / 10) * 10; return (v < 0 && m > 0 ? '−₹' : '₹') + m; };
   // the banking app on your phone: the one object that changes through the film
   function bankPhone(ctx, x, y, s, rot, o = {}) {
     const bal = o.bal ?? -500, neg = clamp(-bal / 500);
@@ -189,14 +189,14 @@
     txt(ctx, 'BALANCE', 0, -226, { f: '800 32px Inter', a: 'center', c: C.navySoft, ls: 4 });
     const shake = o.shake ? Math.sin(o.shake * 60) * 10 * Math.exp(-o.shake * 6) : 0;
     if (neg > 0.02) { const g = ctx.createRadialGradient(0, -130, 20, 0, -130, 260); g.addColorStop(0, `rgba(181,67,47,${0.18 * neg})`); g.addColorStop(1, 'rgba(181,67,47,0)'); ctx.fillStyle = g; ctx.fillRect(-226, -300, 452, 330); }
-    txt(ctx, money(bal), shake, -112, { f: '900 120px Inter', a: 'center', c: bal < -0.5 ? C.red : C.navy, maxW: 400 });
+    txt(ctx, money(bal), shake, -112, { f: '900 120px Inter', a: 'center', c: bal <= -5 ? C.red : C.navy, maxW: 400 });
     // the zero line: a marker slides left of 0 into the red when the balance is negative
     ctx.fillStyle = C.navyFaint; rr(ctx, -180, -48, 360, 14, 7); ctx.fill();
     ctx.save(); rr(ctx, -180, -48, 180, 14, 7); ctx.clip(); ctx.fillStyle = `rgba(181,67,47,${0.25 + 0.5 * neg})`; ctx.fillRect(-180, -48, 180 * neg, 14); ctx.restore();
     ctx.fillStyle = C.navy; ctx.fillRect(-3, -66, 6, 50);
     txt(ctx, '0', 0, -78, { f: '900 26px Inter', a: 'center', c: C.navy });
     const mx = bal < 0 ? -170 * neg : 170 * clamp(bal / 500);
-    ctx.beginPath(); ctx.arc(mx, -41, 16, 0, Math.PI * 2); ctx.fillStyle = bal < -0.5 ? C.red : C.cyan; ctx.fill(); ctx.strokeStyle = '#FFFDF8'; ctx.lineWidth = 5; ctx.stroke();
+    ctx.beginPath(); ctx.arc(mx, -41, 16, 0, Math.PI * 2); ctx.fillStyle = bal <= -5 ? C.red : C.cyan; ctx.fill(); ctx.strokeStyle = '#FFFDF8'; ctx.lineWidth = 5; ctx.stroke();
     // transactions: the fine (highlighted), then two faint rows
     const rk = clamp(o.row ?? 1);
     if (rk > 0) {

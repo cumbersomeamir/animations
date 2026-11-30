@@ -21,8 +21,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
   shop-vs-service split; its notes also cover r.18(2A) dual MRP) in **episode 18's** cinema setting. Replaced by
   minimum-balance fines on savings accounts (RBI); record:
   `context/episodes/2026-11-30-english27-min-balance-below-zero.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and thumbnail are
-  committed.
+- CHECKPOINT (before the full render, commit d4e4ff1): sources, narration, audio lines, timeline, scene, notes and
+  thumbnail were committed.
+- DELIVERED:
+  - `production/30s/2026-11-30-english-27/courtlens-30s-english27-01.mp4`
+    sha256 `6df27fd393e17215b8ab63e3077871365d4ee7b5d3ead24dd446fc47ce9dcf83`
+  - `courtlens-30s-english27-01-thumbnail.png`
+    sha256 `01559672754c810f0c056ed7513dc5af4ad333ecb9018c8aa8ff3ea0ee6510c1`
+  - QA: `production/30s/2026-11-30-english-27/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-11-30-english-27/notes/LEGAL-SOURCES.md`)
 - **RBI (Commercial Banks – RBC) Directions 2025** (RBI/2025-26/170, updated as on 1 Oct 2026; re-fetched 30 Nov,
@@ -66,8 +72,27 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english27-01.mp4 ../courtlens-30s-english27-01-thumbnail.png ../qa/frame-zero.jpg 230 470 470 545
 ```
 
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.0 LUFS, true peak −2.4 dBFS; 9/9 lines at +3 ms; CTA 26.95–29.90 s.
+- ASR WER 0.012 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Caption ink x 104..893, y 285..449; y<280 clear.
+- Frame 0 vs thumbnail mean abs diff 1.57/255.
+- **Decoded-frame review:** a "−₹0" flash while the counter rolled through zero was fixed by re-rendering frames
+  74–91, 143–157 and 743–771 (`node render.cjs range $S/build27/frames <a>-<b>`). Boundary frames are byte-identical.
+  Then `SKIP_FRAMES=1 ./build.sh`, and all checks were re-run.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Batch 26 checkpoint (MV Act s.134A text):** still open (see Status).
+- **Scope:** the RBI directions read cover commercial banks only. Small Finance, Payments, Local Area and co-operative
+  banks have their own directions (not read).
+- The desktop review folder is not reachable from this environment. The MP4 is delivered in the repo and attached in
+  chat.
+
 ### Next
-- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build27/frames` is deleted
+  after delivery.
 
 ## Round 2026-11-29 (english-26, batch 26): "You helped. Now you pay?": Good Samaritan rights at the hospital
 
