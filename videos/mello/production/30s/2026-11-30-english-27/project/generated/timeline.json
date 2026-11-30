@@ -1,0 +1,102 @@
+{
+  "voice_mix": [
+    [
+      "af_bella",
+      0.7
+    ],
+    [
+      "am_puck",
+      0.3
+    ]
+  ],
+  "lang": "en-us",
+  "speed": 0.98,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Treat yourself, or someone else?",
+      "start": 0.15,
+      "end": 1.601,
+      "pauses": [
+        [
+          0.771,
+          0.852
+        ]
+      ]
+    },
+    {
+      "id": "super",
+      "text": "Which one lifts your mood more?",
+      "start": 2.25,
+      "end": 3.641,
+      "pauses": []
+    },
+    {
+      "id": "p1",
+      "text": "In one experiment, people told to spend money on others ended up happier than those who spent it on themselves.",
+      "start": 4.35,
+      "end": 10.365,
+      "pauses": [
+        [
+          5.362,
+          5.693
+        ],
+        [
+          7.573,
+          7.67
+        ],
+        [
+          8.341,
+          8.414
+        ]
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "A larger replication found it again, though some versions showed a small lift, or none.",
+      "start": 10.95,
+      "end": 16.079,
+      "pauses": [
+        [
+          12.924,
+          13.313
+        ],
+        [
+          15.388,
+          15.506
+        ]
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Surveys across more than a hundred countries show the same link.",
+      "start": 16.95,
+      "end": 20.559,
+      "pauses": [
+        [
+          18.141,
+          18.397
+        ]
+      ]
+    },
+    {
+      "id": "payoff",
+      "text": "So today, spend a little on someone else. A coffee counts.",
+      "start": 21.1,
+      "end": 24.379,
+      "pauses": [
+        [
+          22.977,
+          23.365
+        ]
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Take a mindful break with Mello.",
+      "start": 26.6,
+      "end": 28.32,
+      "pauses": []
+    }
+  ]
+}
