@@ -23,7 +23,7 @@ await page.evaluate(() => {
   document.getElementById('cap').style.display = 'none'; document.getElementById('lock').style.display = 'none';
   const d = document.createElement('div');
   d.style.cssText = 'position:absolute;left:60px;top:200px;width:960px;text-align:center;font-family:"Instrument Serif",serif;color:#191632;line-height:0.86;letter-spacing:-0.01em;';
-  d.innerHTML = '<div style="font-size:132px">FORGOT IT</div><div style="font-size:132px;color:#633BFE">AGAIN?</div>';
+  d.innerHTML = '<div style="font-size:124px">TREAT YOURSELF</div><div style="font-size:124px;color:#633BFE">OR SOMEONE?</div>';
   document.getElementById('stage').appendChild(d);
 });
 await page.waitForTimeout(150);

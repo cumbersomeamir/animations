@@ -153,9 +153,9 @@ def main():
 
     # ---- key beat frames
     T = ev["T"]
-    beats = {"open_frame0": 0.0, "intention": T["ghostIn"] + 0.8, "door_moment": T["moment"] + 0.5, "with_reminder": T["grow"] + 0.9,
-             "distinct_cue": T["act"] + 0.8, "remember_less": T["less"] + 0.9, "task_done": T["done"] + 0.5, "book_on_keys": T["onKeys"] + 0.4,
-             "lift_together": T["lift"] + 0.6, "door_opens": T["open"] + 0.9, "cta_lockup": 28.5, "last_frame": 29.98}
+    beats = {"open_frame0": 0.0, "weighing": T["weigh"] + 0.5, "on_others": T["happier"] + 0.9, "replication": T["exp2"] + 0.6,
+             "globe": T["link"] + 0.4, "handing": T["hand"] + 0.4, "taken": T["take"] + 0.5, "warmth": T["glow"] + 0.7,
+             "cta_lockup": 28.5, "last_frame": 29.98}
     for k, t in beats.items():
         frame_at(video, t).save(os.path.join(QA, "frames", f"beat_{k}_t{t:05.2f}.jpg"), quality=90)
 
