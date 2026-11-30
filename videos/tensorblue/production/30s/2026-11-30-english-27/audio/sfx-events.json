@@ -1,0 +1,204 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "lo": true
+  },
+  {
+   "t": 0.55,
+   "type": "reject"
+  },
+  {
+   "t": 1.45,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 2.35,
+   "type": "reject"
+  },
+  {
+   "t": 3.232,
+   "type": "wipe"
+  },
+  {
+   "t": 3.794,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 4.694,
+   "type": "reject"
+  },
+  {
+   "t": 5.053,
+   "type": "wipe"
+  },
+  {
+   "t": 6.386,
+   "type": "hop"
+  },
+  {
+   "t": 6.836,
+   "type": "tap"
+  },
+  {
+   "t": 6.886,
+   "type": "hop"
+  },
+  {
+   "t": 7.536,
+   "type": "tap"
+  },
+  {
+   "t": 7.586,
+   "type": "hop"
+  },
+  {
+   "t": 8.34,
+   "type": "wipe"
+  },
+  {
+   "t": 8.536,
+   "type": "tap"
+  },
+  {
+   "t": 8.615,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 9.795,
+   "type": "reject"
+  },
+  {
+   "t": 11.147,
+   "type": "wipe"
+  },
+  {
+   "t": 11.508,
+   "type": "clack"
+  },
+  {
+   "t": 13.173,
+   "type": "pop"
+  },
+  {
+   "t": 13.488,
+   "type": "pop"
+  },
+  {
+   "t": 13.713,
+   "type": "pop"
+  },
+  {
+   "t": 13.983,
+   "type": "pop"
+  },
+  {
+   "t": 14.284,
+   "type": "wipe"
+  },
+  {
+   "t": 14.298,
+   "type": "pop"
+  },
+  {
+   "t": 16.663,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 17.563,
+   "type": "reject"
+  },
+  {
+   "t": 20.14,
+   "type": "wipe"
+  },
+  {
+   "t": 20.21,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 20.811,
+   "type": "confirm"
+  },
+  {
+   "t": 22.971,
+   "type": "wipe"
+  },
+  {
+   "t": 25.924,
+   "type": "chime"
+  },
+  {
+   "t": 26.6,
+   "type": "wipe"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.182,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "outage": 0.194,
+  "ended": 0.594,
+  "why": 1.331,
+  "swamped": 2.231,
+  "every": 3.352,
+  "tried": 3.844,
+  "once": 4.394,
+  "amazons": 5.173,
+  "wait3": 6.486,
+  "longer": 6.723,
+  "each": 7.398,
+  "failure": 7.648,
+  "everyone": 8.665,
+  "same": 9.478,
+  "collide": 10.24,
+  "jitter5": 11.283,
+  "random5": 11.858,
+  "retries": 12.958,
+  "spread": 13.458,
+  "test": 14.575,
+  "thousand": 15.3,
+  "without": 16.763,
+  "only": 17.613,
+  "minute": 19.588,
+  "with7": 20.26,
+  "all7": 20.861,
+  "twentyone": 21.611,
+  "building": 23.091,
+  "back8": 24.302,
+  "add8": 24.97,
+  "randomness": 25.17,
+  "follow": 27,
+  "tb": 27.282,
+  "scenes": [
+   0,
+   3.2319999999999998,
+   5.053,
+   8.340000000000002,
+   11.147,
+   14.284,
+   20.14,
+   22.971,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "The outage ended."
+   ],
+   "t0": 0.04,
+   "tEnd": 1.27,
+   "frame": 19,
+   "box": {
+    "x0": 256,
+    "x1": 741,
+    "y0": 345,
+    "y1": 395,
+    "n": 8031
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Why was the server",
+    "swamped again?"
+   ],
+   "t0": 1.27,
+   "tEnd": 3.29,
+   "frame": 56,
+   "box": {
+    "x0": 242,
+    "x1": 757,
+    "y0": 314,
+    "y1": 428,
+    "n": 16004
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Every app tried",
+    "again at once."
+   ],
+   "t0": 3.29,
+   "tEnd": 5.11,
+   "frame": 117,
+   "box": {
+    "x0": 305,
+    "x1": 694,
+    "y0": 311,
+    "y1": 428,
+    "n": 12498
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Amazon’s answer: wait",
+    "longer after each failure."
+   ],
+   "t0": 5.11,
+   "tEnd": 8.4,
+   "frame": 171,
+   "box": {
+    "x0": 183,
+    "x1": 815,
+    "y0": 311,
+    "y1": 428,
+    "n": 20161
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "But if everyone waits the",
+    "same, they collide again."
+   ],
+   "t0": 8.4,
+   "tEnd": 11.21,
+   "frame": 270,
+   "box": {
+    "x0": 179,
+    "x1": 819,
+    "y0": 311,
+    "y1": 428,
+    "n": 21269
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Jitter adds a random wait,",
+    "so retries spread out."
+   ],
+   "t0": 11.21,
+   "tEnd": 14.34,
+   "frame": 354,
+   "box": {
+    "x0": 164,
+    "x1": 832,
+    "y0": 312,
+    "y1": 428,
+    "n": 19737
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test: a thousand phones."
+   ],
+   "t0": 14.34,
+   "tEnd": 16.7,
+   "frame": 448,
+   "box": {
+    "x0": 125,
+    "x1": 873,
+    "y0": 345,
+    "y1": 394,
+    "n": 11984
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Without jitter, only 160",
+    "got through in a minute."
+   ],
+   "t0": 16.7,
+   "tEnd": 20.2,
+   "frame": 519,
+   "box": {
+    "x0": 192,
+    "x1": 805,
+    "y0": 311,
+    "y1": 428,
+    "n": 19990
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "With jitter, all of them,",
+    "in twenty-one seconds."
+   ],
+   "t0": 20.2,
+   "tEnd": 23.03,
+   "frame": 624,
+   "box": {
+    "x0": 194,
+    "x1": 803,
+    "y0": 312,
+    "y1": 428,
+    "n": 19117
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building an app?"
+   ],
+   "t0": 23.03,
+   "tEnd": 24.24,
+   "frame": 709,
+   "box": {
+    "x0": 288,
+    "x1": 712,
+    "y0": 343,
+    "y1": 396,
+    "n": 7673
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Back off, then",
+    "add randomness."
+   ],
+   "t0": 24.24,
+   "tEnd": 26.95,
+   "frame": 745,
+   "box": {
+    "x0": 275,
+    "x1": 722,
+    "y0": 312,
+    "y1": 417,
+    "n": 13621
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

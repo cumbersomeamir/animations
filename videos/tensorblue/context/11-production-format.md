@@ -248,6 +248,18 @@ Practical system design · useful new GitHub tools · research explained through
     - Batch 25 was verified as committed and untouched before starting; no batch-26 folder existed locally or remotely.
   - Notes: `40-production-30s-english26-01.md`.
 
+- **2026-11-30 brief (batch27) — english-27:**
+  - **Topic replaced.** The proposal ("Why two people can see different delivery estimates for the same route": route vs ETA) overlaps english-16's mechanism. That episode covered segment travel times from live and predicted traffic and a route compared by time; it would reuse the same Google/OSRM sources and city setting.
+  - **Chosen instead:** why a server gets swamped right after an outage, and the fix: exponential backoff with jitter (Amazon Builders' Library, AWS Architecture Blog, AWS SDK retry docs). Our model: without jitter, 160 of 1,000 phones were served in 60 s; with full jitter, all by 21 s, peak 35 per 100 ms. Payoff: "back off, then add randomness".
+  - **Frame zero:** **OUTAGE OVER. SWAMPED AGAIN?**
+  - Batch 26 was verified as already pushed (`efc6bdd`, hash matches its notes) before starting.
+  - **Practices added:**
+    - Crowds seen from behind need a readable signal, such as lit backs. Rows of dark phone backs read as an anonymous mass.
+    - Proof charts start at the moment the comparison starts (here when the server is back) and use bins that make the visual honest. Pre-recovery attempts in 0.5 s bins looked like over-capacity spikes in both rows.
+    - Draw chart bars to true scale relative to the reference line, and move labels instead of clipping bars.
+    - Measure the rightmost pixel of the result-tag colours (`color-extent.mjs`) after every camera push-in. A push-in moved tags to x ≈ 980.
+  - Notes: `41-production-30s-english27-01.md`.
+
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/
 - https://www.instagram.com/p/DfKmIL6C5vq/

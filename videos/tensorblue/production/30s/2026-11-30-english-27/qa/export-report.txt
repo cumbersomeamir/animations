@@ -1,0 +1,51 @@
+== ffprobe streams
+index=0
+codec_name=h264
+profile=High
+codec_type=video
+width=1080
+height=1920
+pix_fmt=yuv420p
+r_frame_rate=30/1
+avg_frame_rate=30/1
+duration=30.000000
+bit_rate=1261962
+nb_frames=900
+index=1
+codec_name=aac
+profile=LC
+codec_type=audio
+sample_rate=48000
+channels=2
+channel_layout=stereo
+r_frame_rate=0/0
+avg_frame_rate=0/0
+duration=30.000000
+bit_rate=190695
+nb_frames=1408
+== container
+format_name=mov,mp4,m4a,3gp,3g2,mj2
+duration=30.000000
+size=5480444
+bit_rate=1461451
+== counted video frames
+nb_read_frames=900
+== full decode errors (empty = none)
+== decode exit ok
+== loudness (ebur128, exported AAC)
+[Parsed_ebur128_0 @ 0x5604fffe5cc0] Summary:
+
+  Integrated loudness:
+    I:         -15.3 LUFS
+    Threshold: -25.7 LUFS
+
+  Loudness range:
+    LRA:         2.3 LU
+    Threshold: -35.7 LUFS
+    LRA low:   -16.6 LUFS
+    LRA high:  -14.3 LUFS
+
+  True peak:
+    Peak:       -3.0 dBFS
+== sha256
+5098e70232411658f3f72b41de4f9c445177703e415fb689676cc7a92d857211  ../tensorblue-30s-english27-01.mp4

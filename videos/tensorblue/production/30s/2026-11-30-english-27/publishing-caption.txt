@@ -1,0 +1,18 @@
+OUTAGE OVER. SWAMPED AGAIN? Why good apps wait a random amount of time before retrying.
+
+The outage ended. Why was the server swamped again? Every app tried again at once. Amazon's answer: wait longer after each failure. But if everyone waits the same, they collide again. Jitter adds a random wait, so retries spread out.
+
+Our test: a thousand phones. Without jitter, only 160 got through in a minute. With jitter, all of them, in twenty-one seconds. Building an app? Back off, then add randomness.
+
+Our test (our own Python model, not Amazon's code): 1,000 phones fail when a server goes down. It comes back after 5 seconds and can handle 400 requests a second. With exponential backoff alone (wait 1, 2, 4, 8… seconds, capped at 16), every phone retried at the same moments, so each wave hit with 1,000 requests and only 40 got through each time: 160 of 1,000 in a minute. With "full jitter" (a random wait between zero and that backoff), the busiest tenth of a second had 35 requests, and all 1,000 phones got through by 21 seconds. Retrying every second also served everyone, by 32 seconds, but sent 18,000 requests. The server capacity, outage length and delays are our own choices.
+
+Note: the phones, server, stepping stones and dice in the video are our own illustration.
+
+Sources:
+- Amazon Builders' Library, "Timeouts, retries, and backoff with jitter" (Marc Brooker, 2019): https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/
+- AWS Architecture Blog, "Exponential Backoff and Jitter" (Marc Brooker, 2015, updated 2023): https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/
+- AWS SDKs and Tools Reference Guide, retry behavior (exponential backoff with full jitter): https://docs.aws.amazon.com/sdkref/latest/guide/feature-retry-behavior.html
+
+Follow Tensorblue for software explained simply.
+
+#AppDevelopment #SystemDesign #SoftwareExplained
