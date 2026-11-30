@@ -1,0 +1,49 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "Why does tap to pay only work when you almost touch?"
+  },
+  {
+   "id": "l2",
+   "start": 3.84,
+   "text": "Because NFC is built to reach just a few centimeters."
+  },
+  {
+   "id": "l3",
+   "start": 7.91,
+   "text": "The reader and the phone each have a coil of wire."
+  },
+  {
+   "id": "l4",
+   "start": 11.43,
+   "text": "The reader's magnetic field links the two coils, but it fades very fast."
+  },
+  {
+   "id": "l5",
+   "start": 16.76,
+   "text": "Each doubling of distance cuts the field to about an eighth, then a sixty-fourth."
+  },
+  {
+   "id": "l6",
+   "start": 22.06,
+   "text": "So hold your phone close, right over the reader's mark."
+  },
+  {
+   "id": "l7",
+   "start": 25.61,
+   "text": "Download Meshline for private nearby messages, even offline."
+  }
+ ]
+}

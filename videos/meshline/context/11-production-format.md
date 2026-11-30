@@ -281,6 +281,7 @@ This is reference for later rounds. **No automation has been created.** Each rou
 | 26 | 2026-11-23-english-24 | Why a weak signal drains your battery faster (slower rate = longer airtime, resends, higher transmit power; +52% energy for the same 3G download in one study; save big uploads for a stronger signal), **English** + thumbnail | `production/30s/2026-11-23-english-24/meshline-30s-english24-01.mp4` |
 | 27 | 2026-11-27-english-25 | Why a radio can send farther by slowing down (Bluetooth LE Coded S=8: 8 symbols per bit + FEC, decodes at lower SNR; ~4× range at 1/8 the rate; long range suits short messages), **English** + thumbnail | `production/30s/2026-11-27-english-25/meshline-30s-english25-01.mp4` |
 | 28 | 2026-11-29-english-26 | Why a sideways antenna can make someone harder to hear (polarization: cos² alignment, half at 45°, small leak at 90°; indoor reflections twist the wave; try turning your device), **English** + thumbnail | `production/30s/2026-11-29-english-26/meshline-30s-english26-01.mp4` |
+| 29 | 2026-11-30-english-27 | Why tap to pay only works when you almost touch (NFC ≤ 4 cm; inductive coils; near field rolls off 60 dB/decade, so each doubling leaves ~1/8; hold close over the mark), **English** + thumbnail | `production/30s/2026-11-30-english-27/meshline-30s-english27-01.mp4` |
 
 ## Production notes 2026-11-15, batch english-18 (specific adjustments only; the standing briefs still apply)
 - **Topics now taken:** route breaks and rediscovery under mobility (20). Still unused planned titles: what 5G changes; how a phone picks a tower.
@@ -326,3 +327,8 @@ This is reference for later rounds. **No automation has been created.** Each rou
 ## Production notes 2026-11-29, batch english-26 (specific adjustments only; the standing briefs still apply)
 - **Topics now taken:** antenna polarization / orientation (28).
 - **Physics views:** for polarization, the wave travels toward the viewer so the antenna turns in the polarization plane. Drive state words from the same value as the readout.
+
+## Production notes 2026-11-30, batch english-27 (specific adjustments only; the standing briefs still apply)
+- **Topic rule applied:** "clear on one side of a room, weak a step away / two reflected paths add and cancel" repeats 16 (multipath); replaced with NFC near-field range (29).
+- **Topics now taken:** NFC / inductive near field (29).
+- **Scaling laws:** say where a law holds (1/r³ beyond the coil size). Avoid vulgar-fraction glyphs (Inter coverage).

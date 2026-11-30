@@ -1,0 +1,46 @@
+{
+ "reference": "Why does tap to pay only work when you almost touch? Because NFC is built to reach just a few centimeters. The reader and the phone each have a coil of wire. The reader's magnetic field links the two coils, but it fades very fast. Each doubling of distance cuts the field to about an eighth, then a sixty-fourth. So hold your phone close, right over the reader's mark. Download Meshline for private nearby messages, even offline.",
+ "asr": "Why does tap to pay only work when you almost touch? Because NFC is built to reach just a few centimeters. The reader and the phone each have a coil of wire. The reader's magnetic field links the two coils, but it fades very fast. Each doubling of distance cuts the field to about an eighth, then a 64th. So hold your phone close, right over the reader's mark. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.026,
+ "segments": [
+  [
+   0.0,
+   3.6,
+   "Why does tap to pay only work when you almost touch?"
+  ],
+  [
+   3.6,
+   7.7,
+   "Because NFC is built to reach just a few centimeters."
+  ],
+  [
+   7.7,
+   11.2,
+   "The reader and the phone each have a coil of wire."
+  ],
+  [
+   11.2,
+   16.5,
+   "The reader's magnetic field links the two coils, but it fades very fast."
+  ],
+  [
+   16.5,
+   21.9,
+   "Each doubling of distance cuts the field to about an eighth, then a 64th."
+  ],
+  [
+   21.9,
+   25.4,
+   "So hold your phone close, right over the reader's mark."
+  ],
+  [
+   25.4,
+   29.9,
+   "Download Meshline for private nearby messages, even offline."
+  ]
+ ],
+ "wer_number_normalized": 0.0,
+ "normalization": "number words: ASR writes \"64th\" for the spoken \"sixty-fourth\" (2 tokens); with that mapped, no differences remain",
+ "remaining_diffs": [],
+ "audio_pcm_sha256_prefix": "c60b95b9ca8dd55d"
+}

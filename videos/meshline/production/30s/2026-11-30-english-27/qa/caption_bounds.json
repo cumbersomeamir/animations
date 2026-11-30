@@ -1,0 +1,247 @@
+{
+ "rule": "ink and plate y in [280,460] (ink >= 290), ink and plate x in [100,900]",
+ "allPass": true,
+ "handoffOverlap": false,
+ "rows": [
+  {
+   "id": "l1a",
+   "a": 0.2,
+   "b": 1.1,
+   "lines": [
+    "Why does",
+    "tap to pay"
+   ],
+   "ink": {
+    "x0": 381,
+    "x1": 618,
+    "y0": 332,
+    "y1": 440
+   },
+   "plate": {
+    "x0": 349,
+    "x1": 651,
+    "y0": 306,
+    "y1": 458
+   },
+   "pass": true
+  },
+  {
+   "id": "l1b",
+   "a": 1.14,
+   "b": 3.195,
+   "lines": [
+    "only work when",
+    "you almost touch?"
+   ],
+   "ink": {
+    "x0": 278,
+    "x1": 719,
+    "y0": 332,
+    "y1": 440
+   },
+   "plate": {
+    "x0": 246,
+    "x1": 754,
+    "y0": 306,
+    "y1": 458
+   },
+   "pass": true
+  },
+  {
+   "id": "l2a",
+   "a": 3.79,
+   "b": 7.272,
+   "lines": [
+    "Because NFC is built to reach",
+    "just a few centimeters."
+   ],
+   "ink": {
+    "x0": 152,
+    "x1": 847,
+    "y0": 332,
+    "y1": 440
+   },
+   "plate": {
+    "x0": 118,
+    "x1": 882,
+    "y0": 306,
+    "y1": 458
+   },
+   "pass": true
+  },
+  {
+   "id": "l3a",
+   "a": 7.86,
+   "b": 10.788,
+   "lines": [
+    "The reader and the phone",
+    "each have a coil of wire."
+   ],
+   "ink": {
+    "x0": 193,
+    "x1": 806,
+    "y0": 332,
+    "y1": 429
+   },
+   "plate": {
+    "x0": 161,
+    "x1": 839,
+    "y0": 306,
+    "y1": 458
+   },
+   "pass": true
+  },
+  {
+   "id": "l4a",
+   "a": 11.38,
+   "b": 14.08,
+   "lines": [
+    "The reader's magnetic field",
+    "links the two coils,"
+   ],
+   "ink": {
+    "x0": 173,
+    "x1": 824,
+    "y0": 332,
+    "y1": 437
+   },
+   "plate": {
+    "x0": 141,
+    "x1": 859,
+    "y0": 306,
+    "y1": 458
+   },
+   "pass": true
+  },
+  {
+   "id": "l4b",
+   "a": 14.12,
+   "b": 16.123,
+   "lines": [
+    "but it fades very fast."
+   ],
+   "ink": {
+    "x0": 250,
+    "x1": 750,
+    "y0": 332,
+    "y1": 380
+   },
+   "plate": {
+    "x0": 216,
+    "x1": 784,
+    "y0": 306,
+    "y1": 398
+   },
+   "pass": true
+  },
+  {
+   "id": "l5a",
+   "a": 16.71,
+   "b": 18.57,
+   "lines": [
+    "Each doubling of distance",
+    "cuts the field"
+   ],
+   "ink": {
+    "x0": 192,
+    "x1": 809,
+    "y0": 332,
+    "y1": 430
+   },
+   "plate": {
+    "x0": 158,
+    "x1": 842,
+    "y0": 306,
+    "y1": 458
+   },
+   "pass": true
+  },
+  {
+   "id": "l5b",
+   "a": 18.61,
+   "b": 21.418,
+   "lines": [
+    "to about an eighth,",
+    "then a 64th."
+   ],
+   "ink": {
+    "x0": 276,
+    "x1": 720,
+    "y0": 332,
+    "y1": 429
+   },
+   "plate": {
+    "x0": 244,
+    "x1": 756,
+    "y0": 306,
+    "y1": 458
+   },
+   "pass": true
+  },
+  {
+   "id": "l6a",
+   "a": 22.01,
+   "b": 25.288,
+   "lines": [
+    "So hold your phone close,",
+    "right over the reader's mark."
+   ],
+   "ink": {
+    "x0": 165,
+    "x1": 835,
+    "y0": 332,
+    "y1": 440
+   },
+   "plate": {
+    "x0": 131,
+    "x1": 869,
+    "y0": 306,
+    "y1": 458
+   },
+   "pass": true
+  },
+  {
+   "id": "l7a",
+   "a": 25.56,
+   "b": 28.36,
+   "lines": [
+    "Download Meshline for",
+    "private nearby messages,"
+   ],
+   "ink": {
+    "x0": 194,
+    "x1": 805,
+    "y0": 332,
+    "y1": 440
+   },
+   "plate": {
+    "x0": 160,
+    "x1": 840,
+    "y0": 306,
+    "y1": 458
+   },
+   "pass": true
+  },
+  {
+   "id": "l7b",
+   "a": 28.4,
+   "b": 29.846,
+   "lines": [
+    "even offline."
+   ],
+   "ink": {
+    "x0": 356,
+    "x1": 643,
+    "y0": 332,
+    "y1": 369
+   },
+   "plate": {
+    "x0": 323,
+    "x1": 677,
+    "y0": 306,
+    "y1": 398
+   },
+   "pass": true
+  }
+ ]
+}

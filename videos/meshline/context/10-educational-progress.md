@@ -140,3 +140,6 @@
 
 ## Production 2026-11-29-english-26 (English, why a sideways antenna can make someone harder to hear): complete
 - See `39-production-30s-english26-01.md`; output sha256 `98061a18ea4696e35dc4736e629cc1d7b9cdd467a8a7e815e538c63eae27d5bc`; thumbnail = frame-zero composition.
+
+## Production 2026-11-30-english-27 (English, why tap to pay only works when you almost touch): complete
+- See `40-production-30s-english27-01.md`; output sha256 `15a12f384668141e10587f8a820ce8492fb1408dc34609004e4769c9442f833b`; thumbnail = frame-zero composition.

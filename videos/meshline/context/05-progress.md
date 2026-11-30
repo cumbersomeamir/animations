@@ -103,3 +103,6 @@
 
 ## Production 2026-11-29-english-26 (English, antenna polarization: aligned vs crossed, indoor reflections; kept, never covered)
 - Done. Output `production/30s/2026-11-29-english-26/meshline-30s-english26-01.mp4`, sha256 `98061a18…d5bc`, plus a thumbnail equal to frame zero. CTA format kept (action verb + button). Details are in `39-production-30s-english26-01.md`.
+
+## Production 2026-11-30-english-27 (English, NFC tap range: near-field coupling; requested multipath topic replaced as a repeat of 16)
+- Done. Output `production/30s/2026-11-30-english-27/meshline-30s-english27-01.mp4`, sha256 `15a12f38…833b`, plus a thumbnail equal to frame zero. CTA format kept (action verb + button). Details are in `40-production-30s-english27-01.md`.
