@@ -1,0 +1,68 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "Oh no! Our Pip is stuck way down there!",
+      "seconds": 2.077,
+      "frames": 62.3
+    },
+    "v02": {
+      "text": "Our lantern chain has seven lanterns,",
+      "seconds": 2.022,
+      "frames": 60.7
+    },
+    "v03": {
+      "text": "but it only reaches the first ledge.",
+      "seconds": 1.76,
+      "frames": 52.8
+    },
+    "v04": {
+      "text": "Pip is three times as far down!",
+      "seconds": 1.672,
+      "frames": 50.2
+    },
+    "v05": {
+      "text": "So we need three chains of seven.",
+      "seconds": 1.61,
+      "frames": 48.3
+    },
+    "c1": {
+      "text": "Seven!",
+      "seconds": 0.534,
+      "frames": 16.0
+    },
+    "c2": {
+      "text": "Fourteen!",
+      "seconds": 0.661,
+      "frames": 19.8
+    },
+    "c3": {
+      "text": "Twenty-one!",
+      "seconds": 0.685,
+      "frames": 20.5
+    },
+    "v06": {
+      "text": "Three times as many lanterns: three times seven is twenty-one!",
+      "seconds": 3.602,
+      "frames": 108.1
+    },
+    "v07": {
+      "text": "Grab on, Pip! Up you come!",
+      "seconds": 1.533,
+      "frames": 46.0
+    },
+    "v09": {
+      "text": "Hooray! You are safe, Pip!",
+      "seconds": 1.266,
+      "frames": 38.0
+    },
+    "v08": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}

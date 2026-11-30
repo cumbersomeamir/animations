@@ -374,7 +374,33 @@ script, sources: 24-episode-how-many-costumes.md.
 - QA fixes: floor-page relayout (bigger star and board); floor puppets fold at the CTA; v06 spaced from "Twenty!"; boing
   moved off "No!"; spins end facing front on the beat.
 
+## 2026-11-30 batch english-27 — "Can We Reach Pip?" (delivered)
+Brief (verbatim essentials), batch-26/duplicate/disk checks, topic decision, history table with core questions and
+settings, script, sources: 25-episode-can-we-reach-pip.md.
+- Session check first: batch 26 already complete on the remote (ccef369, MP4 + thumbnail; work tree clean) — nothing to
+  finish; no 2026-11-30-english-27 path locally or remotely; disk 27 GB free (frames stream into ffmpeg).
+- Topic decision: proposal "tiny bats carry three lanterns each to light four caves, 4 × 3 = 12" = feedback-01's four
+  groups of three → substantially different question in the genre: multiplicative comparison (CCSS 4.OA.A.1–2, Table 2
+  "Compare"; England NC Y3–4 scaling): a chain of 7 lanterns reaches the first ledge, Pip is 3 times as far down → 3
+  chains of 7 → 3 times as many lanterns, 3 × 7 = 21. Differs from batch 26 in core question, setting (bat cave vs
+  penguin theatre) and mechanism (copying a unit chain into a line 3 times as long, 1-vs-3 comparison vs a pairing
+  grid). Kept: tiny bat family, lanterns, caves, funny rescue. Frame-0 words "PIP IS STUCK!".
+- Facts: CCSS 4.OA.A.1, 4.OA.A.2, Table 2 Compare example; England NC Y3 statutory + notes, Y4. Arithmetic checked.
+- Creative (entertainment first): cut-paper bats (hanging upside down / flying, wing beats) and paper lanterns
+  (src/bat.mjs); cave cut-away page; test chain feeding down to the first ledge; span copies with numbered brackets;
+  kids fly three chains in (7, 14, 21); one-vs-three comparison; sign 3 × 7 = 21; Pip climbs the lanterns (tracking
+  shot); hug and loop; A minor → A major score; clink/flutter foley; bakery floor props left out.
+- Commands: see production/30s/2026-11-30-english-27/README.md (render ≈ 75 s); new qa/cut_check.py for cut QA.
+- Paths: production/30s/2026-11-30-english-27/ — tableverse-30s-english27-01.mp4 (sha256 f4c84183cd2e18837e5f2869bcc0f93693c392248e30c2db4c57edf2e6c5d1aa) +
+  tableverse-30s-english27-01-thumbnail.png (= frame 0); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p, AAC 48 kHz, 0 decode errors, −16.7 LUFS, −2.3 dBTP; whole-file
+  ASR matches the script; nine window ASR cuts match; VO stem silent in all 13 gaps; captions x 156–844 / y 294–450;
+  all 9 planned cuts measured as hard cuts on beat-grid frames (frame-difference ratios 42–423×), no unplanned jump cuts;
+  mechanism checked on contact sheet + 59 frames + stills. Machine-only listening; frame-based viewing.
+- QA fixes: bigger bats / raised Pip ledge / floor props removed; sign folds before the rescue close-up; "Pip is stuck"
+  and "Pip is safe" reworded after "Pippa" transcriptions; invisible f270 cut made a real cut (distinct framing).
+
 ## Unresolved / next
-- Await user review of english20-01 … english26-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–26 each repeated covered maths; replacements are documented in context/18–24. Any next brief must also differ
-  from batch 26's correspondence/penguin-theatre subject (core question, setting, mechanism).
+- Await user review of english20-01 … english27-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–27 each repeated covered maths; replacements are documented in context/18–25. Any next brief must also differ
+  from batch 27's multiplicative-comparison/bat-cave subject (core question, setting, mechanism).

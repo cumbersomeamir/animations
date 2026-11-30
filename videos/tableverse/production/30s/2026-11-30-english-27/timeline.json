@@ -1,0 +1,535 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1-hook",
+      "from": 0,
+      "to": 54,
+      "name": "Wide: the cave; the bats at the top, Pip far below; \"PIP IS STUCK!\""
+    },
+    {
+      "id": "S2-pip",
+      "from": 54,
+      "to": 90,
+      "name": "Close: Pip waves from the bottom ledge (squeak)"
+    },
+    {
+      "id": "S3-chain",
+      "from": 90,
+      "to": 198,
+      "name": "Medium: the 7-lantern chain lowers — it only reaches the first ledge"
+    },
+    {
+      "id": "S4-times",
+      "from": 198,
+      "to": 270,
+      "name": "Wide: Pip is 3 times as far down — the first span copies down twice to Pip"
+    },
+    {
+      "id": "S5-build",
+      "from": 270,
+      "to": 414,
+      "name": "Wide: three bats fly in three chains of 7 — 7, 14, 21"
+    },
+    {
+      "id": "S6-payoff",
+      "from": 414,
+      "to": 540,
+      "name": "One chain vs three chains; sign 3 × 7 = 21"
+    },
+    {
+      "id": "S7-grab",
+      "from": 540,
+      "to": 576,
+      "name": "Close: Pip grabs the bottom lantern"
+    },
+    {
+      "id": "S8-climb",
+      "from": 576,
+      "to": 666,
+      "name": "Tracking up: Pip climbs the 21 lanterns to the top"
+    },
+    {
+      "id": "S9-safe",
+      "from": 666,
+      "to": 810,
+      "name": "Wide: hooray — the bat family hug and loop"
+    },
+    {
+      "id": "S10-cta",
+      "from": 810,
+      "to": 900,
+      "name": "Page turns to the TableVerse card"
+    }
+  ],
+  "vo": {
+    "v01": 2,
+    "v02": 76,
+    "v03": 142,
+    "v04": 202,
+    "v05": 262,
+    "c1": 324,
+    "c2": 360,
+    "c3": 396,
+    "v06": 430,
+    "v07": 556,
+    "v09": 672,
+    "v08": 838
+  },
+  "vo_clip": {},
+  "captions": [
+    [
+      [
+        "Way down there!"
+      ],
+      50,
+      72
+    ],
+    [
+      [
+        "Our lantern chain",
+        "has 7 lanterns,"
+      ],
+      76,
+      140
+    ],
+    [
+      [
+        "but it only reaches",
+        "the first ledge."
+      ],
+      142,
+      198
+    ],
+    [
+      [
+        "Pip is 3 times as far down!"
+      ],
+      202,
+      258
+    ],
+    [
+      [
+        "So we need 3 chains of 7."
+      ],
+      262,
+      318
+    ],
+    [
+      [
+        "7!"
+      ],
+      324,
+      360
+    ],
+    [
+      [
+        "7, 14!"
+      ],
+      360,
+      396
+    ],
+    [
+      [
+        "7, 14, 21!"
+      ],
+      396,
+      426
+    ],
+    [
+      [
+        "3 times as many lanterns:",
+        "3 times 7 is 21!"
+      ],
+      430,
+      546
+    ],
+    [
+      [
+        "Grab on, Pip!",
+        "Up you come!"
+      ],
+      556,
+      664
+    ],
+    [
+      [
+        "Hooray! You are safe, Pip!"
+      ],
+      672,
+      760
+    ],
+    [
+      [
+        "Play and learn tables",
+        "with TableVerse."
+      ],
+      838,
+      900
+    ]
+  ],
+  "sfx": [
+    [
+      "flap",
+      36,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "squeak",
+      64,
+      {
+        "pitch": 1.4
+      }
+    ],
+    [
+      "squeak",
+      73,
+      {
+        "pitch": 1.6
+      }
+    ],
+    [
+      "clink",
+      92,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "clink",
+      102,
+      {
+        "pitch": 1.05
+      }
+    ],
+    [
+      "clink",
+      112,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "clink",
+      122,
+      {
+        "pitch": 1.15
+      }
+    ],
+    [
+      "clink",
+      132,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "clink",
+      142,
+      {
+        "pitch": 1.25
+      }
+    ],
+    [
+      "clink",
+      152,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "thud",
+      160,
+      {
+        "soft": true
+      }
+    ],
+    [
+      "ding",
+      170,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "light",
+      206,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "whoosh",
+      214,
+      {
+        "dur": 12
+      }
+    ],
+    [
+      "pop",
+      226,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "whoosh",
+      232,
+      {
+        "dur": 12
+      }
+    ],
+    [
+      "pop",
+      244,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "ding",
+      246,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "flutter",
+      302,
+      {
+        "dur": 34
+      }
+    ],
+    [
+      "click",
+      324,
+      {}
+    ],
+    [
+      "light",
+      326,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "flutter",
+      338,
+      {
+        "dur": 34
+      }
+    ],
+    [
+      "click",
+      360,
+      {}
+    ],
+    [
+      "light",
+      362,
+      {
+        "step": 2
+      }
+    ],
+    [
+      "flutter",
+      374,
+      {
+        "dur": 34
+      }
+    ],
+    [
+      "click",
+      396,
+      {}
+    ],
+    [
+      "light",
+      398,
+      {
+        "step": 3
+      }
+    ],
+    [
+      "tick",
+      434,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "tick",
+      446,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "tick",
+      454,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "tick",
+      462,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "flap",
+      490,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "chime",
+      498,
+      {
+        "step": 2
+      }
+    ],
+    [
+      "pop",
+      572,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "hop",
+      588,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "hop",
+      594,
+      {
+        "pitch": 1.06
+      }
+    ],
+    [
+      "hop",
+      600,
+      {
+        "pitch": 1.12
+      }
+    ],
+    [
+      "hop",
+      606,
+      {
+        "pitch": 1.18
+      }
+    ],
+    [
+      "hop",
+      612,
+      {
+        "pitch": 1.24
+      }
+    ],
+    [
+      "hop",
+      618,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "hop",
+      624,
+      {
+        "pitch": 1.3599999999999999
+      }
+    ],
+    [
+      "hop",
+      630,
+      {
+        "pitch": 1.42
+      }
+    ],
+    [
+      "hop",
+      636,
+      {
+        "pitch": 1.48
+      }
+    ],
+    [
+      "hop",
+      642,
+      {
+        "pitch": 1.54
+      }
+    ],
+    [
+      "hop",
+      648,
+      {
+        "pitch": 1.6
+      }
+    ],
+    [
+      "boing",
+      656,
+      {
+        "pitch": 1.3,
+        "soft": true
+      }
+    ],
+    [
+      "sparkle",
+      676,
+      {}
+    ],
+    [
+      "chime",
+      682,
+      {
+        "step": 3
+      }
+    ],
+    [
+      "flutter",
+      700,
+      {
+        "dur": 60
+      }
+    ],
+    [
+      "page",
+      810,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      822,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "sparkle",
+      826,
+      {}
+    ]
+  ],
+  "pause": [
+    0,
+    0
+  ]
+}
