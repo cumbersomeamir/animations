@@ -1,0 +1,13 @@
+Bread vs potato chips sodium: calculations (2026-11-30). Inputs: USDA SR Legacy per 100 g (research/fdc-bread-chips-sodium-key-values.json, research/sr28-bread-chips-sodium-rows.txt).
+
+Sodium, mg / 100 g:   potato chips, plain, salted (FDC 169677, n = 17, range 235-633)  527 -> "about 530" ("530 mg")
+                      white bread, commercially prepared (FDC 174924, n = 6, range 417-526) 490 -> "about 490" ("490 mg")
+                      (cross-check, not shown: whole-wheat bread FDC 172688 455 mg)
+Equal weights: 490 / 527 = 93 % -> "almost a tie" (bars drawn to scale on a 0-600 mg axis)
+
+Per portion (USDA household weights):
+  1 slice white bread = 29 g (n = 12)  -> 29 x 4.90 = 142 mg ("29 g", "142 mg")
+  1 oz potato chips   = 28 g (n = 32; USDA also lists 22 chips = 28 g) -> 28 x 5.27 = 148 mg ("28 g", "148 mg"); "a small bag" = a 1-oz (28 g) snack bag
+  -> "one slice has about as much as a small bag of chips" (142 vs 148 mg, 96 %); the balance is drawn almost level (29 vs 28 g)
+Several times a day (FDA wording, not quantified on screen): e.g. toast + a two-slice sandwich = 3 slices = 426 mg = 19 % of the 2,300 mg Daily Value (not narrated)
+Caveats: USDA averages; brands vary widely (the chips range spans 235-633 mg / 100 g); slice sizes vary.

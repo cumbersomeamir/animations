@@ -1,0 +1,21 @@
+T0.wav Bread or potato chips, which one is saltier?
+    [('Bread', 0.0, 0.2), ('or', 0.2, 0.38), ('potato', 0.38, 0.66), ('chips,', 0.66, 1.1), ('which', 1.5, 1.68), ('one', 1.68, 1.82), ('is', 1.82, 1.92), ('saltier?', 1.92, 2.4)]
+T1.wav You can see the salt on chips.
+    [('You', 0.0, 0.08), ('can', 0.08, 0.16), ('see', 0.16, 0.34), ('the', 0.34, 0.44), ('salt', 0.44, 0.64), ('on', 0.64, 0.84), ('chips.', 0.84, 1.08)]
+T2.wav A hundred grams of salted chips has about 530 milligrams of sodium.
+    [('A', 0.0, 0.1), ('hundred', 0.1, 0.42), ('grams', 0.42, 0.72), ('of', 0.72, 1.06), ('salted', 1.06, 1.5), ('chips', 1.5, 1.74), ('has', 1.74, 2.38), ('about', 2.38, 2.6), ('530', 2.6, 3.08), ('milligrams', 3.08, 4.26), ('of', 4.26, 4.38), ('sodium.', 4.38, 4.76)]
+T3.wav the same hundred grams of white bread, about 490.
+    [('the', 0.0, 0.08), ('same', 0.08, 0.28), ('hundred', 0.28, 0.72), ('grams', 0.72, 1.02), ('of', 1.02, 1.38), ('white', 1.38, 1.56), ('bread,', 1.56, 1.94), ('about', 2.38, 2.58), ('490.', 2.58, 3.08)]
+T4.wav Almost a tie, bread just hides its sodium inside.
+    [('Almost', 0.0, 0.26), ('a', 0.26, 0.42), ('tie,', 0.42, 0.7), ('bread', 1.18, 1.32), ('just', 1.32, 1.58), ('hides', 1.58, 1.76), ('its', 1.76, 1.96), ('sodium', 1.96, 2.26), ('inside.', 2.26, 2.72)]
+T5.wav One slice has about as much as a small bag of chips.
+    [('One', 0.0, 0.14), ('slice', 0.14, 0.48), ('has', 0.48, 0.98), ('about', 0.98, 1.18), ('as', 1.18, 1.34), ('much', 1.34, 1.5), ('as', 1.5, 1.64), ('a', 1.64, 1.74), ('small', 1.74, 2.0), ('bag', 2.0, 2.28), ('of', 2.28, 2.5), ('chips.', 2.5, 2.7)]
+T6.wav And if you eat bread several times a day, it adds up.
+    [('And', 0.0, 0.08), ('if', 0.08, 0.16), ('you', 0.16, 0.26), ('eat', 0.26, 0.4), ('bread', 0.4, 0.68), ('several', 0.68, 1.0), ('times', 1.0, 1.44), ('a', 1.44, 1.62), ('day,', 1.62, 1.76), ('it', 2.02, 2.1), ('adds', 2.1, 2.28), ('up.', 2.28, 2.52)]
+T0.wav bread or potato chips, which one is saltier?
+T1.wav You can see the salt on chips.
+T2.wav A hundred grams of salted chips has about 530 milligrams of sodium.
+T3.wav the same 100 grams of white bread, about 490.
+T4.wav Almost a tie. Bread just hides its sodium inside.
+T5.wav One slice has about as much as a small bag of chips.
+T6.wav And if you eat bread several times a day, it adds up.

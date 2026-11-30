@@ -1,0 +1,373 @@
+{
+ "_doc": "CalMeter English 30 s english-27 (batch 27, 2026-11-30): bread vs potato chips sodium, 'WHICH IS SALTIER?'. The requested 'why cooked lentils have fewer calories per 100 g than dry lentils' repeats english-13 (rice: dry vs cooked per 100 g; water adds weight, not energy; same original portion) and the cooked-legume episodes (english-10, Hindi-04), so a substantially different question in the genre was chosen (context/42): hidden sodium in bread (USDA SR Legacy FDC 174924 white bread 490 mg / 100 g, FDC 169677 salted potato chips 527 mg; slice 29 g -> 142 mg vs a 1 oz / 28 g bag -> 148 mg; FDA 'Sodium in Your Diet'). Game-show stage, X-ray scanner, hidden-salt close-up, balance, day jar; captions 80 px in y 280-460; one headline at a time. 30 fps, 900 frames. Caption frames from the take pauses (voice RMS) plus ASR word times (qa/asr-takes.txt).",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 3.15
+  },
+  {
+   "id": "T2",
+   "at": 5.0
+  },
+  {
+   "id": "T3",
+   "at": 10.7
+  },
+  {
+   "id": "T4",
+   "at": 14.9
+  },
+  {
+   "id": "T5",
+   "at": 18.55
+  },
+  {
+   "id": "T6",
+   "at": 22.05
+  },
+  {
+   "id": "T9",
+   "at": 27.1
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 50,
+   "lines": [
+    [
+     "Bread or",
+     6
+    ],
+    [
+     "potato chips:",
+     16
+    ]
+   ]
+  },
+  {
+   "in": 51,
+   "out": 88,
+   "lines": [
+    [
+     "which one is saltier?",
+     53
+    ]
+   ]
+  },
+  {
+   "in": 93,
+   "out": 140,
+   "lines": [
+    [
+     "You can see",
+     95
+    ],
+    [
+     "the salt on chips.",
+     105
+    ]
+   ]
+  },
+  {
+   "in": 149,
+   "out": 216,
+   "lines": [
+    [
+     "100 g of",
+     151
+    ],
+    [
+     "salted chips",
+     182
+    ]
+   ]
+  },
+  {
+   "in": 218,
+   "out": 300,
+   "lines": [
+    [
+     "has about 530 mg",
+     220
+    ],
+    [
+     "of sodium.",
+     278
+    ]
+   ]
+  },
+  {
+   "in": 320,
+   "out": 392,
+   "lines": [
+    [
+     "The same 100 g",
+     322
+    ],
+    [
+     "of white bread:",
+     352
+    ]
+   ]
+  },
+  {
+   "in": 394,
+   "out": 440,
+   "lines": [
+    [
+     "about 490.",
+     396
+    ]
+   ]
+  },
+  {
+   "in": 446,
+   "out": 480,
+   "lines": [
+    [
+     "Almost a tie.",
+     448
+    ]
+   ]
+  },
+  {
+   "in": 482,
+   "out": 548,
+   "lines": [
+    [
+     "Bread just hides",
+     484
+    ],
+    [
+     "its sodium inside.",
+     502
+    ]
+   ]
+  },
+  {
+   "in": 555,
+   "out": 600,
+   "lines": [
+    [
+     "One slice has",
+     557
+    ],
+    [
+     "about as much as",
+     585
+    ]
+   ]
+  },
+  {
+   "in": 602,
+   "out": 655,
+   "lines": [
+    [
+     "a small bag of chips.",
+     606
+    ]
+   ]
+  },
+  {
+   "in": 660,
+   "out": 720,
+   "lines": [
+    [
+     "And if you eat bread",
+     662
+    ],
+    [
+     "several times a day,",
+     682
+    ]
+   ]
+  },
+  {
+   "in": 721,
+   "out": 770,
+   "lines": [
+    [
+     "it adds up.",
+     723
+    ]
+   ]
+  },
+  {
+   "in": 811,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     813
+    ],
+    [
+     "with CalMeter",
+     832
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "see": 95,
+  "whipAB": 143,
+  "chipsIn": 151,
+  "k530": 228,
+  "breadIn": 322,
+  "reveal": 356,
+  "k490": 402,
+  "tie": 448,
+  "dive": 468,
+  "hide": 486,
+  "whipCD": 548,
+  "slice": 557,
+  "bag": 585,
+  "k1slice": 606,
+  "whipDE": 652,
+  "day": 664,
+  "adds": 723,
+  "cta": 800,
+  "ctaWord": 841,
+  "sSee": 96,
+  "sBelt1": 151,
+  "sBeep1": 214,
+  "sTick1": 311,
+  "sBelt2": 322,
+  "sReveal": 356,
+  "sTick2": 436,
+  "sTie": 452,
+  "sHide": 488,
+  "sThud1": 566,
+  "sThud2": 594,
+  "sCreak": 598,
+  "sChime": 650,
+  "sPour": 690,
+  "sChime2": 746,
+  "sBoing": 858
+ },
+ "sfx": [
+  {
+   "ev": "sSee",
+   "type": "sprinkle",
+   "dur": 0.5,
+   "gain": -32
+  },
+  {
+   "ev": "whipAB",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sBelt1",
+   "type": "buzz",
+   "dur": 0.6,
+   "gain": -36
+  },
+  {
+   "ev": "sBeep1",
+   "type": "tick",
+   "gain": -30
+  },
+  {
+   "ev": "sTick1",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "sBelt2",
+   "type": "buzz",
+   "dur": 0.6,
+   "gain": -36
+  },
+  {
+   "ev": "sReveal",
+   "type": "sprinkle",
+   "dur": 0.6,
+   "gain": -32
+  },
+  {
+   "ev": "sTick2",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "sTie",
+   "type": "chime",
+   "gain": -31
+  },
+  {
+   "ev": "dive",
+   "type": "whoosh",
+   "dur": 0.6,
+   "gain": -28
+  },
+  {
+   "ev": "sHide",
+   "type": "sprinkle",
+   "dur": 0.4,
+   "gain": -34
+  },
+  {
+   "ev": "whipCD",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sThud1",
+   "type": "thud",
+   "gain": -29
+  },
+  {
+   "ev": "sThud2",
+   "type": "thud",
+   "gain": -29
+  },
+  {
+   "ev": "sCreak",
+   "type": "creak",
+   "gain": -33
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -31
+  },
+  {
+   "ev": "whipDE",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sPour",
+   "type": "sprinkle",
+   "dur": 1.0,
+   "gain": -33
+  },
+  {
+   "ev": "sChime2",
+   "type": "chime",
+   "gain": -30
+  },
+  {
+   "ev": "cta",
+   "type": "swish",
+   "dur": 0.7,
+   "gain": -26
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "no foley lands on a spoken number: the scanner beep comes before '530', the ticks follow 'sodium.' and '490.'"
+}

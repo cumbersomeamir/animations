@@ -1,0 +1,30 @@
+Bread or                     caption   0.20s  speech   0.00s  diff +0.20
+potato chips:                caption   0.53s  speech   0.54s  diff -0.01
+which one is saltier?        caption   1.77s  speech   1.72s  diff +0.05
+You can see                  caption   3.17s  speech   3.18s  diff -0.01
+the salt on chips.           caption   3.50s  speech   3.48s  diff +0.02
+100 g of                     caption   5.03s  speech    n/as  diff n/a
+salted chips                 caption   6.07s  speech   6.06s  diff +0.01
+has about 530 mg             caption   7.33s  speech   6.72s  diff +0.61
+of sodium.                   caption   9.27s  speech   9.22s  diff +0.05
+The same 100 g               caption  10.73s  speech  10.68s  diff +0.05
+of white bread:              caption  11.73s  speech  11.76s  diff -0.03
+about 490.                   caption  13.20s  speech  13.12s  diff +0.08
+Almost a tie.                caption  14.93s  speech  15.18s  diff -0.25
+Bread just hides             caption  16.13s  speech  16.10s  diff +0.03
+its sodium inside.           caption  16.73s  speech  16.68s  diff +0.05
+One slice has                caption  18.57s  speech  18.56s  diff +0.01
+about as much as             caption  19.50s  speech  19.54s  diff -0.04
+a small bag of chips.        caption  20.20s  speech  19.72s  diff +0.48
+And if you eat bread         caption  22.07s  speech  22.00s  diff +0.07
+several times a day,         caption  22.73s  speech  22.72s  diff +0.01
+it adds up.                  caption  24.10s  speech  24.06s  diff +0.04
+Track your nutrition         caption  27.10s  speech  27.13s  diff -0.03
+with CalMeter                caption  27.73s  speech  27.71s  diff +0.02
+20 of 23 caption lines within ±0.25 s of the spoken word (base.en word timestamps)
+
+Voice-stem check (build/voice.wav, 10 ms RMS, speech = above -40 dBFS):
+  100 g of                 caption  5.03s  stem onset  5.04s (silence 4.70-5.04s)  diff -0.01
+  has about 530 mg         caption  7.33s  stem onset  7.35s (silence 7.10-7.35s)  diff -0.02
+  about as much as         caption 19.50s  stem onset 19.50s (silence 19.35-19.50s)  diff +0.00
+  a small bag of chips.: caption 20.20 s = base.en word 'a' at 20.20 s (the aligner matched the prefix 'a' to 'as' at 19.72 s); 20 ms energy shows 'of chips' closures at 21.06-21.10 s, consistent

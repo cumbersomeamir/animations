@@ -1,0 +1,242 @@
+{
+ "source": "FoodData_Central_sr_legacy_food_json_2021-10-28.zip (sha256 789240d42d51640b931782310403c415eb4aa03383d8f0a52f6315db80f96bc7), https://fdc.nal.usda.gov/download-datasets",
+ "extracted": "2026-11-30 (bulk file downloaded 2026-11-18)",
+ "foods": [
+  {
+   "fdcId": 167555,
+   "ndbNumber": 19047,
+   "description": "Snacks, pretzels, hard, plain, salted",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy": {
+     "amount": 1610.0,
+     "unit": "kJ",
+     "dataPoints": 0
+    },
+    "Protein": {
+     "amount": 10.0,
+     "unit": "g",
+     "dataPoints": 21
+    },
+    "Carbohydrate, by difference": {
+     "amount": 80.4,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 3.13,
+     "unit": "g",
+     "dataPoints": 21
+    },
+    "Sodium, Na": {
+     "amount": 1240.0,
+     "unit": "mg",
+     "dataPoints": 21
+    },
+    "Total lipid (fat)": {
+     "amount": 2.93,
+     "unit": "g",
+     "dataPoints": 21
+    }
+   },
+   "portions": [
+    {
+     "modifier": "oz",
+     "gramWeight": 28.35
+    },
+    {
+     "modifier": "twists",
+     "gramWeight": 60.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169677,
+   "ndbNumber": 19411,
+   "description": "Snacks, potato chips, plain, salted",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Total lipid (fat)": {
+     "amount": 34.0,
+     "unit": "g",
+     "dataPoints": 17
+    },
+    "Carbohydrate, by difference": {
+     "amount": 53.8,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Energy": {
+     "amount": 2230.0,
+     "unit": "kJ",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 1.86,
+     "unit": "g",
+     "dataPoints": 17
+    },
+    "Protein": {
+     "amount": 6.39,
+     "unit": "g",
+     "dataPoints": 17
+    },
+    "Sodium, Na": {
+     "amount": 527,
+     "unit": "mg",
+     "dataPoints": 17
+    }
+   },
+   "portions": [
+    {
+     "modifier": "bag (8 oz)",
+     "gramWeight": 227.0
+    },
+    {
+     "modifier": "oz",
+     "gramWeight": 28.35
+    },
+    {
+     "modifier": "oz",
+     "gramWeight": 28.0
+    },
+    {
+     "modifier": "chips",
+     "gramWeight": 28.0
+    }
+   ]
+  },
+  {
+   "fdcId": 172688,
+   "ndbNumber": 18075,
+   "description": "Bread, whole-wheat, commercially prepared",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Total lipid (fat)": {
+     "amount": 3.5,
+     "unit": "g",
+     "dataPoints": 10
+    },
+    "Carbohydrate, by difference": {
+     "amount": 42.7,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Energy": {
+     "amount": 1060.0,
+     "unit": "kJ",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 39.0,
+     "unit": "g",
+     "dataPoints": 10
+    },
+    "Protein": {
+     "amount": 12.4,
+     "unit": "g",
+     "dataPoints": 10
+    },
+    "Sodium, Na": {
+     "amount": 455,
+     "unit": "mg",
+     "dataPoints": 10
+    }
+   },
+   "portions": [
+    {
+     "modifier": "oz",
+     "gramWeight": 28.35
+    },
+    {
+     "modifier": "slice",
+     "gramWeight": 32.0
+    }
+   ]
+  },
+  {
+   "fdcId": 174924,
+   "ndbNumber": 18069,
+   "description": "Bread, white, commercially prepared (includes soft bread crumbs)",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Total lipid (fat)": {
+     "amount": 3.33,
+     "unit": "g",
+     "dataPoints": 6
+    },
+    "Carbohydrate, by difference": {
+     "amount": 49.4,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Energy": {
+     "amount": 1110.0,
+     "unit": "kJ",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 36.4,
+     "unit": "g",
+     "dataPoints": 6
+    },
+    "Protein": {
+     "amount": 8.85,
+     "unit": "g",
+     "dataPoints": 6
+    },
+    "Sodium, Na": {
+     "amount": 490,
+     "unit": "mg",
+     "dataPoints": 6
+    }
+   },
+   "portions": [
+    {
+     "modifier": "slice",
+     "gramWeight": 29.0
+    },
+    {
+     "modifier": "slice crust not eaten",
+     "gramWeight": 12.0
+    },
+    {
+     "modifier": "cup, cubes",
+     "gramWeight": 35.0
+    },
+    {
+     "modifier": "cup, crumbs",
+     "gramWeight": 45.0
+    },
+    {
+     "modifier": "slice, thin",
+     "gramWeight": 20.0
+    },
+    {
+     "modifier": "slice, very thin",
+     "gramWeight": 15.0
+    },
+    {
+     "modifier": "slice",
+     "gramWeight": 25.0
+    },
+    {
+     "modifier": "slice, large",
+     "gramWeight": 30.0
+    },
+    {
+     "modifier": "slice thin, crust not eaten",
+     "gramWeight": 9.0
+    },
+    {
+     "modifier": "oz",
+     "gramWeight": 28.35
+    }
+   ]
+  }
+ ]
+}
