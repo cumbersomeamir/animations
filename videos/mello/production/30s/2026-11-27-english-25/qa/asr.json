@@ -1,0 +1,59 @@
+{
+  "model": "large-v3-turbo",
+  "language": "en",
+  "cer": 0.0,
+  "wer": 0.0,
+  "reference": "Stuck halfway through? Motivation can sag in the middle of a goal. In one study, proofreaders caught more typos at the start and end than in the middle. Other studies found people stuck with goals more when they watched the smaller number. Early on, that's what's done. Near the end, it's what's left. Progress feels faster. So at first, count what you've done. Past halfway, count what's left. Take a mindful break with Mello.",
+  "transcript": "Stuck halfway through. Motivation can sag in the middle of a goal. In one study, proofreaders caught more typos at the start and end than in the middle. Other studies found people stuck with goals more when they watched the smaller number. Early on, that's what's done. Near the end, it's what's left. Progress feels faster. So at first, count what you've done. Past halfway, count what's left. Take a mindful break with Mello.",
+  "segments": [
+    {
+      "id": "hook",
+      "start": 0.15,
+      "end": 1.234,
+      "text": "Stuck halfway through.",
+      "cer": 0.0
+    },
+    {
+      "id": "super",
+      "start": 1.7,
+      "end": 4.148,
+      "text": "Motivation can sag in the middle of a goal.",
+      "cer": 0.0
+    },
+    {
+      "id": "p1",
+      "start": 4.75,
+      "end": 9.235,
+      "text": "In one study, proofreaders caught more typos at the start and end than in the middle.",
+      "cer": 0.0
+    },
+    {
+      "id": "p2",
+      "start": 9.75,
+      "end": 13.952,
+      "text": "Other studies found people stuck with goals more when they watched the smaller number.",
+      "cer": 0.0
+    },
+    {
+      "id": "why",
+      "start": 14.5,
+      "end": 19.174,
+      "text": "Early on, that's what's done. Near the end, it's what's left. Progress feels faster.",
+      "cer": 0.0
+    },
+    {
+      "id": "payoff",
+      "start": 20.4,
+      "end": 24.044,
+      "text": "So at first, count what you've done. Past halfway, count what's left.",
+      "cer": 0.0
+    },
+    {
+      "id": "cta",
+      "start": 26.6,
+      "end": 28.32,
+      "text": "Take a mindful break with Mello.",
+      "cer": 0.0
+    }
+  ]
+}

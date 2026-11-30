@@ -115,4 +115,15 @@ How the script uses them (measured / reported / advice / illustrative):
 - **S7, 24.4–30:** balls 8–10 drop; the tube fills and glows gold; the tag retires; the camera pulls back; lock-up from 26.3 s.
 
 ## Result
-(filled in after the final render)
+- Final (render 2): `videos/mello/production/30s/2026-11-27-english-25/mello-30s-english25-01.mp4`
+  - sha256 `d3e085c549b4dc6017e28ce88578731cce3f9be3bf3ed1b44de780049fcbc4c9`
+  - 1080x1920, 30/1 fps, 900 frames, H.264 High yuv420p + AAC-LC 48 kHz, 30.000 s.
+- Thumbnail "STUCK / HALFWAY?", sha256 `e05d6de44577f812eb90c5534128c57a72c87eb9d64f0b2d3701ef73358376c1`.
+- QA: 17/17 (full decode clean; −16.0 LUFS, −1.5 dBTP; six cuts on plan; 0 safe-zone issues; ASR CER/WER 0.000).
+- Render 1 was replaced only to enlarge the shrunk captions.
+- No listen-through.
+
+## Skill / scene adjustments for future episodes
+- **Caption auto-fit hides small text:** keep each caption line under about 26 characters at 96 px (or split into two lines at 88 px). The renderer silently shrinks longer lines to fit 800 px.
+- **Tall props and the y 280–460 band:** a prop that must show from floor to head height needs a plinth, or a camera at about 4.4 m.
+- **Similar consecutive shots:** keep about 20° of azimuth change or a distance change, or the cut falls under the 10-point threshold.

@@ -893,3 +893,12 @@ Episode record: `34-episode-testing-effect.md`. The same live feedback is applie
 
 ## Next
 - Wait for the next request or feedback.
+
+# English-25, 2026-11-27 → 30: episode english25-01 "stuck halfway through?" (the mid-goal slump and the small-area trick, English)
+Episode record: `35-episode-mid-goal-slump.md`.
+- **Topic swap:** the proposal (a when-then implementation intention, kettle cue) is hindi04 (`14`), swapped out in english10/17/19. Unrelated subject chosen. A repeated batch-25 brief (29 Nov) was satisfied by this same episode; it was not duplicated.
+- **Sources:**
+  - Bonezzi et al. 2011 (*Psych Sci*, PMID 21474842); Touré-Tillery & Fishbach 2012 (*JEP:G*, PMID 22004169);
+  - Koo & Fishbach 2012 (*JCR*, abstract via Crossref); Emanuel 2019 (PMC6519309) for the proofreading-study details.
+- **Final (render 2):** `videos/mello/production/30s/2026-11-27-english-25/mello-30s-english25-01.mp4`, sha256 `d3e085c5…c4c9`. QA 17/17; captions split into two lines after render 1.
+- **Unresolved:** no listen-through.

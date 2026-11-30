@@ -37,6 +37,7 @@ The source is a copy of `../../2026-11-23-english-24/project/` (renderer, audit,
 3. **Cut check on stills:** S6→S7 changed by only 9.9 (S7 opened almost where S6 ended). S7 now opens from the left (az −20, el 12, 3.7 m): 15.2. All cuts: 15.4 / 24.5 / 22.1 / 60.3 / 20.2 / 15.2. In-shot motion: 0.4 (ball rush), 0.2 (tag flip), 1.3 (full glow).
 4. **Safe-zone audit:** 0 issues in 300 samples, before and after the S7 change.
 5. **ASR:** exact on all 7 lines, on the first takes and on the mix.
+6. **Render 1** passed all 17 checks, but its "why" and payoff captions were auto-shrunk to about 55 px (long single lines). Each is now split into two short lines, and render 2 was made. See `../qa/QA.md`.
 
 ## Commands
 ```bash
