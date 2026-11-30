@@ -259,3 +259,9 @@
   production/30s/2026-11-29-english-26/ideaverse-30s-english26-01.mp4 (sha256 0ad3f43a…e2c2) + thumbnail; QA.md + qa/.
 - Frames: 900 in 922 s + re-renders 15–112, 200–212, 307–320; score re-mixed.
 - Checks: full decode OK; ASR all 7 lines MATCH, no word outside its caption; caption SPEC PASS; earlier MP4s unchanged.
+
+---
+# CURRENT — english-27 (2026-11-30, batch27) — IN PROGRESS
+- Proposed voice-note denoise = repeat of english13-01 → Netflix artwork personalization (record context/42). Stage
+  src/stage/posters.js; 7 narration clips ASR-verified; score written; icon re-checked; full render running.
+- Next: encode, caplog, thumb, mix/master/mux, qa.sh, review, QA.md, commit, push, attach.

@@ -318,3 +318,10 @@ Episodes 09–11 were already in production before this note and keep the earlie
   tip → replaced with autocorrect (touch model + language model; backspace to undo; add to dictionary) — context/41. Treat future
   hallucination / "check the source" proposals as covered.
 - tools/asr_check.py now strips accents before comparing (café ↔ cafe).
+
+## Batch 2026-11-30-english-27 (batch27) — 2026-11-30 brief
+- Batch26 finished and pushed first (d0bd2be). Proposed voice-note speech enhancement repeats english13-01 (hearing aids: keep
+  speech bits, clatter fades, overlapping voices fail) → replaced with Netflix artwork personalization (context/42). Treat future
+  noise-removal / speech-enhancement proposals as covered.
+- Lesson (twice now): never put a `//` comment inside a one-line JS statement edited by script — it swallows the rest of the
+  line; use `/* … */` and run `node --check` after every scripted edit.
