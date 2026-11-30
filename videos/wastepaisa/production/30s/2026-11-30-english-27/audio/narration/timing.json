@@ -1,0 +1,77 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 26.895,
+  "words": 72,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Used coffee grows mushrooms that sell.",
+      "start": 0.1,
+      "phonemes": "jˈuːzd kˈɔfi ɡɹˈoʊz mˈʌʃɹuːmz ðæt sˈɛl.",
+      "duration": 1.993,
+      "end": 2.093
+    },
+    {
+      "id": "L2",
+      "text": "A Rotterdam farm grew 26 tonnes of mushrooms on old coffee. Why does it work?",
+      "tts": "A Rotterdam farm grew twenty-six tons of mushrooms on old coffee. Why does it work?",
+      "start": 2.43,
+      "phonemes": "ɐ ɹˈɑːɾɚdˌæm fˈɑːɹm ɡɹˈuː twˈɛntisˈɪks tˈʌnz ʌv mˈʌʃɹuːmz ˌɔn ˈoʊld kˈɔfi. wˌaɪ dˈʌz ɪt wˈɜːk?",
+      "duration": 4.957,
+      "end": 7.387
+    },
+    {
+      "id": "L3",
+      "text": "Brewing already heat-treated it, so mushroom threads move in first.",
+      "start": 7.73,
+      "phonemes": "bɹˈuːɪŋ ɔːlɹˌɛdi hˈiːttɹˈiːɾᵻd ɪt, sˌoʊ mˈʌʃɹuːm θɹˈɛdz mˈuːv ɪn fˈɜːst.",
+      "duration": 3.699,
+      "end": 11.429
+    },
+    {
+      "id": "L4",
+      "text": "Mixed with straw and spawn, the bags turn white.",
+      "start": 11.77,
+      "phonemes": "mˈɪkst wɪð stɹˈɔː ænd spˈɔːn, ðə bˈæɡz tˈɜːn wˈaɪt.",
+      "duration": 2.664,
+      "end": 14.434
+    },
+    {
+      "id": "L5",
+      "text": "Then oyster mushrooms burst out for restaurants.",
+      "start": 14.77,
+      "phonemes": "ðˈɛn ˈɔɪstɚ mˈʌʃɹuːmz bˈɜːst ˈaʊt fɔːɹ ɹˈɛstɹɑːnts.",
+      "duration": 2.57,
+      "end": 17.34
+    },
+    {
+      "id": "L6",
+      "text": "Say 150 kilos sell for ₹18,000.",
+      "tts": "Say a hundred and fifty kilos sell for eighteen thousand rupees.",
+      "start": 17.68,
+      "phonemes": "sˈeɪ ɐ hˈʌndɹɪd ænd fˈɪfti kˈiːloʊz sˈɛl fɔːɹ ˈeɪtiːn θˈaʊzənd ɹˈuːpiːz.",
+      "duration": 3.68,
+      "end": 21.36
+    },
+    {
+      "id": "L7",
+      "text": "After spawn, bags, collection, labour and room, about ₹5,000 is left.",
+      "tts": "After spawn, bags, collection, labor and room, about five thousand is left.",
+      "start": 21.7,
+      "phonemes": "ˈæftɚ spˈɔːn, bˈæɡz, kəlˈɛkʃən, lˈeɪbɚɹ ænd ɹˈuːm, ɐbˌaʊt fˈaɪv θˈaʊzənd ɪz lˈɛft.",
+      "duration": 4.847,
+      "end": 26.547
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

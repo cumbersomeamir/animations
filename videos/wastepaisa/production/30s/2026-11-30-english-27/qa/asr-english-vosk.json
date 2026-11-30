@@ -1,0 +1,110 @@
+{
+ "model": "vosk-model-en-us-0.22-lgraph",
+ "normalisation": "lowercase, punctuation removed, labour=labor, coloured=colored, colour=color, tonnes=tons (US spelling), 'per cent' = 'percent', reference = the TTS spelling (numbers as words); weight=wait counted as a homophone miss, WastePaisa compared as 'waste paisa'",
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Used coffee grows mushrooms that sell.",
+   "heard": "used coffee grows mushrooms that sell",
+   "word_acc": 1.0,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 2.093,
+   "heard_off": 2.1,
+   "missed": []
+  },
+  {
+   "id": "L2",
+   "ref": "A Rotterdam farm grew twenty-six tons of mushrooms on old coffee. Why does it work?",
+   "heard": "a rotterdam farm grew twenty six tons of mushrooms an old coffee why does it work",
+   "word_acc": 0.938,
+   "plan_on": 2.43,
+   "heard_on": 2.46,
+   "plan_off": 7.387,
+   "heard_off": 7.38,
+   "missed": [
+    [
+     "on"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "Brewing already heat-treated it, so mushroom threads move in first.",
+   "heard": "brewing already heat treated it so mushroom threads move and first",
+   "word_acc": 0.909,
+   "plan_on": 7.73,
+   "heard_on": 7.7,
+   "plan_off": 11.429,
+   "heard_off": 11.45,
+   "missed": [
+    [
+     "in"
+    ]
+   ]
+  },
+  {
+   "id": "L4",
+   "ref": "Mixed with straw and spawn, the bags turn white.",
+   "heard": "mixed with straw and spawn the bags turn white",
+   "word_acc": 1.0,
+   "plan_on": 11.77,
+   "heard_on": 11.74,
+   "plan_off": 14.434,
+   "heard_off": 14.44,
+   "missed": []
+  },
+  {
+   "id": "L5",
+   "ref": "Then oyster mushrooms burst out for restaurants.",
+   "heard": "then oyster mushrooms burst out for restaurants",
+   "word_acc": 1.0,
+   "plan_on": 14.77,
+   "heard_on": 14.74,
+   "plan_off": 17.34,
+   "heard_off": 17.32,
+   "missed": []
+  },
+  {
+   "id": "L6",
+   "ref": "Say a hundred and fifty kilos sell for eighteen thousand rupees.",
+   "heard": "say one hundred and fifty kilos sell for eighteen thousand rupees",
+   "word_acc": 0.909,
+   "plan_on": 17.68,
+   "heard_on": 17.68,
+   "plan_off": 21.36,
+   "heard_off": 21.37,
+   "missed": [
+    [
+     "a"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "After spawn, bags, collection, labor and room, about five thousand is left.",
+   "heard": "after spawn bags collection labor and room about five thousand is left",
+   "word_acc": 1.0,
+   "plan_on": 21.7,
+   "heard_on": 21.7,
+   "plan_off": 26.547,
+   "heard_off": 26.53,
+   "missed": []
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

@@ -178,6 +178,8 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     english-18's banner totes; Ministry of Power SOP and benchmark letter, Scientific Reports 2020; assumed per-tonne revenue vs profit).
     Denim offcuts shredded and oven-bonded into acoustic panels (english-26; kept: english-19 stitched denim into bags, a different product
     and mechanism; Henry UltraTouch, Rubino 2023, IIT Delhi 2020 proof; assumed day with revenue, costs and profit shown separately).
+    Used coffee grounds grown into oyster mushrooms for restaurants (english-27; fresh; RotterZwam, GroCycle, PLoS ONE 2021, ICAR-DMR and
+    ICAR Indian Horticulture proof; assumed 200-bag crop with revenue vs profit). Captions now auto-shrink only above 790 px.
   - **Counters:** pop the final rounded figure (e.g. ≈3,000) instead of counting up, so no frame shows an invented exact number
     (english-16 '≈0 MILLION', english-19 '≈2,989').
   - **Never insert a `//` comment mid-line in scene code;** use `/* */` (english-14 and english-19 both broke a line this way).

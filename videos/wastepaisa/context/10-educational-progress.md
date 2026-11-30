@@ -754,6 +754,35 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   - IndiaMART asking prices.
   - Episode record: `context/39-english-26-01.md`. No automation.
 
+## english-27 (2026-11-30-english-27) episode 01: COMPLETE (English)
+- **Topic kept (fresh):** used coffee grounds grown into oyster mushrooms. No earlier coffee or mushroom episode exists.
+  - Spine: used coffee grows mushrooms that sell; a Rotterdam farm (RotterZwam) grew 26,693 kg on rescued grounds; why does it work?
+    Brewing already heat-treated the grounds, so mushroom threads move in first; mixed with straw and spawn, bags turn white; oyster
+    mushrooms burst out for restaurants.
+  - Assumed crop: 200 bags → 150 kg × ₹120 = ₹18,000 (revenue). Spawn and bags ₹7,000 + collection ₹1,000 + labour ₹3,000 + room ₹2,000
+    = ₹13,000, leaving about ₹5,000.
+- **Start state:** batch 26 complete and pushed (d7dabb7) with no pending checkpoint; disk checked first (24 GB free).
+- **First-frame rule:** frame 0 shows a café cup tipping grounds into a white-laced grow bag with oyster clusters bursting out, and "Used
+  coffee grows mushrooms that sell." on screen. The thumbnail is the same composition with "USED COFFEE GROWS MUSHROOMS".
+- **Renderer note:** captions now shrink only when a line would exceed 790 px (it triggered on the hook caption); otherwise the format is
+  unchanged.
+- **Output:** `videos/wastepaisa/production/30s/2026-11-30-english-27/wastepaisa-30s-english27-01.mp4`,
+  SHA-256 `9dae66369248cce5791c7191394711e058177121d49706e3eadee0376c9e0bb9`; thumbnail `wastepaisa-30s-english27-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.4 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 105.6–894.4, y 293.5–456.5; hook caption at frame 0.
+  - Timing within ±0.03 s.
+  - Vosk mean 0.956; Whisper word for word apart from the brand.
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - RotterZwam site (counters; restaurant partners).
+  - GroCycle (grounds already pasteurised; cafés give them free).
+  - PLoS ONE 2021 (grounds mixed into straw keep ~100 % biological efficiency).
+  - PSA/ICAR-DMR bag (₹30–40, 600–800 g).
+  - ICAR Indian Horticulture 2023 (₹120/kg).
+  - Episode record: `context/40-english-27-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

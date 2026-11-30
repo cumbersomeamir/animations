@@ -1,0 +1,24 @@
+English intelligibility and timing evidence: wastepaisa-30s-english27-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 1.00 | onset plan 0.10 heard 0.09 | offset plan 2.09 heard 2.10 | heard: used coffee grows mushrooms that sell
+   L2 word acc 0.94 | onset plan 2.43 heard 2.46 | offset plan 7.39 heard 7.38 | heard: a rotterdam farm grew twenty six tons of mushrooms an old coffee why does it work
+   L3 word acc 0.91 | onset plan 7.73 heard 7.70 | offset plan 11.43 heard 11.45 | heard: brewing already heat treated it so mushroom threads move and first
+   L4 word acc 1.00 | onset plan 11.77 heard 11.74 | offset plan 14.43 heard 14.44 | heard: mixed with straw and spawn the bags turn white
+   L5 word acc 1.00 | onset plan 14.77 heard 14.74 | offset plan 17.34 heard 17.32 | heard: then oyster mushrooms burst out for restaurants
+   L6 word acc 0.91 | onset plan 17.68 heard 17.68 | offset plan 21.36 heard 21.37 | heard: say one hundred and fifty kilos sell for eighteen thousand rupees
+   L7 word acc 1.00 | onset plan 21.70 heard 21.70 | offset plan 26.55 heard 26.53 | heard: after spawn bags collection labor and room about five thousand is left
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.956; every onset/offset within 0.03 s of plan (full record in qa/asr-english-vosk.json)
+   Misses are short function words: on -> "an", in -> "and", "a hundred" -> "one hundred"; the brand is out of vocabulary.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   Used coffee grows mushrooms that sell. A Rotterdam farm grew 26 tons of mushrooms on old coffee. Why does it work? Brewing already heat treated it, so mushroom threads move in first. Mixed with straw and spawn, the bags turn white. Then oyster mushrooms burst out for restaurants. Say 150 kilos sell for 18,000 rupees. After spawn, bags, collection, labor and room, About 5,000 is left. Join Waste PISAW and put your scrap to use.
+   Matches the script word for word apart from the brand spelling. US spellings (tons, labor) are the engines' output; captions use tonnes, labour.
+
+3) Draft-stage fix found by ASR: "Why coffee?" was transcribed by Whisper as "White coffee."; reworded to "Why does it work?".
+
+4) Levels (qa/loudness.txt, qa/clipping.txt): -15.0 LUFS integrated, true peak -1.4 dBFS, LRA 2.7 LU, sample peak -1.45 dBFS,
+   flat factor 0 (no clipped runs). The rustle, whoosh, seal click, cap ticks, crate thud and pops all sit between lines (audio/cues.json).

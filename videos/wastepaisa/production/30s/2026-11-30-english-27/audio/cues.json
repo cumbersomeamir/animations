@@ -1,0 +1,45 @@
+{
+ "sfx_cues": [
+  [
+   2.18,
+   "grounds settle (after \"sell\", before \"A Rotterdam farm\")"
+  ],
+  [
+   7.49,
+   "to the espresso machine (between lines)"
+  ],
+  [
+   11.51,
+   "bag sealed (between lines)"
+  ],
+  [
+   14.51,
+   "first caps push out (between lines)"
+  ],
+  [
+   17.42,
+   "crates land (between lines)"
+  ],
+  [
+   21.44,
+   "cost bar appears (between lines)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.17",
+  "input_tp": "-3.05",
+  "input_lra": "2.70",
+  "input_thresh": "-27.74",
+  "output_i": "-15.23",
+  "output_tp": "-1.50",
+  "output_lra": "2.50",
+  "output_thresh": "-25.80",
+  "normalization_type": "dynamic",
+  "target_offset": "0.23"
+ }
+}
