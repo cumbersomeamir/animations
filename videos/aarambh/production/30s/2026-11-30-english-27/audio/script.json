@@ -1,0 +1,49 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {},
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Lightning could burn a house down. Benjamin Franklin had a plan.",
+   "tts": "Lightning could burn a house down. Benjamin Franklin had a plan."
+  },
+  {
+   "id": "S2",
+   "start": 4.2,
+   "text": "Was lightning a giant electric spark?",
+   "tts": "Was lightning a giant electric spark?"
+  },
+  {
+   "id": "S3",
+   "start": 6.75,
+   "text": "In 1752, French experimenters tried his test: a tall iron rod drew sparks from a storm.",
+   "tts": "In seventeen fifty-two, French experimenters tried his test: a tall iron rod drew sparks from a storm."
+  },
+  {
+   "id": "S4",
+   "start": 14.1,
+   "text": "So he published how: a pointed rod above the roof, down into moist ground.",
+   "tts": "So he published how: a pointed rod above the roof, down into moist ground."
+  },
+  {
+   "id": "S5",
+   "start": 18.9,
+   "text": "Lightning follows the metal into the earth, not the house.",
+   "tts": "Lightning follows the metal into the earth, not the house."
+  },
+  {
+   "id": "S6",
+   "start": 22.3,
+   "text": "Lesson: when you can't stop a danger, give it a safe path.",
+   "tts": "Lesson: when you can't stop a danger, give it a safe path."
+  },
+  {
+   "id": "S7",
+   "start": 27.1,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

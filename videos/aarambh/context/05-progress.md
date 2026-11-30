@@ -215,3 +215,13 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
 - **Open:** a human listen.
 - **Read first next time:** 25 (incl. both addenda), then 11 and 40.
+
+## 2026-11-30: english-27 #01 (English; eighth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** batch 26 was complete and pushed (`581ed84`; its MP4 hash on the remote matches record 40), so nothing needed finishing; no batch-27 folder existed; 26 GB free disk.
+- **Topic replacement:** Emily Warren Roebling (suggested) is episode 16's subject and question, so, per the brief, the episode asks a substantially different question with a new person: how Benjamin Franklin gave lightning a safe path. Reasoning in 41.
+- `videos/aarambh/production/30s/2026-11-30-english-27/aarambh-30s-english27-01.mp4` (sha256 `65ca44153dfaeac812a3e6b48049da16e30b42fab5938922f1ad74584bc87daa`) and thumbnail = frame 0 (sha256 `a0f9acb6d41f73bf40d285ab97e4c576850e3dfda7a83b28876b72214f57aba5`).
+  - Frame 0: the Duplessis portrait beside a house at night whose pointed rod takes a strike into the ground, "GIVE LIGHTNING / A PATH".
+  - Story: a bolt beside a tabletop spark, "?" → his real 1751 plate, Fig. 9 the sentry box circled, 1752 / FRANCE → the Marly rod draws sparks → the 1753 diagram (6–8 ft above the roof, 3–4 ft in moist ground) → the strike runs down the rod into the earth, SAFE → lesson "give it a safe path" (gutter and rod) → Aarambh CTA.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
+- **Open:** a human listen.
+- **Read first next time:** 25 (incl. both addenda), then 11 and 41.
