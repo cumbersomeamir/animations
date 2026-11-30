@@ -1,0 +1,176 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "A thousand-degree fire. Ten minutes. Still walking.",
+   "cues": [
+    [
+     "1,000°C FIRE. 10 MINUTES.",
+     "STILL WALKING."
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 3.33,
+   "say": "Engineers in China tested this robot dog last week.",
+   "cues": [
+    [
+     "Engineers in China tested",
+     "this robot dog last week."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 7.23,
+   "say": "Its battery could explode near 200 degrees. So how?",
+   "cues": [
+    [
+     "Its battery could explode",
+     "near 200 degrees. So how?"
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 11.1,
+   "say": "A suit just six millimeters thick, borrowed from rocket heat shields.",
+   "cues": [
+    [
+     "A suit just 6 mm thick,",
+     "borrowed from rocket heat shields."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 15.4,
+   "say": "Its layers reflect heat, block it, and char to soak it up.",
+   "cues": [
+    [
+     "Its layers reflect heat, block it,",
+     "and char to soak it up."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 19.07,
+   "say": "After ten minutes, the battery bay sat near 45 degrees.",
+   "cues": [
+    [
+     "After 10 minutes, the battery",
+     "bay sat near 45 degrees."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 23.1,
+   "say": "Next, they want the same fabric on firefighters.",
+   "cues": [
+    [
+     "Next, they want the same",
+     "fabric on firefighters."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 26.0,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 3.23,
+   "beat": "first frame / hook: low angle — a suited paper robot dog walks out of tall flames, embers flying; \"1,000°C FIRE. 10 MINUTES. / STILL WALKING.\""
+  },
+  {
+   "id": "S2",
+   "in": 3.23,
+   "out": 7.13,
+   "beat": "wide: fire-station yard (brick wall, steps), the burning pile; the dog walks through; \"≈ 1,000 °C · 10 min\" + developer chip"
+  },
+  {
+   "id": "S3",
+   "in": 7.13,
+   "out": 11.0,
+   "beat": "x-ray: the suit turns translucent, the battery pack glows and flashes red at \"200\"; \"Li-ion danger ≈ 200 °C\""
+  },
+  {
+   "id": "S4",
+   "in": 11.0,
+   "out": 15.3,
+   "beat": "suit swatch with a 6 mm ruler; a generic heavy-lift rocket rises behind; \"a 6 mm suit\" + Long March 5 chip"
+  },
+  {
+   "id": "S5",
+   "in": 15.3,
+   "out": 18.97,
+   "beat": "layered cutaway beside the fire: heat arrows in; gold arrows reflected at the foil; the leak arrow shrinks; the char layer glows; \"reflect · block · char\""
+  },
+  {
+   "id": "S6",
+   "in": 18.97,
+   "out": 23.0,
+   "beat": "two thermometers: outside rises to the top; battery bay stays low; \"battery bay ≈ 45 °C\" + motors chip"
+  },
+  {
+   "id": "S7",
+   "in": 23.0,
+   "out": 25.9,
+   "beat": "payoff: a firefighter in the same silver fabric stands beside the dog; \"next: firefighters' gear\" + rubber-feet chip"
+  },
+  {
+   "id": "S8",
+   "in": 25.9,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "labTest": 4.6,
+  "labBat": 8.75,
+  "lab6": 11.9,
+  "rocket": 13.6,
+  "reflect": 15.95,
+  "block": 17.05,
+  "char": 17.85,
+  "lab45": 21.6,
+  "ff": 23.7,
+  "labFF": 24.2,
+  "sign": 26.15
+ }
+}

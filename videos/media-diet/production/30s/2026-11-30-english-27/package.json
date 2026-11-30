@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english27-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: how a 6 mm rocket-derived suit kept a robot dog's battery near 45 \u00b0C in a 1,000 \u00b0C fire (25 Nov 2026)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}

@@ -520,3 +520,12 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   commits pushed from the RAM clone.
 - Unresolved: not yet watched or listened to by a human. Disk checkout /home/user/animations stays at 62dc6a7 (behind; ~14 MB free —
   never fetch into it). /dev/shm is wiped on restart: resume by re-cloning (sparse, blob-less) into RAM. Earlier outputs and caches untouched.
+
+## Checkpoint 2026-11-30 — english-27 / batch 27 (authorised 30 Nov; topic + sources recorded; rendering in RAM)
+- Start state: container restarted (RAM empty), root disk ~11.8 MB; remote tip eb215d3 (batch 26 delivered, complete — nothing to finish);
+  no batch-27 output anywhere. Disk checkout untouched.
+- Candidates: fire-suit robot dog (test 25 Nov 2026; Science and Technology Daily via IT之家 26 Nov; SCMP 27 Nov) → chosen (dramatic,
+  measured inside-vs-outside result); JAXA LUPEX tracked rover (29 Nov) → rejected (measurement doesn't show the mechanism); Empa net
+  (10 Nov) outside window. Record context/42; SOURCES.md; log row in context/11 (in progress).
+- Script 75 words / 26.7 s (Whisper-exact). Scene: paper fire-station yard with animated flames, suited robot dog, x-ray battery, 6 mm
+  swatch + rocket, layered cutaway, thermometers, firefighter. Next: render, chunk check, build, sheets, thumbnail, QA.md, push, attach.
