@@ -117,9 +117,11 @@
   unverifiable figures excluded, no campaign results; original map-table props; new camera grammar: map-table macro; frame 0 =
   thumbnail; render 2 after a review (map grows out of the guide; continuous tyre swap); sha256 c5276aef; context/42).
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
-- English-27 (batch27 2026-11-30-english-27) IN PROGRESS `production/30s/2026-11-30-english-27/werbens-30s-english27-01.mp4`
+- English-27 (batch27 2026-11-30-english-27) DELIVERED `production/30s/2026-11-30-english-27/werbens-30s-english27-01.mp4`
   + thumbnail (how Old Spice turned comments into personal video replies, 2010: writers picked comments and wrote answers, the ad's
   star read them on camera, many took 10–15 minutes, big names first to spread the word and invite comments, 186 replies in 2½ days;
-  "THE AD REPLIED?"; not covered before — scoped to the response loop, distinct from #25 Wrapped and #27 Share a Coke; W+K work page
-  + D&AD case study/archive, no metrics; original reply-studio props; new camera grammar "follow one comment"; context/43).
-  Done: research, brand re-check, script, narration + timing, audio, scene, stills. Next: DOM QA, thumbnail, full render, review, QA.md, push.
+  "THE AD REPLIED?"; not covered before — scoped to the response loop; W+K work page + D&AD case study/archive, no metrics; original
+  reply-studio props; new camera grammar "follow one comment"; frame 0 = thumbnail; render 2 after a review (comment-wall camera
+  below the label band); sha256 691a4def; context/43). Note: checkpoint 4aac942 committed `build/` by mistake (project .gitignore
+  not copied); untracked in e9eb332 — always copy `.gitignore` with the skeleton.
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.

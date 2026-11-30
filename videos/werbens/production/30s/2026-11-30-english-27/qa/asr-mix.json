@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        2.06
+      ],
+      "script": "What if an ad answered your comment?",
+      "heard": "What if an ad answered your comment?",
+      "words": "7/7"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        2.1,
+        6.43
+      ],
+      "script": "In 2010, Old Spice did, with personal video replies.",
+      "heard": "In 2010, Old Spice did, with personal video replies.",
+      "words": "8/8"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        6.45,
+        11.35
+      ],
+      "script": "Writers picked comments, wrote answers, and the ad's star read them on camera.",
+      "heard": "Writers picked comments, wrote answers, and the ad star read them on camera.",
+      "words": "12/13"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        11.35,
+        14.28
+      ],
+      "script": "Many took 10 to 15 minutes, start to finish.",
+      "heard": "Many took 10 to 15 minutes, start to finish.",
+      "words": "7/7"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        14.3,
+        18.3
+      ],
+      "script": "Big names came first, to spread the word and invite comments.",
+      "heard": "Big names came first to spread the word and invite comments.",
+      "words": "11/11"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        18.15,
+        21.97
+      ],
+      "script": "They made 186 replies in two and a half days.",
+      "heard": "They made 186 replies in two and a half days.",
+      "words": "9/9"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        22,
+        25.94
+      ],
+      "script": "Answer fast, in public, and every reply invites more.",
+      "heard": "Answer fast in public, and every reply invites more.",
+      "words": "9/9"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "What if an ad answered your comment? In 2010, Old Spice did, with personal video replies. Writers picked comments, wrote answers, and the ad star read them on camera. Many took 10 to 15 minutes, start to finish. Big names came first to spread the word and invite comments. They made 186 replies in 2 and a half days. Answer fast in public, and every reply invites more. Follow Wurbins to decode how brands sell."
+}
