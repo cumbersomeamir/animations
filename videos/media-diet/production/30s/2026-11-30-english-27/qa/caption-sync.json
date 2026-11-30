@@ -1,0 +1,122 @@
+[
+ {
+  "line": "V1",
+  "text": "1,000°C FIRE. 10 MINUTES. / STILL WALKING.",
+  "cue": [
+   0.0,
+   3.23
+  ],
+  "speech": [
+   0.071,
+   2.954
+  ],
+  "lead_s": 0.071,
+  "tail_s": 0.276,
+  "ok": true
+ },
+ {
+  "line": "V2",
+  "text": "Engineers in China tested / this robot dog last week.",
+  "cue": [
+   3.25,
+   7.13
+  ],
+  "speech": [
+   3.351,
+   6.843
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.287,
+  "ok": true
+ },
+ {
+  "line": "V3",
+  "text": "Its battery could explode / near 200 degrees. So how?",
+  "cue": [
+   7.15,
+   11.0
+  ],
+  "speech": [
+   7.251,
+   10.727
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.273,
+  "ok": true
+ },
+ {
+  "line": "V4",
+  "text": "A suit just 6 mm thick, / borrowed from rocket heat shields.",
+  "cue": [
+   11.02,
+   15.3
+  ],
+  "speech": [
+   11.121,
+   15.023
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.277,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "Its layers reflect heat, block it, / and char to soak it up.",
+  "cue": [
+   15.32,
+   18.97
+  ],
+  "speech": [
+   15.421,
+   18.608
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.362,
+  "ok": true
+ },
+ {
+  "line": "V6",
+  "text": "After 10 minutes, the battery / bay sat near 45 degrees.",
+  "cue": [
+   18.99,
+   23.0
+  ],
+  "speech": [
+   19.091,
+   22.722
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.278,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "Next, they want the same / fabric on firefighters.",
+  "cue": [
+   23.02,
+   25.9
+  ],
+  "speech": [
+   23.121,
+   25.578
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.322,
+  "ok": true
+ },
+ {
+  "line": "V8",
+  "text": "Follow Media Diet for the / physics behind the headlines.",
+  "cue": [
+   25.92,
+   29.423
+  ],
+  "speech": [
+   26.054,
+   29.076
+  ],
+  "lead_s": 0.134,
+  "tail_s": 0.347,
+  "ok": true
+ }
+]

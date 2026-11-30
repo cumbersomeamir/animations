@@ -1,0 +1,89 @@
+{
+ "engine": "faster-whisper 1.1.1, model Systran/faster-whisper-medium (int8, CPU), language=en",
+ "transcript_full_pass": "A thousand-degree fire, ten minutes still walking. Engineers in China tested this robot dog last week. Its battery could explode near 200 degrees. So how? A suit just six millimeters thick, borrowed from rocket heat shields. Its layers reflect heat, block it, and char to soak it up. After ten minutes, the battery bay sat near 45 degrees. Next, they want the same fabric on firefighters. Follow Media Diet for the physics behind the headlines. You",
+ "recall_full_pass": 1.0,
+ "lines": [
+  {
+   "id": "V1",
+   "window": [
+    0.05,
+    3.0
+   ],
+   "transcript": "A thousand-degree fire, ten minutes still walking.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V2",
+   "window": [
+    3.33,
+    6.9
+   ],
+   "transcript": "Engineers in China tested this robot dog last week.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V3",
+   "window": [
+    7.23,
+    10.77
+   ],
+   "transcript": "Its battery could explode near 200 degrees. So how?",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V4",
+   "window": [
+    11.1,
+    15.07
+   ],
+   "transcript": "A suit just 6 millimeters thick, borrowed from rocket heat shields.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V5",
+   "window": [
+    15.4,
+    18.74
+   ],
+   "transcript": "Its layers reflect heat, block it, and char to soak it up.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V6",
+   "window": [
+    19.07,
+    22.77
+   ],
+   "transcript": "After 10 minutes, the battery bay sat near 45 degrees.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V7",
+   "window": [
+    23.1,
+    25.63
+   ],
+   "transcript": "Next, they want the same fabric on firefighters.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V8",
+   "window": [
+    26.0,
+    29.12
+   ],
+   "transcript": "Follow Media Diet for the physics behind the headlines.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  }
+ ],
+ "transcript": "A thousand-degree fire, ten minutes still walking. Engineers in China tested this robot dog last week. Its battery could explode near 200 degrees. So how? A suit just 6 millimeters thick, borrowed from rocket heat shields. Its layers reflect heat, block it, and char to soak it up. After 10 minutes, the battery bay sat near 45 degrees. Next, they want the same fabric on firefighters. Follow Media Diet for the physics behind the headlines.",
+ "recall_overall": 1.0
+}

@@ -529,3 +529,15 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   (10 Nov) outside window. Record context/42; SOURCES.md; log row in context/11 (in progress).
 - Script 75 words / 26.7 s (Whisper-exact). Scene: paper fire-station yard with animated flames, suited robot dog, x-ray battery, 6 mm
   swatch + rocket, layered cutaway, thermometers, firefighter. Next: render, chunk check, build, sheets, thumbnail, QA.md, push, attach.
+
+## Checkpoint 2026-11-30 — english-27 / batch 27 delivered (produced and staged in RAM)
+- production/30s/2026-11-30-english-27/media-diet-30s-english27-01.mp4 (SHA-256 a3d7767209ba58241795e702b784ba4bf3bc98389a0098ede6ec9271bb5a9fc0,
+  25.1 MB, CRF 20) + thumbnail-english27-01.jpg (= frame 0); record context/42; context/11 log row → delivered; QA.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.1 LUFS /
+  −1.8 dBTP; captions y 372–488, x 191–887; labels y 1341–1476; 0 violations; caption↔speech 8/8; Whisper 1.0 full + per line;
+  14 chunk starts continuous; contact sheets inspected (JPEG previews).
+- Commands (in /dev/shm/repo27/videos/media-diet/production/30s/2026-11-30-english-27): `TMPDIR=/dev/shm/md-e27/tmp bash build/render_chunks.sh …`
+  (3 workers) → `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs /dev/shm/md-e27/thumbnail-english27-01.png` → JPEG q2;
+  commits pushed from the RAM clone.
+- Unresolved: not yet watched or listened to by a human. Disk checkout /home/user/animations stays at 62dc6a7 (behind; ~11 MB free —
+  never fetch into it). /dev/shm is wiped on restart: resume by re-cloning (sparse, blob-less) into RAM. Earlier outputs and caches untouched.
