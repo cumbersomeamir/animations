@@ -58,4 +58,9 @@ facade sketches and match lines, all phone screens (EXAMPLE; generic, not Google
 Thumbnail: the hook scene + "WRONG / WAY?".
 
 ## QA / status
-- IN PROGRESS (2026-12-01): stage, narration, score written; stills checked; full render running.
+- DELIVERED (2026-12-01): production/30s/2026-12-01-english-28/ideaverse-30s-english28-01.mp4, sha256
+  4c8da47ccf9eee1cb66f32873553458ad6e8902ffd047ace9fa8712589ca68e3; thumbnail sha256 56a1a091…3e44. Details: that folder's QA.md + qa/.
+- 30.000 s, 900 frames, H.264 High yuv420p 1080x1920 30 fps + AAC-LC 48 kHz stereo; full decode OK; −15.0 LUFS / −2.7 dBTP.
+- ASR (base.en, final MP4): all 7 lines MATCH; no word outside a caption that shows it; caption pill x 104..896 y 282..458 SPEC PASS.
+- Fixed after the full render: caption boundary 23.38 → 23.25 s ("then" heard at 23.33 s); frames 693–705 re-rendered.
+- Not performed: listening by ear (ASR/loudness/spectrum only).

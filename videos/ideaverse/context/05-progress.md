@@ -268,7 +268,9 @@
 - Checks: full decode OK; ASR all 7 lines MATCH, no word outside its caption; caption SPEC PASS; earlier MP4s unchanged.
 
 ---
-# CURRENT — english-28 (2026-12-01, batch28) — IN PROGRESS
-- Proposed semantic photo search = repeat of english09-01 → Maps blue dot + camera calibration (record context/43). Stage
-  src/stage/bluedot.js; 7 narration clips ASR-verified; score written; icon re-checked; full render running.
-- Next: encode, caplog, thumb, mix/master/mux, qa.sh, review, QA.md, commit, push, attach.
+# CURRENT — english-28 (2026-12-01, batch28) — DELIVERED
+- Proposed semantic photo search = repeat of english09-01 → Maps blue dot + camera calibration (record context/43).
+  production/30s/2026-12-01-english-28/ideaverse-30s-english28-01.mp4 (sha256 4c8da47c…68e3) + thumbnail; QA.md + qa/.
+- Frames: 900 full render + re-render 693–705 (caption boundary 23.38 → 23.25 s).
+- Checks: full decode OK; ASR all 7 lines MATCH, no word outside its caption; caption SPEC PASS; 33 earlier MP4s unchanged.
+- Next: wait for the next batch brief.
