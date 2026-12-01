@@ -1,0 +1,65 @@
+{
+ "engine": "kokoro-onnx 0.6.1 / kokoro-v1.0.onnx",
+ "voice": "af_bella*0.7+am_puck*0.3",
+ "speed": 0.98,
+ "lang": "en-us",
+ "sentences": [
+  {
+   "i": 0,
+   "say": "TB medicine takes months. What if the plate is empty?",
+   "dur": 3.28,
+   "file": "audio/voice/s00.wav",
+   "sr": 24000
+  },
+  {
+   "i": 1,
+   "say": "India has about a quarter of the world's TB cases.",
+   "dur": 3.017,
+   "file": "audio/voice/s01.wav",
+   "sr": 24000
+  },
+  {
+   "i": 2,
+   "say": "And poor nutrition weakens the body's defences.",
+   "dur": 2.828,
+   "file": "audio/voice/s02.wav",
+   "sr": 24000
+  },
+  {
+   "i": 3,
+   "say": "So can food help?",
+   "dur": 1.012,
+   "file": "audio/voice/s03.wav",
+   "sr": 24000
+  },
+  {
+   "i": 4,
+   "say": "In a Jharkhand trial, patients' families got monthly food rations.",
+   "dur": 4.052,
+   "file": "audio/voice/s04.wav",
+   "sr": 24000
+  },
+  {
+   "i": 5,
+   "say": "New TB cases among them fell by over a third.",
+   "dur": 3.027,
+   "file": "audio/voice/s05.wav",
+   "sr": 24000
+  },
+  {
+   "i": 6,
+   "say": "So alongside treatment, fund a food basket through India's Ni-kshay Mitra scheme.",
+   "tts": "So alongside treatment, fund a food basket through India's Nikshay Mitra scheme.",
+   "dur": 4.84,
+   "file": "audio/voice/s06.wav",
+   "sr": 24000
+  },
+  {
+   "i": 7,
+   "say": "To donate essentials in Lucknow, download Help.",
+   "dur": 2.568,
+   "file": "audio/voice/s07.wav",
+   "sr": 24000
+  }
+ ]
+}

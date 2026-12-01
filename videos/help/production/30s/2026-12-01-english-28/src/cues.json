@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  4.0,
+  7.6,
+  11.05,
+  12.7,
+  17.35,
+  21.0,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_plate": [
+   0.0,
+   3.7
+  ],
+  "B_quarter": [
+   3.7,
+   7.3
+  ],
+  "C_defence": [
+   7.3,
+   10.75
+  ],
+  "D_question": [
+   10.75,
+   12.4
+  ],
+  "E_trial": [
+   12.4,
+   17.05
+  ],
+  "F_result": [
+   17.05,
+   20.7
+  ],
+  "G_payoff": [
+   20.7,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "months": 1.26,
+  "plate": 2.37,
+  "empty": 2.82,
+  "india": 3.99,
+  "quarter": 5.04,
+  "world": 5.61,
+  "cases": 6.39,
+  "poor": 7.74,
+  "nutrition": 7.98,
+  "weakens": 8.73,
+  "defences": 9.72,
+  "food": 11.43,
+  "help": 11.7,
+  "jharkhand": 12.87,
+  "trial": 13.32,
+  "families": 14.55,
+  "monthly": 15.33,
+  "rations": 16.08,
+  "new": 17.34,
+  "cases2": 18.03,
+  "fell": 19.2,
+  "third": 19.92,
+  "alongside": 21.21,
+  "treatment": 21.9,
+  "fund": 22.71,
+  "basket": 23.37,
+  "india2": 24.15,
+  "mitra": 24.66,
+  "scheme": 25.41,
+  "done": 26.2,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Replacement topic (proposal = a donated bicycle needs a repair budget: fit = english-23 wheelchair fit, running budget beyond the donated object = english-25 pot vs staples/fuel; bicycles to reach school = hindi-04/english-06): food support during TB treatment (WHO TB fact sheet 2026; RATIONS trial, Lancet 2023; Ni-kshay Mitra guidance 2026). frame0 = a medicine blister and a 4-6 MONTHS tear-off calendar beside an empty steel plate + TB MEDICINE, EMPTY PLATE, lamps full, voice at 0.1 s; 0-3.7 hook, 3.7-10.75 superhook (India ~1/4 of world TB; poor nutrition weakens defences), 10.75-12.4 question, 12.4-20.7 proof (Jharkhand trial: families' monthly rations; new cases over a third fewer), 20.7-26.9 payoff (alongside treatment, fund a food basket via Ni-kshay Mitra), 26.9-30 CTA. Setting: a home table, then a family's doorstep (not english-27's water corner)."
+}

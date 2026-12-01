@@ -396,3 +396,14 @@ icon should be taken from play store or app store"
   final MP4 audio (`qa/asr-cta-window.txt`) rather than changing the mix.
 - Medical terms outside the small ASR vocabulary ("dengue" → "dang") are not a voice fault if Kokoro's phonemes are right (dˈɛŋɡi); record it.
 - Fixed the README record pointers of english-21…26 (they all said `33-…`); each README now points to its own record (34–39).
+
+## Update 2026-12-01 (batch 28) — english-28 lessons
+- Topic gate: "a donated object needs a repair/upkeep budget" is english-25's core question (pot → staples and fuel); "fit" of a mobility aid is
+  english-23's; bicycles for school travel = hindi-04/english-06 — replace such proposals. Food support during TB treatment (RATIONS trial; Ni-kshay
+  Mitra family food baskets) now covered by english-28.
+- When the brief asks for "a real verified donation programme", a government community-donor scheme with a current guidance document (Ni-kshay Mitra
+  2026) can carry the payoff; quote what donors actually do (fund baskets through the district) and do not imply the app is part of it.
+- Hyphenated proper names change Kokoro's phonemes ("Ni-kshay" → "nai-kay-shay"): check phonemes for every name and use an unhyphenated voice-only
+  spelling; captions keep the official form.
+- Draft the script against measured TTS durations first: the first draft ran 26.7 s of speech; ≤ 24.7 s leaves the 0.6 s gaps and a CTA ending ≤ 29.7 s.
+- Trial results: put the raw rates and the relative change on the chart and say a safe rounded phrase ("over a third" for 39–48%).
