@@ -4,6 +4,65 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-01 (english-28, batch 28): "Salary: cash only?": cash wages are legal; the wage slip and the 7th are not optional
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at 202261d
+  - **no batch-28 folder or file locally or remotely**; no render process active; disk 26 GB free
+- **Topic:** new (no wage episode in 01–27); used as given. Record:
+  `context/episodes/2026-12-01-english28-cash-wages-slip.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and thumbnail are
+  committed.
+
+### Verified facts (details: `production/30s/2026-12-01-english-28/notes/LEGAL-SOURCES.md`)
+- **Code on Wages, 2019** (text as passed by Lok Sabha, Bill 184-C, sha256 a87a31ca…3a838f; the Rajya Sabha passed it
+  unamended; assent 8 Aug 2019):
+  - s.15 cash, cheque, bank credit or electronic mode; proviso: notified establishments pay only by cheque or bank
+  - s.17(1)(iv) monthly wages before the 7th day of the next month expires
+  - s.50(3) wage slips (s.50(4): exemption for ≤ 5 agricultural/domestic workers)
+  - s.25 Chapter III doesn't apply to Government establishments unless notified
+- **Commencement:** S.O. 5322(E), 21 Nov 2025 (ss.1–41, 43–66 …), read from the Puducherry Gazette republication
+  (sha256 9e9c7032…40fc09).
+- **Wages (Central) Rules 2026:** G.S.R. 343(E), 8 May 2026 (central sphere; payslip formats), via the PRS review.
+  The Gazette text was not read.
+- **India Code:** the PDF was refused (403). Checkpoint: read the consolidated text when reachable.
+
+### Creative decisions
+- **Frame zero = thumbnail:** a kraft SALARY envelope with ₹ notes and a red CASH ONLY stamp on a desk under a warm
+  spotlight; "SALARY: CASH ONLY?"
+- **Distinction:** the way you are paid (cash is legal) vs the proof and timing (a slip is required; pay by the 7th).
+- **Beats:**
+  - bank card refused ✕, envelope thump
+  - INDIA / CODE ON WAGES stamp
+  - four mode tiles, cash glowing (CASH IS LEGAL)
+  - workplace with a BANK ONLY notice; cash bounces off, bank goes in (UNLESS NOTIFIED)
+  - the slip rises out of the envelope and is clipped on (WAGE SLIP, ALWAYS)
+  - calendar flips, the 7th circled (BY THE 7TH)
+  - three monthly envelopes with slips (ASK FOR THE SLIP)
+  - unchanged CTA
+- **Narration:** 22.5 s of speech. Mix gain 7.0 dB (the pre-render mix measured −16.6 LUFS at 6.4 dB).
+- **Stills fixes:**
+  - the CASH ONLY stamp collided with "SALARY" and the envelope edge
+  - the payoff envelopes were too small, then overlapped
+  - blank beats at the stamp → modes cut (tiles now start at 6.85) and the due → payoff cut (first envelope at 21.7)
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-01-english-28/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+node render.cjs stills $S/st28 <times>
+node render.cjs thumb .. courtlens-30s-english28-01-thumbnail.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build28 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english28-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english28-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english28-01.mp4 ../courtlens-30s-english28-01-thumbnail.png ../qa/frame-zero.jpg 230 470 470 545
+```
+
+### Next
+- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+
 ## Round 2026-11-30 (english-27, batch 27): "Your balance: −₹500?": a minimum-balance fine can't push you below zero
 
 ### Status

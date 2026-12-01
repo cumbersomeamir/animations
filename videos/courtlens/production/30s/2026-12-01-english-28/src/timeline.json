@@ -1,0 +1,183 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l1",
+   "start": 0.05
+  },
+  {
+   "id": "l2",
+   "start": 1.75
+  },
+  {
+   "id": "l3",
+   "start": 5.35
+  },
+  {
+   "id": "l4",
+   "start": 7.15
+  },
+  {
+   "id": "l5",
+   "start": 9.85
+  },
+  {
+   "id": "l6",
+   "start": 14.15
+  },
+  {
+   "id": "l7",
+   "start": 17.3
+  },
+  {
+   "id": "l8",
+   "start": 21.95
+  },
+  {
+   "id": "l9",
+   "start": 26.95
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 1.6,
+   "text": "SALARY: CASH ONLY?",
+   "hl": [
+    "CASH",
+    "ONLY?"
+   ],
+   "hook": true
+  },
+  {
+   "start": 1.6,
+   "end": 3.85,
+   "text": "Your boss says: no bank transfer,",
+   "hl": [
+    "no",
+    "bank"
+   ]
+  },
+  {
+   "start": 3.85,
+   "end": 5.2,
+   "text": "cash or nothing.",
+   "hl": [
+    "nothing."
+   ]
+  },
+  {
+   "start": 5.2,
+   "end": 7.0,
+   "text": "India's new wage code says:",
+   "hl": [
+    "wage",
+    "code"
+   ]
+  },
+  {
+   "start": 7.0,
+   "end": 9.7,
+   "text": "cash is a legal way to pay wages,",
+   "hl": [
+    "legal"
+   ]
+  },
+  {
+   "start": 9.7,
+   "end": 12.3,
+   "text": "unless the government notifies your workplace",
+   "hl": [
+    "notifies"
+   ]
+  },
+  {
+   "start": 12.3,
+   "end": 14.0,
+   "text": "for bank-only pay.",
+   "hl": [
+    "bank-only"
+   ]
+  },
+  {
+   "start": 14.0,
+   "end": 17.15,
+   "text": "Cash or not, they must give you a wage slip.",
+   "hl": [
+    "wage",
+    "slip."
+   ]
+  },
+  {
+   "start": 17.15,
+   "end": 21.8,
+   "text": "And monthly pay is due by the 7th of the next month.",
+   "hl": [
+    "7th"
+   ]
+  },
+  {
+   "start": 21.8,
+   "end": 23.05,
+   "text": "Paid in cash?",
+   "hl": [
+    "cash?"
+   ]
+  },
+  {
+   "start": 23.05,
+   "end": 26.75,
+   "text": "Ask for your wage slip, every month.",
+   "hl": [
+    "wage",
+    "slip,"
+   ]
+  },
+  {
+   "start": 26.75,
+   "end": 30.0,
+   "text": "Follow Courtlens for everyday Indian law, explained.",
+   "hl": [
+    "Courtlens"
+   ]
+  }
+ ],
+ "events": {
+  "v2c": 1.6,
+  "bankIn": 2.6,
+  "bankX": 3.05,
+  "thump": 4.0,
+  "v3": 5.2,
+  "stamp": 5.45,
+  "v4": 7.0,
+  "t1": 6.85,
+  "t2": 7.2,
+  "t3": 7.45,
+  "t4": 7.7,
+  "cashOK": 7.85,
+  "legalLab": 8.6,
+  "v5": 9.7,
+  "notice": 10.85,
+  "tokens": 11.4,
+  "block": 12.5,
+  "notifLab": 13.05,
+  "v6": 14.0,
+  "slip": 15.2,
+  "clip": 16.0,
+  "slipLab": 16.35,
+  "v7": 17.15,
+  "flip": 17.55,
+  "seven": 19.2,
+  "dueLab": 19.75,
+  "v8": 21.8,
+  "env1": 21.7,
+  "env2": 23.1,
+  "env3": 24.1,
+  "askLab": 24.6,
+  "v9": 26.75
+ }
+}
