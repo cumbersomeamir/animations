@@ -1,0 +1,233 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.6,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.235,
+      "text": "Who turns the water off?",
+      "words": 5,
+      "words_per_s": 4.22,
+      "voice_over_bed_db": 18.5
+    },
+    {
+      "id": "l02",
+      "start": 2.3,
+      "end": 5.194,
+      "text": "Flush, and it refills, then stops at the same line.",
+      "words": 10,
+      "words_per_s": 3.46,
+      "voice_over_bed_db": 16.3
+    },
+    {
+      "id": "l03",
+      "start": 5.55,
+      "end": 8.191,
+      "text": "Inside, a hollow float rides up with the water.",
+      "words": 9,
+      "words_per_s": 3.41,
+      "voice_over_bed_db": 17.5
+    },
+    {
+      "id": "l04",
+      "start": 8.55,
+      "end": 10.751,
+      "text": "It sits on a long arm hinged at the valve.",
+      "words": 10,
+      "words_per_s": 4.54,
+      "voice_over_bed_db": 17.7
+    },
+    {
+      "id": "l05",
+      "start": 11.2,
+      "end": 13.965,
+      "text": "The other end presses a small plunger with a washer.",
+      "words": 10,
+      "words_per_s": 3.62,
+      "voice_over_bed_db": 16.5
+    },
+    {
+      "id": "l06",
+      "start": 14.4,
+      "end": 17.345,
+      "text": "As the float rises, the washer closes the inlet.",
+      "words": 9,
+      "words_per_s": 3.06,
+      "voice_over_bed_db": 17.0
+    },
+    {
+      "id": "l07",
+      "start": 17.8,
+      "end": 20.7,
+      "text": "The long arm gives it leverage against the water pressure.",
+      "words": 10,
+      "words_per_s": 3.45,
+      "voice_over_bed_db": 17.2
+    },
+    {
+      "id": "l08",
+      "start": 21.2,
+      "end": 25.952,
+      "text": "Flush, the float drops, and water flows. Set it lower, and the tank fills less.",
+      "words": 15,
+      "words_per_s": 3.16,
+      "voice_over_bed_db": 16.0
+    },
+    {
+      "id": "l09",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 87,
+  "speech_s": 25.57,
+  "overall_words_per_s": 2.9,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "beat": 0.0,
+      "sfx": "filling, slowing to a stop (frame 0)"
+    },
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 1.48,
+      "beat": 2.96,
+      "sfx": "giant valve shuts (frame-0 hook)"
+    },
+    {
+      "t": 2.3,
+      "beat": 4.6,
+      "sfx": "flush lever"
+    },
+    {
+      "t": 2.42,
+      "beat": 4.84,
+      "sfx": "small cistern flushes"
+    },
+    {
+      "t": 3.0,
+      "beat": 6.0,
+      "sfx": "small cistern refills and stops"
+    },
+    {
+      "t": 4.68,
+      "beat": 9.36,
+      "sfx": "small valve shuts"
+    },
+    {
+      "t": 5.15,
+      "beat": 10.3,
+      "sfx": "cut to the giant cistern (ends before l03)"
+    },
+    {
+      "t": 5.4,
+      "beat": 10.8,
+      "sfx": "filling (float rising)"
+    },
+    {
+      "t": 6.32,
+      "beat": 12.64,
+      "sfx": "hollow float tag"
+    },
+    {
+      "t": 9.08,
+      "beat": 18.16,
+      "sfx": "long arm tag"
+    },
+    {
+      "t": 9.88,
+      "beat": 19.76,
+      "sfx": "hinge tag"
+    },
+    {
+      "t": 12.63,
+      "beat": 25.26,
+      "sfx": "plunger tag"
+    },
+    {
+      "t": 13.41,
+      "beat": 26.82,
+      "sfx": "washer tag"
+    },
+    {
+      "t": 14.25,
+      "beat": 28.5,
+      "sfx": "valve closing, flow stops"
+    },
+    {
+      "t": 16.51,
+      "beat": 33.02,
+      "sfx": "washer closes the inlet"
+    },
+    {
+      "t": 18.16,
+      "beat": 36.32,
+      "sfx": "small lift arrow"
+    },
+    {
+      "t": 18.88,
+      "beat": 37.76,
+      "sfx": "big push arrow"
+    },
+    {
+      "t": 19.82,
+      "beat": 39.64,
+      "sfx": "water pressure arrow"
+    },
+    {
+      "t": 21.2,
+      "beat": 42.4,
+      "sfx": "flush"
+    },
+    {
+      "t": 21.25,
+      "beat": 42.5,
+      "sfx": "tank empties"
+    },
+    {
+      "t": 21.7,
+      "beat": 43.4,
+      "sfx": "refill after the flush, stops at the lower level"
+    },
+    {
+      "t": 24.02,
+      "beat": 48.04,
+      "sfx": "arm joint set lower"
+    },
+    {
+      "t": 24.26,
+      "beat": 48.52,
+      "sfx": "lower tag"
+    },
+    {
+      "t": 25.73,
+      "beat": 51.46,
+      "sfx": "valve shuts at the lower level"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.495,
+  "voice_gain": 1.0
+}

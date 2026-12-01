@@ -19,7 +19,7 @@ for lid, s in START.items():   # no overlaps, >= 0.15 s gap
 
 W = {"off": ("l01", 4), "flush": ("l02", 0), "refills": ("l02", 3), "then": ("l02", 4), "same": ("l02", 8), "line": ("l02", 9),
      "hollow": ("l03", 2), "float3": ("l03", 3), "rides": ("l03", 4), "long4": ("l04", 4), "arm4": ("l04", 5), "hinged": ("l04", 6), "valve": ("l04", 9),
-     "other": ("l05", 1), "presses": ("l05", 3), "small": ("l05", 5), "plunger": ("l05", 6), "washer5": ("l05", 9),
+     "other": ("l05", 1), "presses": ("l05", 3), "a5": ("l05", 4), "small": ("l05", 5), "plunger": ("l05", 6), "washer5": ("l05", 9),
      "rises": ("l06", 3), "washer6": ("l06", 5), "closes": ("l06", 6), "inlet": ("l06", 8),
      "long7": ("l07", 1), "leverage": ("l07", 5), "against": ("l07", 6), "water7": ("l07", 8), "pressure": ("l07", 9),
      "flush8": ("l08", 0), "drops": ("l08", 3), "flows": ("l08", 6), "set": ("l08", 7), "lower": ("l08", 9), "tank": ("l08", 12), "fills": ("l08", 13), "less": ("l08", 14)}
@@ -35,8 +35,8 @@ caps = [
     C(T["then"], 5.4, [("then stops at", 0)], [("the ", 0), ("same line.", 1)]),
     C(5.55, 8.4, [("Inside, a ", 0), ("hollow float", 1)], [("rides up with the water.", 0)]),
     C(8.55, 11.05, [("It sits on a ", 0), ("long arm", 1)], [("hinged at the valve.", 0)]),
-    C(11.2, T["small"] - 0.07, [("The other end presses", 0)]),
-    C(T["small"] - 0.07, 14.25, [("a small ", 0), ("plunger", 1)], [("with a ", 0), ("washer.", 1)]),
+    C(11.2, T["a5"], [("The other end presses", 0)]),
+    C(T["a5"], 14.25, [("a small ", 0), ("plunger", 1)], [("with a ", 0), ("washer.", 1)]),
     C(14.4, 17.65, [("As the float rises, the", 0)], [("washer ", 0), ("closes the inlet.", 1)]),
     C(17.8, T["against"], [("The long arm gives", 0)], [("it ", 0), ("leverage", 1)]),
     C(T["against"], 21.05, [("against the", 0)], [("water pressure.", 0)]),

@@ -1,0 +1,441 @@
+{
+  "file": "production/30s/2026-11-30-english-27/recall-30s-english27-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "3304982"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "195072"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 13159428,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 1.6,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8365823030471802,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "who turns the water off. Flush and it refills, then stops at the same line. Inside, a hollow float rides up with the water. It sits on a long arm, hinged at the valve. The other end presses a small plunger with a washer. As the float rises, the washer closes the inlet. The long arm gives it leverage against the water pressure. Flush the float drops and water flows. Set it lower and the tank fills less. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "who",
+        "t": 0.0
+      },
+      {
+        "w": "turns",
+        "t": 0.12
+      },
+      {
+        "w": "the",
+        "t": 0.38
+      },
+      {
+        "w": "water",
+        "t": 0.54
+      },
+      {
+        "w": "off.",
+        "t": 0.74
+      },
+      {
+        "w": "Flush",
+        "t": 2.26
+      },
+      {
+        "w": "and",
+        "t": 2.58
+      },
+      {
+        "w": "it",
+        "t": 2.72
+      },
+      {
+        "w": "refills,",
+        "t": 2.82
+      },
+      {
+        "w": "then",
+        "t": 3.64
+      },
+      {
+        "w": "stops",
+        "t": 3.82
+      },
+      {
+        "w": "at",
+        "t": 4.06
+      },
+      {
+        "w": "the",
+        "t": 4.32
+      },
+      {
+        "w": "same",
+        "t": 4.4
+      },
+      {
+        "w": "line.",
+        "t": 4.62
+      },
+      {
+        "w": "Inside,",
+        "t": 5.58
+      },
+      {
+        "w": "a",
+        "t": 6.22
+      },
+      {
+        "w": "hollow",
+        "t": 6.3
+      },
+      {
+        "w": "float",
+        "t": 6.5
+      },
+      {
+        "w": "rides",
+        "t": 6.8
+      },
+      {
+        "w": "up",
+        "t": 7.16
+      },
+      {
+        "w": "with",
+        "t": 7.48
+      },
+      {
+        "w": "the",
+        "t": 7.62
+      },
+      {
+        "w": "water.",
+        "t": 7.7
+      },
+      {
+        "w": "It",
+        "t": 8.5
+      },
+      {
+        "w": "sits",
+        "t": 8.62
+      },
+      {
+        "w": "on",
+        "t": 8.76
+      },
+      {
+        "w": "a",
+        "t": 8.96
+      },
+      {
+        "w": "long",
+        "t": 9.04
+      },
+      {
+        "w": "arm,",
+        "t": 9.24
+      },
+      {
+        "w": "hinged",
+        "t": 9.82
+      },
+      {
+        "w": "at",
+        "t": 9.92
+      },
+      {
+        "w": "the",
+        "t": 10.16
+      },
+      {
+        "w": "valve.",
+        "t": 10.22
+      },
+      {
+        "w": "The",
+        "t": 11.1
+      },
+      {
+        "w": "other",
+        "t": 11.26
+      },
+      {
+        "w": "end",
+        "t": 11.44
+      },
+      {
+        "w": "presses",
+        "t": 11.72
+      },
+      {
+        "w": "a",
+        "t": 12.04
+      },
+      {
+        "w": "small",
+        "t": 12.32
+      },
+      {
+        "w": "plunger",
+        "t": 12.56
+      },
+      {
+        "w": "with",
+        "t": 13.1
+      },
+      {
+        "w": "a",
+        "t": 13.28
+      },
+      {
+        "w": "washer.",
+        "t": 13.38
+      },
+      {
+        "w": "As",
+        "t": 14.42
+      },
+      {
+        "w": "the",
+        "t": 14.5
+      },
+      {
+        "w": "float",
+        "t": 14.62
+      },
+      {
+        "w": "rises,",
+        "t": 14.82
+      },
+      {
+        "w": "the",
+        "t": 15.76
+      },
+      {
+        "w": "washer",
+        "t": 15.88
+      },
+      {
+        "w": "closes",
+        "t": 16.28
+      },
+      {
+        "w": "the",
+        "t": 16.58
+      },
+      {
+        "w": "inlet.",
+        "t": 16.86
+      },
+      {
+        "w": "The",
+        "t": 17.78
+      },
+      {
+        "w": "long",
+        "t": 17.86
+      },
+      {
+        "w": "arm",
+        "t": 18.02
+      },
+      {
+        "w": "gives",
+        "t": 18.44
+      },
+      {
+        "w": "it",
+        "t": 18.82
+      },
+      {
+        "w": "leverage",
+        "t": 18.98
+      },
+      {
+        "w": "against",
+        "t": 19.26
+      },
+      {
+        "w": "the",
+        "t": 19.68
+      },
+      {
+        "w": "water",
+        "t": 19.92
+      },
+      {
+        "w": "pressure.",
+        "t": 20.1
+      },
+      {
+        "w": "Flush",
+        "t": 21.34
+      },
+      {
+        "w": "the",
+        "t": 21.52
+      },
+      {
+        "w": "float",
+        "t": 21.72
+      },
+      {
+        "w": "drops",
+        "t": 21.92
+      },
+      {
+        "w": "and",
+        "t": 22.32
+      },
+      {
+        "w": "water",
+        "t": 22.58
+      },
+      {
+        "w": "flows.",
+        "t": 22.76
+      },
+      {
+        "w": "Set",
+        "t": 24.0
+      },
+      {
+        "w": "it",
+        "t": 24.04
+      },
+      {
+        "w": "lower",
+        "t": 24.16
+      },
+      {
+        "w": "and",
+        "t": 24.34
+      },
+      {
+        "w": "the",
+        "t": 24.72
+      },
+      {
+        "w": "tank",
+        "t": 24.8
+      },
+      {
+        "w": "fills",
+        "t": 24.96
+      },
+      {
+        "w": "less.",
+        "t": 25.28
+      },
+      {
+        "w": "Download",
+        "t": 25.66
+      },
+      {
+        "w": "Recall",
+        "t": 26.6
+      },
+      {
+        "w": "to",
+        "t": 27.18
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.88
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.6
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 200.89154052734375,
+    "right": 879.1084594726562,
+    "top": 341.5,
+    "bottom": 550.24
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 2.092,
+    "min_frame_diff": 0.0088,
+    "longest_static_run_frames": 28,
+    "max_frame_diff": 71.5,
+    "max_diff_at_s": 2.1
+  },
+  "luma_min_mean_max": [
+    81.3,
+    117.9,
+    166.5
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}

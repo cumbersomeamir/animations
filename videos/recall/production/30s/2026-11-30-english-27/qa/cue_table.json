@@ -1,0 +1,132 @@
+{
+  "cues": {
+    "off": 0.71,
+    "flush": 2.3,
+    "refills": 2.82,
+    "then": 3.6,
+    "same": 4.4,
+    "line": 4.62,
+    "hollow": 6.27,
+    "float3": 6.49,
+    "rides": 6.79,
+    "long4": 9.03,
+    "arm4": 9.27,
+    "hinged": 9.83,
+    "valve": 10.21,
+    "other": 11.28,
+    "presses": 11.72,
+    "small": 12.3,
+    "plunger": 12.58,
+    "washer5": 13.36,
+    "rises": 14.82,
+    "washer6": 15.9,
+    "closes": 16.28,
+    "inlet": 16.86,
+    "long7": 17.86,
+    "leverage": 18.98,
+    "against": 19.24,
+    "water7": 19.92,
+    "pressure": 20.06,
+    "flush8": 21.2,
+    "drops": 21.92,
+    "flows": 22.78,
+    "set": 24.04,
+    "lower": 24.16,
+    "tank": 24.8,
+    "fills": 25.0,
+    "less": 25.3,
+    "cta": 26.45,
+    "smile2": 27.0,
+    "end": 29.0
+  },
+  "shots": [
+    {
+      "id": "hook_giant",
+      "t0": 0,
+      "t1": 2.1
+    },
+    {
+      "id": "flush_react",
+      "t0": 2.1,
+      "t1": 5.4
+    },
+    {
+      "id": "giant_float",
+      "t0": 5.4,
+      "t1": 8.4
+    },
+    {
+      "id": "giant_arm",
+      "t0": 8.4,
+      "t1": 11.05
+    },
+    {
+      "id": "valve_cut",
+      "t0": 11.05,
+      "t1": 14.25
+    },
+    {
+      "id": "valve_seal",
+      "t0": 14.25,
+      "t1": 17.65
+    },
+    {
+      "id": "leverage",
+      "t0": 17.65,
+      "t1": 21.05
+    },
+    {
+      "id": "flush_drop",
+      "t0": 21.05,
+      "t1": 23.9
+    },
+    {
+      "id": "adjust",
+      "t0": 23.9,
+      "t1": 26.45
+    },
+    {
+      "id": "cafe_cta",
+      "t0": 26.45,
+      "t1": 30.0
+    }
+  ],
+  "narration": [
+    {
+      "id": "l01",
+      "start": 0.05
+    },
+    {
+      "id": "l02",
+      "start": 2.3
+    },
+    {
+      "id": "l03",
+      "start": 5.55
+    },
+    {
+      "id": "l04",
+      "start": 8.55
+    },
+    {
+      "id": "l05",
+      "start": 11.2
+    },
+    {
+      "id": "l06",
+      "start": 14.4
+    },
+    {
+      "id": "l07",
+      "start": 17.8
+    },
+    {
+      "id": "l08",
+      "start": 21.2
+    },
+    {
+      "id": "l09",
+      "start": 26.45
+    }
+  ]
+}
