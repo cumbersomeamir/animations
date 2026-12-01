@@ -55,5 +55,10 @@ title page and description (EXAMPLE; invented, generic UI).
 7. 26.85–30 CTA "Download the / [icon] Ideaverse app."
 Thumbnail: the hook scene + "WHY THIS / POSTER?".
 
-## QA / status
-- IN PROGRESS (2026-11-30): stage, narration, score written; stills checked; full render running.
+## QA / status — DELIVERED 2026-12-01
+- Output: production/30s/2026-11-30-english-27/ideaverse-30s-english27-01.mp4 · sha256 14290f63…fdffc, plus
+  ideaverse-30s-english27-01-thumbnail.png ("WHY THIS / POSTER?"). QA.md in that folder.
+- 30.000 s, 900 frames, H.264 High yuv420p 1080x1920 30 fps, AAC-LC 48 kHz stereo; full decode clean; −15.0 LUFS / −1.6 dBTP.
+- English ASR on the final MP4: all seven lines MATCH, no word outside its caption; caption band SPEC PASS; text-free above the band.
+- Frames: re-rendered in full (≈7 min) after a container replacement, + re-renders 115–181, 392–409, 472–510; score re-mixed.
+- Limitation: ASR-only listening check (no by-ear listen possible here).

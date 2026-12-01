@@ -1,0 +1,7 @@
+frames: 900, captioned: 839, frames with overlapping captions: 0
+caption pill (all frames): x 100..900  y 282..458   (spec 2026-11-19 brief: caption band y ≈ 280..460, x 100..900; text ink inside x 100..900, y 280..460)
+caption ink  (all frames): x 138..862  y 311..435
+per caption (start s: font px, lines): 0.15: 60px/2, 1.55: 60px/2, 3.9: 60px/2, 6: 60px/2, 7.5: 60px/2, 10.1: 60px/2, 12.5: 60px/1, 13.12: 60px/2, 15.85: 58px/2, 18.6: 60px/2, 21: 60px/2, 22.85: 60px/2, 26.9: 60px/2
+overlay draws nothing above the caption band (no signature, no bottom label)
+SPEC PASS
+top-band montage (every 15th frame, y 0..270) -> qa/top-band-strips.png

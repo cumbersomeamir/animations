@@ -66,13 +66,13 @@ const tick2 = (t, f = 2400, v = 0.6) => add(SFX, t, 0.05, (lt) => v * 0.25 * Mat
 // A · hook: a soft tick at frame 0; a pop on each poster ("two phones", "two posters"); "?" notes after "How come?" (ends 3.46)
 tick2(0.02, 2600, 0.2); tick2(H.p1, 2500, 0.24); tick2(H.p2, 2900, 0.24); marimba(3.52, 62, 0.3); marimba(3.64, 67, 0.3);
 // B · four candidates fan out (rising ticks), the histories light and the links draw (glide)
-thump(H.cut1, 0.1); for (let v = 0; v < 4; v++) tick2(H.cands[0] + v * 0.15, 2000 + v * 250, 0.2); glideTone(SFX, H.hist, 0.45, 600, 950, 0.045);
+thump(H.cut1, 0.1); for (let v = 0; v < 4; v++) tick2(H.cands[0] + 0.05 + v * 0.15, 2000 + v * 250, 0.2); glideTone(SFX, H.hist, 0.45, 600, 950, 0.045);
 // C · the funny poster lands (bright two-note), the pan, the couple's poster lands (warm two-note)
 thump(H.cut2, 0.1); marimba(H.funny + 0.02, 72, 0.26); marimba(H.funny + 0.12, 76, 0.24); whoosh(H.pan[0], H.pan[1] - H.pan[0], 0.1); marimba(H.couple + 0.02, 64, 0.26); marimba(H.couple + 0.14, 69, 0.24);
 // D · card: plays bars grow (soft glide), the leader ✓ (chime)
 paper(H.cut3, 0.15, 0.35); glideTone(SFX, H.bars[0], H.bars[1] - H.bars[0], 500, 800, 0.04); bell(SFX, H.best + 0.05, 76, 0.18, 0.2, 0.8);
 // E · card: artwork (tick), #1 (tick), 82% count-up (ticks), source line
-paper(H.cut4, 0.15, 0.3); tick2(H.art, 2400, 0.2); tick2(H.top, 2800, 0.24); for (let i = 0; i < 6; i++) tick2(H.pct[0] + i * (H.pct[1] - H.pct[0]) / 6, 2100 + i * 120, 0.13); tick2(H.src, 1800, 0.14);
+paper(H.cut4, 0.15, 0.3); tick2(16.65, 2400, 0.2);   // accent on the spoken "artwork" tick2(H.top, 2800, 0.24); for (let i = 0; i < 6; i++) tick2(H.pct[0] + i * (H.pct[1] - H.pct[0]) / 6, 2100 + i * 120, 0.13); tick2(H.src, 1800, 0.14);
 // F · phone: the tap, the details open (swell), the description lines (ticks), a chime after "press play." (ends 25.12)
 thump(H.cut5, 0.12); tick(SFX, H.tap, 0.45, 2600, 0.1); glideTone(SFX, H.open, 0.35, 500, 800, 0.04); for (let i = 0; i < 3; i++) tick2(H.lines[0] + i * 0.43, 2200, 0.12); bell(SFX, 25.3, 79, 0.24, -0.2, 1.0);
 thump(H.cta, 0.25);
