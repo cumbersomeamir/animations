@@ -541,3 +541,13 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   commits pushed from the RAM clone.
 - Unresolved: not yet watched or listened to by a human. Disk checkout /home/user/animations stays at 62dc6a7 (behind; ~11 MB free —
   never fetch into it). /dev/shm is wiped on restart: resume by re-cloning (sparse, blob-less) into RAM. Earlier outputs and caches untouched.
+
+## Checkpoint 2026-12-01 — english-28 / batch 28 (authorised 1 Dec; topic + sources recorded; rendering in RAM)
+- Start state: container restarted (RAM empty), root disk ~9 MB free; remote tip d51db2b (batch 27 delivered, complete — nothing to
+  finish); no batch-28 output anywhere. Disk checkout untouched (62dc6a7).
+- Candidates: revised EU Switch 2 screw-in battery (iFixit teardown reported by The Verge 30 Nov 2026; Nintendo UK support page; EU
+  Battery Regulation, 18 Feb 2027) → chosen; WashU polymer (20 Nov) outside window; DARPA power beaming / cylinder sails old. A "5/10"
+  score seen in one secondary source only → not used. Record context/43; SOURCES.md; log row in context/11 (in progress).
+- Script 79 words / 25.9 s. Scene: blue teardown mat, two generic opened handhelds (glued vs screwed battery), pry card + alcohol
+  dropper with foam strands, Phillips screwdriver backing out four screws, generic rulebook + 18 FEB 2027 calendar, paper globe with
+  Europe lit, CTA sign. Stills checked over 4 framing passes. Next: render, chunk check, build, sheets, thumbnail, QA.md, push, attach.

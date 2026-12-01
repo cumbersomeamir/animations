@@ -1,0 +1,181 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "Same Switch 2. One battery's glued in. One isn't.",
+   "cues": [
+    [
+     "SAME SWITCH 2.",
+     "ONE BATTERY'S GLUED IN.",
+     "ONE ISN'T."
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 3.62,
+   "say": "iFixit just tore down Nintendo's new European model.",
+   "cues": [
+    [
+     "iFixit just tore down Nintendo's",
+     "new European model."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 7.38,
+   "say": "The launch model's battery sits on foam glue.",
+   "cues": [
+    [
+     "The launch model's battery",
+     "sits on foam glue."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 10.2,
+   "say": "Freeing it took pry tools and alcohol to soften the glue.",
+   "cues": [
+    [
+     "Freeing it took pry tools and",
+     "alcohol to soften the glue."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 13.8,
+   "say": "The new one has no glue. A standard screwdriver gets it out.",
+   "cues": [
+    [
+     "The new one has no glue."
+    ],
+    [
+     "A standard screwdriver",
+     "gets it out."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 17.72,
+   "say": "Why? New EU rules demand batteries users can swap.",
+   "cues": [
+    [
+     "Why? New EU rules demand",
+     "batteries users can swap."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 21.45,
+   "say": "So a worn battery becomes a home fix, in Europe only, for now.",
+   "cues": [
+    [
+     "So a worn battery becomes a",
+     "home fix, in Europe only, for now."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 26.0,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 3.54,
+   "beat": "first frame / hook: two opened generic handhelds stacked on a blue teardown mat; top battery sits on pink foam glue, bottom battery is held by a screwed bracket with a screwdriver hovering; \"SAME SWITCH 2. / ONE BATTERY'S GLUED IN. / ONE ISN'T.\""
+  },
+  {
+   "id": "S2",
+   "in": 3.54,
+   "out": 7.3,
+   "beat": "push-in on the revised console: its back cover lifts off at \"tore down\"; \"revised EU model\" + iFixit chip"
+  },
+  {
+   "id": "S3",
+   "in": 7.3,
+   "out": 10.12,
+   "beat": "low close-up on the launch-model battery: the pink foam pad under it pulses at \"foam glue\"; \"battery on foam glue\""
+  },
+  {
+   "id": "S4",
+   "in": 10.12,
+   "out": 13.72,
+   "beat": "a pry card slides under the battery edge, an alcohol dropper drips, the battery peels up with foam strands stretching; \"pry tools + alcohol\" + 2025 teardown chip"
+  },
+  {
+   "id": "S5",
+   "in": 13.72,
+   "out": 17.64,
+   "beat": "revised console: no foam; a Phillips screwdriver backs out four screws, the bracket lifts, the battery lifts out clean; \"no glue · standard screwdriver\""
+  },
+  {
+   "id": "S6",
+   "in": 17.64,
+   "out": 21.37,
+   "beat": "a generic EU Battery Regulation rulebook drops in, calendar 18 FEB 2027 flips up; \"user-replaceable by law\" + regulation chip"
+  },
+  {
+   "id": "S7",
+   "in": 21.37,
+   "out": 25.92,
+   "beat": "paper globe turns from the Americas to Europe; a paper house pops up in Europe at \"home fix\"; Europe turns green at \"Europe only\"; \"Europe only, for now\" + Japan/Americas chip"
+  },
+  {
+   "id": "S8",
+   "in": 25.92,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "labTear": 4.58,
+  "glue": 9.22,
+  "pry": 10.88,
+  "alcohol": 11.88,
+  "noglue": 14.52,
+  "screw": 15.25,
+  "lift": 16.75,
+  "rule": 18.6,
+  "swap": 20.68,
+  "home": 22.99,
+  "euro": 24.15,
+  "sign": 26.15
+ }
+}
