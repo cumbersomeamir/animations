@@ -1,0 +1,228 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "The database said no",
+    "without opening a file."
+   ],
+   "t0": 0.04,
+   "tEnd": 2.54,
+   "frame": 19,
+   "box": {
+    "x0": 211,
+    "x1": 785,
+    "y0": 311,
+    "y1": 428,
+    "n": 18815
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "How?"
+   ],
+   "t0": 2.54,
+   "tEnd": 3.25,
+   "frame": 93,
+   "box": {
+    "x0": 430,
+    "x1": 570,
+    "y0": 351,
+    "y1": 389,
+    "n": 2467
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Google’s Bigtable used",
+    "a Bloom filter."
+   ],
+   "t0": 3.25,
+   "tEnd": 5.67,
+   "frame": 115,
+   "box": {
+    "x0": 204,
+    "x1": 794,
+    "y0": 311,
+    "y1": 416,
+    "n": 16725
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "It’s a short row",
+    "of bits in memory."
+   ],
+   "t0": 5.67,
+   "tEnd": 7.62,
+   "frame": 188,
+   "box": {
+    "x0": 267,
+    "x1": 730,
+    "y0": 315,
+    "y1": 428,
+    "n": 13115
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Saving a key hashes it,",
+    "and flips a few bits on."
+   ],
+   "t0": 7.62,
+   "tEnd": 10.54,
+   "frame": 247,
+   "box": {
+    "x0": 205,
+    "x1": 792,
+    "y0": 311,
+    "y1": 427,
+    "n": 19107
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "To check a key: any",
+    "of its bits off?"
+   ],
+   "t0": 10.54,
+   "tEnd": 12.47,
+   "frame": 334,
+   "box": {
+    "x0": 245,
+    "x1": 755,
+    "y0": 315,
+    "y1": 417,
+    "n": 13494
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Definitely not stored."
+   ],
+   "t0": 12.47,
+   "tEnd": 14.08,
+   "frame": 392,
+   "box": {
+    "x0": 230,
+    "x1": 769,
+    "y0": 344,
+    "y1": 396,
+    "n": 9199
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "All on? Only maybe,",
+    "so it checks the disk."
+   ],
+   "t0": 14.08,
+   "tEnd": 16.73,
+   "frame": 440,
+   "box": {
+    "x0": 228,
+    "x1": 769,
+    "y0": 315,
+    "y1": 417,
+    "n": 16848
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test: ten thousand",
+    "missing keys;"
+   ],
+   "t0": 16.73,
+   "tEnd": 19.35,
+   "frame": 520,
+   "box": {
+    "x0": 211,
+    "x1": 787,
+    "y0": 314,
+    "y1": 428,
+    "n": 15457
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "9,909 skipped the disk."
+   ],
+   "t0": 19.35,
+   "tEnd": 22.34,
+   "frame": 598,
+   "box": {
+    "x0": 196,
+    "x1": 801,
+    "y0": 344,
+    "y1": 396,
+    "n": 10734
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building search?"
+   ],
+   "t0": 22.34,
+   "tEnd": 23.59,
+   "frame": 688,
+   "box": {
+    "x0": 287,
+    "x1": 713,
+    "y0": 343,
+    "y1": 396,
+    "n": 7562
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Ask a tiny filter",
+    "before the slow disk."
+   ],
+   "t0": 23.59,
+   "tEnd": 26.95,
+   "frame": 726,
+   "box": {
+    "x0": 232,
+    "x1": 766,
+    "y0": 312,
+    "y1": 417,
+    "n": 15308
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

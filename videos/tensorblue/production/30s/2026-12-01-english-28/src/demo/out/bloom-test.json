@@ -1,0 +1,98 @@
+{
+ "what": "Our own Bloom filter (Bloom 1970), as used by Bigtable and Cassandra; not their code.",
+ "small_model": {
+  "m": 20,
+  "k": 3,
+  "stored": [
+   {
+    "key": "ana",
+    "bits": [
+     10,
+     12,
+     2
+    ]
+   },
+   {
+    "key": "ben",
+    "bits": [
+     9,
+     19,
+     3
+    ]
+   },
+   {
+    "key": "cy",
+    "bits": [
+     4,
+     10,
+     1
+    ]
+   }
+  ],
+  "bits_after": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "absent_query": {
+   "key": "dev",
+   "bits": [
+    8,
+    16,
+    3
+   ],
+   "zero_bits": [
+    8,
+    16
+   ]
+  },
+  "present_query": {
+   "key": "ana",
+   "bits": [
+    10,
+    12,
+    2
+   ],
+   "maybe": true
+  },
+  "example_false_positive": {
+   "key": "sam",
+   "bits": [
+    10,
+    19,
+    1
+   ]
+  }
+ },
+ "measured": {
+  "stored_keys": 1000,
+  "bits": 9600,
+  "bytes": 1200,
+  "hashes": 7,
+  "bits_set": 4988,
+  "stored_found": 1000,
+  "stored_missed": 0,
+  "absent_queries": 10000,
+  "absent_said_no": 9909,
+  "absent_false_maybe": 91,
+  "false_positive_rate_pct": 0.91,
+  "theory_pct": 1.0
+ }
+}

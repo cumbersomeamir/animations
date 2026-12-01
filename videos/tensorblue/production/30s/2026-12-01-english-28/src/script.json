@@ -1,0 +1,85 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)",
+  "Bigtable": "bˈɪɡtˌAbᵊl (not in the misaki lexicon; 'big-table', Google's own name)",
+  "9,909": "written 'nine thousand nine hundred and nine' in the tts field"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "at": 0.1,
+   "text": "The database said no without opening a file. How?",
+   "after": 0.3
+  },
+  {
+   "id": "L2",
+   "at": 0.0,
+   "text": "Google's [Bigtable](/bˈɪɡtˌAbᵊl/) used a Bloom filter.",
+   "after": 0.3
+  },
+  {
+   "id": "L3",
+   "at": 0.0,
+   "text": "It's a short row of bits in memory.",
+   "after": 0.25
+  },
+  {
+   "id": "L4",
+   "at": 0.0,
+   "text": "Saving a key hashes it, and flips a few bits on.",
+   "after": 0.25
+  },
+  {
+   "id": "L5",
+   "at": 0.0,
+   "text": "To check a key: any of its bits off? Definitely not stored.",
+   "after": 0.3
+  },
+  {
+   "id": "L6",
+   "at": 0.0,
+   "text": "All on? Only maybe, so it checks the disk.",
+   "after": 0.3
+  },
+  {
+   "id": "L7",
+   "at": 0.0,
+   "text": "Our test: ten thousand missing keys; 9,909 skipped the disk.",
+   "tts": "Our test: ten thousand missing keys; nine thousand nine hundred and nine skipped the disk.",
+   "after": 0.35
+  },
+  {
+   "id": "L8",
+   "at": 0.0,
+   "text": "Building search?",
+   "after": 0.4
+  },
+  {
+   "id": "L8B",
+   "at": 0.0,
+   "text": "Ask a tiny filter before the slow disk.",
+   "after": 0.3
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.",
+   "after": 0.3
+  }
+ ]
+}

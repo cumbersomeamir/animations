@@ -260,6 +260,17 @@ Practical system design · useful new GitHub tools · research explained through
     - Measure the rightmost pixel of the result-tag colours (`color-extent.mjs`) after every camera push-in. A push-in moved tags to x ≈ 980.
   - Notes: `41-production-30s-english27-01.md`.
 
+- **2026-12-01 brief (batch28) — english-28:**
+  - **Topic replaced.** The proposal ("Why a grocery app can keep working on a weak connection using a local cache", stale-while-revalidate) repeats round 01 (CDN cache: "stale copy, then refresh") and english-12 (offline-first local copy).
+  - **Chosen instead:** how a database says "not stored" without opening a file — the Bloom filter (Bigtable OSDI 2006, Cassandra docs, NIST DADS; Bloom 1970). Our test: 1,000 keys in 1,200 bytes; 9,909 of 10,000 never-stored keys got a definite "no"; 91 false "maybe"; 0 stored keys missed. Payoff: "ask a tiny filter before the slow disk".
+  - **Frame zero:** **NOT STORED. DISK UNTOUCHED.**
+  - **Practices added:**
+    - **Every on-screen example must be true in the model.** A hook name that would be a false positive in the 20-bit model was caught and replaced; the scene now recomputes the hashes and asserts each "no".
+    - **Wrap long arrays for portrait.** A 20-cell single row gave 45 px cells and clipped; two stepped rows of 10 doubled the size and kept depth.
+    - **Phantom words can come from the voice.** If ASR inserts a word with no SFX nearby, run ASR on `voice.wav` alone; if the voice is clean, the mix exposes a drawn-out syllable (misaki gave "lookup" a secondary stress on "up"). Rephrase rather than accept it.
+    - Measure both edges of each shot (`left-extent.mjs`) as well as the right-side label colours.
+  - Notes: `42-production-30s-english28-01.md`.
+
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/
 - https://www.instagram.com/p/DfKmIL6C5vq/

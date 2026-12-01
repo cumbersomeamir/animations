@@ -1,0 +1,230 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "lo": true
+  },
+  {
+   "t": 1.55,
+   "type": "hop"
+  },
+  {
+   "t": 2.05,
+   "type": "reject"
+  },
+  {
+   "t": 3.187,
+   "type": "wipe"
+  },
+  {
+   "t": 4.511,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 5.605,
+   "type": "wipe"
+  },
+  {
+   "t": 6.483,
+   "type": "tick"
+  },
+  {
+   "t": 7.559,
+   "type": "wipe"
+  },
+  {
+   "t": 7.656,
+   "type": "hop",
+   "hi": false
+  },
+  {
+   "t": 8.456,
+   "type": "pop"
+  },
+  {
+   "t": 8.968,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 9.006,
+   "type": "slot"
+  },
+  {
+   "t": 9.768,
+   "type": "pop"
+  },
+  {
+   "t": 9.956,
+   "type": "hop",
+   "hi": false
+  },
+  {
+   "t": 10.318,
+   "type": "slot"
+  },
+  {
+   "t": 10.481,
+   "type": "wipe"
+  },
+  {
+   "t": 10.756,
+   "type": "pop"
+  },
+  {
+   "t": 11.243,
+   "type": "tap"
+  },
+  {
+   "t": 11.306,
+   "type": "slot"
+  },
+  {
+   "t": 12.017,
+   "type": "reject"
+  },
+  {
+   "t": 12.48,
+   "type": "stamp"
+  },
+  {
+   "t": 14.019,
+   "type": "wipe"
+  },
+  {
+   "t": 14.119,
+   "type": "tap"
+  },
+  {
+   "t": 15.031,
+   "type": "pop"
+  },
+  {
+   "t": 15.531,
+   "type": "slide"
+  },
+  {
+   "t": 16.331,
+   "type": "confirm"
+  },
+  {
+   "t": 16.665,
+   "type": "wipe"
+  },
+  {
+   "t": 17.505,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 19.305,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 21.105,
+   "type": "pop"
+  },
+  {
+   "t": 22.284,
+   "type": "wipe"
+  },
+  {
+   "t": 23.084,
+   "type": "tap"
+  },
+  {
+   "t": 23.898,
+   "type": "tap"
+  },
+  {
+   "t": 24.27,
+   "type": "tap"
+  },
+  {
+   "t": 24.82,
+   "type": "tap"
+  },
+  {
+   "t": 25.722,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 26.032,
+   "type": "chime"
+  },
+  {
+   "t": 26.6,
+   "type": "wipe"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.182,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "said": 0.682,
+  "no1": 0.87,
+  "opening": 1.332,
+  "file": 1.77,
+  "how": 2.595,
+  "google": 3.307,
+  "bigtable": 3.661,
+  "bloom": 4.611,
+  "short": 5.958,
+  "row": 6.283,
+  "bits3": 6.583,
+  "memory": 6.933,
+  "saving": 7.706,
+  "hashes": 8.306,
+  "flips": 9.218,
+  "on4": 10.006,
+  "check": 10.693,
+  "any": 11.393,
+  "off": 12.067,
+  "definitely": 12.53,
+  "stored": 13.317,
+  "all6": 14.139,
+  "maybe": 15.081,
+  "checks": 15.631,
+  "disk6": 16.031,
+  "test": 16.93,
+  "ten": 17.555,
+  "missing": 18.205,
+  "nine": 19.405,
+  "skipped": 21.155,
+  "building": 22.404,
+  "ask": 23.648,
+  "tiny": 23.92,
+  "before": 24.62,
+  "lookup": 25.245,
+  "follow": 27,
+  "tb": 27.282,
+  "scenes": [
+   0,
+   3.187,
+   5.6049999999999995,
+   7.559,
+   10.481000000000002,
+   14.019,
+   16.665,
+   22.284,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}
