@@ -261,7 +261,14 @@
 - Checks: full decode OK; ASR all 7 lines MATCH, no word outside its caption; caption SPEC PASS; earlier MP4s unchanged.
 
 ---
-# CURRENT — english-27 (2026-11-30, batch27) — IN PROGRESS
-- Proposed voice-note denoise = repeat of english13-01 → Netflix artwork personalization (record context/42). Stage
-  src/stage/posters.js; 7 narration clips ASR-verified; score written; icon re-checked; full render running.
+# CURRENT — english-27 (2026-11-30 batch27, finished 2026-12-01) — DELIVERED
+- Proposed voice-note denoise = repeat of english13-01 → Netflix artwork personalization (record context/42).
+  production/30s/2026-11-30-english-27/ideaverse-30s-english27-01.mp4 (sha256 14290f63…fdffc) + thumbnail; QA.md + qa/.
+- Re-rendered after a container replacement; + re-renders 115–181, 392–409, 472–510; score re-mixed.
+- Checks: full decode OK; ASR all 7 lines MATCH, no word outside its caption; caption SPEC PASS; earlier MP4s unchanged.
+
+---
+# CURRENT — english-28 (2026-12-01, batch28) — IN PROGRESS
+- Proposed semantic photo search = repeat of english09-01 → Maps blue dot + camera calibration (record context/43). Stage
+  src/stage/bluedot.js; 7 narration clips ASR-verified; score written; icon re-checked; full render running.
 - Next: encode, caplog, thumb, mix/master/mux, qa.sh, review, QA.md, commit, push, attach.

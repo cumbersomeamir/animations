@@ -325,3 +325,13 @@ Episodes 09–11 were already in production before this note and keep the earlie
   noise-removal / speech-enhancement proposals as covered.
 - Lesson (twice now): never put a `//` comment inside a one-line JS statement edited by script — it swallows the rest of the
   line; use `/* … */` and run `node --check` after every scripted edit.
+
+## Batch 2026-12-01-english-28 (batch28) — 2026-12-01 brief
+- The container was replaced between sessions: gitignored build/ folders (rendered frames) and the scratchpad venv/model were
+  gone. Recovery recipe: `npm ci` in src/, python venv with faster-whisper==1.1.1 + kokoro-onnx==0.6.1 (+ requests), Kokoro
+  model onnx-community/Kokoro-82M-v1.0-ONNX @ 1939ad2a… (onnx/model.onnx, voices/af_bella.bin, voices/am_puck.bin) — the voice
+  reproduces committed narration bit-for-bit. Batch27 was re-rendered from its checkpoint and pushed first.
+- Proposed semantic photo search repeats english09-01 → replaced with the Maps blue dot + camera calibration (context/43).
+  Treat future photo-search proposals as covered.
+- Lesson: when a background job redirects its log, use an absolute path (a relative one resolved from the wrong cwd and the job
+  never ran).
