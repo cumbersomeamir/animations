@@ -3,12 +3,19 @@
   "line": "V1",
   "lines": [
    "SAME SWITCH 2.",
-   "ONE BATTERY'S GLUED IN.",
-   "ONE ISN'T."
+   "ONE BATTERY'S GLUED IN."
   ],
   "in": 0.0,
-  "out": 3.52,
+  "out": 2.475,
   "hook": true
+ },
+ {
+  "line": "V1",
+  "lines": [
+   "One isn't."
+  ],
+  "in": 2.495,
+  "out": 3.52
  },
  {
   "line": "V2",

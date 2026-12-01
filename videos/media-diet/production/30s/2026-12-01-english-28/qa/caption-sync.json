@@ -1,0 +1,152 @@
+[
+ {
+  "line": "V1",
+  "text": "SAME SWITCH 2. / ONE BATTERY'S GLUED IN.",
+  "cue": [
+   0.0,
+   2.475
+  ],
+  "speech": [
+   0.074,
+   2.394
+  ],
+  "lead_s": 0.074,
+  "tail_s": 0.082,
+  "ok": true
+ },
+ {
+  "line": "V1",
+  "text": "One isn't.",
+  "cue": [
+   2.495,
+   3.52
+  ],
+  "speech": [
+   2.596,
+   3.177
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.343,
+  "ok": true
+ },
+ {
+  "line": "V2",
+  "text": "iFixit just tore down Nintendo's / new European model.",
+  "cue": [
+   3.54,
+   7.256
+  ],
+  "speech": [
+   3.641,
+   6.909
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.347,
+  "ok": true
+ },
+ {
+  "line": "V3",
+  "text": "The launch model's battery / sits on foam glue.",
+  "cue": [
+   7.3,
+   10.089
+  ],
+  "speech": [
+   7.41,
+   9.745
+  ],
+  "lead_s": 0.11,
+  "tail_s": 0.344,
+  "ok": true
+ },
+ {
+  "line": "V4",
+  "text": "Freeing it took pry tools and / alcohol to soften the glue.",
+  "cue": [
+   10.12,
+   13.683
+  ],
+  "speech": [
+   10.246,
+   13.339
+  ],
+  "lead_s": 0.126,
+  "tail_s": 0.344,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "The new one has no glue.",
+  "cue": [
+   13.72,
+   15.215
+  ],
+  "speech": [
+   13.828,
+   15.04
+  ],
+  "lead_s": 0.107,
+  "tail_s": 0.175,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "A standard screwdriver / gets it out.",
+  "cue": [
+   15.235,
+   17.606
+  ],
+  "speech": [
+   15.427,
+   17.257
+  ],
+  "lead_s": 0.192,
+  "tail_s": 0.349,
+  "ok": true
+ },
+ {
+  "line": "V6",
+  "text": "Why? New EU rules demand / batteries users can swap.",
+  "cue": [
+   17.64,
+   21.341
+  ],
+  "speech": [
+   17.742,
+   20.899
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.442,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "So a worn battery becomes a / home fix, in Europe only, for now.",
+  "cue": [
+   21.37,
+   25.611
+  ],
+  "speech": [
+   21.474,
+   25.261
+  ],
+  "lead_s": 0.104,
+  "tail_s": 0.35,
+  "ok": true
+ },
+ {
+  "line": "V8",
+  "text": "Follow Media Diet for the / physics behind the headlines.",
+  "cue": [
+   25.92,
+   29.423
+  ],
+  "speech": [
+   26.053,
+   29.077
+  ],
+  "lead_s": 0.133,
+  "tail_s": 0.346,
+  "ok": true
+ }
+]

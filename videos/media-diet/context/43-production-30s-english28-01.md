@@ -27,7 +27,7 @@ instantly readable (pink glue versus four screws), a law as the cause and a regi
 
 ## Story and pacing (8 shots, cuts on caption boundaries)
 frame 0 / thumbnail: two opened generic handhelds on a blue teardown mat — top: battery on pink foam glue; bottom: battery under a screwed
-bracket with a screwdriver hovering + hook "SAME SWITCH 2. / ONE BATTERY'S GLUED IN. / ONE ISN'T." + chip "illustration · launch model
+bracket with a screwdriver hovering + hook "SAME SWITCH 2. / ONE BATTERY'S GLUED IN." (2 lines; "One isn't." follows as a normal caption at 2.50 s) + chip "illustration · launch model
 (top) vs revised EU model" → 3.54–7.30 s push-in on the revised console; its back cover lifts off at "tore down" ("revised EU model" +
 "iFixit teardown · reported 30 Nov 2026") → 7.30–10.12 s low close-up: the launch battery's pink foam pad pulses at "foam glue"
 ("battery on foam glue") → 10.12–13.72 s a pry card slides under the edge, an alcohol dropper drips, the battery peels up with foam
@@ -41,7 +41,7 @@ the Americas (iFixit)") → 25.92–30 s CTA sign.
 ## Narration = captions (approved English voice) — 79 words, 25.9 s of speech
 | id | start (s) | line |
 |---|---|---|
-| V1 | 0.05 | Same Switch 2. One battery's glued in. One isn't. (hook; caption from frame 0) |
+| V1 | 0.05 | Same Switch 2. One battery's glued in. One isn't. (hook cue from frame 0: "SAME SWITCH 2. / ONE BATTERY'S GLUED IN."; then "One isn't.") |
 | V2 | 3.62 | iFixit just tore down Nintendo's new European model. |
 | V3 | 7.38 | The launch model's battery sits on foam glue. |
 | V4 | 10.20 | Freeing it took pry tools and alcohol to soften the glue. |
@@ -56,5 +56,12 @@ Root disk ~9 MB free (unchanged since batch 24); the disk checkout (62dc6a7) was
 touched. As for batches 24–27 the episode is produced entirely in RAM (/dev/shm, 16 GB tmpfs): a sparse partial clone at /dev/shm/repo28,
 frames, audio, encode (CRF 20), QA and Git push from that clone; Chromium temp files in RAM.
 
-## QA / limits
-(filled in at delivery; details in the output folder's QA.md)
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 5bbe571850bf259c00f429c21b73436e3ee75a11453b1dda18493136293e264d (12.4 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.1 LUFS / −1.8 dBTP; captions ink y 371–488,
+x 195–886; labels x 204–877, y 1344–1478; 0 violations; caption↔speech 10/10; Whisper per line 1.0 (full pass 0.987); 14 chunk starts
+continuous. Thumbnail = frame 0 as JPEG (SHA-256 2fe6567c…d580), mean abs diff vs encoded frame 0 = 1.97/255.
+Fixes: screwdriver hop between screws (frames 420–539 re-rendered); hook reduced to two lines per the caption rule (frames 0–119
+re-rendered).
+Limits: teardown findings via The Verge's report and iFixit's 2025 teardown; the full procedure may still need opening tools (one
+secondary report); illustrative paper models; not yet watched or listened to by a human.

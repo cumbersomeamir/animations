@@ -11,7 +11,7 @@ user-replaceable rule (applies 18 Feb 2027). Payoff: a worn battery becomes a ho
 | path | what |
 |---|---|
 | `media-diet-30s-english28-01.mp4` | final film (30.000 s, 900 frames, 1080×1920, H.264 CRF 20 + AAC, audio tagged `eng`) |
-| `thumbnail-english28-01.jpg` | separate vertical thumbnail (1080×1920, JPEG): frame 0 ("SAME SWITCH 2. / ONE BATTERY'S GLUED IN. / ONE ISN'T.") |
+| `thumbnail-english28-01.jpg` | separate vertical thumbnail (1080×1920, JPEG): frame 0 ("SAME SWITCH 2. / ONE BATTERY'S GLUED IN." over the glued and the screwed console) |
 | `publishing-caption.txt` | caption matching the final narration, with the dated, attributed facts |
 | `SOURCES.md` · `LICENSES.md` · `QA.md` · `qa/` | candidates, facts · provenance · verification (contact sheets/frames as JPEG) |
 | `src/film.js` · `src/timeline.json` · `src/data/` | three.js paper diorama and timing |

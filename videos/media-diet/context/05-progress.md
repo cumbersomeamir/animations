@@ -551,3 +551,17 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
 - Script 79 words / 25.9 s. Scene: blue teardown mat, two generic opened handhelds (glued vs screwed battery), pry card + alcohol
   dropper with foam strands, Phillips screwdriver backing out four screws, generic rulebook + 18 FEB 2027 calendar, paper globe with
   Europe lit, CTA sign. Stills checked over 4 framing passes. Next: render, chunk check, build, sheets, thumbnail, QA.md, push, attach.
+
+## Checkpoint 2026-12-01 — english-28 / batch 28 delivered (produced and staged in RAM)
+- production/30s/2026-12-01-english-28/media-diet-30s-english28-01.mp4 (SHA-256 5bbe571850bf259c00f429c21b73436e3ee75a11453b1dda18493136293e264d,
+  12.4 MB, CRF 20) + thumbnail-english28-01.jpg (= frame 0); record context/43; context/11 log row → delivered; QA.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.1 LUFS /
+  −1.8 dBTP; captions y 371–488, x 195–886; labels y 1344–1478; 0 violations; caption↔speech 10/10; Whisper per line 1.0 (full pass
+  0.987); 14 chunk starts continuous; contact sheets inspected (JPEG previews).
+- Fixes: screwdriver teleport between screws → hop (frames 420–539 re-rendered); first QA found a 3-line hook → 2-line hook + separate
+  "One isn't." cue (frames 0–119 re-rendered). Old chunk logs moved (not deleted) to /dev/shm/md-e28/old-chunks*.
+- Commands (in /dev/shm/repo28/videos/media-diet/production/30s/2026-12-01-english-28): `TMPDIR=/dev/shm/md-e28/tmp bash build/render_chunks.sh …`
+  (3 workers) → `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs /dev/shm/md-e28/thumbnail-english28-01.png` → JPEG q2;
+  commits pushed from the RAM clone.
+- Unresolved: not yet watched or listened to by a human. Disk checkout /home/user/animations stays at 62dc6a7 (behind; ~9 MB free —
+  never fetch into it). /dev/shm is wiped on restart: resume by re-cloning (sparse, blob-less) into RAM. Earlier outputs and caches untouched.

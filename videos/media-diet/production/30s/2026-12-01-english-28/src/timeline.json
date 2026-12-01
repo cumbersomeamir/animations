@@ -27,8 +27,10 @@
    "cues": [
     [
      "SAME SWITCH 2.",
-     "ONE BATTERY'S GLUED IN.",
-     "ONE ISN'T."
+     "ONE BATTERY'S GLUED IN."
+    ],
+    [
+     "One isn't."
     ]
    ],
    "hook": true
@@ -119,7 +121,7 @@
    "id": "S1",
    "in": 0.0,
    "out": 3.54,
-   "beat": "first frame / hook: two opened generic handhelds stacked on a blue teardown mat; top battery sits on pink foam glue, bottom battery is held by a screwed bracket with a screwdriver hovering; \"SAME SWITCH 2. / ONE BATTERY'S GLUED IN. / ONE ISN'T.\""
+   "beat": "first frame / hook: two opened generic handhelds stacked on a blue teardown mat; top battery sits on pink foam glue, bottom battery is held by a screwed bracket with a screwdriver hovering; \"SAME SWITCH 2. / ONE BATTERY'S GLUED IN.\" (hook, 2 lines), then \"One isn't.\""
   },
   {
    "id": "S2",

@@ -159,6 +159,7 @@ const GREEN = '#3ddc84', PINK = '#ff7fb0';
 const glowMat = (col, op = 1) => new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: op, depthWrite: false, blending: THREE.AdditiveBlending });
 let rs = 13; const rnd = () => ((rs = (rs * 16807) % 2147483647) / 2147483647);
 const G = DESK + 0.03;
+const smooth = (u) => u * u * (3 - 2 * u);
 const metal = (c = '#d8dbe3') => new THREE.MeshStandardMaterial({ color: c, metalness: 0.85, roughness: 0.28 });
 
 // ------------------------------------------------------------------ teardown mat (generic blue grid mat)
@@ -284,10 +285,16 @@ function update(t) {
     wet.visible = dk > 0; wet.material.opacity = 0.55 * prog(t, E.alcohol, E.alcohol + 0.6); wet.position.set(-0.63, 0.121, -0.18); wet.scale.setScalar(0.6 + 0.8 * prog(t, E.alcohol, E.alcohol + 1.2));
     oldC.battG.position.y = 0.1 + 0.2 * lift; oldC.battG.rotation.z = -0.22 * lift; oldC.foam.material.emissiveIntensity = 0.2;
     STRANDS.forEach((s) => { s.visible = lift > 0.04; const x = s.userData.x; const by = 0.119; const ty = 0.1 + 0.2 * lift + 0.02 + Math.sin(-0.22 * lift) * x; const len = Math.max(0.001, ty - by); s.position.set(-0.2 + x, by + len / 2, s.userData.z); s.scale.set(1 - 0.5 * lift, len, 1 - 0.5 * lift); }); }
-  if (id === 'S5') { driver.visible = true; newC.g.updateMatrixWorld(true); const per = 0.36;
-    newC.screws.forEach((sc, i) => { const t0 = E.screw + i * per; const k = prog(t, t0, t0 + per - 0.04); sc.position.y = sc.userData.base.y + 0.09 * k; sc.rotation.y = 10 * k; sc.visible = k < 0.97; });
-    newC.g.updateMatrixWorld(true); const cur = clamp(Math.floor((t - E.screw) / per), 0, 3); const p = scW(cur); const hop = t < E.screw ? 0.08 : 0.0;
-    if (t < E.screw + 4 * per) { driver.position.set(p.x, p.y + 0.012 + hop, p.z); driver.rotation.set(0, 10 * prog(t, E.screw + cur * per, E.screw + (cur + 1) * per - 0.04), 0); } else { const k = prog(t, E.screw + 4 * per, E.screw + 4 * per + 0.4); driver.position.set(p.x + 0.45 * k, p.y + 0.012 + 0.55 * k, p.z - 0.35 * k); }
+  if (id === 'S5') { driver.visible = true; newC.g.updateMatrixWorld(true); const per = 0.4, turn = 0.27;   // unscrew 0.27 s, then a 0.13 s hop to the next screw
+    const base = newC.screws.map((sc) => sc.getWorldPosition(V3(0, 0, 0)));
+    newC.screws.forEach((sc, i) => { const t0 = E.screw + i * per; const k = prog(t, t0, t0 + turn); sc.position.y = sc.userData.base.y + 0.09 * k; sc.rotation.y = 10 * k; sc.visible = k < 0.97; });
+    newC.g.updateMatrixWorld(true); const cur = clamp(Math.floor((t - E.screw) / per), 0, 3); const lt0 = t - E.screw - cur * per; const k = prog(t, E.screw + cur * per, E.screw + cur * per + turn);
+    const rise = 0.09 * 0.85 * k; const end = E.screw + 3 * per + turn;
+    if (t < E.screw) { const p = base[0]; driver.position.set(p.x, p.y + 0.012 + 0.08 * (1 - prog(t, E.screw - 0.3, E.screw)), p.z); driver.rotation.set(0, 0, 0); }
+    else if (t < end) { const p = base[cur]; driver.rotation.set(0, 10 * (cur + k), 0);
+      if (lt0 <= turn || cur === 3) driver.position.set(p.x, p.y + 0.012 + rise, p.z);
+      else { const u = smooth(clamp((lt0 - turn) / (per - turn))); const q = base[cur + 1]; driver.position.set(lerp(p.x, q.x, u), lerp(p.y + 0.012 + rise, q.y + 0.012, u) + 0.07 * Math.sin(Math.PI * u), lerp(p.z, q.z, u)); } }
+    else { const p = base[3]; const kk = prog(t, end, end + 0.4); driver.rotation.set(0, 40, 0); driver.position.set(p.x + 0.45 * kk, p.y + 0.012 + 0.077 + 0.55 * kk, p.z - 0.35 * kk); }
     const lb = prog(t, E.lift, E.lift + 0.45); newC.bracket.position.set(-0.2 + 0.5 * lb, 0.35 * lb, -0.1 * lb); const lt = prog(t, E.lift + 0.3, E.lift + 0.75); newC.battG.position.y = 0.1 + 0.3 * lt; newC.battG.position.x = -0.2 - 0.1 * lt;
     check.material.opacity = 0.9 * prog(t, E.noglue, E.noglue + 0.3) * (1 - 0.5 * lt); }
   if (id === 'S6') { book.visible = true; const d = prog(t, sh('S6').in, sh('S6').in + 0.5, outBack); book.position.set(0.05, G + 0.4 * (1 - d), 0.0); book.rotation.set(0, 0.18, 0);

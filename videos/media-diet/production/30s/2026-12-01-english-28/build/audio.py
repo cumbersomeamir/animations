@@ -65,14 +65,14 @@ def crackle(d, rate=90):
     for i in k: x[i:i + 200] += hp(noise(200), 2500) * np.exp(-np.arange(200) / 40)
     return x
 def roar(d): m = int(d * SR); tt = tax(m); return lp(noise(m), 700) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.7 * tt)) * np.minimum(1, np.minimum(tt / 0.4, (d - tt) / 0.4))
-[place(fx, tick(2600 + 60 * (k % 3)), 0.25 + 0.21 * k, 0.010, 0.55) for k in range(15)]                                              # screwdriver spinning over the screw (hook)
+[place(fx, tick(2600 + 60 * (k % 3)), 0.25 + 0.21 * k, 0.022, 0.55) for k in range(15)]                                              # screwdriver spinning over the screw (hook)
 place(fx, whoosh(0.7), E['labTear'] - 0.3, 0.05, 0.6); place(fx, rustle(0.5, 600, 3000), E['labTear'] - 0.2, 0.05, 0.6); place(fx, ping(988), E['labTear'] + 0.05, 0.03, 0.5)   # back cover lifts
 place(fx, rise(0.9, 300, 600) * 0.5, E['glue'] - 0.45, 0.035, 0.45); place(fx, ping(784), E['glue'], 0.03, 0.45)                     # foam pad pulses
 place(fx, rustle(0.8, 300, 1800), E['pry'] - 0.45, 0.07, 0.4); place(fx, tap(600), E['pry'] + 0.3, 0.04, 0.4)                         # pry card scrapes under the edge
 [place(fx, pop() * 0.6, E['alcohol'] + 0.15 + 0.32 * k, 0.03, 0.45 + 0.05 * k) for k in range(4)]                                    # alcohol drops
 place(fx, crackle(1.6, 55), E['alcohol'] + 0.5, 0.04, 0.4)                                                                           # foam tears as the battery peels up
 place(fx, ping(1175), E['noglue'] + 0.05, 0.03, 0.55)                                                                                 # no glue
-[place(fx, thread(620 + 40 * i), E['screw'] + 0.36 * i, 0.035, 0.4 + 0.07 * i) for i in range(4)]; [place(fx, tick(2000), E['screw'] + 0.36 * i + 0.3, 0.02, 0.5) for i in range(4)]   # four screws back out
+[place(fx, thread(620 + 40 * i), E['screw'] + 0.4 * i, 0.035, 0.4 + 0.07 * i) for i in range(4)]; [place(fx, tick(2000), E['screw'] + 0.4 * i + 0.27, 0.02, 0.5) for i in range(4)]   # four screws back out
 place(fx, pop(), E['lift'], 0.04, 0.6); place(fx, whoosh(0.5), E['lift'] + 0.3, 0.04, 0.45)                                           # bracket off, battery lifts out
 place(fx, thud(), 17.64 + 0.32, 0.06, 0.5); place(fx, rustle(0.4, 900, 4500), E['rule'] - 0.35, 0.06, 0.6); place(fx, ping(1046), E['rule'] + 0.05, 0.03, 0.55)   # rulebook lands, calendar flips
 place(fx, pop(), E['swap'] - 0.1, 0.04, 0.45); place(fx, ping(1318), E['swap'] + 0.1, 0.02, 0.45)                                    # replaceable battery pops up
