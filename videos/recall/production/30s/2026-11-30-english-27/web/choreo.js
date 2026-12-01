@@ -1,127 +1,89 @@
-// Shots, acting, the café pen and the giant click-pen mechanism for "One click out. Next click in." (Recall, english-26).
+// Shots, acting, the restroom flush and the giant float-valve cistern for "Who turns the water off?" (Recall, english-27).
 // Everything is a pure function of t.
 //
-// Mechanism (K. Weisser, US 3,137,276; Mitsubishi Pencil, US 5,918,993): pressing drives the cam's lugs down past the ridges and the
-// button's slanted teeth turn the cam a step; on release the spring pushes the cam up, the ridges' slanted ends turn it on into the next
-// opening — alternately a ledge (held low: tip out) and a long channel (rises all the way: tip in). Timing and travel are illustrative.
+// Mechanism (ball-cock patents US 2,756,769, US 1,067,273, US 1,839,042, US 1,038,014, US 8,276,610, US 3,024,799; US EPA WaterSense):
+// the float rides up with the water; the arm, pivoted at the valve, turns; its other (short) end pushes a plunger whose washer closes
+// on the inlet seat, gradually, against the inlet pressure; leverage reduces the force needed; flushing drops the level and the float,
+// which opens the valve; a lower float setting shuts the valve at a lower level. Water levels per shot and speeds are illustrative.
 import * as THREE from 'three';
-import { E, key, seg, pulse, win, clamp } from './anim.js';
-import { PN, clickPolyline, isLedge } from './pen.js';
+import { E, key, seg, pulse, win } from './anim.js';
+import { shutLevel } from './cistern.js';
 
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 export const ROOT = [0.05, 0, -0.55];
-export const PEN = [30, 0, 0];
-const { p, s, delta, w } = PN;
+export const TANK = [30, 0, 0];
+export const RR = [-20, 0, 0];                       // restroom origin
+export const SMALL = [RR[0] + 0.25, 0.75, -0.199];   // the small low-level cistern (scale 0.1)
+export const LEVER_AT = [RR[0] + 0.09, 1.07, -0.085];
+export const ROOT_R = [RR[0] - 0.27, 0, 0.06];       // performer in the restroom
+export const BEND = 0.36;
+const SHUT = shutLevel(0), SHUT2 = shutLevel(BEND);
 
 export function makeChoreo(tl) {
   const C = tl.cues;
   const shotAt = t => { const x = tl.shots.find(q => t >= q.t0 && t < q.t1) || tl.shots[tl.shots.length - 1]; return { ...x, u: (t - x.t0) / (x.t1 - x.t0), lt: t - x.t0 }; };
-  const T0 = id => tl.shots.find(q => q.id === id).t0, T1 = id => tl.shots.find(q => q.id === id).t1;
-  const blinks = [2.2, 4.5, 25.0, 27.9, 29.4];
+  const T1 = id => tl.shots.find(q => q.id === id).t1;
+  const blinks = [2.2, 4.1, 27.9, 29.4];
 
-  // ---------------------------------------------------------------- giant clicks: keyframes [time, index along P0..P5]
-  const quick = (ta) => [[ta - 0.4, 0], [ta - 0.31, 1], [ta - 0.26, 2], [ta - 0.24, 2], [ta - 0.18, 3], [ta - 0.08, 4], [ta, 5]];
-  const CLICKS = [
-    [[0.08, 0], [0.17, 1], [0.24, 2], [0.27, 2], [0.33, 3], [0.43, 4], [0.53, 5]],                       // hook: out ("click out")
-    [[1.04, 0], [1.12, 1], [1.19, 2], [1.22, 2], [1.28, 3], [1.38, 4], [1.56, 5]],                       // hook: in ("next click in")
-    [[7.75, 0], [C.ridges - 0.05, 1], [C.turn + 0.05, 1], [C.little + 0.05, 2], [C.letgo + 0.05, 2],     // explained click: down past the
-      [C.letgo + 0.35, 3], [C.catches + 0.25, 4], [C.ledge - 0.05, 5]],                                    // ridges, turn, catch on the ledge
-    [[17.3, 0], [17.62, 1], [17.92, 1], [C.turns + 0.2, 2], [C.turns + 0.25, 2], [18.5, 3], [C.channel, 4], [C.channel + 0.25, 4],
-      [C.in7 - 0.15, 5]],                                                                                  // into the long channel, spring returns it
-    quick(C.ledgeA), quick(C.ledgeA + 0.42), quick(C.ledgeA + 0.84), quick(C.ledgeA + 1.26),             // path trace: ledge, channel, ledge, channel
-  ];
-  const NUDGE = { t0: 5.0, t1: 5.45, t2: C.pushes, t3: C.pushes + 0.55, depth: 0.7 };   // partial press (not past the ridges): no turn
-  const idxAt = (ks, t) => {   // piecewise eased index
-    if (t <= ks[0][0]) return ks[0][1];
-    for (let i = 1; i < ks.length; i++) if (t <= ks[i][0]) { const [a, ia] = ks[i - 1], [b, ib] = ks[i]; return ia + (ib - ia) * E.io((t - a) / Math.max(1e-6, b - a)); }
-    return ks[ks.length - 1][1];
-  };
-  const pointAt = (poly, f) => {   // f along vertex indices
-    const i = Math.min(poly.length - 2, Math.floor(f)), u = f - i;
-    return [poly[i][0] + (poly[i + 1][0] - poly[i][0]) * u, poly[i][1] + (poly[i + 1][1] - poly[i][1]) * u];
-  };
-  // precomputed polylines of every click (hero lug = cam angle - p)
-  const PRE = []; { let A = 0, y = PN.yLong;
-    for (const ks of CLICKS) { const c = A - p, P = clickPolyline(c, y); PRE.push({ ks, c, A0: A, y0: y, y1: P.y1, poly: [...P.press, ...P.release.slice(1)] }); A += p; y = P.y1; } }
-  const segLen = (poly, i) => Math.hypot(poly[i + 1][0] - poly[i][0], poly[i + 1][1] - poly[i][1]);
-  const lenTo = (poly, f) => { let L = 0; for (let i = 0; i < poly.length - 1; i++) { if (f >= i + 1) L += segLen(poly, i); else { L += segLen(poly, i) * Math.max(0, f - i); break; } } return L; };
-  /** giant state: cam angle A (hero lug = A - p), lug-top height y, button tooth-top height */
-  function giant(t) {
-    let A = 0, y = PN.yLong, btn = PN.btnRest(PN.yLong), phase = 'rest';
-    for (const K of PRE) {
-      if (t < K.ks[0][0]) break;
-      if (t >= K.ks[K.ks.length - 1][0]) { A = K.A0 + p; y = K.y1; btn = PN.btnRest(y); continue; }
-      const f = idxAt(K.ks, t), [a, yy] = pointAt(K.poly, f), x1 = K.c + delta + w / 2;
-      btn = f <= 2 ? yy + s * (x1 - a) : yy + s * w / 2 + s * delta * E.io(clamp(f - 2));
-      return { A: a + p, y: yy, btn, phase: f <= 2 ? 'press' : 'release' };
+  /** cistern state for a shot: water level, flapper, float bend, hollow reveal, fill lines */
+  function tank(t, shot) {
+    const s = { level: SHUT, flap: 0, bend: 0, hollow: false, line1: 1, line2: 0, glowJoint: 0, t };
+    switch (shot) {
+      case 'hook_giant': s.level = key(t, [[0, SHUT - 0.55], [1.5, SHUT - 0.001, E.out]]); break;
+      case 'flush_react': s.level = key(t, [[2.1, SHUT], [2.42, SHUT], [3.05, 0.35, E.in], [3.25, 0.4], [4.7, SHUT - 0.001, E.out]]);
+        s.flap = key(t, [[2.38, 0], [2.48, 1], [3.0, 1], [3.15, 0]]); break;
+      case 'giant_float': s.level = key(t, [[5.4, SHUT - 1.08], [8.4, SHUT - 0.8, E.lin]]); s.hollow = t >= C.hollow - 0.1; break;
+      case 'giant_arm': s.level = key(t, [[8.4, SHUT - 0.8], [11.05, SHUT - 0.56, E.lin]]); break;
+      case 'valve_cut': s.level = key(t, [[11.05, SHUT - 0.56], [14.25, SHUT - 0.36, E.lin]]); break;
+      case 'valve_seal': s.level = key(t, [[14.25, SHUT - 0.36], [C.closes + 0.25, SHUT - 0.001, E.out]]); break;
+      case 'leverage': s.level = SHUT; break;
+      case 'flush_drop': s.level = key(t, [[21.05, SHUT], [21.25, SHUT], [21.95, 0.4, E.in], [22.25, 0.42], [T1('flush_drop'), SHUT - 1.1, E.lin]]);
+        s.flap = key(t, [[21.22, 0], [21.32, 1], [21.9, 1], [22.05, 0]]); break;
+      case 'adjust': s.bend = key(t, [[0, 0], [C.set, 0], [C.lower + 0.35, BEND]]); s.glowJoint = 0.8 * pulse(t, C.set - 0.05, C.lower + 0.7);
+        s.level = key(t, [[23.9, SHUT - 1.1], [25.75, SHUT2 - 0.001, E.out]]); s.line1 = key(t, [[0, 1], [C.tank, 1], [C.tank + 0.3, 0.3]]); s.line2 = seg(t, C.tank - 0.1, C.tank + 0.2); break;
+      default: break;
     }
-    if (t >= NUDGE.t0 && t < NUDGE.t3 + 0.6) {   // the partial press in the spring shot (state: tip in)
-      const d = NUDGE.depth * (t < NUDGE.t2 ? seg(t, NUDGE.t0, NUDGE.t1, E.io) : 1 - seg(t, NUDGE.t2, NUDGE.t3, E.out3));
-      y -= d; btn = PN.btnRest(y); phase = 'nudge';
-    }
-    return { A, y, btn, phase };
-  }
-  /** the traced path for the path_trail shot (drawn on the lug that starts at -45°) and the drawn fraction (by path length) */
-  const TR = PRE.slice(4);
-  function trailPoly() { const out = []; TR.forEach((K, i) => out.push(...(i ? K.poly.slice(1) : K.poly).map(([a, yy]) => [a - 4 * p, yy]))); return out; }
-  function trailFrac(t) {
-    const tot = TR.reduce((a, K) => a + lenTo(K.poly, K.poly.length - 1), 0); let acc = 0;
-    for (const K of TR) { if (t >= K.ks[K.ks.length - 1][0]) acc += lenTo(K.poly, K.poly.length - 1); else { if (t > K.ks[0][0]) acc += lenTo(K.poly, idxAt(K.ks, t)); break; } }
-    return acc / tot;
+    return s;
   }
 
-  // ---------------------------------------------------------------- café pen (small): clicks toggle the tip
-  const PEN_CLICKS = [2.35, 2.8, C.outA, C.inA, C.outB, C.inB, 25.25];
-  function smallPen(t) {
-    let out = 0, press = 0;
-    PEN_CLICKS.forEach((tc, i) => { if (t >= tc + 0.04) out = (i % 2 === 0) ? 1 : 0; press = Math.max(press, pulse(t, tc - 0.04, tc + 0.1)); });
-    return { out, press };
-  }
-
-  function person(t, penAt) {
+  const leverPull = t => key(t, [[2.1, 0], [2.25, 0], [2.42, 1], [2.75, 1], [2.95, 0]]);
+  function person(t, shot) {
     const q = { yaw: 0 };
-    const lookPen = (t >= 2.1 && t < C.so) || (t >= 23.7 && t < 25.6) ? 1 : 0;
-    q.lean = 0.04 + 0.03 * lookPen; q.twist = 0; q.tilt = key(t, [[0, 0], [C.so, 0], [C.so + 0.3, 0.08], [4.8, 0.08], [26.45, 0.02], [30, 0.03]]);
-    q.headPitch = 0.04 * lookPen - 0.02; q.headYaw = 0.32 * lookPen; q.headRoll = t >= C.so && t < 4.8 ? 0.1 : 0.02;
-    q.look = lookPen ? [0.7, -0.1] : [0, 0.05];
+    const inRest = shot === 'flush_react', lookTank = inRest && t < C.then + 0.4;
+    q.pos = inRest ? ROOT_R : ROOT;
+    q.lean = inRest ? 0.1 + 0.08 * leverPull(t) : 0.04; q.twist = inRest ? -0.12 : 0;
+    q.tilt = inRest ? key(t, [[C.then + 0.4, 0], [C.then + 0.8, 0.09], [5.4, 0.09]]) : key(t, [[26.45, 0.02], [30, 0.03]]);
+    q.headPitch = lookTank ? 0.42 : -0.02; q.headYaw = lookTank ? 0.5 : 0; q.headRoll = inRest && !lookTank ? 0.1 : 0.02;
+    q.look = lookTank ? [0.6, -0.8] : [0, 0.05];
     let bl = 0; for (const x of blinks) bl = Math.max(bl, pulse(t, x, x + 0.14)); q.blink = bl;
-    const puzzled = t >= C.so && t < 4.8;
-    q.squint = puzzled ? 0.25 : 0;
-    q.browL = 0.5 + (puzzled ? 0.6 : 0); q.browR = 0.5 + (puzzled ? -0.1 : 0); q.browAngle = 0.1;
-    q.smile = key(t, [[0, 0.35], [2.8, 0.45], [C.so, 0.2], [4.8, 0.3], [23.7, 0.45], [25.3, 0.8], [C.smile2, 0.95], [30, 0.9]]);
-    q.open = 0.15 * pulse(t, C.know - 0.1, C.know + 0.4); q.frown = 0;
-    q.handR = penAt.clone().add(V(0.012, -0.045, -0.015));
-    q.handL = V(-0.24, 0.97, -0.33);
-    q.pole = [[-0.8, -0.4, -0.5], [0.9, -0.6, -0.4]];
+    const puzzled = inRest && !lookTank;
+    q.squint = puzzled ? 0.2 : 0; q.browL = 0.5 + (puzzled ? 0.6 : 0); q.browR = 0.5 + (puzzled ? -0.1 : 0); q.browAngle = 0.1;
+    q.smile = key(t, [[0, 0.35], [C.then, 0.4], [C.then + 0.5, 0.25], [5.4, 0.3], [26.45, 0.7], [C.smile2, 0.95], [30, 0.9]]);
+    q.open = inRest ? 0.12 * pulse(t, C.same, C.same + 0.5) : 0; q.frown = 0;
+    if (inRest) {
+      q.handR = V(LEVER_AT[0] - 0.05, LEVER_AT[1] + 0.02 - 0.05 * leverPull(t), LEVER_AT[2] + 0.02);
+      q.handL = V(ROOT_R[0] - 0.2, 0.95, ROOT_R[2] + 0.1);
+    } else { q.handR = V(0.24, 0.97, -0.33); q.handL = V(-0.24, 0.97, -0.33); }
+    q.pole = [[-0.8, -0.4, -0.5], [0.8, -0.5, -0.5]];
     return q;
-  }
-  /** where the café pen is held (world) */
-  function penPos(t) {
-    const held = V(0.2, 1.47, -0.28), low = V(0.14, 1.1, -0.22);
-    const k = key(t, [[0, 1], [26.45, 1], [27.3, 0.35, E.io], [30, 0.35]]);
-    const bob = -0.006 * smallPen(t).press;
-    return low.clone().lerp(held, k).add(V(0, bob, 0));
   }
 
   function camera(t) {
-    const sh = shotAt(t), u = sh.u, G = V(...PEN), ee = E.io(u);
-    const Lp = (a, b, e = E.io) => a.clone().lerp(b, e(u)), g = (x, y, z) => G.clone().add(V(x, y, z));
-    const orbit = (az, d, y, ty, fov, tx = 0) => ({ pos: g(d * Math.sin(az), y, d * Math.cos(az)), target: g(tx * Math.cos(az), ty, -tx * Math.sin(az)), fov });
+    const sh = shotAt(t), u = sh.u, ee = E.io(u), G = V(...TANK), R = V(...RR);
+    const g = (x, y, z) => G.clone().add(V(x, y, z)), r = (x, y, z) => R.clone().add(V(x, y, z));
     const mixC = (A, B, k) => ({ pos: A.pos.clone().lerp(B.pos, k), target: A.target.clone().lerp(B.target, k), fov: A.fov + (B.fov - A.fov) * k });
+    const orb = (tg, az, d, dy, fov = 44) => ({ pos: tg.clone().add(V(d * Math.sin(az), dy, d * Math.cos(az))), target: tg, fov });
     switch (sh.id) {
-      case 'hook_giant': return mixC(orbit(-0.72, 7.6, 2.0, 1.5, 46), orbit(-0.35, 13.4, 0.8, -0.2, 46), seg(t, 0.55, 1.15, E.io));
-      case 'pen_react': { const k = seg(t, C.so - 0.2, C.so + 0.6, E.io);
-        return mixC({ pos: V(0.02, 1.62, 0.75), target: V(0.12, 1.6, -0.3), fov: 46 }, { pos: V(-0.1, 1.64, 1.0), target: V(0.08, 1.61, -0.3), fov: 46 }, k); }
-      case 'giant_spring': return orbit(0.35 - 0.1 * ee, 5.6 - 0.5 * ee, -0.5, -1.3, 44);
-      case 'giant_press': return orbit(-0.45, 6.4 - 0.4 * ee, 1.4, 0.7, 44);
-      case 'giant_turn': return orbit(-0.4, 4.8 - 0.3 * ee, 0.5, 0.1, 44);
-      case 'giant_ledge': return orbit(-0.3, 5.4 - 0.3 * ee, 1.2, 0.5, 44);
-      case 'tip_out': return orbit(0.35, 5.6 - 0.5 * ee, -5.0, -4.6, 44);
-      case 'giant_channel': return orbit(0.42, 5.8 - 0.3 * ee, 1.4, 0.75, 44);
-      case 'giant_retract': return orbit(0.3, 11.0 - 0.6 * ee, 0.4, -0.5, 46);
-      case 'path_trail': return orbit(-0.45 + 1.25 * ee, 5.4, 1.5, 0.6, 44);
-      case 'pen_click': return mixC({ pos: V(0.06, 1.63, 0.84), target: V(0.14, 1.61, -0.3), fov: 46 }, { pos: V(0.06, 1.63, 0.74), target: V(0.14, 1.61, -0.3), fov: 46 }, ee);
-      case 'cafe_cta': return { pos: Lp(V(0.0, 1.72, 2.4), V(0.02, 1.82, 2.8)), target: Lp(V(-0.02, 1.36, -0.35), V(0.0, 1.4, -0.42)), fov: 46 };
+      case 'hook_giant': return mixC(orb(g(-0.1, 2.3, 0), 0.62, 7.6, 1.4, 46), orb(g(-0.1, 2.3, 0), 0.52, 7.0, 1.3, 46), ee);
+      case 'flush_react': return mixC({ pos: r(0.27, 2.12, 0.2), target: r(0.24, 1.0, -0.19), fov: 40 }, { pos: r(0.26, 2.02, 0.16), target: r(0.24, 1.0, -0.19), fov: 40 }, ee);
+      case 'giant_float': return mixC(orb(g(0.75, 1.6, 0.2), 0.8, 4.4, 1.0), orb(g(0.8, 1.75, 0.2), 0.72, 3.9, 0.9), ee);
+      case 'giant_arm': return mixC(orb(g(0.4, 2.4, 0.2), 0.8, 4.8, 0.9), orb(g(-1.0, 3.05, 0.2), 0.42, 4.2, 0.8), ee);
+      case 'valve_cut': return mixC(orb(g(-1.38, 3.0, 0.1), 0.42, 2.5, 0.42), orb(g(-1.38, 3.0, 0.1), 0.36, 2.2, 0.38), ee);
+      case 'valve_seal': return mixC(orb(g(-0.2, 2.45, 0.1), 0.6, 7.0, 1.0), orb(g(-1.34, 2.98, 0.1), 0.42, 2.6, 0.4), seg(t, C.washer6 - 0.4, C.closes + 0.3, E.io));
+      case 'leverage': return mixC(orb(g(-0.2, 2.62, 0.1), -0.3, 8.0, 0.7), orb(g(-0.2, 2.62, 0.1), -0.26, 7.6, 0.65), ee);
+      case 'flush_drop': return mixC(orb(g(0, 1.75, 0), 0.4, 10.2, 0.9, 46), orb(g(0, 1.75, 0), 0.34, 9.6, 0.9, 46), ee);
+      case 'adjust': return mixC(orb(g(0.1, 2.25, 0), 0.45, 8.4, 0.9, 46), orb(g(0.1, 2.25, 0), 0.4, 7.8, 0.9, 46), ee);
+      case 'cafe_cta': return { pos: V(0.0, 1.72, 2.4).lerp(V(0.02, 1.82, 2.8), ee), target: V(-0.02, 1.36, -0.35).lerp(V(0.0, 1.4, -0.42), ee), fov: 46 };
       default: return { pos: V(0, 1.5, 1.5), target: V(0, 1.2, 0), fov: 35 };
     }
   }
@@ -129,21 +91,19 @@ export function makeChoreo(tl) {
   function overlay(t, shot) {
     const W = (id, t0, t1) => (shot === id ? win(t, t0, t1 ?? T1(id), 0.2, 0.05) : 0);
     return {
-      springTag: W('giant_spring', C.spring), camTag: W('giant_press', C.cam4), ridgeTag: W('giant_press', C.ridges),
-      teethTag: W('giant_turn', C.slanted + 0.1), ledgeTag: W('giant_ledge', C.ledge), channelTag: W('giant_channel', C.channel),
-      ledge2Tag: W('path_trail', C.ledgeA), channel2Tag: W('path_trail', C.ledgeA + 0.42),
+      lineTag: W('flush_react', C.line - 0.1), hollowTag: W('giant_float', C.hollow), armTag: W('giant_arm', C.long4), hingeTag: W('giant_arm', C.hinged),
+      plungerTag: W('valve_cut', C.plunger), washerTag: W('valve_cut', C.washer5), inletTag: W('valve_seal', C.inlet - 0.05),
+      liftTag: W('leverage', C.long7 + 0.4), pushTag: W('leverage', C.leverage), pressTag: W('leverage', C.water7), lowerTag: W('adjust', C.lower + 0.1),
       brand: seg(t, C.cta + 0.25, C.cta + 0.7, E.io),
     };
   }
-  function fx(t, shot) {   // glows, ghosting, arrows, trail reveal
+  function fx(t, shot) {   // arrows in the leverage shot (lengths in giant units)
     return {
-      ghost: shot === 'giant_turn' ? seg(t, 10.0, 10.25) : 0,
-      glowCam: shot === 'giant_press' ? 0.35 * win(t, C.cam4 - 0.1, 10.0, 0.2, 0.1) : shot === 'giant_turn' ? 0.25 : 0,
-      glowSpring: shot === 'giant_spring' ? 0.5 * win(t, C.spring - 0.1, 7.4, 0.2, 0.1) : shot === 'giant_retract' ? 0.45 * win(t, C.spring7 - 0.1, 21.6, 0.2, 0.1) : 0,
-      arrowUp: shot === 'giant_spring' ? win(t, C.pushes, 7.3, 0.15, 0.2) : shot === 'giant_retract' ? win(t, C.spring7, 21.5, 0.15, 0.2) : 0,
-      trail: shot === 'path_trail' ? Math.max(0.004, trailFrac(t)) : 0,
+      lift: shot === 'leverage' ? 0.55 * seg(t, C.long7 + 0.3, C.long7 + 0.8) : 0,
+      push: shot === 'leverage' ? 0.95 * seg(t, C.leverage - 0.1, C.leverage + 0.5) : 0,
+      press: shot === 'leverage' ? 0.9 * seg(t, C.water7 - 0.1, C.water7 + 0.4) : 0,
     };
   }
 
-  return { shotAt, person, penPos, smallPen, giant, trailPoly, camera, overlay, fx, cues: C, isLedge };
+  return { shotAt, person, tank, leverPull, camera, overlay, fx, cues: C };
 }

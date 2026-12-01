@@ -86,14 +86,17 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
   const boxes = [], push = b => b && boxes.push(b);
   const T = (k, text, a, opt = {}) => P[k] && push(tag(g, text, P[k + 'T'].x, P[k + 'T'].y, a, opt));
   const SKY = '#9FD8F0';
-  T('spring', 'spring', o.springTag, { size: 56 });
-  T('cam', 'cam', o.camTag, { size: 56 });
-  T('ridge', 'ridges', o.ridgeTag, { color: PAPER, size: 56 });
-  T('teeth', 'slanted teeth', o.teethTag, { size: 54 });
-  T('ledge', 'ledge', o.ledgeTag, { size: 56 });
-  T('channel', 'long channel', o.channelTag, { size: 54 });
-  T('ledge2', 'ledge', o.ledge2Tag, { size: 56 });
-  T('channel2', 'channel', o.channel2Tag, { size: 56 });
+  T('line', 'same line', o.lineTag, { size: 50 });
+  T('hollow', 'hollow float', o.hollowTag, { size: 54 });
+  T('arm', 'long arm', o.armTag, { size: 56 });
+  T('hinge', 'hinge', o.hingeTag, { color: PAPER, size: 56 });
+  T('plunger', 'plunger', o.plungerTag, { color: PAPER, size: 56 });
+  T('washer', 'washer', o.washerTag, { size: 56 });
+  T('inlet', 'inlet', o.inletTag, { size: 56 });
+  T('lift', 'small lift', o.liftTag, { size: 50 });
+  T('push', 'big push', o.pushTag, { size: 50 });
+  T('press', 'water pressure', o.pressTag, { color: SKY, size: 46 });
+  T('lower', 'lower', o.lowerTag, { size: 56 });
   if (o.brand > 0.01 && icon) {
     g.save(); g.globalAlpha = o.brand; g.font = `700 36px ${BRAND_FONT}`;
     const tw = g.measureText('Recall').width, w = 14 + 46 + 14 + tw + 26, x = 540 - w / 2, y = 568;
@@ -109,7 +112,7 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
 }
 
 /** The separate vertical thumbnail (1080x1920): the hook's close-up with 2–4 large words. */
-export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant pen mechanism + title words) is already drawn; add the Recall pill
+export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant cistern cut-away + title words) is already drawn; add the Recall pill
   if (!icon) return;
   g.save(); g.scale(W / 1080, H / 1920);
   g.font = `700 36px ${BRAND_FONT}`;

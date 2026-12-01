@@ -1,12 +1,11 @@
-// Entry: the low-poly café + performer from feedback round 01 (E13 legs) clicking a small lime pen (english-26), plus the giant click-pen
-// cut-away (pen.js: ridged cam sleeve with ledges and long channels, lime cam with lugs, push button with slanted teeth, ink tube,
-// return spring, the traced path). Frame 0 = the thumbnail composition (the giant mechanism + title). Renders any frame
-// deterministically, plus the thumbnail ("sheet" pose = frame 0 + Recall pill). Frames are written from an explicit composite of the
-// 3D and overlay canvases (english-09 renderer note).
+// Entry: the low-poly café + performer from feedback round 01 (E13 legs), a restroom where the performer flushes a small low-level
+// cistern (lid off), and the giant float-valve cistern cut-away (cistern.js) (english-27). Frame 0 = the thumbnail composition (the
+// giant cut-away with the stream still running + title). Renders any frame deterministically, plus the thumbnail ("sheet" pose =
+// frame 0 + Recall pill). Frames are written from an explicit composite of the 3D and overlay canvases (english-09 renderer note).
 import * as THREE from 'three';
 import { buildCafe, buildPerson, flat, buildArrow } from './lowpoly.js';
-import { buildGiantPen, buildSmallPen, PN } from './pen.js';
-import { makeChoreo, ROOT, PEN } from './choreo.js';
+import { buildCistern, buildRestroom, CS, shutLevel } from './cistern.js';
+import { makeChoreo, TANK, RR, SMALL, LEVER_AT, BEND } from './choreo.js';
 import { drawOverlay, drawThumbnail } from './overlay.js';
 
 const S = {};
@@ -41,60 +40,66 @@ window.__setup = async (d) => {
       const sh = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.075, 0.22), shoe); sh.position.set(sx * 0.09, 0.04, 0.035); sh.castShadow = true; L.add(sh);
     } }
   S.cafe.coffee.visible = true;
-  S.pen = buildSmallPen(scene);
-  S.Gp = buildGiantPen(scene, PEN);
-  S.arrow = buildArrow(scene, '#C7F36B', 0.07); S.arrow.visible = false;
+  S.Ct = buildCistern(scene, TANK, { scale: 1, cut: true });
+  S.rest = buildRestroom(scene, RR); S.small = buildCistern(scene, SMALL, { scale: 0.1, cut: false });
+  S.rest.leverG.position.set(LEVER_AT[0] - RR[0], LEVER_AT[1] - RR[1], LEVER_AT[2] - RR[2]);
+  S.arrows = { lift: buildArrow(scene, '#C7F36B', 0.06), push: buildArrow(scene, '#C7F36B', 0.08), press: buildArrow(scene, '#4FC3F7', 0.08) };
+  for (const a of Object.values(S.arrows)) a.visible = false;
   S.giantLight = new THREE.PointLight('#FFE2B8', 0, 30, 1.0); scene.add(S.giantLight);
   S.choreo = makeChoreo(d.timeline);
-  S.Gp.setTrailPath(S.choreo.trailPoly());
   S.capCache = {};
   R.compile(scene, S.cam);
   return { ok: true, fontCheck };
 };
 
 const project = v => { const p = v.clone().project(S.cam); return { x: (p.x * 0.5 + 0.5) * 1080, y: (-p.y * 0.5 + 0.5) * 1920 }; };
-const GIANT_SHOTS = ['hook_giant', 'giant_spring', 'giant_press', 'giant_turn', 'giant_ledge', 'tip_out', 'giant_channel', 'giant_retract', 'path_trail'];
+const GIANT_SHOTS = ['hook_giant', 'giant_float', 'giant_arm', 'valve_cut', 'valve_seal', 'leverage', 'flush_drop', 'adjust'];
 
 function applyFrame(f, forceT) {
   const t = forceT != null ? forceT : f / 30, ch = S.choreo, shot = ch.shotAt(t), id = shot.id;
-  const set = GIANT_SHOTS.includes(id) ? 'giant' : 'cafe';
-  const P = {}, G = V(...PEN);
-  // ---------------- café: performer holding the small lime pen
-  const pp = ch.penPos(t), q = ch.person(t, pp); q.pos = ROOT; S.person.apply(q);
-  const sp = ch.smallPen(t); S.pen.position.copy(pp); S.pen.rotation.set(0.12, 0, -0.18); S.pen.userData.set(sp.out, sp.press);
-  S.cafe.group.visible = S.person.root.visible = S.pen.visible = set === 'cafe';
-  // ---------------- giant pen
-  S.Gp.group.visible = set === 'giant';
-  const gs = ch.giant(t), fx = ch.fx(t, id);
-  if (set === 'giant') S.Gp.set({ a: gs.A, y: gs.y, btn: gs.btn, ghost: fx.ghost, glowCam: fx.glowCam, glowSpring: fx.glowSpring, trail: fx.trail });
-  S.arrow.visible = set === 'giant' && fx.arrowUp > 0.01;
-  if (S.arrow.visible) {
-    const base = id === 'giant_spring' ? V(1.75, -2.6, 0.4) : V(2.0, -2.2, 0.4);
-    S.arrow.position.copy(G.clone().add(base)); S.arrow.userData.setLength(1.6 * fx.arrowUp); S.arrow.userData.mat.opacity = 1;
-  }
+  const set = GIANT_SHOTS.includes(id) ? 'giant' : id === 'flush_react' ? 'rest' : 'cafe';
+  const P = {}, G = V(...TANK);
+  // ---------------- performer (café or restroom)
+  const q = ch.person(t, id); S.person.apply(q);
+  S.cafe.group.visible = set === 'cafe'; S.person.root.visible = set !== 'giant';
+  S.rest.group.visible = S.small.group.visible = set === 'rest';
+  S.rest.leverG.rotation.z = 0.6 * ch.leverPull(t);
+  // ---------------- cisterns
+  S.Ct.group.visible = set === 'giant';
+  const ts = ch.tank(t, id);
+  if (set === 'giant') S.Ct.set(ts);
+  if (set === 'rest') S.small.set(ts);
+  const fx = ch.fx(t, id), Cp = S.Ct.P;
+  const arrow = (a, len, at, dir) => { a.visible = set === 'giant' && len > 0.02; if (!a.visible) return; a.position.copy(G.clone().add(at)); a.quaternion.setFromUnitVectors(V(0, 1, 0), dir.clone().normalize()); a.userData.setLength(len); };
+  if (set === 'giant') {
+    arrow(S.arrows.lift, fx.lift, V(Cp.float.x, Cp.float.y + CS.floatR + 0.08, CS.leverZ), V(0, 1, 0));
+    arrow(S.arrows.push, fx.push, V(CS.seatX - 0.3 - fx.push, CS.valveY + 0.34, 0.45), V(1, 0, 0));       // lever pushes the washer shut
+    arrow(S.arrows.press, fx.press, V(CS.seatX + 0.3 + fx.press, CS.valveY - 0.3, 0.45), V(-1, 0, 0));   // supply pressure pushes it open
+  } else for (const a of Object.values(S.arrows)) a.visible = false;
   // ---------------- camera + lights
   const cam = ch.camera(t);
   S.cam.up.set(0, 1, 0); S.cam.position.copy(cam.pos); S.cam.lookAt(cam.target); S.cam.fov = cam.fov; S.cam.aspect = S.W / S.H; S.cam.updateProjectionMatrix(); S.cam.updateMatrixWorld(true);
-  const focus = set === 'cafe' ? V(0, 1.0, -0.3) : V(G.x, cam.target.y, G.z);
-  S.key.target.position.copy(focus); S.key.position.copy(focus.clone().add(set === 'cafe' ? V(-2.6, 3.4, -1.4) : V(-3.5, 6.0, 7.0)));
-  S.key.intensity = set === 'cafe' ? 3.2 : 2.3;
-  const ext = set === 'cafe' ? 2.2 : 7;
-  if (S.key.shadow.camera.right !== ext) { Object.assign(S.key.shadow.camera, { left: -ext, right: ext, top: ext, bottom: -ext, far: set === 'cafe' ? 14 : 40 }); S.key.shadow.camera.updateProjectionMatrix(); }
-  S.scene.fog.near = set === 'cafe' ? 3.2 : 30; S.scene.fog.far = set === 'cafe' ? 9 : 90;
-  S.scene.background = col(set === 'cafe' ? '#2A1E15' : '#141A1F');
-  S.hemi.intensity = set === 'cafe' ? 0.75 : 0.65;
-  S.giantLight.intensity = set === 'cafe' ? 0 : 1.5; S.giantLight.position.copy(focus.clone().add(V(2.5, 1.5, 5.5)));
-  S.faceLight.intensity = set === 'cafe' ? 0.9 : 0;
+  const focus = set === 'cafe' ? V(0, 1.0, -0.3) : set === 'rest' ? V(RR[0] + 0.05, 1.0, -0.1) : V(G.x, cam.target.y, G.z);
+  S.key.target.position.copy(focus); S.key.position.copy(focus.clone().add(set === 'giant' ? V(-3.5, 6.0, 7.0) : V(-2.6, 3.4, set === 'rest' ? 2.2 : -1.4)));
+  S.key.intensity = set === 'giant' ? 2.3 : set === 'rest' ? 2.6 : 3.2;
+  const ext = set === 'giant' ? 7 : 2.2;
+  if (S.key.shadow.camera.right !== ext) { Object.assign(S.key.shadow.camera, { left: -ext, right: ext, top: ext, bottom: -ext, far: set === 'giant' ? 40 : 14 }); S.key.shadow.camera.updateProjectionMatrix(); }
+  S.scene.fog.near = set === 'giant' ? 30 : 3.2; S.scene.fog.far = set === 'giant' ? 90 : 9;
+  S.scene.background = col(set === 'cafe' ? '#2A1E15' : set === 'rest' ? '#3B4440' : '#141A1F');
+  S.hemi.intensity = set === 'giant' ? 0.7 : set === 'rest' ? 0.85 : 0.75;
+  S.giantLight.intensity = set === 'giant' ? 1.5 : 0; S.giantLight.position.copy(focus.clone().add(V(2.5, 1.5, 5.5)));
+  S.faceLight.intensity = set === 'giant' ? 0 : 0.9;
+  S.faceLight.position.copy(V(...q.pos).add(V(0.25, 1.75, 0.55)));
   // ---------------- overlay anchors
   const pin = (k, pt, tg) => { P[k] = project(pt); P[k + 'T'] = project(tg); };
-  const g = (x, y, z) => G.clone().add(V(x, y, z)), cyl = (r, a, y) => g(r * Math.sin(a), y, r * Math.cos(a));
-  const hero = gs.A - PN.p;
-  if (id === 'giant_spring') pin('spring', g(0.3, (PN.shoulderY + gs.y + PN.collarAt) / 2, 0.32), g(-1.7, -0.9, 0.5));
-  if (id === 'giant_press') { pin('cam', cyl(0.97, hero, gs.y - 0.22), g(1.5, 2.2, 0.6)); pin('ridge', cyl(1.0, -0.42, 0.55), g(-1.6, -0.4, 0.6)); }
-  if (id === 'giant_turn') pin('teeth', cyl(0.8, hero + 0.05, gs.btn - 0.12), cyl(1.2, -1.0, gs.btn + 0.3));
-  if (id === 'giant_ledge') pin('ledge', cyl(1.0, 0, PN.yLedge + 0.04), cyl(1.25, 0.35, 1.75));
-  if (id === 'giant_channel') pin('channel', cyl(1.0, PN.p, 1.35), g(1.7, 2.3, 0.6));
-  if (id === 'path_trail') { pin('ledge2', cyl(1.04, 0, PN.yLedge - 0.18), g(-1.0, 2.0, 1.0)); pin('channel2', cyl(1.04, PN.p, PN.yLong - 0.18), g(1.5, 2.6, 0.8)); }
+  const g = (x, y, z) => G.clone().add(V(x, y, z)), L = shutLevel(BEND);
+  if (id === 'flush_react') pin('line', V(SMALL[0] + 0.1, SMALL[1] + 0.1 * shutLevel(0), SMALL[2] - 0.08), V(SMALL[0] + 0.14, SMALL[1] + 0.5, SMALL[2]));
+  if (id === 'giant_float') pin('hollow', G.clone().add(Cp.float), G.clone().add(Cp.float).add(V(-0.3, 1.0, 0.4)));
+  if (id === 'giant_arm') { pin('arm', G.clone().add(Cp.joint), G.clone().add(Cp.joint).add(V(0.2, 0.75, 0))); pin('hinge', g(CS.pivot[0], CS.pivot[1], CS.leverZ), g(CS.pivot[0] - 0.1, CS.pivot[1] + 0.7, CS.leverZ)); }
+  if (id === 'valve_cut') { pin('plunger', g(Cp.tip.x, CS.valveY, 0.2), g(Cp.tip.x - 0.15, CS.valveY - 0.55, 0.3)); pin('washer', g(Cp.tip.x + 0.2, CS.valveY, 0.2), g(Cp.tip.x + 0.4, CS.valveY + 0.5, 0.3)); }
+  if (id === 'valve_seal') pin('inlet', g(CS.seatX + 0.05, CS.valveY, 0.1), g(CS.seatX + 0.45, CS.valveY + 0.5, 0.3));
+  if (id === 'leverage') { pin('lift', G.clone().add(Cp.float).add(V(0, 1.1, 0)), G.clone().add(Cp.float).add(V(0, 1.3, 0))); pin('push', g(CS.seatX - 1.0, CS.valveY + 0.34, 0.45), g(CS.seatX - 0.85, CS.valveY + 0.78, 0.45)); pin('press', g(CS.seatX + 0.8, CS.valveY - 0.3, 0.45), g(CS.seatX + 0.9, CS.valveY - 0.72, 0.45)); }
+  if (id === 'adjust') pin('lower', g(1.2, L, -0.8), g(1.3, L - 0.45, 0.3));
   const safe = { shot: id };
   if (id === 'cafe_cta') safe.head = project(S.person.head.localToWorld(V(0, 0.11, 0.02))).y;
   return { t, shot, P, safe };
