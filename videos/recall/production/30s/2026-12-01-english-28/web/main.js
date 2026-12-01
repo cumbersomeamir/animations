@@ -1,11 +1,11 @@
-// Entry: the low-poly café + performer from feedback round 01 (E13 legs), a restroom where the performer flushes a small low-level
-// cistern (lid off), and the giant float-valve cistern cut-away (cistern.js) (english-27). Frame 0 = the thumbnail composition (the
-// giant cut-away with the stream still running + title). Renders any frame deterministically, plus the thumbnail ("sheet" pose =
-// frame 0 + Recall pill). Frames are written from an explicit composite of the 3D and overlay canvases (english-09 renderer note).
+// Entry: the low-poly café + performer from feedback round 01 (E13 legs) using a small lime tape measure, and the giant tape-measure
+// cut-away (tape.js) (english-28). Frame 0 = the thumbnail composition (the giant cut-away with the tape locked out + title). Renders
+// any frame deterministically, plus the thumbnail ("sheet" pose = frame 0 + Recall pill). Frames are written from an explicit
+// composite of the 3D and overlay canvases (english-09 renderer note).
 import * as THREE from 'three';
 import { buildCafe, buildPerson, flat, buildArrow } from './lowpoly.js';
-import { buildCistern, buildRestroom, CS, shutLevel } from './cistern.js';
-import { makeChoreo, TANK, RR, SMALL, LEVER_AT, BEND } from './choreo.js';
+import { buildGiantTape, buildSmallTape, TP } from './tape.js';
+import { makeChoreo, TM } from './choreo.js';
 import { drawOverlay, drawThumbnail } from './overlay.js';
 
 const S = {};
@@ -40,10 +40,8 @@ window.__setup = async (d) => {
       const sh = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.075, 0.22), shoe); sh.position.set(sx * 0.09, 0.04, 0.035); sh.castShadow = true; L.add(sh);
     } }
   S.cafe.coffee.visible = true;
-  S.Ct = buildCistern(scene, TANK, { scale: 1, cut: true });
-  S.rest = buildRestroom(scene, RR); S.small = buildCistern(scene, SMALL, { scale: 0.1, cut: false });
-  S.rest.leverG.position.set(LEVER_AT[0] - RR[0], LEVER_AT[1] - RR[1], LEVER_AT[2] - RR[2]);
-  S.arrows = { lift: buildArrow(scene, '#C7F36B', 0.06), push: buildArrow(scene, '#C7F36B', 0.08), press: buildArrow(scene, '#4FC3F7', 0.08) };
+  S.Gt = buildGiantTape(scene, TM); S.st = buildSmallTape(scene);
+  S.arrows = { pull: buildArrow(scene, '#C7F36B', 0.07), fric: buildArrow(scene, '#9FD8F0', 0.07) };
   for (const a of Object.values(S.arrows)) a.visible = false;
   S.giantLight = new THREE.PointLight('#FFE2B8', 0, 30, 1.0); scene.add(S.giantLight);
   S.choreo = makeChoreo(d.timeline);
@@ -53,53 +51,49 @@ window.__setup = async (d) => {
 };
 
 const project = v => { const p = v.clone().project(S.cam); return { x: (p.x * 0.5 + 0.5) * 1080, y: (-p.y * 0.5 + 0.5) * 1920 }; };
-const GIANT_SHOTS = ['hook_giant', 'giant_float', 'giant_arm', 'valve_cut', 'valve_seal', 'leverage', 'flush_drop', 'adjust'];
+const GIANT_SHOTS = ['hook_giant', 'giant_reel', 'giant_spring', 'giant_pull', 'giant_lock', 'friction', 'giant_release'];
 
 function applyFrame(f, forceT) {
   const t = forceT != null ? forceT : f / 30, ch = S.choreo, shot = ch.shotAt(t), id = shot.id;
-  const set = GIANT_SHOTS.includes(id) ? 'giant' : id === 'flush_react' ? 'rest' : 'cafe';
-  const P = {}, G = V(...TANK);
-  // ---------------- performer (café or restroom)
-  const q = ch.person(t, id); S.person.apply(q);
-  S.cafe.group.visible = set === 'cafe'; S.person.root.visible = set !== 'giant';
-  S.rest.group.visible = S.small.group.visible = set === 'rest';
-  S.rest.leverG.rotation.z = 0.6 * ch.leverPull(t);
-  // ---------------- cisterns
-  S.Ct.group.visible = set === 'giant';
-  const ts = ch.tank(t, id);
-  if (set === 'giant') S.Ct.set(ts);
-  if (set === 'rest') S.small.set(ts);
-  const fx = ch.fx(t, id), Cp = S.Ct.P;
+  const set = GIANT_SHOTS.includes(id) ? 'giant' : 'cafe';
+  const P = {}, G = V(...TM);
+  // ---------------- café: performer + small tape measure
+  const sm = ch.small(t, id);
+  const pre = ch.person(t, id, null);
+  S.st.position.copy(pre.caseW); S.st.rotation.set(0, 0.25, 0); S.st.userData.set(sm.len, sm.lock); S.st.updateMatrixWorld(true);
+  const hookW = S.st.localToWorld(S.st.userData.hookLocal(sm.len));
+  const { q } = ch.person(t, id, hookW); S.person.apply(q);
+  S.cafe.group.visible = S.person.root.visible = S.st.visible = set === 'cafe';
+  // ---------------- giant tape measure
+  S.Gt.group.visible = set === 'giant';
+  const gs = ch.giant(t, id);
+  if (set === 'giant') S.Gt.set(gs);
+  const fx = ch.fx(t, id), Gp = S.Gt.P;
   const arrow = (a, len, at, dir) => { a.visible = set === 'giant' && len > 0.02; if (!a.visible) return; a.position.copy(G.clone().add(at)); a.quaternion.setFromUnitVectors(V(0, 1, 0), dir.clone().normalize()); a.userData.setLength(len); };
   if (set === 'giant') {
-    arrow(S.arrows.lift, fx.lift, V(Cp.float.x, Cp.float.y + CS.floatR + 0.08, CS.leverZ), V(0, 1, 0));
-    arrow(S.arrows.push, fx.push, V(CS.seatX - 0.3 - fx.push, CS.valveY + 0.34, 0.45), V(1, 0, 0));       // lever pushes the washer shut
-    arrow(S.arrows.press, fx.press, V(CS.seatX + 0.3 + fx.press, CS.valveY - 0.3, 0.45), V(-1, 0, 0));   // supply pressure pushes it open
+    arrow(S.arrows.pull, fx.pull, V(TP.anvilX0 - 0.05, TP.tapeY + 0.32, 0.45), V(-1, 0, 0));           // the spring pulls the tape in
+    arrow(S.arrows.fric, fx.fric, V(TP.shoeX0 + 0.1, TP.tapeY + 0.32, 0.45), V(1, 0, 0));             // friction at the shoe holds it
   } else for (const a of Object.values(S.arrows)) a.visible = false;
   // ---------------- camera + lights
   const cam = ch.camera(t);
   S.cam.up.set(0, 1, 0); S.cam.position.copy(cam.pos); S.cam.lookAt(cam.target); S.cam.fov = cam.fov; S.cam.aspect = S.W / S.H; S.cam.updateProjectionMatrix(); S.cam.updateMatrixWorld(true);
-  const focus = set === 'cafe' ? V(0, 1.0, -0.3) : set === 'rest' ? V(RR[0] + 0.05, 1.0, -0.1) : V(G.x, cam.target.y, G.z);
-  S.key.target.position.copy(focus); S.key.position.copy(focus.clone().add(set === 'giant' ? V(-3.5, 6.0, 7.0) : V(-2.6, 3.4, set === 'rest' ? 2.2 : -1.4)));
-  S.key.intensity = set === 'giant' ? 2.3 : set === 'rest' ? 2.6 : 3.2;
+  const focus = set === 'cafe' ? V(0, 1.0, -0.3) : V(G.x, cam.target.y, G.z);
+  S.key.target.position.copy(focus); S.key.position.copy(focus.clone().add(set === 'giant' ? V(-3.5, 6.0, 7.0) : V(-2.6, 3.4, -1.4)));
+  S.key.intensity = set === 'giant' ? 2.3 : 3.2;
   const ext = set === 'giant' ? 7 : 2.2;
   if (S.key.shadow.camera.right !== ext) { Object.assign(S.key.shadow.camera, { left: -ext, right: ext, top: ext, bottom: -ext, far: set === 'giant' ? 40 : 14 }); S.key.shadow.camera.updateProjectionMatrix(); }
   S.scene.fog.near = set === 'giant' ? 30 : 3.2; S.scene.fog.far = set === 'giant' ? 90 : 9;
-  S.scene.background = col(set === 'cafe' ? '#2A1E15' : set === 'rest' ? '#3B4440' : '#141A1F');
-  S.hemi.intensity = set === 'giant' ? 0.7 : set === 'rest' ? 0.85 : 0.75;
+  S.scene.background = col(set === 'cafe' ? '#2A1E15' : '#141A1F');
+  S.hemi.intensity = set === 'giant' ? 0.7 : 0.75;
   S.giantLight.intensity = set === 'giant' ? 1.5 : 0; S.giantLight.position.copy(focus.clone().add(V(2.5, 1.5, 5.5)));
-  S.faceLight.intensity = set === 'giant' ? 0 : 0.9;
-  S.faceLight.position.copy(V(...q.pos).add(V(0.25, 1.75, 0.55)));
+  S.faceLight.intensity = set === 'giant' ? 0 : 0.9; S.faceLight.position.set(0.3, 1.75, 0.0);
   // ---------------- overlay anchors
   const pin = (k, pt, tg) => { P[k] = project(pt); P[k + 'T'] = project(tg); };
-  const g = (x, y, z) => G.clone().add(V(x, y, z)), L = shutLevel(BEND);
-  if (id === 'flush_react') pin('line', V(SMALL[0] + 0.1, SMALL[1] + 0.1 * shutLevel(0), SMALL[2] - 0.08), V(SMALL[0] + 0.14, SMALL[1] + 0.5, SMALL[2]));
-  if (id === 'giant_float') pin('hollow', G.clone().add(Cp.float), G.clone().add(Cp.float).add(V(-0.3, 1.0, 0.4)));
-  if (id === 'giant_arm') { pin('arm', G.clone().add(Cp.joint), G.clone().add(Cp.joint).add(V(0.2, 0.75, 0))); pin('hinge', g(CS.pivot[0], CS.pivot[1], CS.leverZ), g(CS.pivot[0] - 0.1, CS.pivot[1] + 0.7, CS.leverZ)); }
-  if (id === 'valve_cut') { pin('plunger', g(Cp.tip.x, CS.valveY, 0.2), g(Cp.tip.x - 0.15, CS.valveY - 0.55, 0.3)); pin('washer', g(Cp.tip.x + 0.2, CS.valveY, 0.2), g(Cp.tip.x + 0.4, CS.valveY + 0.5, 0.3)); }
-  if (id === 'valve_seal') pin('inlet', g(CS.seatX + 0.05, CS.valveY, 0.1), g(CS.seatX + 0.45, CS.valveY + 0.5, 0.3));
-  if (id === 'leverage') { pin('lift', G.clone().add(Cp.float).add(V(0, 1.1, 0)), G.clone().add(Cp.float).add(V(0, 1.3, 0))); pin('push', g(CS.seatX - 1.0, CS.valveY + 0.34, 0.45), g(CS.seatX - 0.85, CS.valveY + 0.78, 0.45)); pin('press', g(CS.seatX + 0.8, CS.valveY - 0.3, 0.45), g(CS.seatX + 0.9, CS.valveY - 0.72, 0.45)); }
-  if (id === 'adjust') pin('lower', g(1.2, L, -0.8), g(1.3, L - 0.45, 0.3));
+  const g = (x, y, z) => G.clone().add(V(x, y, z)), A = TP.axis;
+  if (id === 'giant_reel') pin('reel', g(A[0] + 1.2, A[1] + 1.0, 0.3), g(A[0] + 1.0, A[1] + 1.85, 0.3));
+  if (id === 'giant_spring') { pin('spring', g(A[0] + 0.55, A[1] + 0.3, 0.3), g(A[0] + 0.75, A[1] + 1.15, 0.3)); pin('post', g(A[0], A[1], 0.4), g(A[0] - 0.55, A[1] - 0.75, 0.4)); }
+  if (id === 'giant_lock') { pin('lock', G.clone().add(Gp.tab), G.clone().add(Gp.tab).add(V(0.1, 0.65, 0))); pin('shoe', G.clone().add(Gp.shoe), G.clone().add(Gp.shoe).add(V(-0.75, 0.25, 0))); }
+  if (id === 'friction') { pin('pull', g(TP.anvilX0 - 0.45, TP.tapeY + 0.32, 0.45), g(TP.anvilX0 - 0.6, TP.tapeY + 0.75, 0.45)); pin('fric', g(TP.shoeX0 + 0.5, TP.tapeY + 0.32, 0.45), g(TP.shoeX0 + 0.55, TP.tapeY - 0.25, 0.45)); }
   const safe = { shot: id };
   if (id === 'cafe_cta') safe.head = project(S.person.head.localToWorld(V(0, 0.11, 0.02))).y;
   return { t, shot, P, safe };
