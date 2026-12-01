@@ -1,0 +1,26 @@
+Egg white or yolk:           caption   0.20s  speech   0.00s  diff +0.20
+which one has                caption   1.60s  speech   1.62s  diff -0.02
+more protein?                caption   1.90s  speech   1.96s  diff -0.06
+Let's split one.             caption   3.37s  speech   3.48s  diff -0.11
+Gram for gram,               caption   5.03s  speech   4.94s  diff +0.09
+the yolk wins:               caption   6.03s  speech   6.04s  diff -0.01
+about 16 g per 100,          caption   7.40s  speech   7.50s  diff -0.10
+versus 11.                   caption   8.87s  speech   8.94s  diff -0.07
+But a large egg holds        caption  11.03s  speech  10.56s  diff +0.47
+about twice as much          caption  12.07s  speech  12.06s  diff +0.01
+white as yolk.               caption  13.27s  speech  13.24s  diff +0.03
+So per egg,                  caption  15.03s  speech  14.94s  diff +0.09
+the white gives              caption  15.97s  speech  15.88s  diff +0.09
+about 3.5 g,                 caption  16.57s  speech  16.48s  diff +0.09
+the yolk under 3.            caption  18.37s  speech  18.34s  diff +0.03
+Same egg,                    caption  20.33s  speech  20.54s  diff -0.21
+two answers.                 caption  20.77s  speech  20.82s  diff -0.05
+Log the part                 caption  22.03s  speech  22.08s  diff -0.05
+you actually eat.            caption  22.53s  speech  22.48s  diff +0.05
+Track your nutrition         caption  26.00s  speech  23.30s  diff +2.70
+with CalMeter                caption  26.63s  speech  26.60s  diff +0.03
+19 of 21 caption lines within ±0.25 s of the spoken word (base.en word timestamps)
+
+Voice-stem check (build/voice.wav, 10 ms RMS, speech = above -40 dBFS):
+  But a large egg holds    caption 11.03s  stem onset 11.03s (silence 10.40-11.03s)  diff +0.00
+  Track your nutrition     caption 26.00s  stem onset 26.04s (silence 24.00-26.04s)  diff -0.04

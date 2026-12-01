@@ -1,0 +1,154 @@
+{
+ "source": "FoodData_Central_sr_legacy_food_json_2021-10-28.zip (sha256 789240d42d51640b931782310403c415eb4aa03383d8f0a52f6315db80f96bc7), https://fdc.nal.usda.gov/download-datasets",
+ "extracted": "2026-12-01 (bulk file downloaded 2026-11-18)",
+ "foods": [
+  {
+   "fdcId": 171287,
+   "ndbNumber": 1123,
+   "description": "Egg, whole, raw, fresh",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy": {
+     "amount": 599,
+     "unit": "kJ",
+     "dataPoints": 0
+    },
+    "Protein": {
+     "amount": 12.6,
+     "unit": "g",
+     "dataPoints": 12
+    },
+    "Water": {
+     "amount": 76.2,
+     "unit": "g",
+     "dataPoints": 12
+    },
+    "Total lipid (fat)": {
+     "amount": 9.51,
+     "unit": "g",
+     "dataPoints": 12
+    },
+    "Carbohydrate, by difference": {
+     "amount": 0.72,
+     "unit": "g",
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup (4.86 large eggs)",
+     "gramWeight": 243.0
+    },
+    {
+     "modifier": "medium",
+     "gramWeight": 44.0
+    },
+    {
+     "modifier": "extra large",
+     "gramWeight": 56.0
+    },
+    {
+     "modifier": "small",
+     "gramWeight": 38.0
+    },
+    {
+     "modifier": "jumbo",
+     "gramWeight": 63.0
+    },
+    {
+     "modifier": "large",
+     "gramWeight": 50.0
+    }
+   ]
+  },
+  {
+   "fdcId": 172183,
+   "ndbNumber": 1124,
+   "description": "Egg, white, raw, fresh",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Protein": {
+     "amount": 10.9,
+     "unit": "g",
+     "dataPoints": 12
+    },
+    "Total lipid (fat)": {
+     "amount": 0.17,
+     "unit": "g",
+     "dataPoints": 12
+    },
+    "Water": {
+     "amount": 87.6,
+     "unit": "g",
+     "dataPoints": 12
+    },
+    "Energy": {
+     "amount": 52.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Carbohydrate, by difference": {
+     "amount": 0.73,
+     "unit": "g",
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup",
+     "gramWeight": 243.0
+    },
+    {
+     "modifier": "large",
+     "gramWeight": 33.0
+    }
+   ]
+  },
+  {
+   "fdcId": 172184,
+   "ndbNumber": 1125,
+   "description": "Egg, yolk, raw, fresh",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Total lipid (fat)": {
+     "amount": 26.5,
+     "unit": "g",
+     "dataPoints": 12
+    },
+    "Water": {
+     "amount": 52.3,
+     "unit": "g",
+     "dataPoints": 12
+    },
+    "Protein": {
+     "amount": 15.9,
+     "unit": "g",
+     "dataPoints": 12
+    },
+    "Carbohydrate, by difference": {
+     "amount": 3.59,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Energy": {
+     "amount": 1350.0,
+     "unit": "kJ",
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "modifier": "large",
+     "gramWeight": 17.0
+    },
+    {
+     "modifier": "cup",
+     "gramWeight": 243.0
+    }
+   ]
+  }
+ ]
+}

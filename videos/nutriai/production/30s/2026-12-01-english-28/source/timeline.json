@@ -1,0 +1,373 @@
+{
+ "_doc": "CalMeter English 30 s english-28 (batch 28, 2026-12-01): egg white vs yolk protein, 'WHITE OR YOLK?'. The requested 'why Greek yogurt can have more protein per spoon' is straining (whey drained) concentrating protein per gram: the liquid-removal mechanism of english-08 (raisins), english-10 (roasted chickpeas) and english-17, and the curd-and-whey protein of feedback-05 (paneer); so a substantially different question in the genre was chosen (context/43) that keeps the brief's protein and per-spoon vs portion idea: per 100 g the yolk has more protein (USDA SR Legacy egg yolk raw 15.86 g, egg white raw 10.90 g), per large egg the white has more (33 g -> 3.6 g vs 17 g -> 2.7 g). Breakfast nook, protein blocks per 100 g, egg cutaway + balance, protein blocks per egg, two-answer payoff + log notebook; captions 80 px in y 280-460. 30 fps, 900 frames. Caption frames from the take pauses (voice RMS) plus ASR word times (qa/asr-takes.txt).",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 3.35
+  },
+  {
+   "id": "T2",
+   "at": 5.0
+  },
+  {
+   "id": "T3",
+   "at": 11.0
+  },
+  {
+   "id": "T4",
+   "at": 15.0
+  },
+  {
+   "id": "T5",
+   "at": 20.3
+  },
+  {
+   "id": "T9",
+   "at": 26.0
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 46,
+   "lines": [
+    [
+     "Egg white or yolk:",
+     6
+    ]
+   ]
+  },
+  {
+   "in": 47,
+   "out": 96,
+   "lines": [
+    [
+     "which one has",
+     48
+    ],
+    [
+     "more protein?",
+     57
+    ]
+   ]
+  },
+  {
+   "in": 99,
+   "out": 140,
+   "lines": [
+    [
+     "Let's split one.",
+     101
+    ]
+   ]
+  },
+  {
+   "in": 149,
+   "out": 218,
+   "lines": [
+    [
+     "Gram for gram,",
+     151
+    ],
+    [
+     "the yolk wins:",
+     181
+    ]
+   ]
+  },
+  {
+   "in": 220,
+   "out": 318,
+   "lines": [
+    [
+     "about 16 g per 100,",
+     222
+    ],
+    [
+     "versus 11.",
+     266
+    ]
+   ]
+  },
+  {
+   "in": 329,
+   "out": 395,
+   "lines": [
+    [
+     "But a large egg holds",
+     331
+    ],
+    [
+     "about twice as much",
+     362
+    ]
+   ]
+  },
+  {
+   "in": 396,
+   "out": 445,
+   "lines": [
+    [
+     "white as yolk.",
+     398
+    ]
+   ]
+  },
+  {
+   "in": 449,
+   "out": 476,
+   "lines": [
+    [
+     "So per egg,",
+     451
+    ]
+   ]
+  },
+  {
+   "in": 477,
+   "out": 545,
+   "lines": [
+    [
+     "the white gives",
+     479
+    ],
+    [
+     "about 3.5 g,",
+     497
+    ]
+   ]
+  },
+  {
+   "in": 547,
+   "out": 604,
+   "lines": [
+    [
+     "the yolk under 3.",
+     551
+    ]
+   ]
+  },
+  {
+   "in": 608,
+   "out": 658,
+   "lines": [
+    [
+     "Same egg,",
+     610
+    ],
+    [
+     "two answers.",
+     623
+    ]
+   ]
+  },
+  {
+   "in": 659,
+   "out": 715,
+   "lines": [
+    [
+     "Log the part",
+     661
+    ],
+    [
+     "you actually eat.",
+     676
+    ]
+   ]
+  },
+  {
+   "in": 778,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     780
+    ],
+    [
+     "with CalMeter",
+     799
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "tap": 92,
+  "crack": 108,
+  "whipAB": 140,
+  "crownY": 181,
+  "fillY": 222,
+  "k16": 226,
+  "fillW": 252,
+  "k11": 276,
+  "whipBC": 320,
+  "egg": 331,
+  "twice": 370,
+  "k33": 398,
+  "whipCD": 445,
+  "perEgg": 451,
+  "fillW2": 482,
+  "k36": 504,
+  "fillY2": 548,
+  "k27": 563,
+  "crownW": 578,
+  "whipDE": 600,
+  "two": 610,
+  "log": 661,
+  "cta": 766,
+  "ctaWord": 807,
+  "sTap": 92,
+  "sCrack": 108,
+  "sSplash1": 124,
+  "sSplash2": 132,
+  "sCrown": 184,
+  "sTick16": 262,
+  "sTick11": 300,
+  "sThud": 382,
+  "sCreak": 386,
+  "sTick33": 440,
+  "sTick36": 540,
+  "sTick27": 598,
+  "sCrown2": 580,
+  "sPencil": 666,
+  "sChime": 722,
+  "sBoing": 824
+ },
+ "sfx": [
+  {
+   "ev": "sTap",
+   "type": "tick",
+   "gain": -30
+  },
+  {
+   "ev": "sCrack",
+   "type": "snap",
+   "gain": -26
+  },
+  {
+   "ev": "sSplash1",
+   "type": "juice",
+   "gain": -30
+  },
+  {
+   "ev": "sSplash2",
+   "type": "juice",
+   "gain": -31
+  },
+  {
+   "ev": "whipAB",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sCrown",
+   "type": "chime",
+   "gain": -32
+  },
+  {
+   "ev": "fillY",
+   "type": "clack",
+   "dur": 0.6,
+   "gain": -35
+  },
+  {
+   "ev": "sTick16",
+   "type": "tick",
+   "gain": -29
+  },
+  {
+   "ev": "fillW",
+   "type": "clack",
+   "dur": 0.5,
+   "gain": -35
+  },
+  {
+   "ev": "sTick11",
+   "type": "tick",
+   "gain": -29
+  },
+  {
+   "ev": "whipBC",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sThud",
+   "type": "thud",
+   "gain": -30
+  },
+  {
+   "ev": "sCreak",
+   "type": "creak",
+   "gain": -33
+  },
+  {
+   "ev": "sTick33",
+   "type": "tick",
+   "gain": -29
+  },
+  {
+   "ev": "whipCD",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "fillW2",
+   "type": "clack",
+   "dur": 0.4,
+   "gain": -35
+  },
+  {
+   "ev": "sTick36",
+   "type": "tick",
+   "gain": -29
+  },
+  {
+   "ev": "sTick27",
+   "type": "tick",
+   "gain": -29
+  },
+  {
+   "ev": "sCrown2",
+   "type": "chime",
+   "gain": -31
+  },
+  {
+   "ev": "whipDE",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sPencil",
+   "type": "pencil",
+   "dur": 1.0,
+   "gain": -32
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -30
+  },
+  {
+   "ev": "cta",
+   "type": "swish",
+   "dur": 0.7,
+   "gain": -26
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "no foley lands on a spoken number: block clacks sit before '16' and '11' are spoken, ticks follow each number; the crown chime at 19.3 s sits after 'under three'"
+}
