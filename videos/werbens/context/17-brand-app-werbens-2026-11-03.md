@@ -156,3 +156,9 @@ Re-loaded again (HTTP 200 → /app, scratchpad `appweb-dl-1130`): top-40 compute
 Space Grotesk on the page; logo SVG (https://app.werbens.com/app/werbens-logo.svg) sha256 816c1761… unchanged. Live feedback
 "only color theme and logo needs to be changed, take from app.werbens.com" applied: dark-navy hero theme, app palette on the cards,
 tiles, studio props and labels, the unchanged logo SVG on the CTA tile and the thumbnail (context/43 §3).
+
+## Re-check for english-28 (batch28, 2026-12-01)
+Re-loaded again (HTTP 200 → /app, scratchpad `appweb-dl-1201`): top-40 computed colour list identical to the batch-27 check;
+Space Grotesk on the page; logo SVG (https://app.werbens.com/app/werbens-logo.svg) sha256 816c1761… unchanged. Live feedback
+"only color theme and logo needs to be changed, take from app.werbens.com" applied: dark-navy hero theme, app palette on the street,
+stores, signs and labels, the unchanged logo SVG on the CTA tile and the thumbnail (context/44 §3).
