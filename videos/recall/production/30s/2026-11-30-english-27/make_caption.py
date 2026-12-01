@@ -11,14 +11,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 S = json.load(open(os.path.join(HERE, "script.json")))
 L = {l["id"]: l["text"] for l in S["lines"]}
 SOURCES = [
-    ("K. Weisser, US Patent 3,137,276, Protract-retract mechanism and writing instrument (filed 1955)", "https://patents.google.com/patent/US3137276A/en"),
-    ("Mitsubishi Pencil, US Patent 5,918,993, Clicking-type writing implement", "https://patents.google.com/patent/US5918993A/en"),
+    ("Super Star Toilet System, US Patent 8,276,610, Toilet cistern inlet valve", "https://patents.google.com/patent/US8276610B2/en"),
+    ("W. S. Rice, US Patent 1,067,273, Ball-cock (1913)", "https://patents.google.com/patent/US1067273A/en"),
+    ("US EPA, WaterSense at Work 3.1: Toilets", "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.1_Toilets.pdf"),
 ]
 text = "\n\n".join([
     L["l01"],
     " ".join(L[k] for k in ("l02", "l03", "l04", "l05", "l06", "l07", "l08")),
     L["l09"],
-    "The giant pen is a simplified model of a classic rotating-cam click mechanism; real pens vary by maker, and sizes and speeds are illustrative.",
+    "Shown: a classic float-arm valve (simplified); many modern cisterns use float-cup or diaphragm valves, and sizes and speeds are illustrative.",
     "Sources:\n" + "\n".join(f"{t}: {u}" for t, u in SOURCES),
     "#howitworks #engineering #everydayscience",
 ]) + "\n"
