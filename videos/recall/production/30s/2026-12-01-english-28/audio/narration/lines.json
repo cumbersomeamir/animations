@@ -1,0 +1,79 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "What pulls it back in?",
+      "file": "l01.wav",
+      "duration": 1.031,
+      "sr": 24000,
+      "words_per_s": 4.85
+    },
+    {
+      "id": "l02",
+      "text": "Lock it, and it stays. Unlock it, and it zips home.",
+      "file": "l02.wav",
+      "duration": 3.017,
+      "sr": 24000,
+      "words_per_s": 3.65
+    },
+    {
+      "id": "l03",
+      "text": "Inside, the steel tape is wound on a reel.",
+      "file": "l03.wav",
+      "duration": 2.295,
+      "sr": 24000,
+      "words_per_s": 3.92
+    },
+    {
+      "id": "l04",
+      "text": "A coiled spring links the reel to the case.",
+      "file": "l04.wav",
+      "duration": 2.033,
+      "sr": 24000,
+      "words_per_s": 4.43
+    },
+    {
+      "id": "l05",
+      "text": "Pulling the tape turns the reel and tensions the spring.",
+      "file": "l05.wav",
+      "duration": 2.927,
+      "sr": 24000,
+      "words_per_s": 3.42
+    },
+    {
+      "id": "l06",
+      "text": "The lock presses a shoe onto the tape, pinching it to the case.",
+      "file": "l06.wav",
+      "duration": 3.158,
+      "sr": 24000,
+      "words_per_s": 4.12
+    },
+    {
+      "id": "l07",
+      "text": "Friction holds it against the spring's pull.",
+      "file": "l07.wav",
+      "duration": 2.018,
+      "sr": 24000,
+      "words_per_s": 3.47
+    },
+    {
+      "id": "l08",
+      "text": "Unlock it, and the spring spins the reel, winding the tape back.",
+      "file": "l08.wav",
+      "duration": 3.661,
+      "sr": 24000,
+      "words_per_s": 3.28
+    },
+    {
+      "id": "l09",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l09.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}

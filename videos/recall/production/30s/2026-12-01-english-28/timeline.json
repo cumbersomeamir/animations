@@ -1,0 +1,480 @@
+{
+ "fps": 30,
+ "frames": 900,
+ "duration": 30.0,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l01",
+   "start": 0.05
+  },
+  {
+   "id": "l02",
+   "start": 2.3
+  },
+  {
+   "id": "l03",
+   "start": 5.8
+  },
+  {
+   "id": "l04",
+   "start": 8.6
+  },
+  {
+   "id": "l05",
+   "start": 11.2
+  },
+  {
+   "id": "l06",
+   "start": 14.6
+  },
+  {
+   "id": "l07",
+   "start": 18.2
+  },
+  {
+   "id": "l08",
+   "start": 20.8
+  },
+  {
+   "id": "l09",
+   "start": 26.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook_giant",
+   "t0": 0,
+   "t1": 2.1
+  },
+  {
+   "id": "cafe_react",
+   "t0": 2.1,
+   "t1": 5.6
+  },
+  {
+   "id": "giant_reel",
+   "t0": 5.6,
+   "t1": 8.4
+  },
+  {
+   "id": "giant_spring",
+   "t0": 8.4,
+   "t1": 11.0
+  },
+  {
+   "id": "giant_pull",
+   "t0": 11.0,
+   "t1": 14.4
+  },
+  {
+   "id": "giant_lock",
+   "t0": 14.4,
+   "t1": 18.0
+  },
+  {
+   "id": "friction",
+   "t0": 18.0,
+   "t1": 20.6
+  },
+  {
+   "id": "giant_release",
+   "t0": 20.6,
+   "t1": 24.75
+  },
+  {
+   "id": "cafe_zip",
+   "t0": 24.75,
+   "t1": 26.45
+  },
+  {
+   "id": "cafe_cta",
+   "t0": 26.45,
+   "t1": 30.0
+  }
+ ],
+ "cues": {
+  "back1": 0.47,
+  "lock2": 2.3,
+  "stays": 2.94,
+  "unlock2": 3.82,
+  "zips": 4.52,
+  "home": 4.8,
+  "steel": 6.48,
+  "tape3": 6.66,
+  "wound": 7.14,
+  "reel3": 7.7,
+  "coiled": 8.66,
+  "spring4": 8.94,
+  "links": 9.14,
+  "reel4": 9.7,
+  "case4": 10.18,
+  "pulling": 11.2,
+  "turns": 11.72,
+  "reel5": 12.28,
+  "and5": 12.96,
+  "tensions": 13.02,
+  "spring5": 13.6,
+  "lock6": 14.66,
+  "presses": 14.86,
+  "shoe": 15.42,
+  "tape6": 16.0,
+  "pinching": 16.62,
+  "case6": 17.24,
+  "friction": 18.2,
+  "holds": 18.44,
+  "against": 18.94,
+  "springs": 19.34,
+  "pull7": 19.74,
+  "unlock8": 20.8,
+  "spring8": 21.64,
+  "spins": 21.84,
+  "reel8": 22.5,
+  "winding": 23.22,
+  "back8": 23.88,
+  "cta": 26.45,
+  "smile2": 27.0,
+  "end": 29.0
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "lines": [
+    [
+     [
+      "WHAT PULLS",
+      0
+     ]
+    ],
+    [
+     [
+      "IT BACK IN?",
+      1
+     ]
+    ]
+   ],
+   "title": true
+  },
+  {
+   "start": 2.3,
+   "end": 3.82,
+   "lines": [
+    [
+     [
+      "Lock it, and it ",
+      0
+     ],
+     [
+      "stays.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 3.82,
+   "end": 5.6,
+   "lines": [
+    [
+     [
+      "Unlock it,",
+      0
+     ]
+    ],
+    [
+     [
+      "and it ",
+      0
+     ],
+     [
+      "zips home.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 5.8,
+   "end": 8.4,
+   "lines": [
+    [
+     [
+      "Inside, the steel tape",
+      0
+     ]
+    ],
+    [
+     [
+      "is wound on a ",
+      0
+     ],
+     [
+      "reel.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 8.6,
+   "end": 11.0,
+   "lines": [
+    [
+     [
+      "A coiled ",
+      0
+     ],
+     [
+      "spring",
+      1
+     ],
+     [
+      " links",
+      0
+     ]
+    ],
+    [
+     [
+      "the reel to the case.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 11.2,
+   "end": 12.9,
+   "lines": [
+    [
+     [
+      "Pulling the tape",
+      0
+     ]
+    ],
+    [
+     [
+      "turns the reel,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 12.9,
+   "end": 14.4,
+   "lines": [
+    [
+     [
+      "and ",
+      0
+     ],
+     [
+      "tensions",
+      1
+     ]
+    ],
+    [
+     [
+      "the spring.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 14.6,
+   "end": 16.560000000000002,
+   "lines": [
+    [
+     [
+      "The lock presses",
+      0
+     ]
+    ],
+    [
+     [
+      "a ",
+      0
+     ],
+     [
+      "shoe",
+      1
+     ],
+     [
+      " onto the tape,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 16.560000000000002,
+   "end": 18.0,
+   "lines": [
+    [
+     [
+      "pinching it",
+      0
+     ]
+    ],
+    [
+     [
+      "to the case.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 18.2,
+   "end": 20.6,
+   "lines": [
+    [
+     [
+      "Friction",
+      1
+     ],
+     [
+      " holds it",
+      0
+     ]
+    ],
+    [
+     [
+      "against the spring's pull.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 20.8,
+   "end": 23.16,
+   "lines": [
+    [
+     [
+      "Unlock it, and the spring",
+      0
+     ]
+    ],
+    [
+     [
+      "spins",
+      1
+     ],
+     [
+      " the reel,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 23.16,
+   "end": 26.45,
+   "lines": [
+    [
+     [
+      "winding the tape ",
+      0
+     ],
+     [
+      "back.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 26.45,
+   "end": 30.0,
+   "lines": [
+    [
+     [
+      "Download ",
+      0
+     ],
+     [
+      "Recall",
+      1
+     ],
+     [
+      " to turn your",
+      0
+     ]
+    ],
+    [
+     [
+      "study material into lessons.",
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "music_sections": [
+  [
+   0,
+   5.6,
+   [
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   5.6,
+   11.0,
+   [
+    50,
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   11.0,
+   18.0,
+   [
+    48,
+    53,
+    55,
+    58
+   ]
+  ],
+  [
+   18.0,
+   20.6,
+   [
+    46,
+    50,
+    53,
+    57
+   ]
+  ],
+  [
+   20.6,
+   26.45,
+   [
+    45,
+    48,
+    52,
+    57
+   ]
+  ],
+  [
+   26.45,
+   30.0,
+   [
+    46,
+    50,
+    53,
+    55,
+    62
+   ]
+  ]
+ ]
+}
