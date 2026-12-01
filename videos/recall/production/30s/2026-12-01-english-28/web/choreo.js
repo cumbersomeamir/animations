@@ -24,7 +24,7 @@ export function makeChoreo(tl) {
   function giant(t, shot) {
     const s = { L: 0, lock: 0, glowSpring: 0, glowShoe: 0 };
     switch (shot) {
-      case 'hook_giant': s.lock = key(t, [[0, 1], [0.5, 1], [0.62, 0]]); s.L = key(t, [[0, LOUT], [0.64, LOUT], [1.55, 0, E.in]]);
+      case 'hook_giant': s.lock = key(t, [[0, 1], [0.5, 1], [0.62, 0]]); s.L = key(t, [[0, 3.4], [0.64, 3.4], [1.5, 0, E.in]]);
         s.glowSpring = 0.35 * key(t, [[0, 1], [0.64, 1], [1.55, 0]]); break;
       case 'giant_reel': s.L = key(t, [[5.6, 1.0], [8.4, 2.2, E.io]]); break;
       case 'giant_spring': s.L = key(t, [[8.4, 2.2], [11.0, 2.6, E.lin]]); s.glowSpring = 0.3 * win(t, C.spring4 - 0.1, 11.0, 0.25, 0.1); break;
@@ -77,7 +77,7 @@ export function makeChoreo(tl) {
     const mixC = (A, B, k) => ({ pos: A.pos.clone().lerp(B.pos, k), target: A.target.clone().lerp(B.target, k), fov: A.fov + (B.fov - A.fov) * k });
     const orb = (tg, az, d, dy, fov = 44) => ({ pos: tg.clone().add(V(d * Math.sin(az), dy, d * Math.cos(az))), target: tg, fov });
     switch (sh.id) {
-      case 'hook_giant': return mixC(orb(g(1.5, 1.7, 0), -0.42, 10.4, 1.3, 46), orb(g(1.2, 1.75, 0), -0.36, 9.8, 1.2, 46), ee);
+      case 'hook_giant': return mixC(orb(g(1.3, 2.75, 0.3), 0.55, 10.6, 0.9, 46), orb(g(1.0, 2.75, 0.2), 0.48, 10.1, 0.85, 46), ee);
       case 'cafe_react': return mixC({ pos: V(0.05, 1.66, 0.98), target: V(0.04, 1.58, -0.3), fov: 46 }, { pos: V(0.05, 1.66, 0.88), target: V(0.04, 1.59, -0.3), fov: 46 }, ee);
       case 'giant_reel': return mixC(orb(g(-0.2, 2.15, 0), 0.3, 8.0, 0.8), orb(g(-0.2, 2.15, 0), 0.22, 7.4, 0.7), ee);
       case 'giant_spring': return mixC(orb(g(-0.35, 2.3, 0), 0.18, 3.8, 0.35), orb(g(-0.35, 2.3, 0), 0.12, 3.4, 0.3), ee);
@@ -101,8 +101,8 @@ export function makeChoreo(tl) {
   }
   function fx(t, shot) {   // arrows in the friction shot (giant units)
     return {
-      pull: shot === 'friction' ? 0.8 * seg(t, C.springs - 0.15, C.springs + 0.35) : 0,
-      fric: shot === 'friction' ? 0.8 * seg(t, C.friction - 0.05, C.friction + 0.45) : 0,
+      pull: shot === 'friction' ? 0.55 * seg(t, C.springs - 0.15, C.springs + 0.35) : 0,
+      fric: shot === 'friction' ? 0.55 * seg(t, C.friction - 0.05, C.friction + 0.45) : 0,
     };
   }
 

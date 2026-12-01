@@ -86,11 +86,13 @@ export function buildGiantTape(scene, origin) {
     const h2 = shadow(box(0.22, 0.04, TP.tapeW + 0.06, steel)); h2.position.set(-0.1, 0.03, 0); hook.add(h2); }
   // lock: slide on the right edge (outside), link through the wall, shoe above the tape at the mouth
   const lock = new THREE.Group(); G.add(lock);
-  const tab = shadow(box(0.2, 0.5, 0.5, ink)); tab.position.set(x1 + 0.1, 1.55, 0.0); lock.add(tab);
-  const tabLime = box(0.21, 0.12, 0.51, lime); tabLime.position.set(x1 + 0.1, 1.72, 0); lock.add(tabLime);
+  const tab = shadow(box(0.3, 0.5, 0.22, ink)); tab.position.set(x1 - 0.1, 1.55, zf + 0.1); lock.add(tab);   // slide on the case's front edge
+  const tabLime = box(0.31, 0.12, 0.23, lime); tabLime.position.set(x1 - 0.1, 1.72, zf + 0.1); lock.add(tabLime);
   const link = shadow(box(0.1, 1.55 - (TP.tapeY + 0.2 + TP.shoeUp), 0.16, inkSoft)); link.position.set((TP.shoeX0 + TP.shoeX1) / 2 + 0.1, (1.55 + TP.tapeY + 0.2 + TP.shoeUp) / 2, 0); lock.add(link);
+  const bridge = shadow(box(0.1, 0.1, zf + 0.05, inkSoft)); bridge.position.set(x1 - 0.1, 1.55, (zf + 0.05) / 2); lock.add(bridge);
+  const cross = shadow(box(x1 - 0.1 - ((TP.shoeX0 + TP.shoeX1) / 2 + 0.1), 0.1, 0.1, inkSoft)); cross.position.set((x1 - 0.1 + (TP.shoeX0 + TP.shoeX1) / 2 + 0.1) / 2, 1.55, 0); lock.add(cross);
   const shoe = shadow(box(TP.shoeX1 - TP.shoeX0, 0.2, TP.tapeW + 0.1, shoeM)); shoe.position.set((TP.shoeX0 + TP.shoeX1) / 2, TP.tapeY + 0.015 + 0.1 + TP.shoeUp, 0); lock.add(shoe);
-  const slotM = box(0.04, 0.8, 0.12, rubber); slotM.position.set(x1 + 0.005, 1.5, 0); G.add(slotM);
+  const slotM = box(0.12, 0.8, 0.04, rubber); slotM.position.set(x1 - 0.1, 1.5, zf + 0.005); G.add(slotM);
 
   let springKey = '';
   function springGeom(rho) {
@@ -122,7 +124,7 @@ export function buildGiantTape(scene, origin) {
     ticks.children.forEach((t, i) => { const x = ticks.position.x + 0.25 * i; t.visible = x < x1 + L - 0.05 && x > Mx; });
     hook.position.set(x1 + L + 0.02, TP.tapeY, 0);
     const lk = st.lock || 0; lock.position.y = -TP.shoeUp * lk;
-    Object.assign(P, { L, R, rho, hook: V(x1 + L, TP.tapeY, 0), shoe: V((TP.shoeX0 + TP.shoeX1) / 2, TP.tapeY + 0.2 + TP.shoeUp * (1 - lk), 0.3), tab: V(x1 + 0.2, 1.55 - TP.shoeUp * lk, 0.25), tangent: V(Tx, Ty, 0.3) });
+    Object.assign(P, { L, R, rho, hook: V(x1 + L, TP.tapeY, 0), shoe: V((TP.shoeX0 + TP.shoeX1) / 2, TP.tapeY + 0.2 + TP.shoeUp * (1 - lk), 0.3), tab: V(x1 - 0.1, 1.55 - TP.shoeUp * lk, zf + 0.2), tangent: V(Tx, Ty, 0.3) });
   }
   return { group: G, set, P };
 }

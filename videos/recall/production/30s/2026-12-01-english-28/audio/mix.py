@@ -1,4 +1,4 @@
-"""Score + event-locked foley + English narration mix for Recall english-27 (how a toilet cistern knows when to stop filling;
+"""Score + event-locked foley + English narration mix for Recall english-28 (how a tape measure locks extended and rewinds when released;
 Low-poly Everyday Discovery).
 
 Everything except the narration is synthesised here (numpy/scipy). Same accepted engine, levels and loudness chain as
@@ -249,69 +249,79 @@ def air_hiss(d, lo=1800, hi=5200):
     return bp(RNG.standard_normal(len(t)), lo, hi) * np.sin(np.pi * t / d) * 0.22
 
 
-def fill_texture(d):
-    """Cistern filling: a hiss of falling water plus a bubbly low splash, steady (scaled by an envelope)."""
+def tape_whir(d, rate0=60.0, rate1=60.0, lo=1500, hi=6500):
+    """Steel tape sliding through the mouth: a fast train of tiny ticks in band-passed noise (rate in ticks/s, illustrative)."""
     t = ta(d)
-    hiss = bp(RNG.standard_normal(len(t)), 900, 5200)
-    body = lp(RNG.standard_normal(len(t)), 700, 2) * (0.6 + 0.4 * np.sin(2 * np.pi * 5.3 * t + 2.0 * np.sin(2 * np.pi * 0.9 * t)))
-    return (0.55 * hiss + 0.9 * body) * 0.5
+    r = np.interp(t, [0, d], [rate0, rate1])
+    ph = np.cumsum(r) / SR
+    clicks = np.exp(-((ph % 1.0) * 10) ** 2)
+    x = bp(RNG.standard_normal(len(t)), lo, hi) * (0.35 + 0.65 * clicks)
+    return x * np.minimum(1, t / 0.03) * np.minimum(1, (d - t) / 0.05) * 0.8
+
+
+def lock_click():
+    t = ta(0.12)
+    return (np.sin(2 * np.pi * 2900 * t) * np.exp(-t / 0.006) + 0.6 * np.sin(2 * np.pi * 820 * t) * np.exp(-t / 0.02)
+            + 0.4 * bp(RNG.standard_normal(len(t)), 2500, 9000) * np.exp(-t / 0.004)) * 0.6
+
+
+def hook_clack():
+    """The hook hitting the case: a bright metal clack with a short plastic body knock."""
+    t = ta(0.3)
+    return (0.7 * np.sin(2 * np.pi * 1850 * t) * np.exp(-t / 0.03) + 0.5 * np.sin(2 * np.pi * 3100 * t) * np.exp(-t / 0.02)
+            + 0.6 * np.sin(2 * np.pi * 210 * t) * np.exp(-t / 0.05) + 0.4 * bp(RNG.standard_normal(len(t)), 1500, 8000) * np.exp(-t / 0.005)) * 0.7
+
+
+def spring_creak(d):
+    """Spring tensioning: a soft rising metallic tone."""
+    t = ta(d)
+    f = np.interp(t, [0, d], [520, 760])
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / d) ** 1.2 * (0.6 + 0.4 * np.sin(2 * np.pi * 13 * t)) * 0.18
+
+
+def build_sfx():
+    fx = np.zeros((N, 2))
+    sh = {s["id"]: (s["t0"], s["t1"]) for s in TL["shots"]}
+    # giant (times mirror web/choreo.js)
+    place(fx, lock_click(), 0.55, 0.16, 0.2, "unlock (frame-0 hook)")
+    place(fx, tape_whir(0.86, 70, 160, 1200, 6000), 0.64, 0.2, 0.1, "tape zips back")
+    place(fx, hook_clack(), 1.5, 0.22, 0.15, "hook clacks home")
+    place(fx, whoosh(0.3, 500, 1500) * 0.4, 1.8, 0.12, 0, "cut to the café")
+    # café: pull, lock, unlock, zip, clack (small tape: higher, quieter)
+    place(fx, tape_whir(0.55, 90, 50, 2500, 9000), 2.2, 0.1, -0.2, "café tape pulled out")
+    place(fx, lock_click(), 2.85, 0.09, 0.2, "café lock")
+    place(fx, lock_click(), C["unlock2"] + 0.07, 0.09, 0.2, "café unlock")
+    place(fx, tape_whir(0.35, 140, 200, 2500, 9000), C["unlock2"] + 0.15, 0.12, -0.1, "café tape zips home")
+    place(fx, hook_clack(), C["unlock2"] + 0.5, 0.12, 0.15, None)
+    place(fx, whoosh(0.3, 400, 1300) * 0.45, sh["giant_reel"][0] - 0.25, 0.14, 0, "cut to the giant tape (ends before l03)")
+    place(fx, tape_whir(2.8, 12, 16, 900, 4000), 5.6, 0.05, 0.1, "slow pull (reel)")
+    place(fx, tick(2200, 0.05), C["reel3"] + 0.05, 0.07, -0.3, "reel tag")
+    place(fx, tape_whir(2.6, 6, 6, 900, 4000), 8.4, 0.035, 0.1, None)
+    place(fx, tick(2400, 0.05), C["spring4"] + 0.05, 0.07, 0.3, "spring tag")
+    place(fx, tick(2000, 0.05), C["case4"] + 0.05, 0.07, -0.3, "fixed post tag")
+    place(fx, tape_whir(2.35, 25, 45, 1000, 5000), 11.35, 0.12, 0.15, "tape pulled out (reel turns)")
+    place(fx, spring_creak(1.2), C["and5"] - 0.1, 0.5, -0.1, "spring tensions")
+    place(fx, lock_click(), 15.2, 0.14, 0.2, "lock slides on")
+    place(fx, thunk() * 0.7, 15.3, 0.12, 0.1, "shoe pinches the tape")
+    place(fx, tick(2600, 0.05), C["shoe"] + 0.05, 0.06, -0.3, "shoe tag")
+    place(fx, whoosh(0.4, 300, 900) * 0.3, C["friction"], 0.08, 0.3, "friction arrow")
+    place(fx, whoosh(0.4, 200, 700) * 0.3, C["springs"] - 0.1, 0.08, -0.3, "spring pull arrow")
+    place(fx, lock_click(), 20.9, 0.15, 0.2, "unlock")
+    place(fx, tape_whir(2.75, 40, 110, 1200, 6000) * env_keys(2.75, [(0, 0.6), (1.2, 1.0), (2.4, 0.9), (2.75, 0.2)]), 21.15, 0.18, 0.1, "spring spins the reel; tape winds back")
+    place(fx, hook_clack(), 23.9, 0.22, 0.15, "hook clacks home")
+    place(fx, lock_click(), 25.0, 0.09, 0.2, "café unlock (payoff)")
+    place(fx, tape_whir(0.34, 140, 200, 2500, 9000), 25.08, 0.12, -0.1, "café tape zips home")
+    place(fx, hook_clack(), 25.42, 0.12, 0.15, None)
+    place(fx, pop() * 0.6, C["cta"] + 0.3, 0.1, 0, "Recall mark")
+    place(fx, ding(1567.98) * 0.6, C["smile2"] + 0.1, 0.1, 0, "smile")
+    place(fx, ding(1318.5) * 0.5, C["end"] + 0.15, 0.1, 0, None)
+    return fx
 
 
 def env_keys(d, keys):
     """piecewise-linear gain envelope over d seconds from [(t_rel, gain), ...]"""
     t = ta(d)
     return np.interp(t, [k[0] for k in keys], [k[1] for k in keys])
-
-
-def lever_clunk():
-    t = ta(0.25)
-    return (np.sin(2 * np.pi * 240 * t) * np.exp(-t / 0.05) + 0.5 * bp(RNG.standard_normal(len(t)), 800, 3500) * np.exp(-t / 0.012)) * 0.7
-
-
-def valve_shut():
-    """Washer seating on the nozzle: a soft rubbery tick with a short pipe knock."""
-    t = ta(0.3)
-    return (0.6 * np.sin(2 * np.pi * 150 * t) * np.exp(-t / 0.06) + 0.4 * np.sin(2 * np.pi * 620 * t) * np.exp(-t / 0.02)
-            + 0.25 * bp(RNG.standard_normal(len(t)), 1500, 5000) * np.exp(-t / 0.006)) * 0.8
-
-
-def build_sfx():
-    fx = np.zeros((N, 2))
-    sh = {s["id"]: (s["t0"], s["t1"]) for s in TL["shots"]}
-    shut2 = C["closes"] + 0.25
-    # water filling, gain following the valve opening in each shot (visual levels in web/choreo.js)
-    fills = [(0.0, 2.1, [(0, 1.0), (0.8, 0.55), (1.45, 0.05), (1.6, 0.0), (2.1, 0.0)], "filling, slowing to a stop (frame 0)"),
-             (3.0, 5.4, [(0, 0.0), (0.12, 1.0), (1.0, 0.8), (1.6, 0.15), (1.75, 0.0), (2.4, 0.0)], "small cistern refills and stops"),
-             (5.4, 14.25, [(0, 0.85), (8.85, 0.6)], "filling (float rising)"),
-             (14.25, 17.65, [(0, 0.6), (shut2 - 14.25 - 0.6, 0.25), (shut2 - 14.25, 0.0), (3.4, 0.0)], "valve closing, flow stops"),
-             (21.7, 26.45, [(0, 0.0), (0.2, 0.75), (2.2, 0.68), (3.5, 0.4), (4.0, 0.06), (4.1, 0.0), (4.75, 0.0)], "refill after the flush, stops at the lower level")]
-    for t0, t1, keys, name in fills:
-        d = t1 - t0
-        place(fx, fill_texture(d) * env_keys(d, keys), t0, 0.15, -0.15, name)
-    place(fx, lever_clunk(), 2.3, 0.22, 0.2, "flush lever")
-    place(fx, rush(0.9) * 0.9 + 0.4 * gurgle(0.9), 2.42, 0.11, 0.0, "small cistern flushes")
-    place(fx, valve_shut(), 4.68, 0.12, -0.1, "small valve shuts")
-    place(fx, valve_shut(), 1.48, 0.2, -0.2, "giant valve shuts (frame-0 hook)")
-    place(fx, whoosh(0.3, 400, 1300) * 0.45, sh["giant_float"][0] - 0.25, 0.16, 0, "cut to the giant cistern (ends before l03)")
-    place(fx, tick(2200, 0.05), C["hollow"] + 0.05, 0.07, 0.3, "hollow float tag")
-    place(fx, tick(2400, 0.05), C["long4"] + 0.05, 0.07, 0.2, "long arm tag")
-    place(fx, tick(2000, 0.05), C["hinged"] + 0.05, 0.07, -0.3, "hinge tag")
-    place(fx, tick(2600, 0.05), C["plunger"] + 0.05, 0.07, -0.3, "plunger tag")
-    place(fx, tick(2200, 0.05), C["washer5"] + 0.05, 0.07, 0.3, "washer tag")
-    place(fx, valve_shut(), shut2 - 0.02, 0.28, -0.2, "washer closes the inlet")
-    place(fx, tick(1800, 0.05), C["inlet"] + 0.0, 0.06, 0.3, None)
-    place(fx, whoosh(0.4, 300, 900) * 0.3, C["long7"] + 0.3, 0.08, 0.3, "small lift arrow")
-    place(fx, whoosh(0.5, 200, 700) * 0.4, C["leverage"] - 0.1, 0.1, -0.3, "big push arrow")
-    place(fx, rush(0.6) * 0.5, C["water7"] - 0.1, 0.06, 0.2, "water pressure arrow")
-    place(fx, lever_clunk() * 0.6, 21.2, 0.18, 0.0, "flush")
-    place(fx, rush(1.0) * 0.9 + 0.5 * gurgle(1.0), 21.25, 0.11, 0.0, "tank empties")
-    place(fx, click(2400), C["set"] - 0.02, 0.1, 0.2, "arm joint set lower")
-    place(fx, tick(2000, 0.05), C["lower"] + 0.1, 0.07, 0.3, "lower tag")
-    place(fx, valve_shut(), 25.73, 0.22, -0.2, "valve shuts at the lower level")
-    place(fx, pop() * 0.6, C["cta"] + 0.3, 0.1, 0, "Recall mark")
-    place(fx, ding(1567.98) * 0.6, C["smile2"] + 0.1, 0.1, 0, "smile")
-    place(fx, ding(1318.5) * 0.5, C["end"] + 0.15, 0.1, 0, None)
-    return fx
 
 
 def chime_ok():

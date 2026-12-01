@@ -41,7 +41,7 @@ window.__setup = async (d) => {
     } }
   S.cafe.coffee.visible = true;
   S.Gt = buildGiantTape(scene, TM); S.st = buildSmallTape(scene);
-  S.arrows = { pull: buildArrow(scene, '#C7F36B', 0.07), fric: buildArrow(scene, '#9FD8F0', 0.07) };
+  S.arrows = { pull: buildArrow(scene, '#C7F36B', 0.045), fric: buildArrow(scene, '#9FD8F0', 0.045) };
   for (const a of Object.values(S.arrows)) a.visible = false;
   S.giantLight = new THREE.PointLight('#FFE2B8', 0, 30, 1.0); scene.add(S.giantLight);
   S.choreo = makeChoreo(d.timeline);
