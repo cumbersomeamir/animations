@@ -106,7 +106,7 @@ Established Meshline/Recall narrator: Kokoro-82M v1.0 q8, af_bella 0.7 + am_puck
 | Section | Time | Camera | Action | Sound |
 |---|---|---|---|---|
 | Frame 0 + hook | 0–2.5 s | street-level 3/4 | the CLOSED sign swings on "close"; SALE signs blink on "Black Friday" | creak, beeps |
-| Super hook | 2.5–8.8 s | push in → rise to the panel → high over the roofs | the shutter drops its last bit on "shut" (4.7 s); 143 store icons rise (5.0 s) and go dark on "stores" (6.28 s); coins rise over the roof on "paid" (6.87 s); the range rises and the staff walk up the trail past the #OptOutside sign (7.0–9.4 s) | clank, riser, clacks, coins, slide |
+| Super hook | 2.5–8.8 s | push in → rise to the panel → high over the roofs | the shutter drops its last bit on "shut" (4.7 s); 143 store icons grow up out of the shuttered store's roof as the camera rises (4.45–5.15 s) and go dark on "stores" (6.28 s); coins rise over the roof on "paid" (6.87 s); the range rises and the staff walk up the trail past the #OptOutside sign (7.0–9.4 s) | clank, riser, clacks, coins, slide |
 | Build-up | 8.8–11.6 s | down to the road | the date rail draws; OCT 26 pops on "said" (9.17 s); the fill runs to NOV 27 at the closed door on "a month ahead" (A MONTH AHEAD) | zip, flips |
 | Proof (contrast) | 11.6–14.9 s | lateral dolly along the shopfronts | queues surge, SALE signs flash; a spotlight finds the closed door on "closed" (14.12 s) | whoosh, bloops, shimmer |
 | Proof (news) | 14.9–17.5 s | behind the press | press pawns arrive; flashes on "news" (16.28 s); news cards fly to OCT 27 on "picked it up" (NEWS IN A DAY) | roll, shutters, cards |
@@ -114,8 +114,21 @@ Established Meshline/Recall narrator: Kokoro-82M v1.0 q8, af_bella 0.7 + am_puck
 | Payoff | 22.5–26.25 s | the CLOSED sign → high overview | the sign turns to show its mountain on "say why" (23.51 s); people hop on "a way to join" (DO THE OPPOSITE) | flip, tag, pops |
 | CTA | 26.25–30 s | to the CTA tile | stage sinks 26.25 s; logo tile pops up 26.38–26.74 s; wordmark 27.55 s | slide, tile thud, closing chord |
 
-## 9. QA (final export)
-To be filled in after the final render.
+## 9. QA (final export) — details and evidence in the output folder's `QA.md` and `qa/`
+**Output:** `production/30s/2026-12-01-english-28/werbens-30s-english28-01.mp4`, sha256 `7c10b9a6…ef29d`, 11,018,745 bytes
+(render 2). Thumbnail `…-thumbnail.png` (sha256 `ab3f653b…`) and `.jpg` (sha256 `55e68e5d…`).
+- **Streams:** 30.000000 s format/video/audio; 900 frames; h264 High 1080×1920 yuv420p 30/1; AAC-LC 48 kHz stereo; 0 decode errors;
+  render log clean.
+- **Audio:** −15.0 LUFS, peak −1.9 dBFS, LRA 2.7 LU, flat factor 0; stems voice −20.9, music −31.6, foley −35.6 LUFS; float mix
+  and stems 0 NaN/Inf.
+- **ASR (Whisper base.en, final mix):** matches the script except "Werbens" (heard "Warbins"). ASR only, no human listen.
+- **DOM, every frame (900):** pill x 138–862 / y 293–447; headline 13 frames y 330–581; labels x 130–870 / y 574–1456;
+  0 issues. Caption groups 12, shortest 1.52 s.
+- **Visual review:** every move and the ending in the final MP4 (`qa/cuts.png`, `qa/cuts-b.png`).
+- **Render 1 rejected after review:** the camera rose into empty sky before the 143-store panel appeared (4.4–5.0 s). Fixed: the
+  panel grows out of the shuttered store's roof as the camera rises (e881fe7). Render 2 delivered.
+- **Earlier outputs:** 30 earlier MP4s unchanged. **Not performed:** human listening, real-time viewing, on-device test; REI's own
+  newsroom pages not read directly (automated access refused).
 
 ## 10. Progress / provenance log (this round)
 1. Checked for an active render (none), batch-27 state (pushed), batch-28 duplicates (none); re-read CLAUDE.md, 05-progress, all
@@ -133,3 +146,9 @@ To be filled in after the final render.
    below the label, date rail turned to run from the viewer to the closed door, press moved clear of it, wider mountain shots and
    bigger people, coins over the roof on "paid", higher over-the-roof camera, trail sign rises with the range, two caption groups
    rebalanced; `qa_dom.mjs 3` = 0 issues; thumbnail.
+8. Checkpoint 0df7fc5 (no build files). Render 1 (stream checks passed: 30.000 s, 900 frames, 0 decode errors, −15.0 LUFS): frame
+   review rejected 4.4–5.0 s (the camera rose into empty sky before the panel appeared, during "shut all 143 stores"); its QA chain
+   stopped; outputs copied to the scratchpad (`english28-render1-superseded`); not committed.
+9. Fix: the panel grows up out of the shuttered store's roof as the camera rises (stills `build/fix1`); committed e881fe7.
+10. Render 2 (1328 s) → mux → `qa.sh` → `qa_dom.mjs 1` → `asr_mix.mjs`; frame review clean; QA.md written; 30 earlier MP4s
+    re-hashed against their git blobs (unchanged); delivered.

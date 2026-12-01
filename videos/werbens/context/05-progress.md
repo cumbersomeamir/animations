@@ -125,10 +125,10 @@
   below the label band); sha256 691a4def; context/43). Note: checkpoint 4aac942 committed `build/` by mistake (project .gitignore
   not copied); untracked in e9eb332 — always copy `.gitignore` with the skeleton.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
-- English-28 (batch28 2026-12-01-english-28) IN PROGRESS `production/30s/2026-12-01-english-28/werbens-30s-english28-01.mp4`
+- English-28 (batch28 2026-12-01-english-28) DELIVERED `production/30s/2026-12-01-english-28/werbens-30s-english28-01.mp4`
   + thumbnail (REI's 2015 Black Friday closure: all 143 stores shut, staff paid to go outside, announced Oct. 26 for Nov. 27, national
   outlets within a day, #OptOutside invited people to share plans outdoors; "CLOSED ON BLACK FRIDAY?"; not covered before;
   contemporaneous BRAIN + ABC7/AP reports quoting REI — rei.com blocked to automated access, an archive copy was refused and not
-  worked around; original street diorama; new camera grammar "the street"; context/44).
-  Done: research, brand re-check, script, narration + timing, audio, scene, stills, DOM QA (every 3rd frame) 0 issues, thumbnail.
-  Next: render 1 (running), frame review, QA.md, push.
+  worked around; original street diorama; new camera grammar "the street"; frame 0 = thumbnail; render 2 after a review (the panel
+  grows out of the roof instead of an empty-sky rise); sha256 7c10b9a6; context/44).
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.

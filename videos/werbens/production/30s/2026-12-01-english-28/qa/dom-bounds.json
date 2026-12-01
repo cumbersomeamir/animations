@@ -3,23 +3,23 @@
   "caption": {
     "minTop": 309,
     "maxBottom": 429,
-    "minLeft": 130,
-    "maxRight": 870,
+    "minLeft": 168,
+    "maxRight": 832,
     "maxLines": 2,
     "pillTop": 293,
     "pillBottom": 447,
-    "pillLeft": 100,
-    "pillRight": 900
+    "pillLeft": 138,
+    "pillRight": 862
   },
   "captionOutside": [],
   "labels": {
     "minLeft": 130,
     "maxRight": 870,
     "minTop": 574,
-    "maxBottom": 1453
+    "maxBottom": 1456
   },
   "headline": {
-    "frames": 5,
+    "frames": 13,
     "minLeft": 116,
     "maxRight": 884,
     "minTop": 330,
@@ -31,5 +31,5 @@
   "labelUnderCaption": [],
   "labelOverlaps": [],
   "multiBig": [],
-  "samples": 300
+  "samples": 900
 }

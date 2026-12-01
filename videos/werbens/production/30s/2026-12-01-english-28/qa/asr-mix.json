@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        2.35
+      ],
+      "script": "Why would a store close on Black Friday?",
+      "heard": "Why would a store close on Black Friday?",
+      "words": "8/8"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        2.35,
+        8.63
+      ],
+      "script": "In 2015 REI shut all 143 stores and paid staff to go outside.",
+      "heard": "In 2015, REI shut all 143 stores and paid staff to go outside.",
+      "words": "11/11"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        8.65,
+        11.48
+      ],
+      "script": "It said so a month ahead, in late October.",
+      "heard": "It said so a month ahead in late October.",
+      "words": "9/9"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        11.5,
+        14.92
+      ],
+      "script": "While others fought for shoppers, its doors stayed closed.",
+      "heard": "While others fought for shoppers, its doors stayed closed.",
+      "words": "9/9"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        14.8,
+        17.46
+      ],
+      "script": "Within a day, national news had picked it up.",
+      "heard": "Within a day, national news had picked it up.",
+      "words": "9/9"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        17.45,
+        22.64
+      ],
+      "script": "REI asked people to share their plans outdoors: #OptOutside.",
+      "heard": "REI asked people to share their plans outdoors. #optoutside",
+      "words": "9/9"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        22.65,
+        26.37
+      ],
+      "script": "Do the opposite, say why, and give people a way to join.",
+      "heard": "Do the opposite say why and give people a way to join.",
+      "words": "12/12"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Why would a store close on Black Friday? In 2015, REI shut all 143 stores and paid staff to go outside. It said so a month ahead, in late October. While others fought for shoppers, its doors stayed closed. Within a day, national news had picked it up. REI asked people to share their plans outdoors. Hashtag Opt Outside. Do the opposite say why and give people a way to join. Follow Wurbins to decode how brands sell."
+}
