@@ -1,0 +1,8 @@
+{
+ "model": "whisper-small",
+ "asr": "You can see the other radio, yet the signal is weak. Why? Radio needs more room than a line of sight. It travels through a football-shaped zone around the straight line. Over a hundred meters at 2.4 GHz, it bulges almost two meters out. An edge just touching the line costs about three-quarters of the power. So raise the antennas until most of the zone is clear. Download MeshLine for private nearby messages, even offline.",
+ "wer_normalized": 0.051,
+ "audio_pcm_sha256_prefix": "dceac076934e550c",
+ "wer_number_normalized": 0.0,
+ "note": "only differences: 2.4 / GHz for two point four gigahertz"
+}

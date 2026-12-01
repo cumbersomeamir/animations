@@ -106,3 +106,6 @@
 
 ## Production 2026-11-30-english-27 (English, NFC tap range: near-field coupling; requested multipath topic replaced as a repeat of 16)
 - Done. Output `production/30s/2026-11-30-english-27/meshline-30s-english27-01.mp4`, sha256 `15a12f38…833b`, plus a thumbnail equal to frame zero. CTA format kept (action verb + button). Details are in `40-production-30s-english27-01.md`.
+
+## Production 2026-12-01-english-28 (English, Fresnel-zone clearance: raising antennas; kept, never covered)
+- Done. Output `production/30s/2026-12-01-english-28/meshline-30s-english28-01.mp4`, sha256 `d50ae97f…e245`, plus a thumbnail equal to frame zero. The toolchain was rebuilt in a new container; the voice was verified identical. CTA format kept. Details are in `41-production-30s-english28-01.md`.

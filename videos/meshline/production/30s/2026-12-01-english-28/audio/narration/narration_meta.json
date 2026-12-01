@@ -1,0 +1,77 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "You can see the other radio, yet the signal is weak. Why?",
+   "file": "l1.wav",
+   "sr": 24000,
+   "duration": 3.434,
+   "end": 3.684
+  },
+  {
+   "id": "l2",
+   "start": 4.4,
+   "text": "Radio needs more room than a line of sight.",
+   "file": "l2.wav",
+   "sr": 24000,
+   "duration": 2.42,
+   "end": 6.82
+  },
+  {
+   "id": "l3",
+   "start": 7.54,
+   "text": "It travels through a football-shaped zone around the straight line.",
+   "file": "l3.wav",
+   "sr": 24000,
+   "duration": 3.34,
+   "end": 10.88
+  },
+  {
+   "id": "l4",
+   "start": 11.6,
+   "text": "Over a hundred meters at two point four gigahertz, it bulges almost two meters out.",
+   "file": "l4.wav",
+   "sr": 24000,
+   "duration": 4.999,
+   "end": 16.599
+  },
+  {
+   "id": "l5",
+   "start": 17.32,
+   "text": "An edge just touching the line costs about three quarters of the power.",
+   "file": "l5.wav",
+   "sr": 24000,
+   "duration": 3.702,
+   "end": 21.022
+  },
+  {
+   "id": "l6",
+   "start": 21.74,
+   "text": "So raise the antennas until most of the zone is clear.",
+   "file": "l6.wav",
+   "sr": 24000,
+   "duration": 3.286,
+   "end": 25.026
+  },
+  {
+   "id": "l7",
+   "start": 25.61,
+   "text": "Download Meshline for private nearby messages, even offline.",
+   "file": "l7.wav",
+   "sr": 24000,
+   "duration": 3.936,
+   "end": 29.546
+  }
+ ]
+}

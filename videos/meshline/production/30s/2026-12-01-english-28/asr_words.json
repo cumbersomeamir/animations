@@ -1,0 +1,406 @@
+{
+ "l1": [
+  {
+   "w": "You",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "w": "can",
+   "start": 0.06,
+   "end": 0.16
+  },
+  {
+   "w": "see",
+   "start": 0.16,
+   "end": 0.36
+  },
+  {
+   "w": "the",
+   "start": 0.36,
+   "end": 0.5
+  },
+  {
+   "w": "other",
+   "start": 0.5,
+   "end": 0.66
+  },
+  {
+   "w": "radio,",
+   "start": 0.66,
+   "end": 1.02
+  },
+  {
+   "w": "yet",
+   "start": 1.32,
+   "end": 1.4
+  },
+  {
+   "w": "the",
+   "start": 1.4,
+   "end": 1.52
+  },
+  {
+   "w": "signal",
+   "start": 1.52,
+   "end": 1.78
+  },
+  {
+   "w": "is",
+   "start": 1.78,
+   "end": 2.04
+  },
+  {
+   "w": "weak.",
+   "start": 2.04,
+   "end": 2.28
+  },
+  {
+   "w": "Why?",
+   "start": 2.86,
+   "end": 3.1
+  },
+  {
+   "w": "Why?",
+   "start": 3.1,
+   "end": 3.24
+  }
+ ],
+ "l2": [
+  {
+   "w": "Radio",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "needs",
+   "start": 0.36,
+   "end": 0.66
+  },
+  {
+   "w": "more",
+   "start": 0.66,
+   "end": 0.98
+  },
+  {
+   "w": "room",
+   "start": 0.98,
+   "end": 1.24
+  },
+  {
+   "w": "than",
+   "start": 1.24,
+   "end": 1.48
+  },
+  {
+   "w": "a",
+   "start": 1.48,
+   "end": 1.56
+  },
+  {
+   "w": "line",
+   "start": 1.56,
+   "end": 1.78
+  },
+  {
+   "w": "of",
+   "start": 1.78,
+   "end": 1.9
+  },
+  {
+   "w": "sight.",
+   "start": 1.9,
+   "end": 2.1
+  }
+ ],
+ "l3": [
+  {
+   "w": "It",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "w": "travels",
+   "start": 0.06,
+   "end": 0.34
+  },
+  {
+   "w": "through",
+   "start": 0.34,
+   "end": 0.66
+  },
+  {
+   "w": "a",
+   "start": 0.66,
+   "end": 0.76
+  },
+  {
+   "w": "football",
+   "start": 0.76,
+   "end": 0.94
+  },
+  {
+   "w": "-shaped",
+   "start": 0.94,
+   "end": 1.42
+  },
+  {
+   "w": "zone",
+   "start": 1.42,
+   "end": 1.82
+  },
+  {
+   "w": "around",
+   "start": 1.82,
+   "end": 2.34
+  },
+  {
+   "w": "the",
+   "start": 2.34,
+   "end": 2.52
+  },
+  {
+   "w": "straight",
+   "start": 2.52,
+   "end": 2.72
+  },
+  {
+   "w": "line.",
+   "start": 2.72,
+   "end": 3.02
+  }
+ ],
+ "l4": [
+  {
+   "w": "Over",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "100",
+   "start": 0.18,
+   "end": 0.48
+  },
+  {
+   "w": "meters",
+   "start": 0.48,
+   "end": 0.88
+  },
+  {
+   "w": "at",
+   "start": 0.88,
+   "end": 1.2
+  },
+  {
+   "w": "2",
+   "start": 1.2,
+   "end": 1.42
+  },
+  {
+   "w": ".4",
+   "start": 1.42,
+   "end": 2.08
+  },
+  {
+   "w": "gigahertz,",
+   "start": 2.08,
+   "end": 2.7
+  },
+  {
+   "w": "it",
+   "start": 3.0,
+   "end": 3.14
+  },
+  {
+   "w": "bulges",
+   "start": 3.14,
+   "end": 3.48
+  },
+  {
+   "w": "almost",
+   "start": 3.48,
+   "end": 3.84
+  },
+  {
+   "w": "2",
+   "start": 3.84,
+   "end": 4.18
+  },
+  {
+   "w": "meters",
+   "start": 4.18,
+   "end": 4.42
+  },
+  {
+   "w": "out.",
+   "start": 4.42,
+   "end": 4.76
+  }
+ ],
+ "l5": [
+  {
+   "w": "An",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "w": "edge",
+   "start": 0.06,
+   "end": 0.28
+  },
+  {
+   "w": "just",
+   "start": 0.28,
+   "end": 0.62
+  },
+  {
+   "w": "touching",
+   "start": 0.62,
+   "end": 0.92
+  },
+  {
+   "w": "the",
+   "start": 0.92,
+   "end": 1.18
+  },
+  {
+   "w": "line",
+   "start": 1.18,
+   "end": 1.44
+  },
+  {
+   "w": "costs",
+   "start": 1.44,
+   "end": 1.78
+  },
+  {
+   "w": "about",
+   "start": 1.78,
+   "end": 2.2
+  },
+  {
+   "w": "three",
+   "start": 2.2,
+   "end": 2.54
+  },
+  {
+   "w": "-quarters",
+   "start": 2.54,
+   "end": 2.92
+  },
+  {
+   "w": "of",
+   "start": 2.92,
+   "end": 3.12
+  },
+  {
+   "w": "the",
+   "start": 3.12,
+   "end": 3.18
+  },
+  {
+   "w": "power.",
+   "start": 3.18,
+   "end": 3.36
+  }
+ ],
+ "l6": [
+  {
+   "w": "So",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "raise",
+   "start": 0.14,
+   "end": 0.38
+  },
+  {
+   "w": "the",
+   "start": 0.38,
+   "end": 0.66
+  },
+  {
+   "w": "antennas",
+   "start": 0.66,
+   "end": 0.92
+  },
+  {
+   "w": "until",
+   "start": 0.92,
+   "end": 1.72
+  },
+  {
+   "w": "most",
+   "start": 1.72,
+   "end": 2.04
+  },
+  {
+   "w": "of",
+   "start": 2.04,
+   "end": 2.2
+  },
+  {
+   "w": "the",
+   "start": 2.2,
+   "end": 2.28
+  },
+  {
+   "w": "zone",
+   "start": 2.28,
+   "end": 2.5
+  },
+  {
+   "w": "is",
+   "start": 2.5,
+   "end": 2.72
+  },
+  {
+   "w": "clear.",
+   "start": 2.72,
+   "end": 2.96
+  }
+ ],
+ "l7": [
+  {
+   "w": "Download",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "Meshline",
+   "start": 0.32,
+   "end": 0.9
+  },
+  {
+   "w": "for",
+   "start": 0.9,
+   "end": 1.14
+  },
+  {
+   "w": "private",
+   "start": 1.14,
+   "end": 1.46
+  },
+  {
+   "w": "nearby",
+   "start": 1.46,
+   "end": 1.7
+  },
+  {
+   "w": "messages,",
+   "start": 1.7,
+   "end": 2.26
+  },
+  {
+   "w": "even",
+   "start": 2.84,
+   "end": 3.14
+  },
+  {
+   "w": "offline.",
+   "start": 3.14,
+   "end": 3.4
+  }
+ ]
+}

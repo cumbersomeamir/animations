@@ -1,0 +1,51 @@
+{
+ "reference": "You can see the other radio, yet the signal is weak. Why? Radio needs more room than a line of sight. It travels through a football-shaped zone around the straight line. Over a hundred meters at two point four gigahertz, it bulges almost two meters out. An edge just touching the line costs about three quarters of the power. So raise the antennas until most of the zone is clear. Download Meshline for private nearby messages, even offline.",
+ "asr": "You can see the other radio yet the signal is weak. Why? Radio needs more room than a line of sight. It travels through a football-shaped zone around the straight line. Over 100 meters at 2.4 gigahertz, it bulges almost two meters out. An edge just touching the line costs about three-quarters of the power. So raise the antennas until most of the zone is clear. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.063,
+ "segments": [
+  [
+   0.0,
+   3.0,
+   "You can see the other radio yet the signal is weak."
+  ],
+  [
+   3.0,
+   4.0,
+   "Why?"
+  ],
+  [
+   4.0,
+   7.0,
+   "Radio needs more room than a line of sight."
+  ],
+  [
+   7.0,
+   11.0,
+   "It travels through a football-shaped zone around the straight line."
+  ],
+  [
+   11.0,
+   17.0,
+   "Over 100 meters at 2.4 gigahertz, it bulges almost two meters out."
+  ],
+  [
+   17.0,
+   21.0,
+   "An edge just touching the line costs about three-quarters of the power."
+  ],
+  [
+   21.0,
+   25.0,
+   "So raise the antennas until most of the zone is clear."
+  ],
+  [
+   25.0,
+   29.0,
+   "Download Meshline for private nearby messages, even offline."
+  ]
+ ],
+ "wer_number_normalized": 0.0,
+ "normalization": "number and unit forms: ASR writes \"100\" for \"a hundred\" and \"2.4\" for \"two point four\" (whisper-small also \"GHz\" for \"gigahertz\"); with those mapped, no differences remain",
+ "remaining_diffs": [],
+ "audio_pcm_sha256_prefix": "dceac076934e550c"
+}
