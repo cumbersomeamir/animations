@@ -1,0 +1,22 @@
+English intelligibility and timing evidence: wastepaisa-30s-english28-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 1.00 | onset plan 0.10 heard 0.09 | offset plan 2.37 heard 2.37 | heard: this banana waste hides fiber that sells
+   L2 word acc 1.00 | onset plan 2.75 heard 2.72 | offset plan 6.30 heard 6.29 | heard: women in uttar pradesh sell it to textile hubs but how
+   L3 word acc 1.00 | onset plan 6.68 heard 6.68 | offset plan 9.33 heard 9.32 | heard: split the trunk inner sheaths hold more fiber
+   L4 word acc 0.89 | onset plan 9.71 heard 9.68 | offset plan 12.69 heard 12.68 | heard: blunt blade scrape off the pulp leaving long strands
+   L5 word acc 1.00 | onset plan 13.07 heard 13.04 | offset plan 16.62 heard 16.61 | heard: one trunk gives about three hundred grams dried and bundled
+   L6 word acc 0.91 | onset plan 17.00 heard 17.00 | offset plan 20.87 heard 20.87 | heard: say a days eighteen kilos sell for twenty seven hundred rupees
+   L7 word acc 1.00 | onset plan 21.25 heard 21.25 | offset plan 25.96 heard 25.96 | heard: after stems labor power machine and packing about seven hundred is left
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.961; every onset/offset within 0.03 s of plan (full record in qa/asr-english-vosk.json)
+   Misses: blades -> "blade", the apostrophe in "day's"; the brand is out of vocabulary.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   This banana waste hides fiber that sells. Women in Uttar Pradesh sell it to textile hubs. But how? Split the trunk, inner sheaths hold more fiber. Blunt blades scrape off the pulp, leaving long strands. One trunk gives about 300 grams, dried and bundled. Say a day's 18 kilos sell for 2700 rupees. After stems, labor, power, machine and packing, about 700 is left. Join Waste PISAW and put your scrap to use.
+   Matches the script word for word apart from the brand spelling. US spellings (fiber, labor) are the engines' output; captions use fibre, labour.
+
+3) Levels (qa/loudness.txt, qa/clipping.txt): -15.0 LUFS integrated, true peak -1.4 dBFS, LRA 3.4 LU, sample peak -1.42 dBFS,
+   flat factor 0 (no clipped runs). The rustle, whoosh, machine click, scale thud, bundle thud and pops all sit between lines (audio/cues.json).

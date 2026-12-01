@@ -1,0 +1,106 @@
+{
+ "model": "vosk-model-en-us-0.22-lgraph",
+ "normalisation": "lowercase, punctuation removed, labour=labor, coloured=colored, colour=color, tonnes=tons (US spelling), 'per cent' = 'percent', reference = the TTS spelling (numbers as words); weight=wait counted as a homophone miss, WastePaisa compared as 'waste paisa'",
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "This banana waste hides fiber that sells.",
+   "heard": "this banana waste hides fiber that sells",
+   "word_acc": 1.0,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 2.374,
+   "heard_off": 2.37,
+   "missed": []
+  },
+  {
+   "id": "L2",
+   "ref": "Women in Uttar Pradesh sell it to textile hubs. But how?",
+   "heard": "women in uttar pradesh sell it to textile hubs but how",
+   "word_acc": 1.0,
+   "plan_on": 2.75,
+   "heard_on": 2.72,
+   "plan_off": 6.303,
+   "heard_off": 6.29,
+   "missed": []
+  },
+  {
+   "id": "L3",
+   "ref": "Split the trunk; inner sheaths hold more fiber.",
+   "heard": "split the trunk inner sheaths hold more fiber",
+   "word_acc": 1.0,
+   "plan_on": 6.68,
+   "heard_on": 6.68,
+   "plan_off": 9.332,
+   "heard_off": 9.32,
+   "missed": []
+  },
+  {
+   "id": "L4",
+   "ref": "Blunt blades scrape off the pulp, leaving long strands.",
+   "heard": "blunt blade scrape off the pulp leaving long strands",
+   "word_acc": 0.889,
+   "plan_on": 9.71,
+   "heard_on": 9.68,
+   "plan_off": 12.691,
+   "heard_off": 12.68,
+   "missed": [
+    [
+     "blades"
+    ]
+   ]
+  },
+  {
+   "id": "L5",
+   "ref": "One trunk gives about three hundred grams, dried and bundled.",
+   "heard": "one trunk gives about three hundred grams dried and bundled",
+   "word_acc": 1.0,
+   "plan_on": 13.07,
+   "heard_on": 13.04,
+   "plan_off": 16.622,
+   "heard_off": 16.61,
+   "missed": []
+  },
+  {
+   "id": "L6",
+   "ref": "Say a day's eighteen kilos sell for twenty-seven hundred rupees.",
+   "heard": "say a days eighteen kilos sell for twenty seven hundred rupees",
+   "word_acc": 0.909,
+   "plan_on": 17.0,
+   "heard_on": 17.0,
+   "plan_off": 20.874,
+   "heard_off": 20.87,
+   "missed": [
+    [
+     "day's"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "After stems, labor, power, machine and packing, about seven hundred is left.",
+   "heard": "after stems labor power machine and packing about seven hundred is left",
+   "word_acc": 1.0,
+   "plan_on": 21.25,
+   "heard_on": 21.25,
+   "plan_off": 25.965,
+   "heard_off": 25.96,
+   "missed": []
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

@@ -783,6 +783,34 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   - ICAR Indian Horticulture 2023 (₹120/kg).
   - Episode record: `context/40-english-27-01.md`. No automation.
 
+## english-28 (2026-12-01-english-28) episode 01: COMPLETE (English)
+- **Topic replaced:** the brief's "broken pallet into a sellable planter" repeated hindi-04 (pallet repair) and had already been rejected in
+  english-20.
+  - Refurbished phones (Cashify) were checked and set aside: Cashify's own buy-back and resale figures conflict.
+  - Chosen: fibre from discarded banana trunks. The steps map onto the brief's: sort sheaths, scrape the fibre out, dry and bundle.
+  - Spine: this banana waste hides fibre that sells; women in Uttar Pradesh (Maa Saraswati Village Organisation, Lakhimpur Kheri) sell it to
+    textile hubs; but how? Split the trunk (inner sheaths hold more fibre); blunt blades scrape off the pulp; one trunk gives about 300 g.
+  - Assumed day: 18 kg × ₹150 = ₹2,700 (revenue). Stems ₹500 + labour ₹1,000 + power ₹100 + machine ₹200 + packing ₹200 = ₹2,000, leaving
+    about ₹700.
+- **Start state:** english-27 pushed (f9498b1); no active render; disk checked first (24 GB free).
+- **First-frame rule:** frame 0 shows a cut banana trunk spilling silky fibre into a skein, with "This banana waste hides fibre that
+  sells." on screen. The thumbnail is the same composition with "BANANA WASTE HIDES FIBRE".
+- **Output:** `videos/wastepaisa/production/30s/2026-12-01-english-28/wastepaisa-30s-english28-01.mp4`,
+  SHA-256 `32e4f88ac6d7893b797c72acddcc3c9065c58d80ddbb379e91447876eae4c7cf`; thumbnail `wastepaisa-30s-english28-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.4 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 106.2–893.8, y 299.5–450.5; hook caption at frame 0.
+  - Timing within ±0.03 s.
+  - Vosk mean 0.961; Whisper word for word apart from the brand.
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - Vikaspedia/NRLM success story (operator, buyers, ₹150–200/kg).
+  - ICAR-NIRJAFT 2016 (blunt-bar roller extractor, 15–20 kg/day, 0.80 % yield, 37.5 kg stem).
+  - ICAR Indian Horticulture 2021 (by-products).
+  - Down To Earth 2023 (Shravasti SHG).
+  - Episode record: `context/41-english-28-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

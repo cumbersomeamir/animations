@@ -1,0 +1,80 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 26.086,
+  "words": 71,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "This banana waste hides fibre that sells.",
+      "tts": "This banana waste hides fiber that sells.",
+      "start": 0.1,
+      "phonemes": "ðɪs bɐnˈænə wˈeɪst hˈaɪdz fˈaɪbɚ ðæt sˈɛlz.",
+      "duration": 2.274,
+      "end": 2.374
+    },
+    {
+      "id": "L2",
+      "text": "Women in Uttar Pradesh sell it to textile hubs. But how?",
+      "tts": "Women in Uttar Pradesh sell it to textile hubs. But how?",
+      "start": 2.75,
+      "phonemes": "wˈɪmɪn ɪn ˈʊɾɚ pɹɐdˈeɪʃ sˈɛl ɪt tə tˈɛkstaɪl hˈʌbz. bˌʌt hˈaʊ?",
+      "duration": 3.553,
+      "end": 6.303
+    },
+    {
+      "id": "L3",
+      "text": "Split the trunk; inner sheaths hold more fibre.",
+      "tts": "Split the trunk; inner sheaths hold more fiber.",
+      "start": 6.68,
+      "phonemes": "splˈɪt ðə tɹˈʌŋk; ˈɪnɚ ʃˈiːθs hˈoʊld mˈɔːɹ fˈaɪbɚ.",
+      "duration": 2.652,
+      "end": 9.332
+    },
+    {
+      "id": "L4",
+      "text": "Blunt blades scrape off the pulp, leaving long strands.",
+      "start": 9.71,
+      "phonemes": "blˈʌnt blˈeɪdz skɹˈeɪp ˈɔf ðə pˈʌlp, lˈiːvɪŋ lˈɔŋ stɹˈændz.",
+      "duration": 2.981,
+      "end": 12.691
+    },
+    {
+      "id": "L5",
+      "text": "One trunk gives about 300 grams, dried and bundled.",
+      "tts": "One trunk gives about three hundred grams, dried and bundled.",
+      "start": 13.07,
+      "phonemes": "wˈʌn tɹˈʌŋk ɡˈɪvz ɐbˌaʊt θɹˈiː hˈʌndɹɪd ɡɹˈæmz, dɹˈaɪd ænd bˈʌndəld.",
+      "duration": 3.552,
+      "end": 16.622
+    },
+    {
+      "id": "L6",
+      "text": "Say a day's 18 kilos sell for ₹2,700.",
+      "tts": "Say a day's eighteen kilos sell for twenty-seven hundred rupees.",
+      "start": 17.0,
+      "phonemes": "sˈeɪ ɐ dˈeɪz ˈeɪtiːn kˈiːloʊz sˈɛl fɔːɹ twˈɛntisˈɛvən hˈʌndɹɪd ɹˈuːpiːz.",
+      "duration": 3.874,
+      "end": 20.874
+    },
+    {
+      "id": "L7",
+      "text": "After stems, labour, power, machine and packing, about ₹700 is left.",
+      "tts": "After stems, labor, power, machine and packing, about seven hundred is left.",
+      "start": 21.25,
+      "phonemes": "ˈæftɚ stˈɛmz, lˈeɪbɚ, pˈaʊɚ, məʃˈiːn ænd pˈækɪŋ, ɐbˌaʊt sˈɛvən hˈʌndɹɪd ɪz lˈɛft.",
+      "duration": 4.715,
+      "end": 25.965
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

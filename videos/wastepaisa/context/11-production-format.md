@@ -180,6 +180,8 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     and mechanism; Henry UltraTouch, Rubino 2023, IIT Delhi 2020 proof; assumed day with revenue, costs and profit shown separately).
     Used coffee grounds grown into oyster mushrooms for restaurants (english-27; fresh; RotterZwam, GroCycle, PLoS ONE 2021, ICAR-DMR and
     ICAR Indian Horticulture proof; assumed 200-bag crop with revenue vs profit). Captions now auto-shrink only above 790 px.
+    Banana-trunk fibre extracted and sold to textile hubs (english-28; replaced a proposed pallet-to-planter topic that repeated hindi-04
+    and was already rejected in english-20; Vikaspedia/NRLM operator, ICAR-NIRJAFT 2016 extractor; assumed day with revenue vs net).
   - **Counters:** pop the final rounded figure (e.g. ≈3,000) instead of counting up, so no frame shows an invented exact number
     (english-16 '≈0 MILLION', english-19 '≈2,989').
   - **Never insert a `//` comment mid-line in scene code;** use `/* */` (english-14 and english-19 both broke a line this way).

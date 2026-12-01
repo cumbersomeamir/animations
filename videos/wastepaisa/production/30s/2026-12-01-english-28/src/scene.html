@@ -1,0 +1,286 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-800-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+html,body{margin:0;background:#000} canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// WastePaisa english-28 episode 01 "This banana waste hides fibre that sells." (discarded banana trunks -> split and sort sheaths -> blunt-bar roller scrapes off pulp -> dried, bundled fibre -> textile buyers; English).
+// Replaces the brief's pallet-to-planter topic, which repeated hindi-04 (pallet repair) and was already rejected in english-20.
+// Accepted 'Scrap Shop X-ray' renderer copied from 2026-11-30-english-27/src/scene.html (round-02 lineage, with the english-27 caption auto-shrink),
+// kept as-is (point-cloud shop, camera grammar, mascot, caption panel and CTA layout). Captions centred at x 500 in y ~290-460.
+// New: banana trunk with layered cut end, banana plant, sheaths, fibre strands and hanks, roller extractor with blunt bars and guide rollers,
+// pulp spray, balance scale (trunk vs fibre), drying line, hub arrows, cost bar; hook words from frame 0.
+// Every frame is a pure function of t.
+const W = 1080, H = 1920, BASE = '/production/30s/2026-12-01-english-28';
+const cv = document.getElementById('c'); const g = cv.getContext('2d');
+const C = { bg: '#07090b', dot: '233,241,242', cyan: '143,211,224', warm: '#f46d12', warmRGB: '244,109,18', cream: '#fef7ee', green: '#1a6535', ink: '#1d130e',
+  tin: '#c4c9cf', tinLight: '#dde1e5', tinDark: '#959ca4', copper: '#d9822b', copperDark: '#a85a1c', alu: '#cfd4da', aluDark: '#8f969e', glove: '#ee7a1e',
+  sheath: '#3a4048', panel: 'rgba(8,10,12,0.74)' };
+const timing = await (await fetch(`${BASE}/audio/narration/timing.json`)).json();
+const icon = new Image(); icon.src = '/assets/icon.png'; await icon.decode();
+await document.fonts.load('800 58px "Baloo 2"'); await document.fonts.load('700 30px "Baloo 2"');
+await document.fonts.load('800 62px "Baloo 2"', 'कबाड़ ₹'); await document.fonts.load('700 40px "Baloo 2"', 'कबाड़ ₹');
+if (!document.fonts.check('800 62px "Baloo 2"', 'कबाड़') || !document.fonts.check('700 40px "Baloo 2"', 'कबाड़')) throw new Error('Devanagari Baloo 2 face not loaded');
+
+// ---------- helpers ----------
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let r = Math.imul(a ^ (a >>> 15), 1 | a); r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r; return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; }
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const ease = (k) => k * k * (3 - 2 * k);
+const easeOut = (k) => 1 - Math.pow(1 - k, 3);
+const back = (k) => { const s = 1.6; return 1 + (s + 1) * Math.pow(k - 1, 3) + s * Math.pow(k - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function textC(s, x, y, size, col, weight = 800) { g.font = `${weight} ${size}px "Baloo 2"`; g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y); }
+function label(s, x, y, a, o = {}) { // short readable label on a dark chip, optional leader line to a point
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.font = `700 ${o.size || 32}px "Baloo 2"`; const w = g.measureText(s).width + 36, h = (o.size || 32) + 20;
+  if (o.to) { g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y); g.lineTo(o.to[0], o.to[1]); g.stroke(); g.beginPath(); g.arc(o.to[0], o.to[1], 7, 0, 7); g.fillStyle = o.warm ? C.warm : C.cream; g.fill(); }
+  rr(x - w / 2, y - h / 2, w, h, h / 2); g.fillStyle = o.warm ? C.warm : 'rgba(18,22,26,0.92)'; g.fill(); g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.35)'; g.lineWidth = 2; g.stroke();
+  g.fillStyle = o.warm ? '#1d130e' : C.cream; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y + 2); g.restore();
+}
+
+// ---------- point-cloud scrap shop (world space, seeded once, never re-randomised) ----------
+const PTS = [];
+function line3(a, b, step, warm = false, cyan = false) { const d = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]); const n = Math.max(2, Math.round(d / step));
+  for (let i = 0; i <= n; i++) { const u = i / n; PTS.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, warm ? 2 : cyan ? 1 : 0]); } }
+function box3(x0, y0, z0, x1, y1, z1, step, warm, cyan) { const P = [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]];
+  [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(([i, j]) => line3(P[i], P[j], step, warm, cyan)); }
+function coil3(cx, cy, z, r, step) { const n = Math.round(2 * Math.PI * r / step); for (let k = 0; k < 2; k++) for (let i = 0; i < n; i++) { const a = i / n * 6.283; PTS.push([cx + Math.cos(a) * (r - k * 0.05), cy + Math.sin(a) * (r - k * 0.05), z, 1]); } }
+(() => {
+  const S = 0.075;
+  for (let x = -4.5; x <= 4.5; x += 1.0) line3([x, 0, -1.5], [x, 0, -9], S * 1.4); // floor plan grid
+  for (let z = -1.5; z >= -9; z -= 1.0) line3([-4.5, 0, z], [4.5, 0, z], S * 1.4);
+  box3(-4.5, 0, -9, 4.5, 3.4, -9, S); // back wall outline
+  for (const side of [-1, 1]) { const xa = side * 1.7, xb = side * 4.2; // shelving units with scrap on them
+    for (const y of [0.05, 0.75, 1.45, 2.15, 2.85]) line3([Math.min(xa, xb), y, -7.6], [Math.max(xa, xb), y, -7.6], S), line3([Math.min(xa, xb), y, -6.9], [Math.max(xa, xb), y, -6.9], S);
+    for (const x of [xa, (xa + xb) / 2, xb]) line3([x, 0, -7.6], [x, 2.85, -7.6], S), line3([x, 0, -6.9], [x, 2.85, -6.9], S);
+    const r = rng(side > 0 ? 7 : 9);
+    for (const y of [0.05, 0.75, 1.45, 2.15]) for (let i = 0; i < 3; i++) { const x = Math.min(xa, xb) + 0.4 + i * 0.8 + r() * 0.2;
+      if (r() < 0.5) coil3(x, y + 0.28, -7.25, 0.24, S * 0.8); else box3(x - 0.25, y, -7.5, x + 0.25, y + 0.45, -7.0, S); } }
+  box3(-2.3, 0, -3.6, 2.3, 1.0, -2.6, S * 0.9); // the X-ray counter (warm top edge = the small accent)
+  line3([-2.3, 1.0, -2.6], [2.3, 1.0, -2.6], S * 0.5, true); line3([-2.3, 1.0, -3.6], [2.3, 1.0, -3.6], S * 0.5, true);
+  box3(-0.4, 3.0, -4.6, 0.4, 3.1, -4.2, S * 0.6, true); // hanging scan lamp
+})();
+const CAM = [[0, [0, 1.95, 3.6]], [2.55, [0, 1.6, 2.4]], [5.5, [0.2, 1.7, 2.6]], [6.55, [-0.25, 1.5, 2.0]], [9.55, [0.2, 1.85, 3.1]], [12.9, [-0.3, 1.7, 2.6]], [16.85, [0, 2.35, 3.7]], [21.1, [0.15, 2.0, 3.2]], [27.0, [0, 2.05, 5.0]], [30, [0, 2.05, 5.5]]]; // same moves, re-timed to this episode
+function camAt(t) { for (let i = 1; i < CAM.length; i++) if (t <= CAM[i][0]) { const [ta, a] = CAM[i - 1], [tb, b] = CAM[i]; const k = ease(clamp((t - ta) / (tb - ta))); return a.map((v, j) => lerp(v, b[j], k)); } return CAM[CAM.length - 1][1]; }
+function pointCloud(t, dim) {
+  const [cx, cy, cz] = camAt(t), f = 1050;
+  g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const vg = g.createRadialGradient(W / 2, H * 0.55, 100, W / 2, H * 0.55, 1200); vg.addColorStop(0, 'rgba(30,40,46,0.55)'); vg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  for (const [x, y, z, k] of PTS) {
+    const d = cz - z; if (d < 0.4) continue;
+    const sx = W / 2 + f * (x - cx) / d, sy = H * 0.56 - f * (y - cy) / d;
+    if (sx < -10 || sx > W + 10 || sy < -10 || sy > H + 10) continue;
+    const a = clamp(3.4 / d, 0.24, 0.85) * dim, r = clamp(4.2 / d + 0.9, 1.2, 2.7);
+    g.fillStyle = k === 2 ? `rgba(${C.warmRGB},${Math.min(1, a * 1.6)})` : k === 1 ? `rgba(${C.cyan},${a})` : `rgba(${C.dot},${a * 0.8})`;
+    g.beginPath(); g.arc(sx, sy, r, 0, 6.283); g.fill();
+  }
+}
+
+// ---------- the accepted simplified open-lid can mascot (cylinder, lid, two eyes, two arms) ----------
+function mascot(x, base, s, p) {
+  const bw = 170 * s, bh = 215 * s, X = x, Y = base - (p.hop || 0), top = Y - bh;
+  const shoulder = (side) => [X + side * bw / 2, top + bh * 0.56];
+  const hand = (side, a) => { const [sx, sy] = shoulder(side); return [sx + Math.cos(a[0]) * a[1] * s * side, sy + Math.sin(a[0]) * a[1] * s]; };
+  const arm = (side, a, white) => { const [sx, sy] = shoulder(side), [hx, hy] = hand(side, a); g.beginPath(); g.moveTo(sx, sy);
+    g.quadraticCurveTo(sx + side * 40 * s, (sy + hy) / 2 + 30 * s, hx, hy); g.strokeStyle = white ? '#fff6e8' : '#c47a42'; g.lineWidth = (white ? 24 : 11) * s; g.lineCap = 'round'; g.stroke();
+    g.beginPath(); g.arc(hx, hy, (white ? 25 : 17) * s, 0, 7); g.fillStyle = white ? '#fff6e8' : C.glove; g.fill(); };
+  const lidA = p.lid ?? -0.5;
+  const drawLid = (white) => { g.save(); g.translate(X - bw * 0.06, top - 4 * s); g.rotate(lidA); g.beginPath(); g.ellipse(0, -bw * 0.42, bw * 0.47 + (white ? 10 : 0), bw * 0.47 + (white ? 10 : 0), 0, 0, 7); g.fillStyle = white ? '#fff6e8' : C.tinLight; g.fill();
+    if (!white) { g.strokeStyle = C.tinDark; g.lineWidth = 6 * s; g.stroke(); } g.restore(); };
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 14 * s; g.shadowBlur = 24 * s;
+  drawLid(true); arm(-1, p.armR, true); arm(1, p.armL, true); rr(X - bw / 2 - 10 * s, top - 14 * s, bw + 20 * s, bh + 24 * s, 26 * s); g.fillStyle = '#fff6e8'; g.fill();
+  g.shadowColor = 'transparent'; drawLid(false);
+  rr(X - bw / 2, top, bw, bh, 18 * s); g.fillStyle = C.tin; g.fill();
+  g.fillStyle = C.tinLight; g.fillRect(X - bw / 2 + 12 * s, top + 6 * s, 22 * s, bh - 12 * s); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(X + bw / 2 - 30 * s, top + 6 * s, 22 * s, bh - 12 * s);
+  g.beginPath(); g.ellipse(X, top + 3 * s, bw / 2 - 4 * s, 13 * s, 0, 0, 7); g.fillStyle = C.tinDark; g.fill(); g.beginPath(); g.ellipse(X, top + 5 * s, bw / 2 - 16 * s, 8 * s, 0, 0, 7); g.fillStyle = '#5c6168'; g.fill();
+  const ly = top + bh * 0.52; g.fillStyle = C.cream; g.fillRect(X - bw / 2, ly, bw, bh * 0.34); g.fillStyle = C.warm; g.fillRect(X - bw / 2, ly, bw, 10 * s); g.fillStyle = C.green; g.fillRect(X - bw / 2, ly + bh * 0.34 - 7 * s, bw, 7 * s);
+  for (const side of [-1, 1]) { const ex = X + side * bw * 0.22, ey = top + bh * 0.3; g.beginPath(); g.ellipse(ex, ey, 27 * s, 30 * s, 0, 0, 7); g.fillStyle = '#fffaf0'; g.fill();
+    const [lx, lyy] = p.look || [0, 0]; g.beginPath(); g.arc(ex + lx * 9 * s, ey + lyy * 9 * s, 12 * s, 0, 7); g.fillStyle = C.ink; g.fill(); g.beginPath(); g.arc(ex + lx * 9 * s + 4 * s, ey + lyy * 9 * s - 5 * s, 3.5 * s, 0, 7); g.fillStyle = '#fff'; g.fill();
+    if (p.blink) { g.fillStyle = C.tin; g.fillRect(ex - 30 * s, ey - 32 * s, 60 * s, 62 * s * p.blink); }
+    if (p.stern) { g.strokeStyle = C.ink; g.lineWidth = 6 * s; g.beginPath(); g.moveTo(ex - 22 * s, ey - 38 * s - side * 6 * s); g.lineTo(ex + 22 * s, ey - 38 * s + side * 6 * s); g.stroke(); } }
+  arm(-1, p.armR, false); arm(1, p.armL, false);
+  g.restore();
+  return { hand: (side) => hand(side, side > 0 ? p.armL : p.armR) };
+}
+
+// ---------- shared props ----------
+function xrayClip(x0, y0, x1, y1, reveal, draw) { // draw() inside the part of the box the scan has passed, plus scan bar
+  if (reveal <= 0) return; const rx = x0 + (x1 - x0) * reveal; g.save(); g.beginPath(); g.rect(x0, y0, rx - x0, y1 - y0); g.clip(); draw(); g.restore();
+  if (reveal < 1) { g.fillStyle = 'rgba(143,211,224,0.35)'; g.fillRect(rx - 10, y0, 20, y1 - y0); g.fillStyle = 'rgba(200,240,250,0.95)'; g.fillRect(rx - 2, y0, 4, y1 - y0); }
+}
+function ticket(x, y, rot, title, value, a, w = 320) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(rot); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  rr(-w / 2, -96, w, 192, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -72, 9, 0, 7); g.fillStyle = '#07090b'; g.fill();
+  textC(title, 0, -26, 38, C.ink, 800); textC(value, 0, 40, 62, C.warm, 800); g.restore(); }
+function priceTag(x, y, line1, line2, a, sway = 0) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(sway); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; rr(-120, -60, 240, 120, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; textC(line1, 0, -20, 32, C.ink, 800); textC(line2, 0, 28, 50, C.warm, 800); g.restore(); }
+function stamp(x, y, text, k, rot = -0.12, size = 48) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 44;
+  rr(-w / 2, -size * 0.75, w, size * 1.5, 14); g.fillStyle = 'rgba(18,22,26,0.85)'; g.fill(); g.strokeStyle = C.warm; g.lineWidth = 5; g.stroke(); textC(text, 0, 4, size, C.warm, 800); g.restore(); }
+const fly = (x0, y0, x1, y1, k, arc = 120) => [lerp(x0, x1, k), lerp(y0, y1, k) - Math.sin(Math.PI * k) * arc];
+// ---------- banana-fibre props (solid foreground objects): banana trunk with layered cut end, banana plant, sheaths, fibre strands and hanks, blunt-bar roller extractor, pulp, balance scale, drying line, bundles, cost bar ----------
+const BN = { skin: '#7f9a3e', skinLo: '#5b7130', skinHi: '#a4bd5a', inner: '#e8e0b8', innerLo: '#cfc496', fibre: '#efe3c0', fibreLo: '#cdbb8c', pulp: '#b8c98a', leaf: '#4f7a34', leafHi: '#6f9a48' };
+function spot(x, y, r, a = 1) { // soft key light pooling behind the subject (depth + lighting)
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; const gr = g.createRadialGradient(x, y, 10, x, y, r); gr.addColorStop(0, 'rgba(255,236,214,0.16)'); gr.addColorStop(0.55, 'rgba(255,236,214,0.06)'); gr.addColorStop(1, 'rgba(255,236,214,0)');
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function shade(c, k) { const p = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return `rgb(${p.map((v) => Math.round(v * k)).join(',')})`; }
+function mixc(a, b, k) { const p = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), q = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16)); return '#' + p.map((v, i) => Math.round(lerp(v, q[i], k)).toString(16).padStart(2, '0')).join(''); }
+function trunk(x, y, len, r, an, o = {}) { /* lying banana trunk: cylinder body with sheath lines, and a cut end showing concentric sheaths */ g.save(); g.globalAlpha *= o.a ?? 1; g.translate(x, y); g.rotate(an);
+  if (!o.noShadow) { g.fillStyle = 'rgba(0,0,0,0.35)'; g.beginPath(); g.ellipse(len / 2, r + 10, len * 0.55, r * 0.3, 0, 0, 7); g.fill(); }
+  const gr = g.createLinearGradient(0, -r, 0, r); gr.addColorStop(0, BN.skinHi); gr.addColorStop(0.5, BN.skin); gr.addColorStop(1, BN.skinLo); g.fillStyle = gr; rr(0, -r, len, 2 * r, r * 0.4); g.fill();
+  g.strokeStyle = 'rgba(40,60,20,0.35)'; g.lineWidth = 2; for (let i = 1; i < 7; i++) { g.beginPath(); g.moveTo(r * 0.3, -r + i * (2 * r / 7)); g.bezierCurveTo(len * 0.3, -r + i * (2 * r / 7) - 6, len * 0.7, -r + i * (2 * r / 7) + 6, len, -r + i * (2 * r / 7)); g.stroke(); }
+  for (let i = 0; i < 7; i++) { const rr2 = r * (1 - i / 7.5); g.beginPath(); g.ellipse(0, 0, rr2 * 0.45, rr2, 0, 0, 7); g.fillStyle = i === 0 ? BN.skinLo : mixc(BN.innerLo, BN.inner, i / 6); g.fill(); g.strokeStyle = 'rgba(90,100,60,0.45)'; g.lineWidth = 1.5; g.stroke(); }
+  g.restore(); }
+function plant(x, base, s, a = 1) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, base); g.scale(s, s); const gr = g.createLinearGradient(-30, 0, 30, 0); gr.addColorStop(0, BN.skinLo); gr.addColorStop(1, BN.skinHi); g.fillStyle = gr; rr(-28, -320, 56, 320, 18); g.fill();
+  for (let i = 0; i < 6; i++) { const an = -Math.PI / 2 + (i - 2.5) * 0.45; g.save(); g.translate(0, -310); g.rotate(an + Math.PI / 2); g.fillStyle = i % 2 ? BN.leaf : BN.leafHi; g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(-46, -120, 0, -240); g.quadraticCurveTo(46, -120, 0, 0); g.fill(); g.strokeStyle = 'rgba(255,255,255,0.18)'; g.lineWidth = 3; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -230); g.stroke(); g.restore(); } g.restore(); }
+function strands(x0, y0, x1, y1, n, seed, a = 1, wav = 0) { /* long fibre strands between two points, slightly wavy */ if (a <= 0) return; const R = rng(seed); g.save(); g.globalAlpha *= a; g.lineCap = 'round';
+  for (let i = 0; i < n; i++) { const o = (i - n / 2) * 2.4 + (R() - 0.5) * 3; g.strokeStyle = R() < 0.35 ? BN.fibreLo : BN.fibre; g.lineWidth = 1.6 + R() * 1.2; g.beginPath(); g.moveTo(x0, y0 + o); g.bezierCurveTo(lerp(x0, x1, 0.33), y0 + o + Math.sin(i + wav) * 10, lerp(x0, x1, 0.66), y1 + o - Math.sin(i * 1.3 + wav) * 10, x1, y1 + o * 1.4); g.stroke(); } g.restore(); }
+function hank(x, y, s, a = 1) { /* a tied skein of dry fibre: strands fan down from a knot */ if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.scale(s, s); g.fillStyle = 'rgba(0,0,0,0.3)'; g.beginPath(); g.ellipse(0, 78, 64, 13, 0, 0, 7); g.fill();
+  const R = rng(17); g.lineCap = 'round'; for (let i = 0; i < 30; i++) { const u = (i / 29) * 2 - 1, bx = u * 46 + (R() - 0.5) * 6; g.strokeStyle = R() < 0.35 ? BN.fibreLo : BN.fibre; g.lineWidth = 2.2 + R(); g.beginPath(); g.moveTo(u * 8, -70); g.bezierCurveTo(u * 22, -30, bx * 0.9 + Math.sin(i) * 4, 20, bx, 74); g.stroke(); }
+  g.fillStyle = '#7a5129'; rr(-16, -64, 32, 14, 5); g.fill(); g.strokeStyle = BN.fibre; g.lineWidth = 3; g.beginPath(); g.moveTo(-6, -70); g.quadraticCurveTo(0, -92, 6, -70); g.stroke(); g.restore(); }
+function heroTrunk(t) { // frame zero: a cut banana trunk lies on the field after harvest; a stream of silky fibre pours from its cut end into a tied hank
+  spot(540, 1200, 820); g.save(); const halo = g.createRadialGradient(520, 1100, 40, 520, 1100, 640); halo.addColorStop(0, 'rgba(255,214,170,0.26)'); halo.addColorStop(1, 'rgba(255,214,170,0)'); g.fillStyle = halo; g.fillRect(0, 300, W, 1400); g.restore();
+  plant(820, 1180, 1.05, 0.9);
+  trunk(170, 1240, 560, 120, 0.12, { noShadow: false });
+  strands(190, 1250, 520, 1510, 26, 3, 1, t * 2); hank(600, 1540, 1.15);
+  const R = rng(5); for (let i = 0; i < 10; i++) { const ph = (t * 0.5 + R()) % 1; g.save(); g.globalAlpha = 0.7 * (1 - ph); g.strokeStyle = BN.fibre; g.lineWidth = 2; const x = 230 + R() * 300, y = 1300 + ph * 160; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 20, y + 10, x + 40, y + 4); g.stroke(); g.restore(); } }
+
+// ---------- scenes ----------
+function sHook(t, a) { g.save(); g.globalAlpha = a; heroTrunk(t); g.restore(); } // 0 - 2.55
+function sBuyer(t, a) { // 2.55 - 6.5: women in Uttar Pradesh (Maa Saraswati Village Organisation, Lakhimpur Kheri) sell the fibre to textile hubs (Surat, Ahmedabad, Kanpur): Vikaspedia / NRLM
+  g.save(); g.globalAlpha = a; spot(540, 1200, 780);
+  const hk = back(prog(t, 2.8, 3.1)); if (hk > 0) { g.save(); g.translate(330, 1380); g.scale(clamp(hk), clamp(hk)); for (let i = 0; i < 3; i++) hank(-70 + i * 70, -i * 26, 0.8); g.restore(); }
+  label('UP WOMEN\'S GROUP', 330, 1560, prog(t, 3.26, 3.45), { size: 36 });
+  const hubs = [['SURAT', 760, 960], ['AHMEDABAD', 760, 1140], ['KANPUR', 760, 1320]]; hubs.forEach(([n, x, y], i) => { const k = prog(t, 4.37 + i * 0.18, 4.7 + i * 0.18); if (k <= 0) return; g.save(); g.strokeStyle = `rgba(244,109,18,${0.8 * k})`; g.lineWidth = 4; g.setLineDash([10, 8]); g.beginPath(); g.moveTo(420, 1330); g.quadraticCurveTo(560, lerp(1330, y, 0.5) - 60, lerp(420, x - 90, k), lerp(1330, y, k)); g.stroke(); g.setLineDash([]); g.restore(); label(n, x, y, k, { size: 34, warm: true }); });
+  const ck = back(prog(t, 3.95, 4.3)); if (ck > 0) { g.save(); g.translate(540, 760); g.scale(ck, ck); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-250, -70, 500, 140, 24); g.fillStyle = C.cream; g.fill(); g.restore(); textC('BANANA FIBRE', 0, -26, 30, C.ink, 800); textC('₹150–200 PER KG', 0, 22, 44, '#1a6535', 800); g.restore(); }
+  g.restore();
+}
+function sHow(t, a) { // brief question beat inside the sort scene opening ("But how?"): a whole trunk with a "?"; kept separate for a clean cut
+  g.save(); g.globalAlpha = a; spot(540, 1250, 720); trunk(220, 1300, 640, 130, 0, {});
+  const qk = back(prog(t, 5.66, 5.95)); if (qk > 0) { g.save(); g.translate(540, 900); g.scale(qk, qk); g.beginPath(); g.arc(0, 0, 64, 0, 7); g.fillStyle = C.warm; g.fill(); textC('?', 0, 6, 86, '#1d130e', 800); g.restore(); }
+  mascot(860, 1720, 0.36, { armL: [-0.8, 110], armR: [1.3, 60], look: [-0.9, -0.4], lid: -0.5 });
+  g.restore();
+}
+function sSort(t, a) { // 6.5 - 9.5: split the trunk; inner sheaths hold more fibre (ICAR-NIRJAFT: green outer 0.70 %, white inner 0.96 % dry fibre)
+  g.save(); g.globalAlpha = a; spot(540, 1200, 780);
+  const sp = ease(prog(t, 6.9, 7.6)); const X = 540, Y = 1150;
+  for (let i = 0; i < 6; i++) { const col = i < 2 ? BN.skin : mixc(BN.innerLo, BN.inner, (i - 2) / 3), off = sp * (i < 2 ? -1 : 1) * (160 + (i % 3) * 40), dy = sp * (i * 60 - 150);
+    g.save(); g.translate(X + off, Y + dy); g.rotate(sp * (i < 2 ? -0.2 : 0.15)); g.save(); g.shadowColor = 'rgba(0,0,0,0.4)'; g.shadowOffsetY = 8; g.shadowBlur = 12; g.beginPath(); g.moveTo(-200, -26 + i * 2); g.quadraticCurveTo(0, -46, 200, -26 + i * 2); g.lineTo(200, 22); g.quadraticCurveTo(0, 6, -200, 22); g.closePath(); g.fillStyle = col; g.fill(); g.restore();
+    g.strokeStyle = 'rgba(80,90,50,0.35)'; g.lineWidth = 2; for (let k = 0; k < 6; k++) { g.beginPath(); g.moveTo(-190, -16 + k * 6); g.lineTo(190, -16 + k * 6); g.stroke(); } g.restore(); }
+  label('OUTER', 260, 1420, prog(t, 7.6, 7.8), { size: 36 }); label('INNER: MORE FIBRE', 720, 1520, prog(t, 7.73, 7.95), { size: 38, warm: true });
+  g.restore();
+}
+function sScrape(t, a) { // 9.5 - 12.9: blunt blades scrape off the pulp, leaving long strands (ICAR-NIRJAFT extractor: rotating roller of horizontal bars with blunt edges, 1 hp motor, guide rollers)
+  g.save(); g.globalAlpha = a; spot(540, 1200, 800); const X = 540, Y = 1180;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 18; rr(X - 200, Y - 230, 400, 420, 26); g.fillStyle = '#4a5058'; g.fill(); g.restore(); rr(X - 170, Y - 200, 340, 260, 18); g.fillStyle = '#15181b'; g.fill();
+  const on = prog(t, 9.77, 9.95); g.save(); g.beginPath(); g.rect(X - 170, Y - 200, 340, 260); g.clip(); g.translate(X, Y - 70); g.rotate(t * 9 * on); g.beginPath(); g.arc(0, 0, 70, 0, 7); g.fillStyle = '#59616b'; g.fill(); for (let i = 0; i < 10; i++) { g.save(); g.rotate(i / 10 * Math.PI * 2); g.fillStyle = '#c4c9cf'; rr(-9, -110, 18, 44, 6); g.fill(); g.restore(); } g.beginPath(); g.arc(0, 0, 18, 0, 7); g.fillStyle = '#2b2f34'; g.fill(); g.restore();
+  for (const dx of [-110, 110]) { g.beginPath(); g.arc(X + dx, Y + 40, 22, 0, 7); g.fillStyle = '#9aa2aa'; g.fill(); }
+  const feed = prog(t, 9.9, 12.6); g.save(); g.fillStyle = BN.inner; g.beginPath(); g.moveTo(80, Y + 30); g.lineTo(X - 120, Y + 30); g.lineTo(X - 120, Y + 52); g.lineTo(80, Y + 52); g.closePath(); g.fill(); g.restore();
+  if (feed > 0) { strands(X + 120, Y + 40, lerp(X + 140, 1000, clamp(feed * 1.4)), Y + 70, 18, 21, 1, t * 3); const R = rng(9); for (let i = 0; i < 26; i++) { const ph = (t * 1.6 + R()) % 1; g.save(); g.globalAlpha *= on * (1 - ph); g.fillStyle = R() < 0.6 ? BN.pulp : 'rgba(143,211,224,0.7)'; g.beginPath(); g.arc(X + (R() - 0.5) * 120, Y - 30 - ph * 300 + R() * 40, 5 + R() * 6, 0, 7); g.fill(); g.restore(); } }
+  label('BLUNT BLADES', X, 760, prog(t, 9.98, 10.2), { size: 38, warm: t < 10.88 }); label('PULP OFF', 260, 870, prog(t, 10.88, 11.05), { size: 36, warm: t > 10.88 && t < 12.05 }); label('LONG STRANDS', 800, 1420, prog(t, 12.05, 12.25), { size: 36, warm: t > 12.05 });
+  g.restore();
+}
+function sYield(t, a) { // 12.9 - 16.85: one trunk (~37.5 kg) gives about 300 g of dry fibre (0.80 %: ICAR-NIRJAFT); dried on lines and bundled
+  g.save(); g.globalAlpha = a; spot(540, 1200, 780);
+  const fadeS = 1 - prog(t, 15.25, 15.6); g.save(); g.globalAlpha *= fadeS;
+  const tilt = 0.28 * ease(prog(t, 13.4, 14.1)); const P = [540, 900]; g.fillStyle = '#59616b'; g.fillRect(P[0] - 10, P[1], 20, 640); g.beginPath(); g.arc(P[0], P[1], 18, 0, 7); g.fill();
+  g.save(); g.translate(P[0], P[1]); g.rotate(-tilt); g.fillStyle = '#9aa2aa'; g.fillRect(-340, -8, 680, 16);
+  for (const s of [-1, 1]) { g.strokeStyle = '#9aa2aa'; g.lineWidth = 3; g.beginPath(); g.moveTo(s * 320, 0); g.lineTo(s * 320 - 90, 230); g.moveTo(s * 320, 0); g.lineTo(s * 320 + 90, 230); g.stroke(); } g.restore();
+  const lx = P[0] - 320 * Math.cos(tilt) , ly = P[1] + 320 * Math.sin(tilt), rx = P[0] + 320 * Math.cos(tilt), ry = P[1] - 320 * Math.sin(tilt);
+  g.fillStyle = '#4a5058'; g.fillRect(lx - 110, ly + 230, 220, 14); g.fillRect(rx - 110, ry + 230, 220, 14);
+  trunk(lx - 110, ly + 160, 220, 60, 0, { noShadow: true }); label('37.5 KG', lx, ly + 300, prog(t, 13.34, 13.55), { size: 36 });
+  hank(rx, ry + 170, 0.55, prog(t, 13.6, 13.9)); label('≈300 G', rx, ry + 300, prog(t, 14.15, 14.35), { size: 40, warm: true });
+  g.restore();
+  const dk = prog(t, 15.3, 15.7); if (dk > 0) { g.save(); g.globalAlpha *= dk; g.strokeStyle = '#7a5129'; g.lineWidth = 5; g.beginPath(); g.moveTo(140, 1000); g.lineTo(900, 1000); g.stroke(); for (const px of [140, 900]) { g.fillStyle = '#59616b'; g.fillRect(px - 8, 1000, 16, 520); }
+    for (let i = 0; i < 6; i++) { g.save(); g.translate(205 + i * 125, 1004); g.rotate(Math.sin(t * 2 + i) * 0.03); g.fillStyle = '#7a5129'; g.fillRect(-16, -6, 32, 12); g.rotate(Math.PI / 2); strands(0, 0, 230, 0, 18, 40 + i, 1, t + i); g.restore(); }
+    for (let i = 0; i < 4; i++) hank(330 + i * 130, 1450, 0.62, prog(t, 15.9 + i * 0.08, 16.2 + i * 0.08)); g.restore(); }
+  label('DRIED + BUNDLED', 540, 920, prog(t, 15.47, 15.7), { size: 38, warm: true });
+  g.restore();
+}
+function sSales(t, a) { // 16.85 - 21.1: assumed day: 18 kg x ₹150 = ₹2,700 sales (machine output 15-20 kg/day: ICAR-NIRJAFT; price ₹150-200/kg: Vikaspedia)
+  g.save(); g.globalAlpha = a; spot(520, 1250, 760);
+  const tagK = back(prog(t, 17.05, 17.35)); if (tagK > 0) { g.save(); g.translate(300, 640); g.scale(tagK, tagK); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) { const id = r * 4 + c, k = clamp(prog(t, 17.15 + id * 0.06, 17.45 + id * 0.06)); if (k <= 0) continue; hank(270 + c * 130 + r * 30, 1560 - r * 100 - (1 - k) * 40, 0.55, k); }
+  label('18 KG A DAY', 470, 1660, prog(t, 17.84, 18.05), { size: 40 });
+  const pk = back(prog(t, 18.74, 19.0)); if (pk > 0) { g.save(); g.translate(820, 1250); g.rotate(-0.08); g.scale(pk, pk); priceTag(0, 0, 'PER KG', '₹150', 1); g.restore(); }
+  const sk = back(prog(t, 19.31, 19.65)); if (sk > 0) { g.save(); g.translate(500, 900); g.scale(sk, sk); rr(-200, -56, 400, 112, 56); g.fillStyle = C.warm; g.fill(); textC('₹2,700', 0, 6, 70, '#1d130e', 800); g.restore(); textC('18 KG × ₹150 · SALES', 500, 1000, 36, `rgba(254,247,238,${prog(t, 19.8, 20.1)})`, 800); }
+  g.restore();
+}
+function sProfit(t, a) { // 21.1 - 27.0: assumed day costs: stems ₹500, labour ₹1,000, power ₹100, machine ₹200, packing ₹200 = ₹2,000; about ₹700 left of ₹2,700
+  g.save(); g.globalAlpha = a; spot(560, 1120, 680);
+  const tagK = back(prog(t, 21.4, 21.65)); if (tagK > 0) { g.save(); g.translate(300, 640); g.scale(tagK, tagK); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+  const x0 = 640, w = 180, bot = 1540, px = 0.28, tot = 2700, top = bot - tot * px, rise = easeOut(prog(t, 21.3, 21.65));
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(x0, bot - tot * px * rise, w, tot * px * rise, 10); g.fillStyle = C.cream; g.fill(); g.restore();
+  textC('₹2,700', x0 + w / 2, top - 44, 48, `rgba(254,247,238,${rise})`, 800);
+  const parts = [['STEMS ₹500', 500, BN.skin, 21.55], ['LABOUR ₹1,000', 1000, '#7a5129', 22.21], ['POWER ₹100', 100, '#3e6d8f', 22.84], ['MACHINE ₹200', 200, '#59616b', 23.29], ['PACKING ₹200', 200, '#c9c4b8', 23.8]];
+  let y = bot; const LY = [1470, 1330, 1210, 1120, 1030];
+  parts.forEach(([name, v, col, ts], i) => { const h = v * px, k = prog(t, ts, ts + 0.3); if (k > 0) { g.save(); rr(x0, top, w, tot * px, 10); g.clip(); g.fillStyle = col; g.fillRect(x0, y - h * k, w, h * k); g.restore(); }
+    label(name, 350, LY[i], prog(t, ts, ts + 0.25), { size: 36, warm: t > ts && t < (parts[i + 1] ? parts[i + 1][3] : 24.73), to: [x0 + 4, y - h / 2] }); y -= h; });
+  const lk = prog(t, 24.73, 25.02); if (lk > 0) { g.save(); rr(x0, top, w, tot * px, 10); g.clip(); g.fillStyle = C.warm; g.fillRect(x0, top, w, (y - top) * lk + 1); g.restore();
+    const k = back(prog(t, 24.73, 25.12)); g.save(); g.translate(350, 880); g.scale(k, k); rr(-160, -44, 320, 88, 44); g.fillStyle = C.warm; g.fill(); textC('LEFT ≈ ₹700', 0, 4, 46, '#1d130e', 800); g.restore();
+    g.save(); g.globalAlpha *= lk; g.strokeStyle = C.warm; g.lineWidth = 3; g.beginPath(); g.moveTo(510, 880); g.lineTo(x0 + 4, top + (y - top) / 2); g.stroke(); g.restore(); }
+  g.restore();
+}
+function tick(x, y, s, k, col = C.warm) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = col; g.lineWidth = 14; g.lineCap = 'round'; g.lineJoin = 'round';
+  g.beginPath(); g.moveTo(-34, 0); const k1 = clamp(k * 2), k2 = clamp(k * 2 - 1); g.lineTo(-34 + 24 * k1, 26 * k1); if (k2 > 0) g.lineTo(-10 + 54 * k2, 26 - 66 * k2); g.stroke(); g.restore(); }
+// ---------- thumbnail (separate vertical image = the frame-zero composition; 4 large words) ----------
+window.renderThumb = () => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent'; pointCloud(0, 1); heroTrunk(0);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 24; textC('BANANA WASTE', 520, 300, 116, C.cream, 800); textC('HIDES FIBRE', 520, 440, 128, C.warm, 800); g.restore();
+};
+function sCTA(t, a) { // 27.0 - 30: accepted English CTA card
+  g.save(); g.globalAlpha = a;
+  const k = back(prog(t, 27.05, 27.5));
+  g.save(); g.translate(540, 900); g.scale(k, k); g.shadowColor = 'rgba(244,109,18,0.45)'; g.shadowBlur = 60; rr(-130, -130, 260, 260, 56); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent';
+  g.save(); rr(-120, -120, 240, 240, 50); g.clip(); g.drawImage(icon, -120, -120, 240, 240); g.restore(); g.restore();
+  textC('WastePaisa', 540, 1110, 80, C.cream, 800);
+  textC('Put your scrap to use', 540, 1190, 46, C.warm, 700);
+  mascot(895, 1465, 0.85, { armL: [-1.15 + Math.sin(t * 6) * 0.22, 95], armR: [1.2, 65], look: [-0.5, -0.3], lid: -0.5, hop: Math.max(0, Math.sin((t - 27) * 5)) * 8 * (t > 27 && t < 28.3 ? 1 : 0) });
+  g.restore();
+}
+const SCENES = [[sHook, 0, 2.55], [sBuyer, 2.55, 5.5], [sHow, 5.5, 6.55], [sSort, 6.55, 9.55], [sScrape, 9.55, 12.9], [sYield, 12.9, 16.85], [sSales, 16.85, 21.1], [sProfit, 21.1, 27.0], [sCTA, 27.0, 30.1]];
+const XF = 0.35; // dissolve plus a depth push between scenes (incoming grows from 94 %, outgoing grows past 100 %), camera travel carries the move
+
+// ---------- captions (English): centred at x 500 so ink stays inside x 100-900 (clear of the right-side action rail), y ~350-520, max 2 lines ----------
+// A group is 'text' (onset by character share) or ['text', onset-in-seconds-from-line-start] taken from English ASR word times.
+const GROUPS = {
+  L1: ['This banana waste|[hides fibre that sells.]'],
+  L2: ['Women in [Uttar Pradesh]|sell it to [textile hubs.]', ['[But how?]', 2.91]],
+  L3: ['Split the trunk;', ['[inner sheaths]|hold more fibre.', 1.05]],
+  L4: ['[Blunt blades]|scrape off the pulp,', ['leaving [long strands.]', 1.71]],
+  L5: ['One trunk gives|[about 300 grams,]', ['[dried and bundled.]', 2.40]],
+  L6: ["Say a day's [18 kilos]|sell for [₹2,700.]"],
+  L7: ['After stems, labour, power,|machine and packing,', ['about [₹700 is left.]', 3.15]],
+  L8: ['Join [WastePaisa]|and put your scrap to use.'],
+};
+const plain = (s) => s.replace(/[\[\]|]/g, ' ').replace(/\s+/g, ' ').trim();
+const CAPS = [];
+timing.lines.forEach((L) => { const gs = GROUPS[L.id].map((e) => (Array.isArray(e) ? e : [e, null])), tot = gs.reduce((a, [s]) => a + plain(s).length, 0); let acc = 0;
+  gs.forEach(([s, at], gi) => { const a = gi === 0 ? L.start - 0.1 : at != null ? L.start + at - 0.06 : L.start + L.duration * (acc / tot) - 0.06; acc += plain(s).length; CAPS.push({ id: `${L.id}.${gi}`, text: s, a, L }); }); });
+CAPS.forEach((c, i) => { const n = CAPS[i + 1]; c.b = n ? (n.L.id === c.L.id ? n.a : Math.min(n.a - 0.08, c.L.end + 0.9)) : 29.85; });
+CAPS[0].a = -0.2; // english-15..18: the hook words are fully visible at frame 0
+function caption(c, t) {
+  const big = c.L.id === 'L1', CX = 500, lines = c.text.split('|'); let fs = big ? 86 : 62; g.font = `800 ${fs}px "Baloo 2"`; const w0 = Math.max(...lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')).width)); if (w0 > 790) { fs = Math.floor(fs * 790 / w0); g.font = `800 ${fs}px "Baloo 2"`; } /* english-27: auto-shrink keeps ink inside x 100-900 */
+  const lh = Math.round((big ? 94 : 70) * fs / (big ? 86 : 62)), ms = lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')));
+  const asc = Math.max(...ms.map((m) => m.actualBoundingBoxAscent)), desc = Math.max(...ms.map((m) => m.actualBoundingBoxDescent));
+  const inkH = asc + desc + (lines.length - 1) * lh, top = 375 - inkH / 2, wMax = Math.max(...ms.map((m) => m.width));
+  const a = Math.min(clamp((t - c.a) / 0.12), clamp((c.b - t) / 0.1));
+  g.save(); g.globalAlpha = a; rr(CX - wMax / 2 - 30, top - 20, wMax + 60, inkH + 40, 26); g.fillStyle = C.panel; g.fill();
+  lines.forEach((l, i) => { const parts = l.split(/(\[[^\]]+\])/).filter(Boolean); let x = CX - ms[i].width / 2; const y = top + asc + i * lh; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    for (const p of parts) { const hl = p.startsWith('['); const s = p.replace(/[\[\]]/g, ''); g.fillStyle = hl ? C.warm : C.cream; g.fillText(s, x, y); x += g.measureText(s).width; } });
+  g.restore();
+  return { id: c.id, inkTop: +top.toFixed(1), inkBottom: +(top + inkH).toFixed(1), x0: +(CX - wMax / 2).toFixed(1), x1: +(CX + wMax / 2).toFixed(1), lines: lines.length };
+}
+
+window.renderAt = (t) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent';
+  const dim = t < 26.9 ? 1 : lerp(1, 0.5, prog(t, 26.9, 27.6));
+  pointCloud(t, dim);
+  const active = [];
+  for (const [f, a, b] of SCENES) { const fadeIn = a === 0 ? 1 : clamp((t - a) / XF), fadeOut = clamp((b + XF - t) / XF); const al = Math.min(fadeIn, fadeOut); if (t >= a - 0.001 && t < b + XF && al > 0) { const sc = fadeIn < 1 ? lerp(0.94, 1, ease(fadeIn)) : fadeOut < 1 ? lerp(1.06, 1, ease(fadeOut)) : 1; g.save(); g.translate(540, 1100); g.scale(sc, sc); g.translate(-540, -1100); f(t, al); g.restore(); active.push(f.name); } }
+  let cap = null; for (const c of CAPS) if (t >= c.a && t < c.b) cap = caption(c, t);
+  return { cap, scenes: active };
+};
+window.__ready = true;
+</script></body></html>

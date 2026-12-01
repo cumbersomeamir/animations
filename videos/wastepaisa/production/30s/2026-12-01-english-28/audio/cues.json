@@ -1,0 +1,45 @@
+{
+ "sfx_cues": [
+  [
+   2.45,
+   "fibre hank settles (after \"sells\", before \"Women\")"
+  ],
+  [
+   6.38,
+   "trunk splits open (between lines)"
+  ],
+  [
+   9.41,
+   "extractor switches on (between lines)"
+  ],
+  [
+   12.77,
+   "scale tips (between lines)"
+  ],
+  [
+   16.7,
+   "bundles land (between lines)"
+  ],
+  [
+   20.95,
+   "cost bar appears (between lines)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.17",
+  "input_tp": "-3.08",
+  "input_lra": "4.10",
+  "input_thresh": "-27.84",
+  "output_i": "-15.53",
+  "output_tp": "-1.50",
+  "output_lra": "3.20",
+  "output_thresh": "-26.13",
+  "normalization_type": "dynamic",
+  "target_offset": "0.53"
+ }
+}
