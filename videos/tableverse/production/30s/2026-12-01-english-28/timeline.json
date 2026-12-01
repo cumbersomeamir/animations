@@ -1,0 +1,529 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1-hook",
+      "from": 0,
+      "to": 54,
+      "name": "Wide: the runaway train leaves the tunnel; the empty frame; \"STOP THAT TRAIN!\""
+    },
+    {
+      "id": "S2-driver",
+      "from": 54,
+      "to": 108,
+      "name": "Close: the robot driver pulls the brake — it snaps"
+    },
+    {
+      "id": "S3-plan",
+      "from": 108,
+      "to": 216,
+      "name": "Medium: the mouse crew, the empty frame — how many square cushions?"
+    },
+    {
+      "id": "S4-row",
+      "from": 216,
+      "to": 324,
+      "name": "Close on the frame: one row fits 6; the frame is 5 rows tall"
+    },
+    {
+      "id": "S5-rows",
+      "from": 324,
+      "to": 414,
+      "name": "Wide: rows of 6 fly in — 6, 12, 18, 24, 30 — while the train nears the top"
+    },
+    {
+      "id": "S6-area",
+      "from": 414,
+      "to": 576,
+      "name": "Medium on the wall: 5 rows of 6, sign 5 × 6 = 30; the area glows square by square"
+    },
+    {
+      "id": "S7-summit",
+      "from": 576,
+      "to": 612,
+      "name": "Close: the train tips over the top"
+    },
+    {
+      "id": "S8-bonk",
+      "from": 612,
+      "to": 666,
+      "name": "Wide: the train races down and bonks into the cushion wall"
+    },
+    {
+      "id": "S9-saved",
+      "from": 666,
+      "to": 810,
+      "name": "Medium: saved — the crew cheers, the driver is dizzy and happy"
+    },
+    {
+      "id": "S10-cta",
+      "from": 810,
+      "to": 900,
+      "name": "Page turns to the TableVerse card"
+    }
+  ],
+  "vo": {
+    "v01": 2,
+    "v02": 76,
+    "v03": 140,
+    "v04": 216,
+    "v05": 258,
+    "r1": 324,
+    "r2": 342,
+    "r3": 360,
+    "r4": 378,
+    "r5": 400,
+    "v06": 424,
+    "v07": 520,
+    "v09": 654,
+    "v08": 838
+  },
+  "vo_clip": {},
+  "captions": [
+    [
+      [
+        "Its brakes are broken!"
+      ],
+      44,
+      72
+    ],
+    [
+      [
+        "Quick, build a cushion wall",
+        "in this frame!"
+      ],
+      76,
+      136
+    ],
+    [
+      [
+        "How many square cushions",
+        "will fill it?"
+      ],
+      140,
+      210
+    ],
+    [
+      [
+        "One row fits 6."
+      ],
+      216,
+      254
+    ],
+    [
+      [
+        "The frame is 5 rows tall."
+      ],
+      258,
+      318
+    ],
+    [
+      [
+        "6!"
+      ],
+      324,
+      342
+    ],
+    [
+      [
+        "6, 12!"
+      ],
+      342,
+      360
+    ],
+    [
+      [
+        "6, 12, 18!"
+      ],
+      360,
+      378
+    ],
+    [
+      [
+        "6, 12, 18, 24!"
+      ],
+      378,
+      396
+    ],
+    [
+      [
+        "6, 12, 18, 24, 30!"
+      ],
+      396,
+      418
+    ],
+    [
+      [
+        "5 rows of 6:",
+        "5 times 6 is 30!"
+      ],
+      424,
+      516
+    ],
+    [
+      [
+        "The wall's area",
+        "is 30 squares."
+      ],
+      520,
+      576
+    ],
+    [
+      [
+        "Bonk! Saved",
+        "by the cushions!"
+      ],
+      654,
+      730
+    ],
+    [
+      [
+        "Play and learn tables",
+        "with TableVerse."
+      ],
+      838,
+      900
+    ]
+  ],
+  "sfx": [
+    [
+      "uphill",
+      4,
+      {
+        "dur": 572
+      }
+    ],
+    [
+      "whistle",
+      8,
+      {
+        "short": true
+      }
+    ],
+    [
+      "flap",
+      30,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "crack",
+      82,
+      {}
+    ],
+    [
+      "boing",
+      88,
+      {
+        "pitch": 0.7,
+        "soft": true
+      }
+    ],
+    [
+      "light",
+      104,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "plop",
+      222,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "plop",
+      227,
+      {
+        "pitch": 0.9500000000000001
+      }
+    ],
+    [
+      "plop",
+      232,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "plop",
+      237,
+      {
+        "pitch": 1.05
+      }
+    ],
+    [
+      "plop",
+      242,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "plop",
+      247,
+      {
+        "pitch": 1.15
+      }
+    ],
+    [
+      "tick",
+      270,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "tick",
+      275,
+      {
+        "pitch": 1.06
+      }
+    ],
+    [
+      "tick",
+      280,
+      {
+        "pitch": 1.12
+      }
+    ],
+    [
+      "tick",
+      285,
+      {
+        "pitch": 1.18
+      }
+    ],
+    [
+      "tick",
+      290,
+      {
+        "pitch": 1.24
+      }
+    ],
+    [
+      "light",
+      324,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "zip",
+      332,
+      {
+        "pitch": 0.98
+      }
+    ],
+    [
+      "plop",
+      342,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "zip",
+      350,
+      {
+        "pitch": 1.06
+      }
+    ],
+    [
+      "plop",
+      360,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "zip",
+      368,
+      {
+        "pitch": 1.1400000000000001
+      }
+    ],
+    [
+      "plop",
+      378,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "zip",
+      386,
+      {
+        "pitch": 1.22
+      }
+    ],
+    [
+      "plop",
+      396,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "tick",
+      426,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "tick",
+      432,
+      {
+        "pitch": 0.9500000000000001
+      }
+    ],
+    [
+      "tick",
+      438,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "tick",
+      444,
+      {
+        "pitch": 1.05
+      }
+    ],
+    [
+      "tick",
+      450,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "flap",
+      470,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "chime",
+      478,
+      {
+        "step": 2
+      }
+    ],
+    [
+      "ding",
+      520,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "sparkle",
+      532,
+      {}
+    ],
+    [
+      "light",
+      558,
+      {
+        "step": 3
+      }
+    ],
+    [
+      "whistle",
+      572,
+      {
+        "short": true
+      }
+    ],
+    [
+      "whoosh",
+      590,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "zoom",
+      612,
+      {
+        "dur": 36
+      }
+    ],
+    [
+      "chug",
+      612,
+      {
+        "dur": 36
+      }
+    ],
+    [
+      "boing",
+      648,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "thud",
+      648,
+      {}
+    ],
+    [
+      "squish",
+      650,
+      {}
+    ],
+    [
+      "sparkle",
+      672,
+      {}
+    ],
+    [
+      "chime",
+      680,
+      {
+        "step": 3
+      }
+    ],
+    [
+      "whistle",
+      702,
+      {
+        "short": true
+      }
+    ],
+    [
+      "page",
+      810,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      822,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "sparkle",
+      826,
+      {}
+    ]
+  ],
+  "pause": [
+    0,
+    0
+  ]
+}

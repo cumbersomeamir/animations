@@ -400,7 +400,32 @@ settings, script, sources: 25-episode-can-we-reach-pip.md.
 - QA fixes: bigger bats / raised Pip ledge / floor props removed; sign folds before the rescue close-up; "Pip is stuck"
   and "Pip is safe" reworded after "Pippa" transcriptions; invisible f270 cut made a real cut (distinct framing).
 
+## 2026-12-01 batch english-28 — "Stop That Train!" (delivered)
+Brief (verbatim essentials), active-render/duplicate/disk checks, topic decision, history table with core questions and
+settings, script, sources: 26-episode-stop-that-train.md.
+- Session check first: no render/audio/TTS process active (nothing to finish); batch 27 complete on the remote (8641a8d,
+  MP4 + thumbnail; tree clean); no 2026-12-01-english-28 path locally or remotely; disk 27 GB free.
+- Topic decision: proposal "six train cars × two glowworms = 12" = equal groups to 12 (feedback-01, batch 22) and groups
+  of two (batch 18) → substantially different verified topic: area by tiling (CCSS 3.MD.C.5–7; England NC Y4 "find the
+  area of rectilinear shapes by counting squares" + notes "relate area to arrays and multiplication"; Y5): a frame 6
+  squares long and 5 rows tall holds 5 × 6 = 30 square cushions = its area. Differs from batch 27 in core question,
+  setting (playroom train set vs bat cave) and mechanism (covering a 2-D frame row by row vs copying a unit length).
+  Kept: runaway toy train, tunnel, glowworm jar (decoration), funny rescue. Frame-0 words "STOP THAT TRAIN!".
+- Creative (entertainment first): new cut-paper toy train (no face; src/train.mjs) with the approved robot driver
+  (conductor cap) and the approved mouse crew; brake lever snaps off; cushions thrown from a box land row by row with
+  length/height tags; 6, 12, 18, 24, 30; rows pulse; sign 5 × 6 = 30; area sweep square by square; the train tips over
+  the summit, races round and bonks into the soft wall (camera shake); E-flat score; uphill-chug foley.
+- Commands: see production/30s/2026-12-01-english-28/README.md (render ≈ 65 s); qa/cut_check.py for the cut QA.
+- Paths: production/30s/2026-12-01-english-28/ — tableverse-30s-english28-01.mp4 (sha256 9bccfaf9bf66343988e833d23eb5a30ecfb9cd084d7eb50d820ef1f59127fa0e) +
+  tableverse-30s-english28-01-thumbnail.png (= frame 0); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p, AAC 48 kHz, full decode of the final file 0 errors, −17.1 LUFS,
+  −2.5 dBTP; whole-file ASR matches the script; ten window ASR cuts match; VO stem silent in all 15 gaps; captions
+  x 142–858 / y 294–450; all 9 planned cuts are hard cuts on the beat grid (17–120×), no unplanned jump cuts; cushion
+  grid checked on contact sheet + 55 frames + stills. Machine-only listening; frame-based viewing.
+- QA fixes: "Boing! Saved!" → "Bonk! Saved by the cushions!"; stronger frame 0 (train further out, closer two-level
+  framing); brake-snap close-up with the lever flying off.
+
 ## Unresolved / next
-- Await user review of english20-01 … english27-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–27 each repeated covered maths; replacements are documented in context/18–25. Any next brief must also differ
-  from batch 27's multiplicative-comparison/bat-cave subject (core question, setting, mechanism).
+- Await user review of english20-01 … english28-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–28 each repeated covered maths; replacements are documented in context/18–26. Any next brief must also differ
+  from batch 28's area/toy-train subject (core question, setting, mechanism).

@@ -1,0 +1,78 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "Stop that train! Its brakes are broken!",
+      "seconds": 2.248,
+      "frames": 67.4
+    },
+    "v02": {
+      "text": "Quick, build a cushion wall in this frame!",
+      "seconds": 1.875,
+      "frames": 56.2
+    },
+    "v03": {
+      "text": "How many square cushions will fill it?",
+      "seconds": 1.722,
+      "frames": 51.7
+    },
+    "v04": {
+      "text": "One row fits six.",
+      "seconds": 1.115,
+      "frames": 33.4
+    },
+    "v05": {
+      "text": "The frame is five rows tall.",
+      "seconds": 1.428,
+      "frames": 42.8
+    },
+    "r1": {
+      "text": "Six!",
+      "seconds": 0.524,
+      "frames": 15.7
+    },
+    "r2": {
+      "text": "Twelve!",
+      "seconds": 0.536,
+      "frames": 16.1
+    },
+    "r3": {
+      "text": "Eighteen!",
+      "seconds": 0.583,
+      "frames": 17.5
+    },
+    "r4": {
+      "text": "Twenty-four!",
+      "seconds": 0.723,
+      "frames": 21.7
+    },
+    "r5": {
+      "text": "Thirty!",
+      "seconds": 0.516,
+      "frames": 15.5
+    },
+    "v06": {
+      "text": "Five rows of six: five times six is thirty!",
+      "seconds": 2.994,
+      "frames": 89.8
+    },
+    "v07": {
+      "text": "The wall's area is thirty squares.",
+      "seconds": 1.68,
+      "frames": 50.4
+    },
+    "v09": {
+      "text": "Bonk! Saved by the cushions!",
+      "seconds": 1.445,
+      "frames": 43.4
+    },
+    "v08": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}
