@@ -1,0 +1,51 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {
+  "sˈɛpɹət ðə": "sˈɛpɚɹˌeɪt ðə"
+ },
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Boiled broth still spoiled. Many said life simply arose in it.",
+   "tts": "Boiled broth still spoiled. Many said life simply arose in it."
+  },
+  {
+   "id": "S2",
+   "start": 4.5,
+   "text": "Louis Pasteur asked: is it the air, or the dust in it?",
+   "tts": "Louis Pasteur asked: is it the air, or the dust in it?"
+  },
+  {
+   "id": "S3",
+   "start": 8.2,
+   "text": "He boiled broth in a flask with a long, bent neck.",
+   "tts": "He boiled broth in a flask with a long, bent neck."
+  },
+  {
+   "id": "S4",
+   "start": 11.5,
+   "text": "Air could still get in, but dust settled in the bend.",
+   "tts": "Air could still get in, but dust settled in the bend."
+  },
+  {
+   "id": "S5",
+   "start": 14.9,
+   "text": "The broth stayed clear. Snap the neck off, and in a day or two, it spoiled.",
+   "tts": "The broth stayed clear. Snap the neck off, and in a day or two, it spoiled."
+  },
+  {
+   "id": "S6",
+   "start": 20.6,
+   "text": "Lesson: to find a real cause, separate the suspects.",
+   "tts": "Lesson: to find a real cause, separate the suspects."
+  },
+  {
+   "id": "S7",
+   "start": 27.1,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

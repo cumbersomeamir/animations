@@ -225,3 +225,14 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
 - **Open:** a human listen.
 - **Read first next time:** 25 (incl. both addenda), then 11 and 41.
+
+## 2026-12-01: english-28 #01 (English; ninth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no render was active; batch 27 was complete and pushed (`8dda7b9`; its MP4 hash on the remote matches record 41); no batch-28 folder existed; 60 GB free disk.
+- **Container recycled:** the voice/ASR venv, models and `node_modules` were rebuilt from pinned versions; the model hashes match and the CTA sentence re-synthesised byte-identical to batch 27 (details in 42).
+- **Topic replacement:** Percy Spencer (suggested, with the candy-bar check) is episode 11's subject, so, per the brief, the episode uses a substantially different verified topic: Louis Pasteur's swan-neck flask. Reasoning in 42.
+- `videos/aarambh/production/30s/2026-12-01-english-28/aarambh-30s-english28-01.mp4` (sha256 `8b34717b4526a315701ba424cd7df445db6c1192b68093a87e2aefe3f11efb50`) and thumbnail = frame 0 (sha256 `4dcecf8552d7adaf558a245afd8c838bfa7b01911b56439c5a13975f4c63ae54`).
+  - Frame 0: the real swan-neck flask (Wellcome) with dust settling in its bend, his Nadar portrait, "WHY DID IT / STAY CLEAR?".
+  - Story: AIR? DUST? → a flask boils and its neck bends (1861 / PARIS) → inside the neck: air flows, DUST STOPS HERE → the real flask, CLEAR → the neck snaps, DAY 1, DAY 2, SPOILED → lesson "separate the suspects" (AIR cleared, DUST the cause) → Aarambh CTA.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
+- **Open:** a human listen ("Snap" may sound like "snapped").
+- **Read first next time:** 25 (incl. both addenda), then 11 and 42.

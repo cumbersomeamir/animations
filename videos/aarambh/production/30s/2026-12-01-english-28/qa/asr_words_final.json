@@ -1,0 +1,386 @@
+{
+ "model": "faster-whisper tiny.en int8",
+ "words": [
+  {
+   "w": "Boiled",
+   "start": 0.0,
+   "end": 0.52
+  },
+  {
+   "w": "broth",
+   "start": 0.52,
+   "end": 0.9
+  },
+  {
+   "w": "still",
+   "start": 0.9,
+   "end": 1.24
+  },
+  {
+   "w": "spoiled,",
+   "start": 1.24,
+   "end": 1.78
+  },
+  {
+   "w": "many",
+   "start": 2.14,
+   "end": 2.34
+  },
+  {
+   "w": "said",
+   "start": 2.34,
+   "end": 2.6
+  },
+  {
+   "w": "life",
+   "start": 2.6,
+   "end": 2.86
+  },
+  {
+   "w": "simply",
+   "start": 2.86,
+   "end": 3.16
+  },
+  {
+   "w": "arose",
+   "start": 3.16,
+   "end": 3.54
+  },
+  {
+   "w": "in",
+   "start": 3.54,
+   "end": 3.76
+  },
+  {
+   "w": "it.",
+   "start": 3.76,
+   "end": 4.28
+  },
+  {
+   "w": "Louis",
+   "start": 4.66,
+   "end": 4.8
+  },
+  {
+   "w": "Pasteur",
+   "start": 4.8,
+   "end": 5.28
+  },
+  {
+   "w": "asked,",
+   "start": 5.28,
+   "end": 5.76
+  },
+  {
+   "w": "is",
+   "start": 6.08,
+   "end": 6.14
+  },
+  {
+   "w": "it",
+   "start": 6.14,
+   "end": 6.32
+  },
+  {
+   "w": "the",
+   "start": 6.32,
+   "end": 6.46
+  },
+  {
+   "w": "air",
+   "start": 6.46,
+   "end": 6.66
+  },
+  {
+   "w": "or",
+   "start": 6.66,
+   "end": 6.86
+  },
+  {
+   "w": "the",
+   "start": 6.86,
+   "end": 7.04
+  },
+  {
+   "w": "dust",
+   "start": 7.04,
+   "end": 7.26
+  },
+  {
+   "w": "in",
+   "start": 7.26,
+   "end": 7.46
+  },
+  {
+   "w": "it?",
+   "start": 7.46,
+   "end": 7.9
+  },
+  {
+   "w": "He",
+   "start": 8.24,
+   "end": 8.42
+  },
+  {
+   "w": "boiled",
+   "start": 8.42,
+   "end": 8.7
+  },
+  {
+   "w": "broth",
+   "start": 8.7,
+   "end": 9.04
+  },
+  {
+   "w": "in",
+   "start": 9.04,
+   "end": 9.12
+  },
+  {
+   "w": "a",
+   "start": 9.12,
+   "end": 9.3
+  },
+  {
+   "w": "flask",
+   "start": 9.3,
+   "end": 9.56
+  },
+  {
+   "w": "with",
+   "start": 9.56,
+   "end": 9.76
+  },
+  {
+   "w": "a",
+   "start": 9.76,
+   "end": 9.9
+  },
+  {
+   "w": "long",
+   "start": 9.9,
+   "end": 10.28
+  },
+  {
+   "w": "bent",
+   "start": 10.28,
+   "end": 10.58
+  },
+  {
+   "w": "neck.",
+   "start": 10.58,
+   "end": 10.96
+  },
+  {
+   "w": "Air",
+   "start": 11.76,
+   "end": 11.76
+  },
+  {
+   "w": "could",
+   "start": 11.76,
+   "end": 11.98
+  },
+  {
+   "w": "still",
+   "start": 11.98,
+   "end": 12.18
+  },
+  {
+   "w": "get",
+   "start": 12.18,
+   "end": 12.38
+  },
+  {
+   "w": "in,",
+   "start": 12.38,
+   "end": 12.7
+  },
+  {
+   "w": "but",
+   "start": 12.86,
+   "end": 13.02
+  },
+  {
+   "w": "dust",
+   "start": 13.02,
+   "end": 13.3
+  },
+  {
+   "w": "settled",
+   "start": 13.3,
+   "end": 13.56
+  },
+  {
+   "w": "in",
+   "start": 13.56,
+   "end": 13.74
+  },
+  {
+   "w": "the",
+   "start": 13.74,
+   "end": 13.9
+  },
+  {
+   "w": "bend.",
+   "start": 13.9,
+   "end": 14.18
+  },
+  {
+   "w": "The",
+   "start": 14.92,
+   "end": 15.14
+  },
+  {
+   "w": "broth",
+   "start": 15.14,
+   "end": 15.46
+  },
+  {
+   "w": "stayed",
+   "start": 15.46,
+   "end": 15.74
+  },
+  {
+   "w": "clear.",
+   "start": 15.74,
+   "end": 16.22
+  },
+  {
+   "w": "Snap",
+   "start": 16.6,
+   "end": 16.82
+  },
+  {
+   "w": "the",
+   "start": 16.82,
+   "end": 17.04
+  },
+  {
+   "w": "neck",
+   "start": 17.04,
+   "end": 17.22
+  },
+  {
+   "w": "off",
+   "start": 17.22,
+   "end": 17.54
+  },
+  {
+   "w": "and",
+   "start": 17.54,
+   "end": 17.66
+  },
+  {
+   "w": "in",
+   "start": 17.66,
+   "end": 17.78
+  },
+  {
+   "w": "a",
+   "start": 17.78,
+   "end": 17.86
+  },
+  {
+   "w": "day",
+   "start": 17.86,
+   "end": 18.0
+  },
+  {
+   "w": "or",
+   "start": 18.0,
+   "end": 18.24
+  },
+  {
+   "w": "two",
+   "start": 18.24,
+   "end": 18.42
+  },
+  {
+   "w": "it's",
+   "start": 18.42,
+   "end": 19.42
+  },
+  {
+   "w": "spoiled.",
+   "start": 19.42,
+   "end": 19.42
+  },
+  {
+   "w": "Lesson",
+   "start": 20.78,
+   "end": 21.22
+  },
+  {
+   "w": "to",
+   "start": 21.22,
+   "end": 21.4
+  },
+  {
+   "w": "find",
+   "start": 21.4,
+   "end": 21.64
+  },
+  {
+   "w": "a",
+   "start": 21.64,
+   "end": 21.74
+  },
+  {
+   "w": "real",
+   "start": 21.74,
+   "end": 21.96
+  },
+  {
+   "w": "cause",
+   "start": 21.96,
+   "end": 22.4
+  },
+  {
+   "w": "separate",
+   "start": 22.4,
+   "end": 22.9
+  },
+  {
+   "w": "the",
+   "start": 22.9,
+   "end": 23.12
+  },
+  {
+   "w": "suspects.",
+   "start": 23.12,
+   "end": 23.72
+  },
+  {
+   "w": "Download",
+   "start": 26.52,
+   "end": 27.52
+  },
+  {
+   "w": "RM",
+   "start": 27.52,
+   "end": 28.06
+  },
+  {
+   "w": "to",
+   "start": 28.06,
+   "end": 28.56
+  },
+  {
+   "w": "support",
+   "start": 28.56,
+   "end": 28.92
+  },
+  {
+   "w": "livelihood",
+   "start": 28.92,
+   "end": 29.32
+  },
+  {
+   "w": "tools.",
+   "start": 29.32,
+   "end": 29.82
+  }
+ ],
+ "text": "Boiled broth still spoiled, many said life simply arose in it. Louis Pasteur asked, is it the air or the dust in it? He boiled broth in a flask with a long bent neck. Air could still get in, but dust settled in the bend. The broth stayed clear. Snap the neck off and in a day or two it's spoiled. Lesson to find a real cause separate the suspects. Download RM to support livelihood tools."
+}
