@@ -12,8 +12,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
   - **no batch-28 folder or file locally or remotely**; no render process active; disk 26 GB free
 - **Topic:** new (no wage episode in 01–27); used as given. Record:
   `context/episodes/2026-12-01-english28-cash-wages-slip.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and thumbnail are
-  committed.
+- CHECKPOINT (before the full render, commit 38ee7bc): sources, narration, audio lines, timeline, scene, notes and
+  thumbnail were committed.
+- DELIVERED:
+  - `production/30s/2026-12-01-english-28/courtlens-30s-english28-01.mp4`
+    sha256 `4dd023ff3dc0a98e43a59652d28c5f683a8b3c1465e95e14710cc3887e3171af`
+  - `courtlens-30s-english28-01-thumbnail.png`
+    sha256 `5c795ac209bc3cdf0e06a16fbb729f53d7a1090e75d48136aceab2828345f1a0`
+  - QA: `production/30s/2026-12-01-english-28/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-01-english-28/notes/LEGAL-SOURCES.md`)
 - **Code on Wages, 2019** (text as passed by Lok Sabha, Bill 184-C, sha256 a87a31ca…3a838f; the Rajya Sabha passed it
@@ -60,8 +66,28 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english28-01.mp4 ../courtlens-30s-english28-01-thumbnail.png ../qa/frame-zero.jpg 230 470 470 545
 ```
 
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.0 LUFS, true peak −2.4 dBFS; 9/9 lines at +3 ms; CTA 26.95–29.90 s.
+- ASR WER 0.013 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Caption ink x 110..889, y 285..449; y<280 clear.
+- Frame 0 vs thumbnail mean abs diff 1.57/255.
+- Render: 900/900 frames in one pass, no retries. Frame review found no defect needing a re-render.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Code on Wages text:** read from the Bill as passed by Lok Sabha (the Rajya Sabha passed it unamended). The India
+  Code consolidated PDF returned 403 (checkpoint).
+- **Wages (Central) Rules 2026:** the G.S.R. 343(E) Gazette text was not read (dates via PRS).
+- **Bank-only notifications:** whether any have been issued under the s.15 proviso was not checked. The video states
+  only the rule.
+- **Earlier checkpoints:** batch 26 (s.134A text) and batch 25 (DGCA Part II final text) remain open.
+- The desktop review folder is not reachable from this environment. The MP4 is delivered in the repo and attached in
+  chat.
+
 ### Next
-- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build28/frames` is deleted
+  after delivery.
 
 ## Round 2026-11-30 (english-27, batch 27): "Your balance: −₹500?": a minimum-balance fine can't push you below zero
 

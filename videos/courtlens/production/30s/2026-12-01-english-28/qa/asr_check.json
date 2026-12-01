@@ -1,0 +1,439 @@
+{
+ "full_wer": 0.013,
+ "heard": "Salary only in cash. Your boss says, no bank transfer, cash, or nothing. India's new wage code says. Cash is a legal way to pay wages. unless the government notifies your workplace for bank -only pay. Cash or not, they must give you a wage slip. and monthly pay is due by the seventh of the next month. Paid in cash. Ask for your wage slip every month. Follow Courtlands for everyday Indian law explained.",
+ "per_line": [
+  {
+   "id": "l1",
+   "script": "Salary only in cash?",
+   "heard": "Salary only in cash.",
+   "wer": 0.0
+  },
+  {
+   "id": "l2",
+   "script": "Your boss says: no bank transfer, cash or nothing.",
+   "heard": "Your boss says, no bank transfer, cash, or nothing.",
+   "wer": 0.0
+  },
+  {
+   "id": "l3",
+   "script": "India's new wage code says:",
+   "heard": "India's new wage code says.",
+   "wer": 0.0
+  },
+  {
+   "id": "l4",
+   "script": "cash is a legal way to pay wages,",
+   "heard": "Cash is a legal way to pay wages.",
+   "wer": 0.0
+  },
+  {
+   "id": "l5",
+   "script": "unless the government notifies your workplace for bank-only pay.",
+   "heard": "unless the government notifies your workplace for bank -only pay.",
+   "wer": 0.0
+  },
+  {
+   "id": "l6",
+   "script": "Cash or not, they must give you a wage slip.",
+   "heard": "Cash or not, they must give you a wage slip.",
+   "wer": 0.0
+  },
+  {
+   "id": "l7",
+   "script": "And monthly pay is due by the seventh of the next month.",
+   "heard": "and monthly pay is due by the seventh of the next month.",
+   "wer": 0.0
+  },
+  {
+   "id": "l8",
+   "script": "Paid in cash? Ask for your wage slip, every month.",
+   "heard": "Paid in cash. Ask for your wage slip every month.",
+   "wer": 0.0
+  },
+  {
+   "id": "l9",
+   "script": "Follow Courtlens for everyday Indian law explained.",
+   "heard": "Follow Courtlands for everyday Indian law explained.",
+   "wer": 0.143
+  }
+ ],
+ "words": [
+  [
+   "Salary",
+   0.0,
+   0.52
+  ],
+  [
+   "only",
+   0.52,
+   0.78
+  ],
+  [
+   "in",
+   0.78,
+   0.98
+  ],
+  [
+   "cash.",
+   0.98,
+   1.24
+  ],
+  [
+   "Your",
+   1.55,
+   1.95
+  ],
+  [
+   "boss",
+   1.95,
+   2.21
+  ],
+  [
+   "says,",
+   2.21,
+   2.61
+  ],
+  [
+   "no",
+   2.87,
+   3.07
+  ],
+  [
+   "bank",
+   3.07,
+   3.33
+  ],
+  [
+   "transfer,",
+   3.33,
+   3.73
+  ],
+  [
+   "cash,",
+   3.97,
+   4.19
+  ],
+  [
+   "or",
+   4.29,
+   4.43
+  ],
+  [
+   "nothing.",
+   4.43,
+   4.63
+  ],
+  [
+   "India's",
+   5.15,
+   5.85
+  ],
+  [
+   "new",
+   5.85,
+   6.03
+  ],
+  [
+   "wage",
+   6.03,
+   6.23
+  ],
+  [
+   "code",
+   6.23,
+   6.51
+  ],
+  [
+   "says.",
+   6.51,
+   6.83
+  ],
+  [
+   "Cash",
+   6.95,
+   7.47
+  ],
+  [
+   "is",
+   7.47,
+   7.69
+  ],
+  [
+   "a",
+   7.69,
+   7.79
+  ],
+  [
+   "legal",
+   7.79,
+   7.99
+  ],
+  [
+   "way",
+   7.99,
+   8.21
+  ],
+  [
+   "to",
+   8.21,
+   8.45
+  ],
+  [
+   "pay",
+   8.45,
+   8.59
+  ],
+  [
+   "wages.",
+   8.59,
+   9.03
+  ],
+  [
+   "unless",
+   9.65,
+   10.23
+  ],
+  [
+   "the",
+   10.23,
+   10.51
+  ],
+  [
+   "government",
+   10.51,
+   10.83
+  ],
+  [
+   "notifies",
+   10.83,
+   11.39
+  ],
+  [
+   "your",
+   11.39,
+   11.65
+  ],
+  [
+   "workplace",
+   11.65,
+   12.13
+  ],
+  [
+   "for",
+   12.13,
+   12.51
+  ],
+  [
+   "bank",
+   12.51,
+   12.75
+  ],
+  [
+   "-only",
+   12.75,
+   13.03
+  ],
+  [
+   "pay.",
+   13.03,
+   13.33
+  ],
+  [
+   "Cash",
+   13.95,
+   14.47
+  ],
+  [
+   "or",
+   14.47,
+   14.73
+  ],
+  [
+   "not,",
+   14.73,
+   14.99
+  ],
+  [
+   "they",
+   15.25,
+   15.35
+  ],
+  [
+   "must",
+   15.35,
+   15.59
+  ],
+  [
+   "give",
+   15.59,
+   15.73
+  ],
+  [
+   "you",
+   15.73,
+   15.93
+  ],
+  [
+   "a",
+   15.93,
+   16.01
+  ],
+  [
+   "wage",
+   16.01,
+   16.23
+  ],
+  [
+   "slip.",
+   16.23,
+   16.45
+  ],
+  [
+   "and",
+   17.1,
+   17.52
+  ],
+  [
+   "monthly",
+   17.52,
+   17.88
+  ],
+  [
+   "pay",
+   17.88,
+   18.18
+  ],
+  [
+   "is",
+   18.18,
+   18.48
+  ],
+  [
+   "due",
+   18.48,
+   18.66
+  ],
+  [
+   "by",
+   18.66,
+   18.98
+  ],
+  [
+   "the",
+   18.98,
+   19.2
+  ],
+  [
+   "seventh",
+   19.2,
+   19.4
+  ],
+  [
+   "of",
+   19.4,
+   19.58
+  ],
+  [
+   "the",
+   19.58,
+   19.7
+  ],
+  [
+   "next",
+   19.7,
+   19.98
+  ],
+  [
+   "month.",
+   19.98,
+   20.26
+  ],
+  [
+   "Paid",
+   21.75,
+   22.27
+  ],
+  [
+   "in",
+   22.27,
+   22.49
+  ],
+  [
+   "cash.",
+   22.49,
+   22.85
+  ],
+  [
+   "Ask",
+   23.17,
+   23.41
+  ],
+  [
+   "for",
+   23.41,
+   23.57
+  ],
+  [
+   "your",
+   23.57,
+   23.75
+  ],
+  [
+   "wage",
+   23.75,
+   23.99
+  ],
+  [
+   "slip",
+   23.99,
+   24.21
+  ],
+  [
+   "every",
+   24.21,
+   24.55
+  ],
+  [
+   "month.",
+   24.55,
+   24.87
+  ],
+  [
+   "Follow",
+   26.75,
+   27.37
+  ],
+  [
+   "Courtlands",
+   27.37,
+   27.87
+  ],
+  [
+   "for",
+   27.87,
+   28.19
+  ],
+  [
+   "everyday",
+   28.19,
+   28.63
+  ],
+  [
+   "Indian",
+   28.63,
+   29.01
+  ],
+  [
+   "law",
+   29.01,
+   29.27
+  ],
+  [
+   "explained.",
+   29.27,
+   29.85
+  ]
+ ],
+ "words_outside_captions": [],
+ "caption_alignment_pass": true
+}
