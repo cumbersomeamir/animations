@@ -1,0 +1,79 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Who turns the water off?",
+      "file": "l01.wav",
+      "duration": 1.185,
+      "sr": 24000,
+      "words_per_s": 4.22
+    },
+    {
+      "id": "l02",
+      "text": "Flush, and it refills, then stops at the same line.",
+      "file": "l02.wav",
+      "duration": 2.894,
+      "sr": 24000,
+      "words_per_s": 3.46
+    },
+    {
+      "id": "l03",
+      "text": "Inside, a hollow float rides up with the water.",
+      "file": "l03.wav",
+      "duration": 2.641,
+      "sr": 24000,
+      "words_per_s": 3.41
+    },
+    {
+      "id": "l04",
+      "text": "It sits on a long arm hinged at the valve.",
+      "file": "l04.wav",
+      "duration": 2.201,
+      "sr": 24000,
+      "words_per_s": 4.54
+    },
+    {
+      "id": "l05",
+      "text": "The other end presses a small plunger with a washer.",
+      "file": "l05.wav",
+      "duration": 2.765,
+      "sr": 24000,
+      "words_per_s": 3.62
+    },
+    {
+      "id": "l06",
+      "text": "As the float rises, the washer closes the inlet.",
+      "file": "l06.wav",
+      "duration": 2.945,
+      "sr": 24000,
+      "words_per_s": 3.06
+    },
+    {
+      "id": "l07",
+      "text": "The long arm gives it leverage against the water pressure.",
+      "file": "l07.wav",
+      "duration": 2.9,
+      "sr": 24000,
+      "words_per_s": 3.45
+    },
+    {
+      "id": "l08",
+      "text": "Flush, the float drops, and water flows. Set it lower, and the tank fills less.",
+      "file": "l08.wav",
+      "duration": 4.752,
+      "sr": 24000,
+      "words_per_s": 3.16
+    },
+    {
+      "id": "l09",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l09.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}

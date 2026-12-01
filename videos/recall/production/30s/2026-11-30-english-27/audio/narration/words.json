@@ -1,0 +1,512 @@
+{
+ "model": "faster-whisper base.en int8",
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Who turns the water off?",
+   "asr": "who turns the water off.",
+   "duration": 1.185,
+   "words": [
+    {
+     "w": "who",
+     "start": 0.0,
+     "end": 0.08
+    },
+    {
+     "w": "turns",
+     "start": 0.08,
+     "end": 0.28
+    },
+    {
+     "w": "the",
+     "start": 0.28,
+     "end": 0.5
+    },
+    {
+     "w": "water",
+     "start": 0.5,
+     "end": 0.66
+    },
+    {
+     "w": "off.",
+     "start": 0.66,
+     "end": 0.98
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "text": "Flush, and it refills, then stops at the same line.",
+   "asr": "flush and it refills, then stops at the same line.",
+   "duration": 2.894,
+   "words": [
+    {
+     "w": "flush",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "w": "and",
+     "start": 0.22,
+     "end": 0.44
+    },
+    {
+     "w": "it",
+     "start": 0.44,
+     "end": 0.52
+    },
+    {
+     "w": "refills,",
+     "start": 0.52,
+     "end": 0.94
+    },
+    {
+     "w": "then",
+     "start": 1.3,
+     "end": 1.56
+    },
+    {
+     "w": "stops",
+     "start": 1.56,
+     "end": 1.74
+    },
+    {
+     "w": "at",
+     "start": 1.74,
+     "end": 2.04
+    },
+    {
+     "w": "the",
+     "start": 2.04,
+     "end": 2.1
+    },
+    {
+     "w": "same",
+     "start": 2.1,
+     "end": 2.32
+    },
+    {
+     "w": "line.",
+     "start": 2.32,
+     "end": 2.7
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "text": "Inside, a hollow float rides up with the water.",
+   "asr": "Inside, a hollow float rides up with the water.",
+   "duration": 2.641,
+   "words": [
+    {
+     "w": "Inside,",
+     "start": 0.0,
+     "end": 0.44
+    },
+    {
+     "w": "a",
+     "start": 0.7,
+     "end": 0.72
+    },
+    {
+     "w": "hollow",
+     "start": 0.72,
+     "end": 0.94
+    },
+    {
+     "w": "float",
+     "start": 0.94,
+     "end": 1.24
+    },
+    {
+     "w": "rides",
+     "start": 1.24,
+     "end": 1.66
+    },
+    {
+     "w": "up",
+     "start": 1.66,
+     "end": 1.92
+    },
+    {
+     "w": "with",
+     "start": 1.92,
+     "end": 2.06
+    },
+    {
+     "w": "the",
+     "start": 2.06,
+     "end": 2.16
+    },
+    {
+     "w": "water.",
+     "start": 2.16,
+     "end": 2.38
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "text": "It sits on a long arm hinged at the valve.",
+   "asr": "It sits on a long arm, hinged at the valve.",
+   "duration": 2.201,
+   "words": [
+    {
+     "w": "It",
+     "start": 0.0,
+     "end": 0.06
+    },
+    {
+     "w": "sits",
+     "start": 0.06,
+     "end": 0.22
+    },
+    {
+     "w": "on",
+     "start": 0.22,
+     "end": 0.42
+    },
+    {
+     "w": "a",
+     "start": 0.42,
+     "end": 0.48
+    },
+    {
+     "w": "long",
+     "start": 0.48,
+     "end": 0.72
+    },
+    {
+     "w": "arm,",
+     "start": 0.72,
+     "end": 1.06
+    },
+    {
+     "w": "hinged",
+     "start": 1.28,
+     "end": 1.46
+    },
+    {
+     "w": "at",
+     "start": 1.46,
+     "end": 1.62
+    },
+    {
+     "w": "the",
+     "start": 1.62,
+     "end": 1.66
+    },
+    {
+     "w": "valve.",
+     "start": 1.66,
+     "end": 1.82
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "text": "The other end presses a small plunger with a washer.",
+   "asr": "The other end presses a small plunger with a washer.",
+   "duration": 2.765,
+   "words": [
+    {
+     "w": "The",
+     "start": 0.0,
+     "end": 0.08
+    },
+    {
+     "w": "other",
+     "start": 0.08,
+     "end": 0.22
+    },
+    {
+     "w": "end",
+     "start": 0.22,
+     "end": 0.52
+    },
+    {
+     "w": "presses",
+     "start": 0.52,
+     "end": 0.84
+    },
+    {
+     "w": "a",
+     "start": 0.84,
+     "end": 1.1
+    },
+    {
+     "w": "small",
+     "start": 1.1,
+     "end": 1.38
+    },
+    {
+     "w": "plunger",
+     "start": 1.38,
+     "end": 1.9
+    },
+    {
+     "w": "with",
+     "start": 1.9,
+     "end": 2.1
+    },
+    {
+     "w": "a",
+     "start": 2.1,
+     "end": 2.16
+    },
+    {
+     "w": "washer.",
+     "start": 2.16,
+     "end": 2.6
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "text": "As the float rises, the washer closes the inlet.",
+   "asr": "As the float rises, the washer closes the inlet.",
+   "duration": 2.945,
+   "words": [
+    {
+     "w": "As",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "w": "the",
+     "start": 0.14,
+     "end": 0.24
+    },
+    {
+     "w": "float",
+     "start": 0.24,
+     "end": 0.42
+    },
+    {
+     "w": "rises,",
+     "start": 0.42,
+     "end": 0.88
+    },
+    {
+     "w": "the",
+     "start": 1.44,
+     "end": 1.5
+    },
+    {
+     "w": "washer",
+     "start": 1.5,
+     "end": 1.88
+    },
+    {
+     "w": "closes",
+     "start": 1.88,
+     "end": 2.26
+    },
+    {
+     "w": "the",
+     "start": 2.26,
+     "end": 2.46
+    },
+    {
+     "w": "inlet.",
+     "start": 2.46,
+     "end": 2.76
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "text": "The long arm gives it leverage against the water pressure.",
+   "asr": "The long arm gives it leverage against the water pressure.",
+   "duration": 2.9,
+   "words": [
+    {
+     "w": "The",
+     "start": 0.0,
+     "end": 0.06
+    },
+    {
+     "w": "long",
+     "start": 0.06,
+     "end": 0.26
+    },
+    {
+     "w": "arm",
+     "start": 0.26,
+     "end": 0.64
+    },
+    {
+     "w": "gives",
+     "start": 0.64,
+     "end": 1.02
+    },
+    {
+     "w": "it",
+     "start": 1.02,
+     "end": 1.18
+    },
+    {
+     "w": "leverage",
+     "start": 1.18,
+     "end": 1.44
+    },
+    {
+     "w": "against",
+     "start": 1.44,
+     "end": 1.9
+    },
+    {
+     "w": "the",
+     "start": 1.9,
+     "end": 2.12
+    },
+    {
+     "w": "water",
+     "start": 2.12,
+     "end": 2.26
+    },
+    {
+     "w": "pressure.",
+     "start": 2.26,
+     "end": 2.52
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "text": "Flush, the float drops, and water flows. Set it lower, and the tank fills less.",
+   "asr": "Flush the float drops and water flows. Set it lower and the tank fills less.",
+   "duration": 4.752,
+   "words": [
+    {
+     "w": "Flush",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "the",
+     "start": 0.32,
+     "end": 0.52
+    },
+    {
+     "w": "float",
+     "start": 0.52,
+     "end": 0.72
+    },
+    {
+     "w": "drops",
+     "start": 0.72,
+     "end": 1.1
+    },
+    {
+     "w": "and",
+     "start": 1.1,
+     "end": 1.4
+    },
+    {
+     "w": "water",
+     "start": 1.4,
+     "end": 1.58
+    },
+    {
+     "w": "flows.",
+     "start": 1.58,
+     "end": 1.92
+    },
+    {
+     "w": "Set",
+     "start": 2.84,
+     "end": 2.84
+    },
+    {
+     "w": "it",
+     "start": 2.84,
+     "end": 2.96
+    },
+    {
+     "w": "lower",
+     "start": 2.96,
+     "end": 3.18
+    },
+    {
+     "w": "and",
+     "start": 3.18,
+     "end": 3.52
+    },
+    {
+     "w": "the",
+     "start": 3.52,
+     "end": 3.6
+    },
+    {
+     "w": "tank",
+     "start": 3.6,
+     "end": 3.8
+    },
+    {
+     "w": "fills",
+     "start": 3.8,
+     "end": 4.1
+    },
+    {
+     "w": "less.",
+     "start": 4.1,
+     "end": 4.48
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "text": "Download Recall to turn your study material into lessons.",
+   "asr": "Download Recall to turn your study material into lessons.",
+   "duration": 3.283,
+   "words": [
+    {
+     "w": "Download",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "w": "Recall",
+     "start": 0.26,
+     "end": 0.64
+    },
+    {
+     "w": "to",
+     "start": 0.64,
+     "end": 1.26
+    },
+    {
+     "w": "turn",
+     "start": 1.26,
+     "end": 1.46
+    },
+    {
+     "w": "your",
+     "start": 1.46,
+     "end": 1.6
+    },
+    {
+     "w": "study",
+     "start": 1.6,
+     "end": 1.78
+    },
+    {
+     "w": "material",
+     "start": 1.78,
+     "end": 2.18
+    },
+    {
+     "w": "into",
+     "start": 2.18,
+     "end": 2.58
+    },
+    {
+     "w": "lessons.",
+     "start": 2.58,
+     "end": 2.82
+    }
+   ]
+  }
+ ]
+}
