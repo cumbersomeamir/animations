@@ -1,0 +1,238 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.72,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.081,
+      "text": "What pulls it back in?",
+      "words": 5,
+      "words_per_s": 4.85,
+      "voice_over_bed_db": 19.0
+    },
+    {
+      "id": "l02",
+      "start": 2.3,
+      "end": 5.317,
+      "text": "Lock it, and it stays. Unlock it, and it zips home.",
+      "words": 11,
+      "words_per_s": 3.65,
+      "voice_over_bed_db": 17.4
+    },
+    {
+      "id": "l03",
+      "start": 5.8,
+      "end": 8.095,
+      "text": "Inside, the steel tape is wound on a reel.",
+      "words": 9,
+      "words_per_s": 3.92,
+      "voice_over_bed_db": 18.8
+    },
+    {
+      "id": "l04",
+      "start": 8.6,
+      "end": 10.633,
+      "text": "A coiled spring links the reel to the case.",
+      "words": 9,
+      "words_per_s": 4.43,
+      "voice_over_bed_db": 20.4
+    },
+    {
+      "id": "l05",
+      "start": 11.2,
+      "end": 14.127,
+      "text": "Pulling the tape turns the reel and tensions the spring.",
+      "words": 10,
+      "words_per_s": 3.42,
+      "voice_over_bed_db": 16.1
+    },
+    {
+      "id": "l06",
+      "start": 14.6,
+      "end": 17.758,
+      "text": "The lock presses a shoe onto the tape, pinching it to the case.",
+      "words": 13,
+      "words_per_s": 4.12,
+      "voice_over_bed_db": 16.9
+    },
+    {
+      "id": "l07",
+      "start": 18.2,
+      "end": 20.218,
+      "text": "Friction holds it against the spring's pull.",
+      "words": 7,
+      "words_per_s": 3.47,
+      "voice_over_bed_db": 18.2
+    },
+    {
+      "id": "l08",
+      "start": 20.8,
+      "end": 24.461,
+      "text": "Unlock it, and the spring spins the reel, winding the tape back.",
+      "words": 12,
+      "words_per_s": 3.28,
+      "voice_over_bed_db": 16.0
+    },
+    {
+      "id": "l09",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 85,
+  "speech_s": 23.42,
+  "overall_words_per_s": 2.83,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.55,
+      "beat": 1.1,
+      "sfx": "unlock (frame-0 hook)"
+    },
+    {
+      "t": 0.64,
+      "beat": 1.28,
+      "sfx": "tape zips back"
+    },
+    {
+      "t": 1.5,
+      "beat": 3.0,
+      "sfx": "hook clacks home"
+    },
+    {
+      "t": 1.8,
+      "beat": 3.6,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.2,
+      "beat": 4.4,
+      "sfx": "caf\u00e9 tape pulled out"
+    },
+    {
+      "t": 2.85,
+      "beat": 5.7,
+      "sfx": "caf\u00e9 lock"
+    },
+    {
+      "t": 3.89,
+      "beat": 7.78,
+      "sfx": "caf\u00e9 unlock"
+    },
+    {
+      "t": 3.97,
+      "beat": 7.94,
+      "sfx": "caf\u00e9 tape zips home"
+    },
+    {
+      "t": 5.35,
+      "beat": 10.7,
+      "sfx": "cut to the giant tape (ends before l03)"
+    },
+    {
+      "t": 5.6,
+      "beat": 11.2,
+      "sfx": "slow pull (reel)"
+    },
+    {
+      "t": 7.75,
+      "beat": 15.5,
+      "sfx": "reel tag"
+    },
+    {
+      "t": 8.99,
+      "beat": 17.98,
+      "sfx": "spring tag"
+    },
+    {
+      "t": 10.23,
+      "beat": 20.46,
+      "sfx": "fixed post tag"
+    },
+    {
+      "t": 11.35,
+      "beat": 22.7,
+      "sfx": "tape pulled out (reel turns)"
+    },
+    {
+      "t": 12.86,
+      "beat": 25.72,
+      "sfx": "spring tensions"
+    },
+    {
+      "t": 15.2,
+      "beat": 30.4,
+      "sfx": "lock slides on"
+    },
+    {
+      "t": 15.3,
+      "beat": 30.6,
+      "sfx": "shoe pinches the tape"
+    },
+    {
+      "t": 15.47,
+      "beat": 30.94,
+      "sfx": "shoe tag"
+    },
+    {
+      "t": 18.2,
+      "beat": 36.4,
+      "sfx": "friction arrow"
+    },
+    {
+      "t": 19.24,
+      "beat": 38.48,
+      "sfx": "spring pull arrow"
+    },
+    {
+      "t": 20.9,
+      "beat": 41.8,
+      "sfx": "unlock"
+    },
+    {
+      "t": 21.15,
+      "beat": 42.3,
+      "sfx": "spring spins the reel; tape winds back"
+    },
+    {
+      "t": 23.9,
+      "beat": 47.8,
+      "sfx": "hook clacks home"
+    },
+    {
+      "t": 25.0,
+      "beat": 50.0,
+      "sfx": "caf\u00e9 unlock (payoff)"
+    },
+    {
+      "t": 25.08,
+      "beat": 50.16,
+      "sfx": "caf\u00e9 tape zips home"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.465,
+  "voice_gain": 1.0
+}

@@ -27,7 +27,7 @@ export function makeChoreo(tl) {
       case 'hook_giant': s.lock = key(t, [[0, 1], [0.5, 1], [0.62, 0]]); s.L = key(t, [[0, 3.4], [0.64, 3.4], [1.5, 0, E.in]]);
         s.glowSpring = 0.35 * key(t, [[0, 1], [0.64, 1], [1.55, 0]]); break;
       case 'giant_reel': s.L = key(t, [[5.6, 1.0], [8.4, 2.2, E.io]]); break;
-      case 'giant_spring': s.L = key(t, [[8.4, 2.2], [11.0, 2.6, E.lin]]); s.glowSpring = 0.3 * win(t, C.spring4 - 0.1, 11.0, 0.25, 0.1); break;
+      case 'giant_spring': s.L = key(t, [[8.4, 2.2], [11.0, 2.6, E.lin]]); s.glowSpring = 0.14 + 0.2 * win(t, C.spring4 - 0.1, 11.0, 0.25, 0.1); break;
       case 'giant_pull': s.L = key(t, [[11.0, 0.6], [11.35, 0.6], [13.7, LOUT, E.io]]); s.glowSpring = 0.6 * seg(t, C.and5 - 0.1, C.spring5); break;
       case 'giant_lock': s.L = LOUT; s.lock = key(t, [[14.4, 0], [14.85, 0], [15.3, 1]]); s.glowShoe = 0.6 * win(t, C.shoe - 0.1, 18.0, 0.2, 0.1); s.glowSpring = 0.4; break;
       case 'friction': s.L = LOUT; s.lock = 1; s.glowSpring = 0.4; break;

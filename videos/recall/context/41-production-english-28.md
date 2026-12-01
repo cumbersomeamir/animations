@@ -70,10 +70,18 @@ Same verified wording as E13–E27: "Download Recall to turn your study material
 
 ## Progress
 - 2026-12-01: E27 pushed first; topic kept; sources researched; narration; scene built; three preview passes; mix −14.72 LUFS,
-  −1.6 dBTP, voice +16.0…+20.4 dB; checkpoints pushed; full render.
+  −1.6 dBTP, voice +16.0…+20.4 dB; checkpoints pushed; full render (all checks passed); one visual fix via partial re-render; final QA
+  passed; committed and pushed.
 
 ## QA summary (verification results; details in the output folder's qa/QA.md)
-- (filled in after the full render)
+- Final MP4 sha256 `6af31ce0…d9fe`, 13,117,978 bytes; thumbnail sha256 `846fe1d0…abc`.
+- 25/25 automated checks pass; narration sync (all 9 lines within 0.1 ms) and caption sync (13 groups, 0.00–0.06 s) pass.
+- H.264 High 1080x1920 yuv420p 30 fps, 900 decoded frames, video/audio/container 30.000000 s, full decode clean; AAC-LC 48 kHz stereo.
+- −14.8 LUFS, −1.5 dBTP, LRA 2.9, 0 clipped samples; ASR WER 0.0; pill captions y 342–465, frame-0 headline y 369–576; longest static
+  run 10 frames.
+- Frame 0 = thumbnail (pill rows excluded: mean abs diff 1.56/255).
+- Visual-review fix: the spring close-up started on a dark drum (base glow added); partial re-render of frames 252–329, neighbours
+  md5-identical, re-mux, QA re-run.
 
 ## Publishing caption
 `production/30s/2026-12-01-english-28/publishing-caption.txt` (from `script.json`; exact transcript + illustration note + 3 sources +
