@@ -16,9 +16,10 @@ export const SECTIONS = [
 export const T = {
   // frame 0: busy lit street + one shuttered store; the CLOSED sign swings on "close"; SALE signs blink on "Black Friday"
   headline: [0, 0.42], closeT: 0.92, blackFriday: 1.43,
-  // super hook: the shutter clanks down a last bit on "shut"; a panel of 143 store icons rises on "143" and goes dark on "stores";
+  // super hook: the shutter clanks down a last bit on "shut"; a panel of 143 store icons grows up out of the shuttered store's roof as
+  // the camera rises (no empty sky) and goes dark on "stores";
   // coins pop over the staff on "paid"; the staff leave by the back door and walk up the trail on "go outside"
-  shut: 4.7, panel: [5.0, 5.4], panelOff: [6.28, 6.95], panelAway: [7.0, 7.4], paid: 6.87, walk: [7.0, 9.4],
+  shut: 4.7, panel: [4.45, 5.15], panelOff: [6.28, 6.95], panelAway: [7.0, 7.4], paid: 6.87, walk: [7.0, 9.4],
   // build: a date rail draws on the road; OCT 26 pops on "said"; the rail runs to NOV 27 on "a month ahead" (A MONTH AHEAD)
   rail: [8.85, 9.5], oct: 9.17, month: [9.49, 10.2], nov: 10.0, monthLab: [9.55, 11.4], octGlow: 10.61,
   // proof 1: lateral dolly along the busy shopfronts: doors open, queues surge, SALE signs flash on "fought for shoppers"; the closed

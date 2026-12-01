@@ -256,8 +256,8 @@ function frame(t) {
   { const sp = ramp(t, T.spot, T.spot + 0.35, E.out2) * (1 - ramp(t, 25.2, 26.0)); spotMat.opacity = 0.12 * sp; spotCone.visible = sp > 0.01; spotPool.material.opacity = 0.55 * sp; spotPool.visible = sp > 0.01; }
 
   // --- 143-store panel: rises on "143", every store goes dark on "stores", then sinks into the shuttered store
-  { const up = E.outBack(ramp(t, ...T.panel)), away = ramp(t, ...T.panelAway, E.inOut), s = Math.max(0.001, up * (1 - away)); PANEL.visible = s > 0.002 && t < T.panelAway[1];
-    PANEL.scale.setScalar(s); PANEL.position.y = lerp(0.46, 0.27, away);
+  { const up = 0.12 + 0.88 * E.outBack(ramp(t, ...T.panel)) * (t >= T.panel[0] ? 1 : 0), away = ramp(t, ...T.panelAway, E.inOut), s = Math.max(0.001, up * (1 - away)); PANEL.visible = t >= T.panel[0] && t < T.panelAway[1];
+    PANEL.scale.setScalar(s); PANEL.position.y = lerp(lerp(0.28, 0.46, E.out(ramp(t, ...T.panel))), 0.27, away); // grows up out of the roof
     for (let j = 0; j < NSTORE; j++) { const p = iconPos(j), d = Math.hypot(j % 13 - 6, Math.floor(j / 13) - 5) / 8.5, off = ramp(t, T.panelOff[0] + d * 0.55, T.panelOff[0] + d * 0.55 + 0.12);
       tmpM.compose(p, ID_Q, tmpS.set(1, 1, 1)); storeIcons.setMatrixAt(j, tmpM); storeIcons.setColorAt(j, tmpCol.copy(ICON_ON).lerp(ICON_OFF, off));
       tmpM.compose(p.clone().add(v3(0, 0.012, 0)), ID_Q, tmpS.set(1, 1, 1)); roofIcons.setMatrixAt(j, tmpM); }
