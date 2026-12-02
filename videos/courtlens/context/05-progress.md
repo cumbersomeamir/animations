@@ -15,8 +15,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
   - Replaced by online-order cancellation fees (E-Commerce Rules 2020 r.4(8)).
   - The IRDAI moratorium was considered but its official text wasn't retrievable.
   - Record: `context/episodes/2026-12-02-english29-cancellation-fee.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
-  thumbnail are committed.
+- CHECKPOINT (before the full render, commit 7060451): sources, narration, audio lines, timeline, scene, notes and
+  the winning thumbnail were committed.
+- DELIVERED:
+  - `production/30s/2026-12-02-english-29/courtlens-30s-english29-01.mp4`
+    sha256 `4f2554e80e08107847376011c006b31797a34f8f56b3052ae9ed96644bd4642a`
+  - `courtlens-30s-english29-01-thumbnail.png`
+    sha256 `31762785f8aa6c0c250290756993cf41fcdb09d8fc61904e7996d17b119372a7`
+  - QA: `production/30s/2026-12-02-english-29/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-02-english-29/notes/LEGAL-SOURCES.md`)
 - **Consumer Protection (E-Commerce) Rules 2020** (G.S.R. 462(E), DoCA PDF sha256 3012b37f…3bd0c):
@@ -63,8 +69,26 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english29-01.mp4 ../courtlens-30s-english29-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −15.9 LUFS, true peak −2.4 dBFS; 10/10 lines at +3 ms; CTA 26.95–29.90 s.
+- ASR WER 0.014 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Hook headline y 293–554 (intended, 0–2.05 s); regular captions y 305–448; y<280 clear (darkest 183).
+- Frame 0 vs thumbnail mean abs diff 1.64/255.
+- Render: 900/900 frames in one pass. Frame review found no defect needing a re-render.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Hook size (decision for the user):** this episode's large hook (≈150 px, to y≈554) is new, following the 160 px
+  readability brief. Keep or revert in future batches as the user prefers.
+- **Earlier checkpoints:** batch 28 (India Code consolidated text), 26 (s.134A) and 25 (DGCA Part II final) remain
+  open.
+- The desktop review folder is not reachable from this environment. The MP4 is delivered in the repo and attached in
+  chat.
+
 ### Next
-- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build29/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-01 (english-28, batch 28): "Salary: cash only?": cash wages are legal; the wage slip and the 7th are not optional
 

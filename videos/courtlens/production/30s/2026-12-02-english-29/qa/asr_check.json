@@ -1,0 +1,440 @@
+{
+ "full_wer": 0.014,
+ "heard": "Cancelled your order. Now a fee. The app wants 99 rupees, just for cancelling. India's e -commerce rules say. An app can't charge you to cancel. unless it bears similar charges when it cancels your order itself. Same rule both ways. Got that fee? Ask if the app pays when it cancels. If not, complain to its grievance officer. They must acknowledge your complaint within 48 hours. Follow Courtlands for everyday Indian law explained.",
+ "per_line": [
+  {
+   "id": "l1",
+   "script": "Cancelled your order. Now a fee?",
+   "heard": "Cancelled your order. Now a fee.",
+   "wer": 0.0
+  },
+  {
+   "id": "l2",
+   "script": "The app wants ninety-nine rupees, just for cancelling.",
+   "heard": "The app wants 99 rupees, just for cancelling.",
+   "wer": 0.0
+  },
+  {
+   "id": "l3",
+   "script": "India's e-commerce rules say:",
+   "heard": "India's e -commerce rules say.",
+   "wer": 0.0
+  },
+  {
+   "id": "l4",
+   "script": "an app can't charge you to cancel,",
+   "heard": "An app can't charge you to cancel.",
+   "wer": 0.0
+  },
+  {
+   "id": "l5",
+   "script": "unless it bears similar charges when it cancels your order itself.",
+   "heard": "unless it bears similar charges when it cancels your order itself.",
+   "wer": 0.0
+  },
+  {
+   "id": "l6",
+   "script": "Same rule, both ways.",
+   "heard": "Same rule both ways.",
+   "wer": 0.0
+  },
+  {
+   "id": "l7",
+   "script": "Got that fee? Ask if the app pays when it cancels.",
+   "heard": "Got that fee? Ask if the app pays when it cancels.",
+   "wer": 0.0
+  },
+  {
+   "id": "l8",
+   "script": "If not, complain to its grievance officer.",
+   "heard": "If not, complain to its grievance officer.",
+   "wer": 0.0
+  },
+  {
+   "id": "l9",
+   "script": "They must acknowledge your complaint within forty-eight hours.",
+   "heard": "They must acknowledge your complaint within 48 hours.",
+   "wer": 0.0
+  },
+  {
+   "id": "l10",
+   "script": "Follow Courtlens for everyday Indian law explained.",
+   "heard": "Follow Courtlands for everyday Indian law explained.",
+   "wer": 0.143
+  }
+ ],
+ "words": [
+  [
+   "Cancelled",
+   0.0,
+   0.54
+  ],
+  [
+   "your",
+   0.54,
+   0.72
+  ],
+  [
+   "order.",
+   0.72,
+   0.98
+  ],
+  [
+   "Now",
+   1.28,
+   1.42
+  ],
+  [
+   "a",
+   1.42,
+   1.62
+  ],
+  [
+   "fee.",
+   1.62,
+   1.78
+  ],
+  [
+   "The",
+   1.95,
+   2.31
+  ],
+  [
+   "app",
+   2.31,
+   2.51
+  ],
+  [
+   "wants",
+   2.51,
+   2.85
+  ],
+  [
+   "99",
+   2.85,
+   3.47
+  ],
+  [
+   "rupees,",
+   3.47,
+   3.99
+  ],
+  [
+   "just",
+   4.33,
+   4.51
+  ],
+  [
+   "for",
+   4.51,
+   4.73
+  ],
+  [
+   "cancelling.",
+   4.73,
+   5.17
+  ],
+  [
+   "India's",
+   5.4,
+   6.12
+  ],
+  [
+   "e",
+   6.12,
+   6.3
+  ],
+  [
+   "-commerce",
+   6.3,
+   6.56
+  ],
+  [
+   "rules",
+   6.56,
+   6.84
+  ],
+  [
+   "say.",
+   6.84,
+   7.16
+  ],
+  [
+   "An",
+   7.25,
+   7.63
+  ],
+  [
+   "app",
+   7.63,
+   7.83
+  ],
+  [
+   "can't",
+   7.83,
+   8.17
+  ],
+  [
+   "charge",
+   8.17,
+   8.35
+  ],
+  [
+   "you",
+   8.35,
+   8.53
+  ],
+  [
+   "to",
+   8.53,
+   8.67
+  ],
+  [
+   "cancel.",
+   8.67,
+   8.99
+  ],
+  [
+   "unless",
+   9.15,
+   9.63
+  ],
+  [
+   "it",
+   9.63,
+   9.87
+  ],
+  [
+   "bears",
+   9.87,
+   10.07
+  ],
+  [
+   "similar",
+   10.07,
+   10.55
+  ],
+  [
+   "charges",
+   10.55,
+   11.09
+  ],
+  [
+   "when",
+   11.09,
+   11.47
+  ],
+  [
+   "it",
+   11.47,
+   11.67
+  ],
+  [
+   "cancels",
+   11.67,
+   12.03
+  ],
+  [
+   "your",
+   12.03,
+   12.23
+  ],
+  [
+   "order",
+   12.23,
+   12.41
+  ],
+  [
+   "itself.",
+   12.41,
+   12.83
+  ],
+  [
+   "Same",
+   13.15,
+   13.67
+  ],
+  [
+   "rule",
+   13.67,
+   13.93
+  ],
+  [
+   "both",
+   13.93,
+   14.25
+  ],
+  [
+   "ways.",
+   14.25,
+   14.59
+  ],
+  [
+   "Got",
+   15.3,
+   15.7
+  ],
+  [
+   "that",
+   15.7,
+   15.98
+  ],
+  [
+   "fee?",
+   15.98,
+   16.28
+  ],
+  [
+   "Ask",
+   16.58,
+   16.8
+  ],
+  [
+   "if",
+   16.8,
+   16.94
+  ],
+  [
+   "the",
+   16.94,
+   17.12
+  ],
+  [
+   "app",
+   17.12,
+   17.26
+  ],
+  [
+   "pays",
+   17.26,
+   17.56
+  ],
+  [
+   "when",
+   17.56,
+   17.74
+  ],
+  [
+   "it",
+   17.74,
+   17.94
+  ],
+  [
+   "cancels.",
+   17.94,
+   18.38
+  ],
+  [
+   "If",
+   18.65,
+   19.03
+  ],
+  [
+   "not,",
+   19.03,
+   19.39
+  ],
+  [
+   "complain",
+   19.69,
+   19.91
+  ],
+  [
+   "to",
+   19.91,
+   20.09
+  ],
+  [
+   "its",
+   20.09,
+   20.25
+  ],
+  [
+   "grievance",
+   20.25,
+   20.75
+  ],
+  [
+   "officer.",
+   20.75,
+   21.11
+  ],
+  [
+   "They",
+   21.5,
+   21.88
+  ],
+  [
+   "must",
+   21.88,
+   22.14
+  ],
+  [
+   "acknowledge",
+   22.14,
+   22.62
+  ],
+  [
+   "your",
+   22.62,
+   22.92
+  ],
+  [
+   "complaint",
+   22.92,
+   23.34
+  ],
+  [
+   "within",
+   23.34,
+   23.86
+  ],
+  [
+   "48",
+   23.86,
+   24.4
+  ],
+  [
+   "hours.",
+   24.4,
+   24.94
+  ],
+  [
+   "Follow",
+   26.75,
+   27.35
+  ],
+  [
+   "Courtlands",
+   27.35,
+   27.87
+  ],
+  [
+   "for",
+   27.87,
+   28.19
+  ],
+  [
+   "everyday",
+   28.19,
+   28.63
+  ],
+  [
+   "Indian",
+   28.63,
+   28.99
+  ],
+  [
+   "law",
+   28.99,
+   29.27
+  ],
+  [
+   "explained.",
+   29.27,
+   29.85
+  ]
+ ],
+ "words_outside_captions": [],
+ "caption_alignment_pass": true
+}
