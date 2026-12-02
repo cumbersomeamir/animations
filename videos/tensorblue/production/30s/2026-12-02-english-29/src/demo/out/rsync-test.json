@@ -1,0 +1,107 @@
+{
+ "what": "Our own implementation of the 1996 rsync algorithm (weak rolling + strong 128-bit checksum, any-offset search); MD5 stands in for MD4; not rsync's code.",
+ "block_size": 2048,
+ "old_bytes": 1000003,
+ "new_bytes": 1000059,
+ "inserted_bytes": 56,
+ "insert_at": 500017,
+ "insert_block": 244,
+ "blocks_in_old": 489,
+ "rsync": {
+  "literal_bytes": 2683,
+  "reused_blocks": 487,
+  "reference_bytes": 1948,
+  "signature_bytes": 9780,
+  "total_bytes": 14411,
+  "rebuilt_identical": true,
+  "total_pct_of_file": 1.44
+ },
+ "fixed_blocks": {
+  "changed_blocks": 245,
+  "resent_bytes": 500347,
+  "pct_of_file": 50.0
+ },
+ "whole_file_bytes": 1000059,
+ "shown_blocks": [
+  {
+   "index": 240,
+   "fp": "fd8e",
+   "weak": "3fb1eeae",
+   "reused": true
+  },
+  {
+   "index": 241,
+   "fp": "2680",
+   "weak": "c077ece4",
+   "reused": true
+  },
+  {
+   "index": 242,
+   "fp": "12f5",
+   "weak": "bc63ed27",
+   "reused": true
+  },
+  {
+   "index": 243,
+   "fp": "3854",
+   "weak": "8c8ff132",
+   "reused": true
+  },
+  {
+   "index": 244,
+   "fp": "7608",
+   "weak": "304bf128",
+   "reused": false
+  },
+  {
+   "index": 245,
+   "fp": "07b9",
+   "weak": "2b7bec36",
+   "reused": true
+  },
+  {
+   "index": 246,
+   "fp": "f1d5",
+   "weak": "2527ee38",
+   "reused": true
+  },
+  {
+   "index": 247,
+   "fp": "389a",
+   "weak": "e7a4eea3",
+   "reused": true
+  },
+  {
+   "index": 248,
+   "fp": "a9c4",
+   "weak": "50f1edb8",
+   "reused": true
+  }
+ ],
+ "rolling_from_insert_block": [
+  "8be3f053",
+  "7c36f053",
+  "e47ef048",
+  "2cc3f045",
+  "1510f04d",
+  "754ff03f",
+  "c57bf02c",
+  "8dbbf040",
+  "eda9efee",
+  "ddddf034",
+  "5e15f038",
+  "d647f032",
+  "2669f022",
+  "ee87f01e",
+  "46abf024",
+  "36ddf032",
+  "bec2efe5",
+  "367befb9",
+  "b632efb7",
+  "85eeefbc",
+  "6daeefc0",
+  "9563efb5",
+  "856cf009",
+  "cd20efb4"
+ ]
+}

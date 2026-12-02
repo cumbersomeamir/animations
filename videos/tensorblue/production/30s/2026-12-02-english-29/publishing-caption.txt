@@ -1,0 +1,17 @@
+NOT THE WHOLE FILE. How rsync sends only the part you changed.
+
+One sentence added. Why wasn't the whole file sent? In 1996, rsync solved it. Cut the old copy into blocks, and fingerprint each. Slide a window over the new file, byte by byte. A rolling checksum makes every step instant. Matches are reused; only the rest is sent.
+
+Our test: one megabyte, one new sentence. Fourteen kilobytes in total. Building sync? Fingerprints first, then only what's new.
+
+Our test (our own Python version of the algorithm in the 1996 rsync paper, not the rsync program itself): we added one 56-byte sentence to the middle of a 1 MB text file. Comparing blocks at the same positions would have resent half the file, because everything after the insertion shifted. The rsync method found 487 of 489 blocks again at their new positions and sent 14.4 KB in total: 9.8 KB of block fingerprints, 2.7 KB of new data and 1.9 KB of "reuse block N" references. The receiver rebuilt the new file exactly. We used MD5 where the paper used MD4.
+
+Note: the blocks, window, phone and server in the video are our own illustration.
+
+Sources:
+- Andrew Tridgell and Paul Mackerras, "The rsync algorithm", Australian National University technical report TR-CS-96-05 (1996): https://rsync.samba.org/tech_report/
+- rsync manual page (delta-transfer algorithm): https://download.samba.org/pub/rsync/rsync.1
+
+Follow Tensorblue for software explained simply.
+
+#AppDevelopment #SystemDesign #SoftwareExplained

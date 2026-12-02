@@ -1,0 +1,84 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)",
+  "rsync": "ˈɑɹsˌɪŋk (not in the misaki lexicon; 'ar-sink', as the project says it)",
+  "1996": "misaki reads 'nineteen ninety-six'; no override needed"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "at": 0.1,
+   "text": "One sentence added. Why wasn't the whole file sent?",
+   "after": 0.3
+  },
+  {
+   "id": "L2",
+   "at": 0.0,
+   "text": "In 1996, [rsync](/ˈɑɹsˌɪŋk/) solved it.",
+   "after": 0.3
+  },
+  {
+   "id": "L3",
+   "at": 0.0,
+   "text": "Cut the old copy into blocks, and fingerprint each.",
+   "after": 0.2
+  },
+  {
+   "id": "L4",
+   "at": 0.0,
+   "text": "Slide a window over the new file, byte by byte.",
+   "after": 0.2
+  },
+  {
+   "id": "L5",
+   "at": 0.0,
+   "text": "A rolling checksum makes every step instant.",
+   "after": 0.2
+  },
+  {
+   "id": "L6",
+   "at": 0.0,
+   "text": "Matches are reused; only the rest is sent.",
+   "after": 0.3
+  },
+  {
+   "id": "L7",
+   "at": 0.0,
+   "text": "Our test: one megabyte, one new sentence. Fourteen kilobytes in total.",
+   "after": 0.3
+  },
+  {
+   "id": "L8",
+   "at": 0.0,
+   "text": "Building sync?",
+   "after": 0.4
+  },
+  {
+   "id": "L8B",
+   "at": 0.0,
+   "text": "Fingerprints first, then only what's new.",
+   "after": 0.3
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.",
+   "after": 0.3
+  }
+ ]
+}

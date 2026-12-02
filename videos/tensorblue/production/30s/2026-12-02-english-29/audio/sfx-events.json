@@ -1,0 +1,247 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 0.55,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 2.75,
+   "type": "slot"
+  },
+  {
+   "t": 3.151,
+   "type": "wipe"
+  },
+  {
+   "t": 4.44,
+   "type": "pop"
+  },
+  {
+   "t": 5.766,
+   "type": "wipe"
+  },
+  {
+   "t": 5.836,
+   "type": "stamp"
+  },
+  {
+   "t": 7.709,
+   "type": "tap"
+  },
+  {
+   "t": 7.809,
+   "type": "tap"
+  },
+  {
+   "t": 7.909,
+   "type": "tap"
+  },
+  {
+   "t": 8.009,
+   "type": "tap"
+  },
+  {
+   "t": 8.109,
+   "type": "tap"
+  },
+  {
+   "t": 8.322,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 8.776,
+   "type": "wipe"
+  },
+  {
+   "t": 9.207,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 9.627,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 10.047,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 10.467,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 10.767,
+   "type": "tick"
+  },
+  {
+   "t": 11.074,
+   "type": "tick"
+  },
+  {
+   "t": 11.381,
+   "type": "tick"
+  },
+  {
+   "t": 11.563,
+   "type": "wipe"
+  },
+  {
+   "t": 11.687,
+   "type": "tick"
+  },
+  {
+   "t": 11.994,
+   "type": "tick"
+  },
+  {
+   "t": 12.301,
+   "type": "tick"
+  },
+  {
+   "t": 12.608,
+   "type": "tick"
+  },
+  {
+   "t": 12.915,
+   "type": "tick"
+  },
+  {
+   "t": 13.221,
+   "type": "tick"
+  },
+  {
+   "t": 13.528,
+   "type": "tick"
+  },
+  {
+   "t": 13.885,
+   "type": "confirm"
+  },
+  {
+   "t": 14.138,
+   "type": "wipe"
+  },
+  {
+   "t": 14.631,
+   "type": "pop"
+  },
+  {
+   "t": 15.606,
+   "type": "hop"
+  },
+  {
+   "t": 16.406,
+   "type": "slot"
+  },
+  {
+   "t": 16.831,
+   "type": "wipe"
+  },
+  {
+   "t": 17.773,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 19.923,
+   "type": "pop"
+  },
+  {
+   "t": 21.719,
+   "type": "wipe"
+  },
+  {
+   "t": 22.866,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 24.216,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 25.163,
+   "type": "chime"
+  },
+  {
+   "t": 26.6,
+   "type": "wipe"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.179,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "sentence": 0.357,
+  "added": 0.807,
+  "why": 1.495,
+  "whole": 1.97,
+  "sent1": 2.532,
+  "y1996": 3.352,
+  "rsync": 4.49,
+  "solved": 4.977,
+  "cut": 5.886,
+  "blocks": 6.947,
+  "fingerprint": 7.809,
+  "each": 8.272,
+  "slide": 8.937,
+  "window": 9.262,
+  "byte1": 10.662,
+  "byte2": 11.062,
+  "rolling": 11.735,
+  "checksum": 12.135,
+  "every": 12.885,
+  "instant": 13.485,
+  "matches": 14.258,
+  "reused": 14.731,
+  "only6": 15.506,
+  "rest": 15.856,
+  "sent6": 16.243,
+  "test": 17.085,
+  "megabyte": 17.873,
+  "newS": 18.648,
+  "fourteen": 19.823,
+  "total": 21.073,
+  "building": 21.839,
+  "fingerprints": 23.016,
+  "then": 24.016,
+  "changes": 24.466,
+  "follow": 27,
+  "tb": 27.279,
+  "scenes": [
+   0,
+   3.151,
+   5.766,
+   8.776000000000002,
+   11.563,
+   14.138,
+   16.831,
+   21.718999999999998,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "One sentence added."
+   ],
+   "t0": 0.04,
+   "tEnd": 1.44,
+   "frame": 19,
+   "box": {
+    "x0": 224,
+    "x1": 773,
+    "y0": 351,
+    "y1": 389,
+    "n": 9149
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Why wasn’t the",
+    "whole file sent?"
+   ],
+   "t0": 1.44,
+   "tEnd": 3.21,
+   "frame": 61,
+   "box": {
+    "x0": 296,
+    "x1": 701,
+    "y0": 315,
+    "y1": 417,
+    "n": 13520
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "In 1996, rsync solved it."
+   ],
+   "t0": 3.21,
+   "tEnd": 5.83,
+   "frame": 114,
+   "box": {
+    "x0": 196,
+    "x1": 803,
+    "y0": 344,
+    "y1": 396,
+    "n": 9732
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Cut the old copy into",
+    "blocks, and fingerprint each."
+   ],
+   "t0": 5.83,
+   "tEnd": 8.84,
+   "frame": 193,
+   "box": {
+    "x0": 127,
+    "x1": 871,
+    "y0": 311,
+    "y1": 428,
+    "n": 20918
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Slide a window over the",
+    "new file, byte by byte."
+   ],
+   "t0": 8.84,
+   "tEnd": 11.62,
+   "frame": 283,
+   "box": {
+    "x0": 193,
+    "x1": 806,
+    "y0": 312,
+    "y1": 428,
+    "n": 19261
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "A rolling checksum",
+    "makes every step instant."
+   ],
+   "t0": 11.62,
+   "tEnd": 14.2,
+   "frame": 367,
+   "box": {
+    "x0": 168,
+    "x1": 830,
+    "y0": 311,
+    "y1": 427,
+    "n": 19145
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Matches are reused;",
+    "only the rest is sent."
+   ],
+   "t0": 14.2,
+   "tEnd": 16.89,
+   "frame": 444,
+   "box": {
+    "x0": 236,
+    "x1": 762,
+    "y0": 315,
+    "y1": 428,
+    "n": 17115
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test: one megabyte,",
+    "one new sentence."
+   ],
+   "t0": 16.89,
+   "tEnd": 19.76,
+   "frame": 525,
+   "box": {
+    "x0": 187,
+    "x1": 810,
+    "y0": 313,
+    "y1": 415,
+    "n": 17883
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Fourteen kilobytes in total."
+   ],
+   "t0": 19.76,
+   "tEnd": 21.78,
+   "frame": 611,
+   "box": {
+    "x0": 157,
+    "x1": 841,
+    "y0": 344,
+    "y1": 396,
+    "n": 11426
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building sync?"
+   ],
+   "t0": 21.78,
+   "tEnd": 22.95,
+   "frame": 671,
+   "box": {
+    "x0": 313,
+    "x1": 687,
+    "y0": 343,
+    "y1": 396,
+    "n": 6607
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Fingerprints first,",
+    "then only what’s new."
+   ],
+   "t0": 22.95,
+   "tEnd": 26.95,
+   "frame": 706,
+   "box": {
+    "x0": 218,
+    "x1": 777,
+    "y0": 311,
+    "y1": 427,
+    "n": 16548
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

@@ -271,6 +271,23 @@ Practical system design · useful new GitHub tools · research explained through
     - Measure both edges of each shot (`left-extent.mjs`) as well as the right-side label colours.
   - Notes: `42-production-30s-english28-01.md`.
 
+- **2026-12-02 brief (batch29) — english-29 — NEW STANDING THUMBNAIL PROCESS:**
+  - **Topic replaced.** The proposal ("How undo works after deleting an email", delayed send or soft delete) repeats english-13 (Gmail's Undo Send window, with an email envelope at an OUT door) and english-08 (the 30-day trash). The proposed trapdoor-envelope thumbnail was replaced with it.
+  - **Chosen instead:** the rsync algorithm (Tridgell & Mackerras 1996; rsync manual). Our implementation: one 56-byte sentence in a 1 MB file → 14.4 KB sent (fixed-position compare: 500 KB). Payoff: "fingerprints first, then only what's new".
+  - **Frame zero:** **NOT THE WHOLE FILE.**
+  - **Thumbnail art direction (standing from english-29 on):**
+    - one dominant subject with a bold silhouette;
+    - tonal separation and strong depth;
+    - a restrained brand palette, with the accent colour reserved for the subject;
+    - a very large 2–5 word hook (≥ 120 px, ≤ 800 px wide, ending by x 900), readable at 160 px.
+  - **Two candidates:** build two frame-zero candidates (an `HOOK_VARIANT` switch in `scene.mjs`). Compare them at 160 px wide in a 3 × 2 grid with the last five delivered thumbnails. Export only the winner, and verify the exported thumbnail is pixel-identical to the winning candidate rendered from the final scene. The opening seconds must pay off the thumbnail's subject.
+  - **Practices added:**
+    - **Line-final consonant clusters can make ASR invent a word.** If a phantom repeat of the last word persists on `voice.wav` alone, check the envelope (a detached low burst after the word) and end the line on an open vowel.
+    - **Close-up scans of a long row:** pan the camera with the moving subject, and start the next shot from the panned camera so the cut doesn't jump.
+    - When the item being "sent" also stays at the sender, leave it in place and fly a copy.
+    - Fetch samba.org pages with curl's default user agent; the site rejects browser-like user-agent strings with 403.
+  - Notes: `43-production-30s-english29-01.md`.
+
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/
 - https://www.instagram.com/p/DfKmIL6C5vq/
