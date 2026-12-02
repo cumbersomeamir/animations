@@ -1,0 +1,88 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  3.4,
+  7.9,
+  10.05,
+  12.15,
+  16.65,
+  21.5,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_can": [
+   0.0,
+   3.1
+  ],
+  "B_no_opener": [
+   3.1,
+   7.6
+  ],
+  "C_hard": [
+   7.6,
+   9.75
+  ],
+  "D_question": [
+   9.75,
+   11.85
+  ],
+  "E_ctfb": [
+   11.85,
+   16.35
+  ],
+  "F_list": [
+   16.35,
+   21.2
+  ],
+  "G_payoff": [
+   21.2,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "opener": 0.54,
+  "this": 1.23,
+  "opens": 1.59,
+  "hand": 2.13,
+  "matters": 3.6,
+  "people": 4.65,
+  "food": 5.28,
+  "own": 6.24,
+  "opener2": 6.72,
+  "others": 7.92,
+  "hard": 8.61,
+  "use": 8.94,
+  "what": 10.26,
+  "ask": 10.95,
+  "central": 12.12,
+  "texas": 12.57,
+  "asks": 13.56,
+  "donors": 13.95,
+  "consider": 14.55,
+  "pop": 14.94,
+  "lids": 15.54,
+  "other": 16.65,
+  "list": 17.46,
+  "pull": 17.73,
+  "cans": 18.36,
+  "most": 19.26,
+  "items": 20.01,
+  "before": 21.69,
+  "donate": 22.08,
+  "can3": 22.5,
+  "check": 23.16,
+  "opens2": 23.73,
+  "hand2": 24.36,
+  "done": 25.4,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving; 2026-12-02 brief: frame zero = a large metal pull-tab beside a bare hand, CAN YOU OPEN IT?, two frame-zero candidates compared at phone-grid size, only the winner exported). Topic kept (not covered: no record mentions pull-tabs, can openers or easy-open food). 0-3.1 hook (the hand pulls the tab and the lid peels open: pays off the thumbnail), 3.1-9.75 superhook (no opener at home; others find one hard to use), 9.75-11.85 question, 11.85-21.2 proof (Central Texas Food Bank asks for pop-top lids; other food banks list pull-tab cans as most needed), 21.2-26.9 payoff (check that a can opens by hand before donating), 26.9-30 CTA."
+}

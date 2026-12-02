@@ -407,3 +407,17 @@ icon should be taken from play store or app store"
   spelling; captions keep the official form.
 - Draft the script against measured TTS durations first: the first draft ran 26.7 s of speech; ≤ 24.7 s leaves the 0.6 s gaps and a CTA ending ≤ 29.7 s.
 - Trial results: put the raw rates and the relative change on the chart and say a safe rounded phrase ("over a third" for 39–48%).
+
+## Update 2026-12-02 (batch 29) — english-29 lessons
+- Topic gate: pull-tab / easy-open cans for food banks (no can opener at home, or one that is hard to use) now covered by english-29.
+- Frame-zero candidates: build each as a switchable branch of scene A, render frame 0 + thumbnail for each, tile them at 160 px (3:4 centre crop
+  for Reels/TikTok grids and 9:16 for Shorts) beside recent thumbnails, judge dominant subject / silhouette / tonal separation / depth / hook
+  legibility, then delete the losing branch so only the winner can be exported. Keep the thumbnail hook inside y 240–1680 (3:4 crop).
+- Tonal separation on the cream stage: put a dark radial backdrop behind the hero object (a bright metal ring reads only against dark).
+- Long puppet limbs (hand() draws a 900-unit arm) leak into the next scene during a slide; clip a hand scene to its own moving frame.
+- Draw "absent" things (a missing opener) in light dashes when the interior behind them is dark.
+- Fresh containers lose the git-ignored voice venv/models and the scratchpad ASR model: rebuild from the documented sources (README of
+  `tests/10s/pre-reset-2026-11-02`; Vosk model zip) and use the repo's `education/pilot-01/tools/asr_check.py`. Run long downloads as a real
+  background job (not `( … ) &` inside one), or they are killed half-way.
+- Sources: when an organisation's own site blocks automated reading (HTTP 403), drop it and use its statement as quoted by a news report, named as
+  such; prefer the organisation's own page where it can be read (Central Texas Food Bank).
