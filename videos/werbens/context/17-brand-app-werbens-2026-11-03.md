@@ -162,3 +162,10 @@ Re-loaded again (HTTP 200 → /app, scratchpad `appweb-dl-1201`): top-40 compute
 Space Grotesk on the page; logo SVG (https://app.werbens.com/app/werbens-logo.svg) sha256 816c1761… unchanged. Live feedback
 "only color theme and logo needs to be changed, take from app.werbens.com" applied: dark-navy hero theme, app palette on the street,
 stores, signs and labels, the unchanged logo SVG on the CTA tile and the thumbnail (context/44 §3).
+
+## Re-check for english-29 (batch29, 2026-12-02)
+Re-loaded (HTTP 200 → /app, scratchpad `appweb-dl-1202`, check script recreated after the container was re-provisioned): the leading
+computed colours appear in the same order as in the batch-28 snapshot (#0F172A, #F0FDFA, #316879, #F59E0B, white…); the core palette is
+present; Space Grotesk in use; logo SVG sha256 816c1761… unchanged and byte-identical to `assets/brand/app-werbens-logo.svg`. (The
+previous snapshot file was lost with the scratchpad, so the comparison is by colour order and palette, not a file diff.) Live feedback
+"only color theme and logo needs to be changed, take from app.werbens.com" applied (context/45 §3).
