@@ -1,0 +1,90 @@
+[
+ {
+  "line": "V1",
+  "lines": [
+   "SAME AI.",
+   "5\u00d7 FASTER?"
+  ],
+  "in": 0.0,
+  "out": 2.6,
+  "hook": true
+ },
+ {
+  "line": "V2",
+  "lines": [
+   "Amazon just unveiled a chip",
+   "for faster AI answers."
+  ],
+  "in": 2.62,
+  "out": 6.3
+ },
+ {
+  "line": "V3",
+  "lines": [
+   "AI writes one token at a time."
+  ],
+  "in": 6.32,
+  "out": 8.45
+ },
+ {
+  "line": "V4",
+  "lines": [
+   "For every token, the chip must",
+   "read all the model's weights."
+  ],
+  "in": 8.47,
+  "out": 12.08
+ },
+ {
+  "line": "V5",
+  "lines": [
+   "Memory beside the chip",
+   "slows it down."
+  ],
+  "in": 12.1,
+  "out": 14.245
+ },
+ {
+  "line": "V5",
+  "lines": [
+   "Memory inside",
+   "is far faster."
+  ],
+  "in": 14.265,
+  "out": 16.64
+ },
+ {
+  "line": "V6",
+  "lines": [
+   "Amazon's model jumped from",
+   "over 400 to 2,200 tokens a second."
+  ],
+  "in": 16.66,
+  "out": 22.42
+ },
+ {
+  "line": "V7",
+  "lines": [
+   "One chip reads your prompt."
+  ],
+  "in": 22.44,
+  "out": 24.06
+ },
+ {
+  "line": "V7",
+  "lines": [
+   "The new chip writes the reply."
+  ],
+  "in": 24.08,
+  "out": 26.05
+ },
+ {
+  "line": "V8",
+  "lines": [
+   "Follow Media Diet for the",
+   "physics behind the headlines."
+  ],
+  "in": 26.07,
+  "out": 29.573
+ }
+]

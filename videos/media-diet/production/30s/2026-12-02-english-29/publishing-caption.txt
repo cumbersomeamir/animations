@@ -1,0 +1,7 @@
+Same AI. Five times faster? Amazon just unveiled a chip for faster AI answers. AI writes one token at a time. For every token, the chip must read all the model's weights. Memory beside the chip slows it down. Memory inside is far faster. Amazon's model jumped from over 400 to 2,200 tokens a second. One chip reads your prompt. The new chip writes the reply.
+
+Follow Media Diet for the physics behind the headlines.
+
+Amazon's Trainium3SR, unveiled 1 Dec 2026: Trainium3 handles prefill (reading the prompt) and a new SRAM-based chip handles decode (writing the reply), because decode has to read all of a model's weights for every token and even fast HBM limits that. Amazon's figures for its Ergo model: more than 400 output tokens/s on Trainium3 alone, up to 2,200 with Trainium3SR ("nearly 5x"). Limited preview. Illustration: generic paper models, not Amazon imagery.
+
+#AIchips #AWS #Semiconductors #MediaDiet

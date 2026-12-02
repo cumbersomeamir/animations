@@ -1,0 +1,50 @@
+[
+ {
+  "id": "V1",
+  "say": "Same AI. Five times faster?",
+  "duration": 2.285,
+  "words": 5
+ },
+ {
+  "id": "V2",
+  "say": "Amazon just unveiled a chip for faster AI answers.",
+  "duration": 3.343,
+  "words": 9
+ },
+ {
+  "id": "V3",
+  "say": "AI writes one token at a time.",
+  "duration": 1.81,
+  "words": 7
+ },
+ {
+  "id": "V4",
+  "say": "For every token, the chip must read all the model's weights.",
+  "duration": 3.268,
+  "words": 11
+ },
+ {
+  "id": "V5",
+  "say": "Memory beside the chip slows it down. Memory inside is far faster.",
+  "duration": 4.204,
+  "words": 12
+ },
+ {
+  "id": "V6",
+  "say": "Amazon's model jumped from over 400 to 2,200 tokens a second.",
+  "duration": 5.431,
+  "words": 11
+ },
+ {
+  "id": "V7",
+  "say": "One chip reads your prompt. The new chip writes the reply.",
+  "duration": 3.289,
+  "words": 11
+ },
+ {
+  "id": "V8",
+  "say": "Follow Media Diet for the physics behind the headlines.",
+  "duration": 3.123,
+  "words": 9
+ }
+]

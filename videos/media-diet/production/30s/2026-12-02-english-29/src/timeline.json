@@ -1,0 +1,191 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "Same AI. Five times faster?",
+   "cues": [
+    [
+     "SAME AI.",
+     "5× FASTER?"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 2.7,
+   "say": "Amazon just unveiled a chip for faster AI answers.",
+   "cues": [
+    [
+     "Amazon just unveiled a chip",
+     "for faster AI answers."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 6.4,
+   "say": "AI writes one token at a time.",
+   "cues": [
+    [
+     "AI writes one token at a time."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 8.55,
+   "say": "For every token, the chip must read all the model's weights.",
+   "cues": [
+    [
+     "For every token, the chip must",
+     "read all the model's weights."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 12.18,
+   "say": "Memory beside the chip slows it down. Memory inside is far faster.",
+   "cues": [
+    [
+     "Memory beside the chip",
+     "slows it down."
+    ],
+    [
+     "Memory inside",
+     "is far faster."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 16.74,
+   "say": "Amazon's model jumped from over 400 to 2,200 tokens a second.",
+   "cues": [
+    [
+     "Amazon's model jumped from",
+     "over 400 to 2,200 tokens a second."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 22.52,
+   "say": "One chip reads your prompt. The new chip writes the reply.",
+   "cues": [
+    [
+     "One chip reads your prompt."
+    ],
+    [
+     "The new chip writes the reply."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 26.15,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 2.62,
+   "beat": "frame 0 / thumbnail: extreme close-up of the SRAM decode chip in action — SRAM banks glowing cyan around a violet compute band, a stream of token tiles bursting up toward the lens; hook \"SAME AI. / 5× FASTER?\""
+  },
+  {
+   "id": "S2",
+   "in": 2.62,
+   "out": 6.32,
+   "beat": "the SRAM chip drops onto the mat at \"chip\" with a ring of light; \"Trainium3SR\" + Amazon 1 Dec 2026 chip"
+  },
+  {
+   "id": "S3",
+   "in": 6.32,
+   "out": 8.47,
+   "beat": "an answer builds one token tile at a time above the chip (Here · 's · the · quick · ans · wer); \"token ≈ a word piece\""
+  },
+  {
+   "id": "S4",
+   "in": 8.47,
+   "out": 12.1,
+   "beat": "cutaway of a conventional accelerator: for each token every HBM layer lights in a sweep and amber beads flood into the die before one token pops out; \"every token: read ALL weights\""
+  },
+  {
+   "id": "S5",
+   "in": 12.1,
+   "out": 14.27,
+   "beat": "close on an HBM stack and its bridge: amber beads queue and crawl; \"HBM · beside the chip\""
+  },
+  {
+   "id": "S6",
+   "in": 14.27,
+   "out": 16.66,
+   "beat": "close on the SRAM die: banks blaze, cyan beads zip short hops into the compute band; \"SRAM · inside the chip\""
+  },
+  {
+   "id": "S7",
+   "in": 16.66,
+   "out": 22.44,
+   "beat": "proof: two paper columns rise — 400+ (Trainium3 alone) and 2,200 (with Trainium3SR) tokens/s; \"400+ → 2,200 tokens/s\" + Amazon figures chip"
+  },
+  {
+   "id": "S8",
+   "in": 22.44,
+   "out": 26.07,
+   "beat": "payoff: a prompt card slides into Trainium3 (prefill), beads hand off to the SRAM chip, which streams the reply tokens out; \"Trainium3 reads the prompt\" → \"SRAM chip writes the reply\""
+  },
+  {
+   "id": "S9",
+   "in": 26.07,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "unveil": 4.24,
+  "tokStart": 6.84,
+  "wordpiece": 7.36,
+  "read": 10.45,
+  "weights": 11.53,
+  "beside": 12.58,
+  "slows": 13.3,
+  "inside": 14.82,
+  "faster": 15.8,
+  "n400": 18.82,
+  "n2200": 19.72,
+  "prompt": 23.06,
+  "handoff": 24.3,
+  "writes": 24.78,
+  "sign": 26.35
+ }
+}

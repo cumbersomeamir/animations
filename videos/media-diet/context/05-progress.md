@@ -565,3 +565,16 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   commits pushed from the RAM clone.
 - Unresolved: not yet watched or listened to by a human. Disk checkout /home/user/animations stays at 62dc6a7 (behind; ~9 MB free —
   never fetch into it). /dev/shm is wiped on restart: resume by re-cloning (sparse, blob-less) into RAM. Earlier outputs and caches untouched.
+
+## Checkpoint 2026-12-02 — english-29 / batch 29 (authorised 2 Dec; topic + sources recorded; rendering on disk)
+- Start state: container restarted (RAM empty, no caches anywhere); disk checkout /home/user/animations now at the remote tip b8c640d with
+  ~59 GB free → work directly in the disk checkout (the RAM-clone workflow and the "never fetch into the disk checkout" rule were for the
+  full-disk period). Batch 28 complete on the remote; nothing unfinished.
+- Dependencies reinstalled in production/30s/2026-12-02-english-29 (npm install; .cache/venv from build/requirements.txt + requests;
+  Kokoro files SHA-256 OK; Whisper medium downloaded). PyAV 19 breaks faster-whisper file decoding → decode with FFmpeg (QA already does).
+- Candidates (all 1 Dec 2026): Amazon Trainium3SR (aboutamazon.com) → chosen; NVIDIA Kyber Galaxy (no cooling figures; heat overlaps
+  english-27) and Insta360 Ace Pro 3 (no measurement) rejected. Record context/44; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: candidates A ("SAME AI. / 5× FASTER?", glowing SRAM chip hero) vs B ("THE CHIP / IS WAITING.", HBM accelerator) compared in
+  a 160-px phone grid → A (stronger subject separation, more specific mystery). Hook caption enlarged to ≤ 150 px / ≤ 720 px wide.
+- Script 75 words / 26.75 s (Whisper-exact). Scene: SRAM chip, HBM accelerator, beads, token tiles, proof chart, prompt hand-off, CTA.
+  Next: render (3 workers), chunk check, build, sheets, thumbnail, QA.md, push, attach.
