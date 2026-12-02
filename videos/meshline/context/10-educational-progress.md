@@ -146,3 +146,6 @@
 
 ## Production 2026-12-01-english-28 (English, why raising an antenna can bring a signal back): complete
 - See `41-production-30s-english28-01.md`; output sha256 `d50ae97ff105906b891734a609d780545cfea749015eba100bf91d9229d5e245`; thumbnail = frame-zero composition.
+
+## Production 2026-12-02-english-29 (English, how phones measure distance by timing radio): complete
+- See `42-production-30s-english29-01.md`; output sha256 `3864ffdbebcbc91e356a6d054198ecc8179e98448574958ece4ca878214d7350`; thumbnail = frame-zero composition (candidate A of two).

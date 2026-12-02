@@ -109,3 +109,6 @@
 
 ## Production 2026-12-01-english-28 (English, Fresnel-zone clearance: raising antennas; kept, never covered)
 - Done. Output `production/30s/2026-12-01-english-28/meshline-30s-english28-01.mp4`, sha256 `d50ae97f…e245`, plus a thumbnail equal to frame zero. The toolchain was rebuilt in a new container; the voice was verified identical. CTA format kept. Details are in `41-production-30s-english28-01.md`.
+
+## Production 2026-12-02-english-29 (English, Wi-Fi round-trip-time ranging; requested diffraction topic replaced as a repeat of batch 30 / english-28)
+- Done. Output `production/30s/2026-12-02-english-29/meshline-30s-english29-01.mp4`, sha256 `3864ffdb…7350`, plus a thumbnail equal to frame zero (winner of two candidates compared at 160 px in a phone grid, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `42-production-30s-english29-01.md`.

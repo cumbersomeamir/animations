@@ -283,6 +283,7 @@ This is reference for later rounds. **No automation has been created.** Each rou
 | 28 | 2026-11-29-english-26 | Why a sideways antenna can make someone harder to hear (polarization: cos² alignment, half at 45°, small leak at 90°; indoor reflections twist the wave; try turning your device), **English** + thumbnail | `production/30s/2026-11-29-english-26/meshline-30s-english26-01.mp4` |
 | 29 | 2026-11-30-english-27 | Why tap to pay only works when you almost touch (NFC ≤ 4 cm; inductive coils; near field rolls off 60 dB/decade, so each doubling leaves ~1/8; hold close over the mark), **English** + thumbnail | `production/30s/2026-11-30-english-27/meshline-30s-english27-01.mp4` |
 | 30 | 2026-12-01-english-28 | Why raising an antenna can bring a signal back (first Fresnel zone; ~1.8 m at mid-path over 100 m at 2.4 GHz; an edge on the line ≈ 6 dB; clear ~60%), **English** + thumbnail | `production/30s/2026-12-01-english-28/meshline-30s-english28-01.mp4` |
+| 31 | 2026-12-02-english-29 | How phones measure distance by timing radio (Wi-Fi RTT: round trip × speed of light; ~30 cm per ns; 20 ns there and back ≈ 3 m; three access points typically 1–2 m; peer Wi-Fi Aware with no other connectivity), **English** + thumbnail | `production/30s/2026-12-02-english-29/meshline-30s-english29-01.mp4` |
 
 ## Production notes 2026-11-15, batch english-18 (specific adjustments only; the standing briefs still apply)
 - **Topics now taken:** route breaks and rediscovery under mobility (20). Still unused planned titles: what 5G changes; how a phone picks a tower.
@@ -337,3 +338,9 @@ This is reference for later rounds. **No automation has been created.** Each rou
 ## Production notes 2026-12-01, batch english-28 (specific adjustments only; the standing briefs still apply)
 - **Topics now taken:** Fresnel-zone clearance / diffraction over an obstacle below the line of sight (30).
 - **New-container recovery:** rebuild the toolchain from `project/scripts/setup.sh` (plus af_bella and am_puck voices) and verify the voice against a prior line before scripting. Scene parts can be split back out of the last committed `src/*.mjs`.
+
+## Production notes 2026-12-02, batch english-29 (specific adjustments only; the standing briefs still apply)
+- **Topic rule applied:** "radio waves bend around a sharp edge" repeats 30 (knife-edge diffraction); replaced with Wi-Fi round-trip-time ranging (31).
+- **Topics now taken:** time of flight / Wi-Fi RTT ranging and positioning (31).
+- **Frame-zero candidates:** two candidates in one source (`FZ` switch), compared at 160 px among earlier thumbnails (`thumb_grid.py`); only the winner is exported.
+- **Framing:** also check the sheet's bottom edge (cam.y + 920/(60·z) ≤ 40).

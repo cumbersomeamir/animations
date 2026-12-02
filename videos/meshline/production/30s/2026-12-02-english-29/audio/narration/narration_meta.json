@@ -1,0 +1,77 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "How can two phones tell how far apart they are, with no internet?",
+   "file": "l1.wav",
+   "sr": 24000,
+   "duration": 3.765,
+   "end": 4.015
+  },
+  {
+   "id": "l2",
+   "start": 4.44,
+   "text": "They time a radio signal's round trip.",
+   "file": "l2.wav",
+   "sr": 24000,
+   "duration": 2.21,
+   "end": 6.65
+  },
+  {
+   "id": "l3",
+   "start": 7.075,
+   "text": "Radio moves at the speed of light, about thirty centimeters every nanosecond.",
+   "file": "l3.wav",
+   "sr": 24000,
+   "duration": 4.598,
+   "end": 11.673
+  },
+  {
+   "id": "l4",
+   "start": 12.098,
+   "text": "Twenty nanoseconds there and back means about three meters apart.",
+   "file": "l4.wav",
+   "sr": 24000,
+   "duration": 3.925,
+   "end": 16.023
+  },
+  {
+   "id": "l5",
+   "start": 16.448,
+   "text": "With three access points, Wi-Fi timing can place a phone within a meter or two.",
+   "file": "l5.wav",
+   "sr": 24000,
+   "duration": 4.706,
+   "end": 21.154
+  },
+  {
+   "id": "l6",
+   "start": 21.579,
+   "text": "So nearby phones can measure their distance, even offline.",
+   "file": "l6.wav",
+   "sr": 24000,
+   "duration": 3.429,
+   "end": 25.008
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline.",
+   "file": "l7.wav",
+   "sr": 24000,
+   "duration": 3.936,
+   "end": 29.55
+  }
+ ]
+}
