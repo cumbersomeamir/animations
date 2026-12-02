@@ -284,23 +284,23 @@ function update(t) {
     else { sr.dieMat.emissiveIntensity = 0.95 + 0.1 * Math.sin(t * 9); srLight.intensity = 2.2; srBeads(t, 1, 3.2); srRing.material.opacity = 0.35; tokStream(t, srTop, V3(0.04, 1, -0.38).normalize(), 6, 0.75, 0.1, 1.05, 0.72); } }
   if (id === 'S2') { const d = prog(t, sh('S2').in, E.unveil, (x) => x * x); sr.g.position.y = G + 0.45 * (1 - d); const k = prog(t, E.unveil, E.unveil + 0.6);
     srRing.material.opacity = 0.8 * k * (1 - 0.5 * prog(t, E.unveil + 0.6, E.unveil + 1.6)); srRing.scale.setScalar(1 + 0.25 * k); sr.dieMat.emissiveIntensity = 0.3 + 0.6 * k; srLight.intensity = 1.6 * k; srBeads(t, k, 2.2);
-    if (t > E.unveil + 0.3) tokStream(t, srTop, V3(0.04, 1, -0.38).normalize(), 6, 0.7, 0.1, 1.05, 0.72); }
+    if (t > E.unveil + 0.3) tokStream(t, srTop, V3(0.04, 1, -0.38).normalize(), 6, 0.7, 0.1, 1.05, 0.72 * prog(t, E.unveil + 0.3, E.unveil + 0.75)); }
   if (id === 'S3') { sr.dieMat.emissiveIntensity = 0.55; srLight.intensity = 1.0; srBeads(t, 0.6, 2.2);
     for (let i = 0; i < 6; i++) { const m = TOK[i]; const t0 = E.tokStart + i * 0.24; const k = prog(t, t0 - 0.12, t0 + 0.12, outBack); m.visible = t > t0 - 0.12; const row = Math.floor(i / 3), col = i % 3;
       const target = V3((col - 1) * 0.42, G + 0.98 - row * 0.22, SRZ); m.position.lerpVectors(srTop, target, clamp(k, 0, 1.1)); m.lookAt(camera.position); m.scale.setScalar(Math.max(0.001, clamp(k * 1.2) * 0.78)); } }
   if (id === 'S4') { const per = 1.15, t0 = sh('S4').in + 0.2; const ph = ((t - t0) % per + per) % per / per;   // one token per sweep
-    trn.stacks.forEach((st) => st.userData.layers.forEach((L, k) => { const lk = 1 - k / 7; L.material.emissiveIntensity = 1.4 * clamp(1 - Math.abs(ph * 1.25 - lk * 0.9) * 3.5); }));
-    hbBeads(t, 1, 0.9); trn.dieMat.emissiveIntensity = 0.25 + 0.5 * clamp((ph - 0.75) * 4);
-    const nTok = Math.max(0, Math.floor((t - t0) / per)); for (let i = 0; i < Math.min(nTok, 3); i++) { const m = TOK[i]; m.visible = true; const age = t - t0 - (i + 1) * per; m.position.set(0.0, G + 0.35 + Math.min(0.75, age * 1.4) + 0, TRZ + 0.05 + 0.12 * i); m.lookAt(camera.position); m.scale.setScalar(clamp(age * 5 + 0.2)); } }
+    trn.stacks.forEach((st) => st.userData.layers.forEach((L, k) => { const lk = 1 - k / 7; L.material.emissiveIntensity = 1.4 * clamp(1 - Math.abs(ph * 1.25 - lk * 0.9) * 3.5) * clamp(ph * 8); }));
+    hbBeads(t, 1, 0.9); const glow = ph > 0.75 ? clamp((ph - 0.75) * 4) : clamp(1 - ph / 0.15); trn.dieMat.emissiveIntensity = 0.25 + 0.5 * glow;   // smooth pulse as each token leaves
+    const nTok = Math.max(0, Math.floor((t - t0) / per)); for (let i = 0; i < Math.min(nTok, 3); i++) { const m = TOK[i]; m.visible = true; const age = t - t0 - (i + 1) * per; m.position.set(0.0, G + 0.35 + Math.min(0.75, age * 1.4) + 0, TRZ + 0.05 + 0.12 * i); m.lookAt(camera.position); m.scale.setScalar(Math.max(0.001, clamp(age * 5))); } }
   if (id === 'S5') { hbBeads(t, 1, 0.3); trn.stacks.forEach((st) => st.userData.layers.forEach((L, k) => (L.material.emissiveIntensity = 0.25 + 0.2 * Math.sin(t * 3 + k)))); trn.dieMat.emissiveIntensity = 0.1; }
-  if (id === 'S6') { const k = prog(t, E.inside - 0.3, E.inside + 0.3); sr.dieMat.emissiveIntensity = 0.5 + 0.6 * k; srLight.intensity = 1.8 * k; srBeads(t, 0.5 + 0.5 * k, 1.4 + 2.4 * k); }
+  if (id === 'S6') { const k = prog(t, E.inside - 0.3, E.inside + 0.3); sr.dieMat.emissiveIntensity = 0.5 + 0.6 * k; srLight.intensity = 1.8 * k; srBeads(t, 0.5 + 0.5 * k, 3.4); }
   if (id === 'S7') { VIS([chart, numA, numB, capA, capB], true); const a = prog(t, E.n400 - 0.35, E.n400 + 0.25, outC), b = prog(t, E.n2200 - 0.3, E.n2200 + 0.9, outC);
     const hA = 0.02 + 0.227 * a, hB = 0.02 + 1.25 * b; /* 1.25 units = 2,200 tokens/s (400 → 0.227) */ colA.scale.y = hA; colA.position.y = 0.05 + hA / 2; colB.scale.y = hB; colB.position.y = 0.05 + hB / 2;
     showLabel(numA, V3(3.3, G + 0.05 + hA + 0.22, 0.32), a); showLabel(numB, V3(4.3, G + 0.05 + hB + 0.25, 0.32), b); showLabel(capA, V3(3.3, G + 0.12, 0.6), 1); showLabel(capB, V3(4.3, G + 0.12, 0.6), 1); }
   if (id === 'S8') { const p = prog(t, E.prompt - 0.5, E.prompt + 0.45); promptCard.visible = p < 0.98; promptCard.position.set(lerp(-1.4, 0, smooth(p)), G + 0.55 - 0.32 * p, TRZ + 0.2); promptCard.rotation.set(0, 0.15 * (1 - p), 0); promptCard.scale.setScalar(1 - 0.4 * p);
     trn.dieMat.emissiveIntensity = 0.25 + 0.7 * prog(t, E.prompt, E.prompt + 0.3) * (1 - 0.6 * prog(t, E.handoff, E.handoff + 0.4)); hbBeads(t, prog(t, E.prompt, E.prompt + 0.3) * (1 - prog(t, E.handoff, E.handoff + 0.3)), 0.9);
     const h = prog(t, E.handoff - 0.15, E.handoff + 0.55); hoB.forEach((b, i) => { const u = clamp(h * 1.6 - i / hoB.length * 0.6); b.visible = u > 0 && u < 1; b.position.set(0.15 * Math.sin(i), G + 0.2 + 0.6 * Math.sin(Math.PI * u), lerp(TRZ + 0.3, SRZ - 0.2, u)); });
-    const w = prog(t, E.writes - 0.2, E.writes + 0.2); sr.dieMat.emissiveIntensity = 0.35 + 0.65 * w; srLight.intensity = 2 * w; srBeads(t, w, 3.0); if (w > 0.05) tokStream(t, srTop, V3(0.15, 1, -0.1).normalize(), 10, 1.3, 0.3, 1.6, 0.85); }
+    const w = prog(t, E.writes - 0.2, E.writes + 0.2); sr.dieMat.emissiveIntensity = 0.35 + 0.65 * w; srLight.intensity = 2 * w; srBeads(t, w, 3.0); if (w > 0.01) tokStream(t, srTop, V3(0.15, 1, -0.1).normalize(), 10, 1.3, 0.3, 1.6, 0.85 * w); }
   if (id === 'S9') sign.visible = true;
   bokeh.uniforms.focus.value = cam.focus; bokeh.uniforms.aperture.value = id === 'S1' ? 0.0016 : 0.0009; bokeh.uniforms.maxblur.value = 0.007;
   const sgu = prog(t, E.sign, E.sign + 0.45, outBack); sign.userData.hinge.rotation.x = -Math.PI / 2 * (1 - clamp(sgu, 0, 1.2));

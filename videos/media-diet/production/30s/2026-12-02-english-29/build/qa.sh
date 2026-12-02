@@ -30,7 +30,7 @@ rm -f .cache/qa_frames/*.png
 for i in $(seq 0 29); do t=$(python3 -c "print(f'{0.5 + $i:.2f}')"); ffmpeg -v error -y -ss "$t" -i "$OUT" -frames:v 1 ".cache/qa_frames/t${t}.png"; done
 "$VENV/bin/python" build/contact.py qa/contact-sheet-representative.jpg 6 170 $(ls .cache/qa_frames/t*.png | sort -V)
 rm -f .cache/qa_frames/*.png
-for c in 2.62 6.32 8.47 12.10 14.27 16.66 22.44 26.07; do f=$(python3 -c "print(round($c*30))"); for d in -2 -1 0 1 2; do n=$((f+d)); ffmpeg -v error -y -i "$OUT" -vf "select=eq(n\,$n)" -vsync 0 -frames:v 1 ".cache/qa_frames/cut${c}_f$(printf %03d $n).png"; done; done
+for c in 2.60 6.32 8.47 12.10 14.27 16.66 22.44 26.07; do f=$(python3 -c "print(round($c*30))"); for d in -2 -1 0 1 2; do n=$((f+d)); ffmpeg -v error -y -i "$OUT" -vf "select=eq(n\,$n)" -vsync 0 -frames:v 1 ".cache/qa_frames/cut${c}_f$(printf %03d $n).png"; done; done
 "$VENV/bin/python" build/contact.py qa/contact-sheet-boundaries.jpg 5 230 $(ls .cache/qa_frames/cut*.png | sort -V)
 ffmpeg -v error -y -i "$OUT" -vf "select=eq(n\,0)" -vsync 0 -frames:v 1 -q:v 2 qa/first-frame.jpg
 ffmpeg -v error -y -i "$OUT" -vf "select=eq(n\,899)" -vsync 0 -frames:v 1 -q:v 2 qa/last-frame.jpg
