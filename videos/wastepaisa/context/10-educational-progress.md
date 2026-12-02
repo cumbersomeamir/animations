@@ -811,6 +811,35 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   - Down To Earth 2023 (Shravasti SHG).
   - Episode record: `context/41-english-28-01.md`. No automation.
 
+## english-29 (2026-12-02-english-29) episode 01: COMPLETE (English)
+- **Topic kept (fresh):** brewers' spent grain dried and milled into flour for bakers. No earlier spent-grain, brewery or flour episode.
+  - Spine: can leftover beer grain sell again? A Bengaluru startup (Saving Grains) mills it into flour for bakers (Loafer & Co uses 5–30 %).
+    Brewing takes the sugar but leaves protein and fibre. It's about 80 % water, so it's dried, then milled. 100 kg wet → about 20 kg flour.
+  - Assumed day: 20 kg × ₹150 = ₹3,000 (revenue). Drying ₹1,000 + collection ₹300 + labour ₹800 + packing ₹200 + machines ₹200 = ₹2,500,
+    leaving about ₹500.
+- **Start state:** english-28 pushed (b4c3ac6); no active render; disk checked first (59 GB free).
+  - The container had restarted: the TTS/ASR toolchain and npm fonts were rebuilt, and the voice was verified bit-identical to english-28.
+- **Thumbnail (new procedure):**
+  - Two frame-zero candidates: A, split screen; B, one dominant split-window flour bag fed by a scoop of wet grain.
+  - Both were compared at 160 px in a phone grid with recent thumbnails. B won on silhouette and tonal separation.
+  - Only B was exported. The hook "THIS SELLS AGAIN?" is the largest yet.
+  - The opening scene pays off the promise: the flour side of the bag grows, then the next line names the flour business.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-02-english-29/wastepaisa-30s-english29-01.mp4`,
+  SHA-256 `c5f1e649de496ca34e519f388e69f9660d30522991b9dfb111ac897313ed312e`; thumbnail `wastepaisa-30s-english29-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.3 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 106.6–893.4, y 299.5–450.5; hook caption at frame 0.
+  - Timing within ±0.03 s.
+  - Vosk mean 0.967; Whisper differs only by city alias, plural and one function word.
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - The Better India 2023 (operator, buyer, 5–30 % substitution, grain free).
+  - Saving Grains site (₹199/kg atta).
+  - MDPI Foods 2025 (80 % moisture; ~30 % protein, 50 % fibre dry; sugars extracted).
+  - UCC review abstract.
+  - Episode record: `context/42-english-29-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

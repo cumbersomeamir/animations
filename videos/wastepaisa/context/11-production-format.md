@@ -182,6 +182,11 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     ICAR Indian Horticulture proof; assumed 200-bag crop with revenue vs profit). Captions now auto-shrink only above 790 px.
     Banana-trunk fibre extracted and sold to textile hubs (english-28; replaced a proposed pallet-to-planter topic that repeated hindi-04
     and was already rejected in english-20; Vikaspedia/NRLM operator, ICAR-NIRJAFT 2016 extractor; assumed day with revenue vs net).
+    Brewers' spent grain dried and milled into flour for bakers (english-29; fresh; Saving Grains/Loafer & Co via The Better India 2023,
+    MDPI Foods 2025; assumed day with revenue vs profit).
+  - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
+    recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
+    palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.
   - **Counters:** pop the final rounded figure (e.g. ≈3,000) instead of counting up, so no frame shows an invented exact number
     (english-16 '≈0 MILLION', english-19 '≈2,989').
   - **Never insert a `//` comment mid-line in scene code;** use `/* */` (english-14 and english-19 both broke a line this way).

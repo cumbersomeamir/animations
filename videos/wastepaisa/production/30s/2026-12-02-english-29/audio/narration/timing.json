@@ -1,0 +1,78 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 27.309,
+  "words": 72,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Can leftover beer grain sell again?",
+      "start": 0.1,
+      "phonemes": "kæn lˈɛftoʊvɚ bˈɪɹ ɡɹˈeɪn sˈɛl ɐɡˈɛn?",
+      "duration": 1.835,
+      "end": 1.935
+    },
+    {
+      "id": "L2",
+      "text": "A Bengaluru startup mills it into flour for bakers.",
+      "start": 2.25,
+      "phonemes": "ɐ bˈɛŋɡɐlˌʊɹɹuː stˈɑːɹɾʌp mˈɪlz ɪɾ ˌɪntʊ flˈaʊɚ fɔːɹ bˈeɪkɚz.",
+      "duration": 3.221,
+      "end": 5.471
+    },
+    {
+      "id": "L3",
+      "text": "Brewing takes the sugar but leaves protein and fibre.",
+      "tts": "Brewing takes the sugar but leaves protein and fiber.",
+      "start": 5.79,
+      "phonemes": "bɹˈuːɪŋ tˈeɪks ðə ʃˈʊɡɚ bˌʌt lˈiːvz pɹˈoʊtiːn ænd fˈaɪbɚ.",
+      "duration": 2.913,
+      "end": 8.703
+    },
+    {
+      "id": "L4",
+      "text": "It's about 80% water, so it's dried, then milled.",
+      "tts": "It's about eighty percent water, so it's dried, then milled.",
+      "start": 9.02,
+      "phonemes": "ɪts ɐbˌaʊt ˈeɪɾi pɚsˈɛnt wˈɔːɾɚ, sˌoʊ ɪts dɹˈaɪd, ðˈɛn mˈɪld.",
+      "duration": 3.243,
+      "end": 12.263
+    },
+    {
+      "id": "L5",
+      "text": "A hundred kilos of wet grain make about twenty kilos of flour.",
+      "start": 12.58,
+      "phonemes": "ɐ hˈʌndɹɪd kˈiːloʊz ʌv wˈɛt ɡɹˈeɪn mˌeɪk ɐbˌaʊt twˈɛnti kˈiːloʊz ʌv flˈaʊɚ.",
+      "duration": 4.043,
+      "end": 16.623
+    },
+    {
+      "id": "L6",
+      "text": "At ₹150 a kilo, that's ₹3,000 in sales.",
+      "tts": "At a hundred and fifty rupees a kilo, that's three thousand rupees in sales.",
+      "start": 16.94,
+      "phonemes": "æɾə hˈʌndɹɪd ænd fˈɪfti ɹˈuːpiːz ɐ kˈiːloʊ, ðæts θɹˈiː θˈaʊzənd ɹˈuːpiːz ɪn sˈeɪlz.",
+      "duration": 4.636,
+      "end": 21.576
+    },
+    {
+      "id": "L7",
+      "text": "After drying, collection, labour, packing and machines, about ₹500 is left.",
+      "tts": "After drying, collection, labor, packing and machines, about five hundred is left.",
+      "start": 21.89,
+      "phonemes": "ˈæftɚ dɹˈaɪɪŋ, kəlˈɛkʃən, lˈeɪbɚ, pˈækɪŋ ænd məʃˈiːnz, ɐbˌaʊt fˈaɪv hˈʌndɹɪd ɪz lˈɛft.",
+      "duration": 4.933,
+      "end": 26.823
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

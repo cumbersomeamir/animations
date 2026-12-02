@@ -1,0 +1,25 @@
+English intelligibility and timing evidence: wastepaisa-30s-english29-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 1.00 | onset plan 0.10 heard 0.09 | offset plan 1.94 heard 1.92 | heard: can leftover beer grain sell again
+   L2 word acc 1.00 | onset plan 2.25 heard 2.28 | offset plan 5.47 heard 5.46 | heard: a bengaluru startup mills it into flour for bakers
+   L3 word acc 1.00 | onset plan 5.79 heard 5.79 | offset plan 8.70 heard 8.70 | heard: brewing takes the sugar but leaves protein and fiber
+   L4 word acc 1.00 | onset plan 9.02 heard 9.02 | offset plan 12.26 heard 12.26 | heard: it's about eighty percent water so it's dried then milled
+   L5 word acc 0.92 | onset plan 12.58 heard 12.61 | offset plan 16.62 heard 16.63 | heard: one hundred kilos of wet grain make about twenty kilos of flour
+   L6 word acc 0.93 | onset plan 16.94 heard 16.97 | offset plan 21.58 heard 21.56 | heard: at one hundred and fifty rupees a kilo that's three thousand rupees in sales
+   L7 word acc 1.00 | onset plan 21.89 heard 21.89 | offset plan 26.82 heard 26.81 | heard: after drying collection labor packing and machines about five hundred is left
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.967; every onset/offset within 0.03 s of plan (full record in qa/asr-english-vosk.json)
+   Misses: "a hundred" -> "one hundred" (twice); the brand is out of vocabulary.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   can leftover beer grains sell again. A Bangalore startup mills it into flour for bakers. Brewing takes the sugar, but leaves protein and fiber. It's about 80% water, so it's dried, then milled. 100 kilos of wet grain make about 20 kilos of flour. At 150 rupees a kilo, that's 3,000 rupees in sales. After drying, collection, labor, packing in machines about 500 is left. Join Waste Pisa and put your scrap to use.
+   Differences: "Bengaluru" written as its older name "Bangalore", "grain" -> "grains", "and" -> "in"; the brand spelling. Vosk hears all three correctly.
+
+3) Draft-stage fix found by ASR: "about twenty of flour" was transcribed as "20 a flower"; reworded to "about twenty kilos of flour".
+   Toolchain note: the container restarted and the TTS/ASR stack was rebuilt; english-28's narration re-synthesised bit-identical.
+
+4) Levels (qa/loudness.txt, qa/clipping.txt): -15.0 LUFS integrated, true peak -1.3 dBFS, LRA 2.8 LU, sample peak -1.33 dBFS,
+   flat factor 0 (no clipped runs). The rustle, whoosh, gauge click, sack and bag thuds and pops all sit between lines (audio/cues.json).

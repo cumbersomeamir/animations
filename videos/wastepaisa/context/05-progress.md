@@ -19,7 +19,7 @@ open.
   `videos/wastepaisa/education/pilot-01/`. Status, QA and the next action are tracked in
   `context/10-educational-progress.md`.
 - 2026-11-02 onward: 30-second English/Hindi educational episodes under `videos/wastepaisa/production/30s/`, each logged in
-  context 10 with its own record (latest: english-28, 2026-12-01, `context/41-english-28-01.md`).
+  context 10 with its own record (latest: english-29, 2026-12-02, `context/42-english-29-01.md`).
 
 ## Next
 - Educational: see `context/10-educational-progress.md`.

@@ -1,0 +1,45 @@
+{
+ "sfx_cues": [
+  [
+   2.02,
+   "grain settles into the bag (after \"again\", before \"A Bengaluru\")"
+  ],
+  [
+   5.55,
+   "into the mash (between lines)"
+  ],
+  [
+   8.78,
+   "gauge appears (between lines)"
+  ],
+  [
+   12.34,
+   "sack lands (between lines)"
+  ],
+  [
+   16.7,
+   "flour bags land (between lines)"
+  ],
+  [
+   21.66,
+   "cost bar appears (between lines)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.41",
+  "input_tp": "-3.09",
+  "input_lra": "1.90",
+  "input_thresh": "-27.87",
+  "output_i": "-15.21",
+  "output_tp": "-1.50",
+  "output_lra": "1.90",
+  "output_thresh": "-25.64",
+  "normalization_type": "dynamic",
+  "target_offset": "0.21"
+ }
+}
