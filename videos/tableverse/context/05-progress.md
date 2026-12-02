@@ -425,7 +425,35 @@ settings, script, sources: 26-episode-stop-that-train.md.
 - QA fixes: "Boing! Saved!" → "Bonk! Saved by the cushions!"; stronger frame 0 (train further out, closer two-level
   framing); brake-snap close-up with the lever flying off.
 
+## 2026-12-02 batch english-29 — "Only 7 Guests?" (delivered)
+Brief (verbatim essentials), active-work/duplicate/disk checks, topic decision, thumbnail comparison, history table,
+script, sources: 27-episode-only-7-guests.md.
+- Session check first: no job active; batch 28 complete on the remote (56892c1, MP4 + thumbnail; tree clean); no
+  2026-12-02-english-29 path locally or remotely; disk 26 GB free (frames stream into ffmpeg).
+- Topic decision: proposal "three raccoons × five stepping stones = 15" = batch 23's three groups of five and
+  feedback-01's equal groups → materially different verified subject: reading a pictogram key (England NC Y2 statutory
+  pictograms + notes "many-to-one correspondence … simple ratios 2, 5, 10"; Y3 statutory + notes "simple scales";
+  CCSS 3.MD.B.3 scaled picture graphs): 7 balloons, each means 5 guests → 7 × 5 = 35. Differs from batch 28 in core
+  question, setting (raccoon party vs playroom train set) and mechanism (pictogram key vs tiling). Kept: raccoons,
+  birthday cake, a rolling (giant) cake. Fresh truthful thumbnail.
+- Thumbnail: candidates A (close Rocco + tiny cake, "ONLY 7 GUESTS?", 156 px) and B (chart + small Rocco, "HOW MANY
+  GUESTS?", 124 px) compared in a 160 px phone grid beside the last four thumbnails and measured (cap height 16.3 vs
+  12.9 px at 160 px; subject area 13.5 % vs 2.8 %; luma Δ 69 after darkening the fur) → A exported only; the grid stays
+  in the session scratchpad, not the repo. The opening shot pulls back from the thumbnail to the chart.
+- Creative: cut-paper raccoon chef Rocco + party-hat guests + chart balloons + tiny/giant cakes (src/raccoon.mjs);
+  pull-back reveal; key close-up; balloons pop on the beat and 5 guests tumble into each column (5 … 35); sign
+  7 × 5 = 35; comic stare and gulp; the giant cake rolls in; candles, horn, confetti; D-major score at 75 bpm (24-frame
+  beat, because the counted words run 19–22 frames); qa/cut_check.py takes the beat length as an argument.
+- Commands: see production/30s/2026-12-02-english-29/README.md (render ≈ 80 s).
+- Paths: production/30s/2026-12-02-english-29/ — tableverse-30s-english29-01.mp4 (sha256 d1577a0c14b0ec1d9bc53661e073a0b23e0806cc252dc74986989aea870940f1) +
+  tableverse-30s-english29-01-thumbnail.png (= frame 0, candidate A); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p, AAC 48 kHz, full decode of the final file 0 errors, −17.1 LUFS,
+  −2.2 dBTP; whole-file ASR matches the script; nine window ASR cuts match; VO stem silent in all 16 gaps; captions
+  x 114–886 / y 294–450; all 9 planned cuts are hard cuts on the 24-frame grid (16–101×), no unplanned jump cuts;
+  thumbnail = decoded frame 0 (PSNR 36.6 dB); columns of 5 checked on contact sheet + 51 frames + stills.
+  Machine-only listening; frame-based viewing; no OCR in this session.
+
 ## Unresolved / next
-- Await user review of english20-01 … english28-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–28 each repeated covered maths; replacements are documented in context/18–26. Any next brief must also differ
-  from batch 28's area/toy-train subject (core question, setting, mechanism).
+- Await user review of english20-01 … english29-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–29 each repeated covered maths; replacements are documented in context/18–27. Any next brief must also differ
+  from batch 29's pictogram-key/raccoon-party subject (core question, setting, mechanism).

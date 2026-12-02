@@ -1,0 +1,4 @@
+thumbnail vs decoded MP4 frame 0: mean abs diff per RGB channel [1.59 2.09 2.28] / 255; PSNR 36.6 dB
+winner (candidate A) at full size: subject (Rocco + tiny cake) covers 13.5% of the frame; subject luma 139 vs surround 209 (difference 69/255)
+headline: 156 px Fredoka 700, cap height 110 px = 16.3 px at 160 px wide (candidate B: 124 px, 12.9 px); deep #160A64 on #FFFDF8 16.4:1, purple #911FF9 on #FFFDF8 5.5:1
+phone-grid comparison (160 x 284 tiles beside the four previous thumbnails): A chosen over B (subject area 13.5% vs 2.8%, larger hook); only A is exported
