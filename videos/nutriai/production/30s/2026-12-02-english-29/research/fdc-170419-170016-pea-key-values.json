@@ -1,0 +1,115 @@
+{
+ "source": "FoodData_Central_sr_legacy_food_json_2021-10-28.zip (sha256 789240d42d51640b931782310403c415eb4aa03383d8f0a52f6315db80f96bc7), https://fdc.nal.usda.gov/download-datasets",
+ "extracted": "2026-12-02 (bulk file downloaded 2026-11-18)",
+ "foods": [
+  {
+   "fdcId": 170016,
+   "ndbNumber": 11312,
+   "description": "Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Sugars, total including NLEA": {
+     "amount": 5.0,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Carbohydrate, by difference": {
+     "amount": 13.6,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Energy": {
+     "amount": 322,
+     "unit": "kJ",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 80.0,
+     "unit": "g",
+     "dataPoints": 105
+    },
+    "Protein": {
+     "amount": 5.22,
+     "unit": "g",
+     "dataPoints": 95
+    },
+    "Starch": {
+     "amount": 4.17,
+     "unit": "g",
+     "dataPoints": 3
+    },
+    "Fiber, total dietary": {
+     "amount": 4.5,
+     "unit": "g",
+     "dataPoints": 7
+    },
+    "Vitamin C, total ascorbic acid": {
+     "amount": 18.0,
+     "unit": "mg",
+     "dataPoints": 77
+    }
+   },
+   "portions": [
+    {
+     "modifier": "package",
+     "gramWeight": 284.0
+    },
+    {
+     "modifier": "cup",
+     "gramWeight": 134.0
+    }
+   ]
+  },
+  {
+   "fdcId": 170419,
+   "ndbNumber": 11304,
+   "description": "Peas, green, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy": {
+     "amount": 81.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Carbohydrate, by difference": {
+     "amount": 14.4,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Sugars, total including NLEA": {
+     "amount": 5.67,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Protein": {
+     "amount": 5.42,
+     "unit": "g",
+     "dataPoints": 7
+    },
+    "Vitamin C, total ascorbic acid": {
+     "amount": 40.0,
+     "unit": "mg",
+     "dataPoints": 1
+    },
+    "Water": {
+     "amount": 78.9,
+     "unit": "g",
+     "dataPoints": 10
+    },
+    "Fiber, total dietary": {
+     "amount": 5.7,
+     "unit": "g",
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup",
+     "gramWeight": 145.0
+    }
+   ]
+  }
+ ]
+}

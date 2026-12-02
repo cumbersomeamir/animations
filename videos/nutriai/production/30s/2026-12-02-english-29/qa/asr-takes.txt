@@ -1,0 +1,21 @@
+T0.wav Frozen peas, but still sweet. How?
+    [('Frozen', 0.0, 0.3), ('peas,', 0.3, 0.58), ('but', 0.82, 0.88), ('still', 0.88, 1.1), ('sweet.', 1.1, 1.4), ('How?', 1.82, 1.96)]
+T1.wav It's a race against the clock.
+    [("It's", 0.0, 0.16), ('a', 0.16, 0.2), ('race', 0.2, 0.38), ('against', 0.38, 0.68), ('the', 0.68, 0.9), ('clock.', 0.9, 1.06)]
+T2.wav Once picked, the sugar in a pea starts turning into starch.
+    [('Once', 0.0, 0.22), ('picked,', 0.22, 0.54), ('the', 0.92, 1.04), ('sugar', 1.04, 1.24), ('in', 1.24, 1.48), ('a', 1.48, 1.54), ('pea', 1.54, 1.8), ('starts', 1.8, 2.0), ('turning', 2.0, 2.36), ('into', 2.36, 2.56), ('starch.', 2.56, 2.94)]
+T3.wav Up to 40 % can change in a few hours, even in the fridge.
+    [('Up', 0.0, 0.12), ('to', 0.12, 0.24), ('40', 0.24, 0.5), ('%', 0.5, 1.02), ('can', 1.02, 1.22), ('change', 1.22, 1.5), ('in', 1.5, 1.78), ('a', 1.78, 1.82), ('few', 1.82, 1.96), ('hours,', 1.96, 2.32), ('even', 2.8, 3.08), ('in', 3.08, 3.2), ('the', 3.2, 3.3), ('fridge.', 3.3, 3.52)]
+T4.wav A quick blanch stops the enzymes that steal flavor, and freezing pauses the change.
+    [('A', 0.0, 0.06), ('quick', 0.06, 0.22), ('blanch', 0.22, 0.64), ('stops', 0.64, 0.96), ('the', 0.96, 1.2), ('enzymes', 1.2, 1.38), ('that', 1.38, 1.86), ('steal', 1.86, 2.08), ('flavor,', 2.08, 2.52), ('and', 3.16, 3.22), ('freezing', 3.22, 3.46), ('pauses', 3.46, 3.94), ('the', 3.94, 4.3), ('change.', 4.3, 4.6)]
+T5.wav Nutrition barely changes, about 80 calories per 100 grams, frozen or fresh.
+    [('Nutrition', 0.0, 0.26), ('barely', 0.26, 0.76), ('changes,', 0.76, 1.24), ('about', 1.92, 2.06), ('80', 2.06, 2.34), ('calories', 2.34, 2.72), ('per', 2.72, 3.08), ('100', 3.08, 3.38), ('grams,', 3.38, 3.76), ('frozen', 4.12, 4.36), ('or', 4.36, 4.82), ('fresh.', 4.82, 5.12)]
+T6.wav Sweetness is about timing.
+    [('Sweetness', 0.0, 0.38), ('is', 0.38, 0.6), ('about', 0.6, 0.8), ('timing.', 0.8, 1.1)]
+T0.wav Frozen peas, but still sweet. How?
+T1.wav It's a race against the clock.
+T2.wav Once picked, the sugar in a pea starts turning into starch.
+T3.wav Up to 40 percent can change in a few hours, even in the fridge.
+T4.wav A quick blanch stops the enzymes that steal flavor, and freezing pauses the change.
+T5.wav Nutrition barely changes about 80 calories per hundred grams frozen or fresh
+T6.wav Sweetness is about timing.

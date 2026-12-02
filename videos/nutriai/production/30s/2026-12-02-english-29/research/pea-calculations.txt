@@ -1,0 +1,11 @@
+Frozen peas: figures used (2026-12-02). Inputs: USDA SR Legacy per 100 g (research/fdc-170419-170016-pea-key-values.json, research/sr28-pea-rows.txt).
+
+                         raw (FDC 170419)   frozen, unprepared (FDC 170016)
+Energy, kcal             81                 77            -> "about eighty calories per hundred grams, frozen or fresh" ("81 kcal" / "77 kcal")
+Water, g                 78.9 (n 10)        80.0 (n 105)
+Protein, g               5.42 (n 7)         5.22 (n 95)
+Sugars, total, g         5.67               5.00          (not shown; both calculated or imputed, n = 0)
+Vitamin C, mg            40.0 (n 1)         18.0 (n 77)   (not shown: one raw sample vs 77 frozen; not comparable enough to claim)
+-> energy within 5 % ("nutrition barely changes" refers to the energy/macronutrient profile shown; the video does not claim every nutrient is equal)
+
+Sweetness claims are taken from the cited sources, not calculated: up to 40 % of the sugar converts to starch within a few hours after picking, even refrigerated (Illinois Extension); blanching stops enzyme actions that cause loss of flavour, colour and texture; green peas are blanched 1 1/2 minutes (NCHFP). "Freezing pauses the change" = processing arrests respiration (Rickman et al. 2007) and freezing keeps the blanched peas until use.

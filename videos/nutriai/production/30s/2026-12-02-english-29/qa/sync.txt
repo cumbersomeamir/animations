@@ -1,0 +1,30 @@
+Frozen peas,                 caption   0.20s  speech   0.00s  diff +0.20
+but still sweet?             caption   0.97s  speech   0.72s  diff +0.25
+How?                         caption   2.00s  speech   2.02s  diff -0.02
+It's a race                  caption   2.77s  speech   2.84s  diff -0.07
+against the clock.           caption   3.13s  speech   3.14s  diff -0.01
+Once picked,                 caption   4.63s  speech   4.78s  diff -0.15
+the sugar in a pea           caption   5.60s  speech   5.50s  diff +0.10
+starts turning into starch.  caption   6.47s  speech   6.38s  diff +0.09
+Up to 40% can change         caption   8.33s  speech   8.32s  diff +0.01
+in a few hours,              caption   9.80s  speech   9.82s  diff -0.02
+even in the fridge.          caption  11.20s  speech  11.04s  diff +0.16
+A quick blanch               caption  12.63s  speech  12.58s  diff +0.05
+stops the enzymes            caption  13.23s  speech  13.18s  diff +0.05
+that steal flavour,          caption  13.97s  speech  14.00s  diff -0.03
+and freezing                 caption  15.77s  speech  15.66s  diff +0.11
+pauses the change.           caption  16.07s  speech  16.06s  diff +0.01
+Nutrition barely changes:    caption  18.17s  speech  18.60s  diff -0.43
+about 80 calories            caption  20.13s  speech  20.16s  diff -0.03
+per 100 g,                   caption  20.93s  speech  20.80s  diff +0.13
+frozen or fresh.             caption  22.37s  speech  22.30s  diff +0.07
+Sweetness is                 caption  24.03s  speech  24.24s  diff -0.21
+about timing.                caption  24.60s  speech  24.60s  diff +0.00
+Track your nutrition         caption  26.63s  speech  26.20s  diff +0.43
+with CalMeter                caption  27.27s  speech  27.20s  diff +0.07
+22 of 24 caption lines within ±0.25 s of the spoken word (base.en word timestamps)
+
+Voice-stem check (build/voice.wav, 10 ms RMS, speech = above -40 dBFS):
+  Nutrition barely changes: caption 18.17s  stem onset 18.19s (silence 17.89-18.19s)  diff -0.02
+  Track your nutrition     caption 26.63s  stem onset 26.64s (silence 25.60-26.64s)  diff -0.01
+  (base.en collapsed 'Nutrition' to a zero-length word at 18.60 s, and stretched 'Track' back over the pause before the CTA)

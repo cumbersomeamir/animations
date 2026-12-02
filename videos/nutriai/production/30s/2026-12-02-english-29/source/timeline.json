@@ -1,0 +1,366 @@
+{
+ "_doc": "CalMeter English 30 s english-29 (batch 29, 2026-12-02): why frozen peas can stay sweet, 'FROZEN BUT SWEET?'. Requested topic kept: peas appeared only in english-14 (edamame vs peas, protein/fat per 100 g); post-harvest sugar loss, blanching/freezing and taste vs nutrition were never covered (context/44). Sources: University of Illinois Extension (Peas): sweetness deteriorates rapidly; sugar turns to starch even under refrigeration, as much as 40 % in a few hours; National Center for Home Food Preservation (Blanching Vegetables): blanching stops enzyme actions that cause loss of flavor, green peas 1 1/2 min; Rickman, Barrett & Bruhn 2007 (J Sci Food Agric 87:930): processing arrests respiration; USDA SR Legacy FDC 170419 raw peas 81 kcal / 100 g vs FDC 170016 frozen 77 kcal. Ice-crystal hook (winner of two frame-0 candidates), sugar->starch pea cutaway, fridge sweetness meter, blanch pot + freeze, nutrition bowls + timing payoff; captions 80 px in y 280-460. 30 fps, 900 frames. Caption frames from the take pauses (voice RMS) plus ASR word times (qa/asr-takes.txt).",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 2.75
+  },
+  {
+   "id": "T2",
+   "at": 4.6
+  },
+  {
+   "id": "T3",
+   "at": 8.3
+  },
+  {
+   "id": "T4",
+   "at": 12.6
+  },
+  {
+   "id": "T5",
+   "at": 18.15
+  },
+  {
+   "id": "T6",
+   "at": 24.0
+  },
+  {
+   "id": "T9",
+   "at": 26.6
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 56,
+   "lines": [
+    [
+     "Frozen peas,",
+     6
+    ],
+    [
+     "but still sweet?",
+     29
+    ]
+   ]
+  },
+  {
+   "in": 57,
+   "out": 80,
+   "lines": [
+    [
+     "How?",
+     60
+    ]
+   ]
+  },
+  {
+   "in": 81,
+   "out": 130,
+   "lines": [
+    [
+     "It's a race",
+     83
+    ],
+    [
+     "against the clock.",
+     94
+    ]
+   ]
+  },
+  {
+   "in": 137,
+   "out": 166,
+   "lines": [
+    [
+     "Once picked,",
+     139
+    ]
+   ]
+  },
+  {
+   "in": 167,
+   "out": 238,
+   "lines": [
+    [
+     "the sugar in a pea",
+     168
+    ],
+    [
+     "starts turning into starch.",
+     194
+    ]
+   ]
+  },
+  {
+   "in": 248,
+   "out": 334,
+   "lines": [
+    [
+     "Up to 40% can change",
+     250
+    ],
+    [
+     "in a few hours,",
+     294
+    ]
+   ]
+  },
+  {
+   "in": 335,
+   "out": 372,
+   "lines": [
+    [
+     "even in the fridge.",
+     336
+    ]
+   ]
+  },
+  {
+   "in": 377,
+   "out": 418,
+   "lines": [
+    [
+     "A quick blanch",
+     379
+    ],
+    [
+     "stops the enzymes",
+     397
+    ]
+   ]
+  },
+  {
+   "in": 419,
+   "out": 470,
+   "lines": [
+    [
+     "that steal flavour,",
+     419
+    ]
+   ]
+  },
+  {
+   "in": 471,
+   "out": 535,
+   "lines": [
+    [
+     "and freezing",
+     473
+    ],
+    [
+     "pauses the change.",
+     482
+    ]
+   ]
+  },
+  {
+   "in": 543,
+   "out": 600,
+   "lines": [
+    [
+     "Nutrition barely changes:",
+     545
+    ]
+   ]
+  },
+  {
+   "in": 602,
+   "out": 668,
+   "lines": [
+    [
+     "about 80 calories",
+     604
+    ],
+    [
+     "per 100 g,",
+     628
+    ]
+   ]
+  },
+  {
+   "in": 669,
+   "out": 712,
+   "lines": [
+    [
+     "frozen or fresh.",
+     671
+    ]
+   ]
+  },
+  {
+   "in": 719,
+   "out": 775,
+   "lines": [
+    [
+     "Sweetness is",
+     721
+    ],
+    [
+     "about timing.",
+     738
+    ]
+   ]
+  },
+  {
+   "in": 797,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     799
+    ],
+    [
+     "with CalMeter",
+     818
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "clock": 84,
+  "dive": 128,
+  "sugar": 168,
+  "starch": 194,
+  "whipBC": 240,
+  "fridge": 250,
+  "drain": 262,
+  "hours": 294,
+  "k40": 258,
+  "whipCD": 372,
+  "blanch": 379,
+  "enz": 397,
+  "knock": 410,
+  "freeze": 473,
+  "pause": 490,
+  "frostWipe": 536,
+  "bowls": 545,
+  "k80": 610,
+  "timing": 721,
+  "cta": 784,
+  "ctaWord": 830,
+  "sClock": 96,
+  "sSugar": 170,
+  "sStarch": 196,
+  "sDrain": 266,
+  "sTick40": 330,
+  "sBubble": 380,
+  "sKnock": 412,
+  "sFreeze": 474,
+  "sPause": 520,
+  "sThud": 556,
+  "sTick80": 716,
+  "sChime": 760,
+  "sBoing": 850
+ },
+ "sfx": [
+  {
+   "ev": "sClock",
+   "type": "ticks",
+   "dur": 1.0,
+   "gain": -33
+  },
+  {
+   "ev": "dive",
+   "type": "whoosh",
+   "dur": 0.6,
+   "gain": -28
+  },
+  {
+   "ev": "sSugar",
+   "type": "sprinkle",
+   "dur": 0.5,
+   "gain": -33
+  },
+  {
+   "ev": "sStarch",
+   "type": "patter",
+   "dur": 0.6,
+   "gain": -34
+  },
+  {
+   "ev": "whipBC",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sDrain",
+   "type": "pour",
+   "dur": 0.8,
+   "gain": -35
+  },
+  {
+   "ev": "sTick40",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "whipCD",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sBubble",
+   "type": "popping",
+   "dur": 1.0,
+   "gain": -35
+  },
+  {
+   "ev": "sKnock",
+   "type": "boing",
+   "gain": -32
+  },
+  {
+   "ev": "sFreeze",
+   "type": "crack",
+   "gain": -30
+  },
+  {
+   "ev": "sPause",
+   "type": "chime",
+   "gain": -32
+  },
+  {
+   "ev": "frostWipe",
+   "type": "swish",
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "ev": "sThud",
+   "type": "thud",
+   "gain": -30
+  },
+  {
+   "ev": "sTick80",
+   "type": "tick",
+   "gain": -29
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -30
+  },
+  {
+   "ev": "cta",
+   "type": "swish",
+   "dur": 0.7,
+   "gain": -26
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "no foley lands on a spoken number: the 40 % tick follows 'hours', the 80-calorie tick follows 'fresh.'"
+}
