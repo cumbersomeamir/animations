@@ -578,3 +578,16 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   a 160-px phone grid → A (stronger subject separation, more specific mystery). Hook caption enlarged to ≤ 150 px / ≤ 720 px wide.
 - Script 75 words / 26.75 s (Whisper-exact). Scene: SRAM chip, HBM accelerator, beads, token tiles, proof chart, prompt hand-off, CTA.
   Next: render (3 workers), chunk check, build, sheets, thumbnail, QA.md, push, attach.
+
+## Checkpoint 2026-12-02 — english-29 / batch 29 delivered (produced on disk)
+- production/30s/2026-12-02-english-29/media-diet-30s-english29-01.mp4 (SHA-256 8cee3f42d87f64a1ddc3dae2bf4f113e5fd55def074f945ffdea5cc5e0da0dde,
+  24.0 MB, CRF 20) + thumbnail-english29-01.jpg (= frame 0 = frame-zero candidate A; B not exported); record context/44; context/11 log
+  row → delivered; QA.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.1 LUFS /
+  −2.0 dBTP; captions y 357–590, x 184–895; labels y 1341–1478; 0 violations; caption↔speech 10/10; Whisper 1.0 full + per line; 14 chunk
+  starts continuous; full-frame spike scan clean; contact sheets inspected (JPEG previews).
+- Commands (in production/30s/2026-12-02-english-29): `TMPDIR=<scratch>/tmp bash build/render_chunks.sh …` (3 workers) →
+  `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english29-01.png` → JPEG q2. Candidate renders:
+  `src/index.html?hook=A|B` (scratch copy of thumb.mjs with the query string).
+- Unresolved: not yet watched or listened to by a human. Caches (node_modules, .cache/venv, .cache/models) now live in this episode
+  folder (git-ignored); a container restart clears them again. Earlier outputs untouched.

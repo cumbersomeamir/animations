@@ -40,8 +40,8 @@ Feedback applied ("more powerful, trendy … not hit or miss"): the hottest hard
 - The opening scene pays the promise off: the same chip keeps writing tokens through S1–S2, the label names it (Trainium3SR), and the
   proof at 16.7–22.4 s shows the 5× with Amazon's numbers.
 
-## Story and pacing (9 shots, cuts on caption boundaries)
-0–2.62 hook (as above) → 2.62–6.32 the SRAM chip settles onto the mat at "chip", a ring of light, "Trainium3SR" + "Amazon · 1 Dec 2026 ·
+## Story and pacing (9 shots, cuts on caption boundaries; the first cut moved from 2.62 to 2.60 s so the hook never vanishes before it)
+0–2.60 hook (as above) → 2.60–6.32 the SRAM chip settles onto the mat at "chip", a ring of light, "Trainium3SR" + "Amazon · 1 Dec 2026 ·
 illustration" → 6.32–8.47 an answer builds one token tile at a time (Here · 's · the · quick · ans · wer), "token ≈ a word piece" →
 8.47–12.10 conventional accelerator: per token, every HBM layer lights in a sweep and amber beads flood into the die before one token pops
 out, "every token: read ALL weights" → 12.10–14.27 close on an HBM stack and bridge, beads queue and crawl, "HBM · beside the chip" →
@@ -71,5 +71,12 @@ faster-whisper 1.1.1, numpy 2.5.3, pillow 12.3.0, plus requests for the Whisper 
 downloaded). PyAV 19 is incompatible with faster-whisper 1.1.1's file decoding — irrelevant for QA, which already decodes with FFmpeg
 and passes arrays. Root disk ~56 GB free; frames and encode on disk; scratch in the session scratchpad.
 
-## QA / limits
-(filled in at delivery; details in the output folder's QA.md)
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 8cee3f42d87f64a1ddc3dae2bf4f113e5fd55def074f945ffdea5cc5e0da0dde (24.0 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.1 LUFS / −2.0 dBTP; captions ink y 357–590,
+x 184–895; labels x 202–877, y 1341–1478; 0 violations; caption↔speech 10/10; Whisper 1.0 full pass and per line; 14 chunk starts
+continuous; full 900-frame spike scan clean. Thumbnail = frame 0 = candidate A as JPEG (SHA-256 d8c6bd14…7646), mean abs diff vs
+encoded frame 0 = 2.68/255. Cuts 2.60 · 6.32 · 8.47 · 12.10 · 14.27 · 16.66 · 22.44 · 26.07 s.
+Fixes: hook width cap; framing passes; chart scaling bug; spike-scan fixes (smooth pulses, first cut moved to 2.60 s, grow-in tokens,
+constant bead speed) with chunks 60–179, 240–479, 720–779 re-rendered; V7 reworded ("ship" → "chip").
+Limits: Amazon's own figures for its own model; illustrative chips and tokens; not yet watched or listened to by a human.

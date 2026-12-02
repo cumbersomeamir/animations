@@ -1,0 +1,152 @@
+[
+ {
+  "line": "V1",
+  "text": "SAME AI. / 5× FASTER?",
+  "cue": [
+   0.0,
+   2.6
+  ],
+  "speech": [
+   0.074,
+   2.282
+  ],
+  "lead_s": 0.074,
+  "tail_s": 0.318,
+  "ok": true
+ },
+ {
+  "line": "V2",
+  "text": "Amazon just unveiled a chip / for faster AI answers.",
+  "cue": [
+   2.62,
+   6.3
+  ],
+  "speech": [
+   2.721,
+   5.997
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.303,
+  "ok": true
+ },
+ {
+  "line": "V3",
+  "text": "AI writes one token at a time.",
+  "cue": [
+   6.32,
+   8.45
+  ],
+  "speech": [
+   6.42,
+   8.161
+  ],
+  "lead_s": 0.1,
+  "tail_s": 0.289,
+  "ok": true
+ },
+ {
+  "line": "V4",
+  "text": "For every token, the chip must / read all the model's weights.",
+  "cue": [
+   8.47,
+   12.08
+  ],
+  "speech": [
+   8.586,
+   11.767
+  ],
+  "lead_s": 0.116,
+  "tail_s": 0.313,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "Memory beside the chip / slows it down.",
+  "cue": [
+   12.1,
+   14.245
+  ],
+  "speech": [
+   12.202,
+   14.078
+  ],
+  "lead_s": 0.102,
+  "tail_s": 0.167,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "Memory inside / is far faster.",
+  "cue": [
+   14.265,
+   16.64
+  ],
+  "speech": [
+   14.452,
+   16.329
+  ],
+  "lead_s": 0.187,
+  "tail_s": 0.311,
+  "ok": true
+ },
+ {
+  "line": "V6",
+  "text": "Amazon's model jumped from / over 400 to 2,200 tokens a second.",
+  "cue": [
+   16.66,
+   22.42
+  ],
+  "speech": [
+   16.761,
+   22.12
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.3,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "One chip reads your prompt.",
+  "cue": [
+   22.44,
+   24.06
+  ],
+  "speech": [
+   22.54,
+   23.92
+  ],
+  "lead_s": 0.1,
+  "tail_s": 0.14,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "The new chip writes the reply.",
+  "cue": [
+   24.08,
+   26.05
+  ],
+  "speech": [
+   24.236,
+   25.758
+  ],
+  "lead_s": 0.156,
+  "tail_s": 0.292,
+  "ok": true
+ },
+ {
+  "line": "V8",
+  "text": "Follow Media Diet for the / physics behind the headlines.",
+  "cue": [
+   26.07,
+   29.573
+  ],
+  "speech": [
+   26.203,
+   29.227
+  ],
+  "lead_s": 0.133,
+  "tail_s": 0.346,
+  "ok": true
+ }
+]

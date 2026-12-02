@@ -1,0 +1,89 @@
+{
+ "engine": "faster-whisper 1.1.1, model Systran/faster-whisper-medium (int8, CPU), language=en",
+ "transcript_full_pass": "Same AI, five times faster. Amazon just unveiled a chip for faster AI answers. AI writes one token at a time. For every token, the chip must read all the model's weights. Memory beside the chip slows it down. Memory inside is far faster. Amazon's model jumped from over 400 to 2,200 tokens a second. One chip reads your prompt. The new chip writes the reply. Follow Media Diet for the physics behind the headlines. You",
+ "recall_full_pass": 1.0,
+ "lines": [
+  {
+   "id": "V1",
+   "window": [
+    0.05,
+    2.33
+   ],
+   "transcript": "Same AI, five times faster.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V2",
+   "window": [
+    2.7,
+    6.04
+   ],
+   "transcript": "Amazon just unveiled a chip for faster AI answers.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V3",
+   "window": [
+    6.4,
+    8.21
+   ],
+   "transcript": "AI writes one token at a time.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V4",
+   "window": [
+    8.55,
+    11.82
+   ],
+   "transcript": "For every token, the chip must read all the model's weights.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V5",
+   "window": [
+    12.18,
+    16.38
+   ],
+   "transcript": "Memory beside the chip slows it down, memory inside is far faster.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V6",
+   "window": [
+    16.74,
+    22.17
+   ],
+   "transcript": "Amazon's model jumped from over 400 to 2,200 tokens a second.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V7",
+   "window": [
+    22.52,
+    25.81
+   ],
+   "transcript": "One chip reads your prompt, the new chip writes the reply.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V8",
+   "window": [
+    26.15,
+    29.27
+   ],
+   "transcript": "Follow Media Diet for the physics behind the headlines.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  }
+ ],
+ "transcript": "Same AI, five times faster. Amazon just unveiled a chip for faster AI answers. AI writes one token at a time. For every token, the chip must read all the model's weights. Memory beside the chip slows it down, memory inside is far faster. Amazon's model jumped from over 400 to 2,200 tokens a second. One chip reads your prompt, the new chip writes the reply. Follow Media Diet for the physics behind the headlines.",
+ "recall_overall": 1.0
+}
