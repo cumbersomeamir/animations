@@ -4,6 +4,68 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-02 (english-29, batch 29): "₹99 to cancel?": an app can't charge a one-way cancellation fee
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at d679cc8
+  - **no batch-29 folder or file locally or remotely**; no render active; disk 26 GB free
+- **Topic:** the proposed employer-keeps-degree question **is episode 15** (same question; frame zero was a degree
+  behind a locked drawer).
+  - Replaced by online-order cancellation fees (E-Commerce Rules 2020 r.4(8)).
+  - The IRDAI moratorium was considered but its official text wasn't retrievable.
+  - Record: `context/episodes/2026-12-02-english29-cancellation-fee.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail are committed.
+
+### Verified facts (details: `production/30s/2026-12-02-english-29/notes/LEGAL-SOURCES.md`)
+- **Consumer Protection (E-Commerce) Rules 2020** (G.S.R. 462(E), DoCA PDF sha256 3012b37f…3bd0c):
+  - r.4(8) no cancellation charges on consumers unless similar charges are borne by the entity when it cancels
+    unilaterally
+  - r.4(4) a grievance officer is appointed and displayed; r.4(5) acknowledge within 48 h, redress within a month
+  - r.3(1)(b) "e-commerce entity" = the platform, not marketplace sellers
+- **Amendments:** 2021 (r.4(1) only) and 2026 (in force 1 Jan 2027; r.4(8) untouched; r.4(5) keeps 48 h) were read.
+
+### Creative decisions
+- **Thumbnail A/B (new brief):**
+  - Two frame-zero candidates were rendered (`VARIANT=A|B node render.cjs thumb …`).
+  - Compared at 160×284 in a 3×2 grid with the episode 25–28 thumbnails (viewed ×3) and measured.
+  - **A won** (navy phone, red CANCEL ORDER button, ₹99 tag in front; subject RMS contrast 0.267 vs 0.153; strong
+    dark silhouette).
+  - Only A is exported; B stays in scratch. The scratch grid is
+    `/tmp/claude-0/-home-user-animations/26c71293-3026-5150-a819-735137bad454/scratchpad/cand29/grid160_x3.png`
+    (not committed).
+- **Big hook:** ≈150 px over two lines (y≈294–555); the thumbnail chip is at y 590.
+- **Opening payoff:** tap → FEE ₹99 toast.
+- **Then:**
+  - INDIA / E-COMMERCE RULES stamp
+  - a balance: one-way fee ✕ → the app's ₹99 levels it ✓ → ⇄ (SAME BOTH WAYS)
+  - a policy card with a magnifier on "APP CANCELS ₹0" (CHECK BOTH WAYS)
+  - an envelope to the GRIEVANCE OFFICER plus a 48h clock (WITHIN 48 HOURS)
+  - unchanged CTA
+- **Narration:** 24.5 s of speech.
+  - l7 was rephrased twice: TTS turned "Charged to" and "Charged a" into "Charge to", so the line became "Got that
+    fee? …".
+  - l9 (48 hours) was added to fill a silent gap with a verified practical fact.
+- **Mix gain:** 6.3 dB (the pre-render mix measured −15.3 LUFS at 7.0 dB).
+- **Stills fix:** the lighting-pool gradient left a hard edge at y 600; it is now full-frame.
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-02-english-29/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand29 candA.png; VARIANT=B node render.cjs thumb $S/cand29 candB.png
+node render.cjs thumb .. courtlens-30s-english29-01-thumbnail.png      # = A (default)
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build29 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english29-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english29-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english29-01.mp4 ../courtlens-30s-english29-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Next
+- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+
 ## Round 2026-12-01 (english-28, batch 28): "Salary: cash only?": cash wages are legal; the wage slip and the 7th are not optional
 
 ### Status
