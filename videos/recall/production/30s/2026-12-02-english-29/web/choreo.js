@@ -59,7 +59,7 @@ export function makeChoreo(tl) {
         else if (t <= e) { const u = E.in((t - a) / (e - a)); s.chuck = G + O * (1 - u); s.ring = PC.ringRest + G; s.open = 1 - u; }
         else { const u = E.io(clamp((t - e) / (f - e))); s.chuck = G * (1 - u); s.ring = PC.ringRest + G * (1 - u); s.open = 0; }
         s.lead = TIP0 + G; s.glowRetainer = 0.7 * win(t, C.rubber - 0.05, 22.8, 0.2, 0.1); s.glowSpring = 0.5 * win(t, C.spring7 - 0.1, 22.8, 0.2, 0.1); s.tipGlow = 0.6; s.halo = 0.4; break; }
-      case 'payoff': { s.lead = TIP0 + G; s.tipGlow = 0.9; s.halo = 0.6; s.sliver = seg(t, C.sliver - 0.25, C.sliver + 0.1); s.glowRing = 0.35 * win(t, C.short - 0.1, C.sliver, 0.2, 0.3); s.gapGlow = win(t, C.short - 0.1, C.sliver, 0.25, 0.3); break; }
+      case 'payoff': { s.lead = TIP0 + G; s.tipGlow = 0.9; s.halo = 0.6; s.sliver = seg(t, C.sliver - 0.25, C.sliver + 0.1) * (1 - 0.18 * seg(t, C.sliver + 0.2, C.sliver + 0.5) * (0.5 + 0.5 * Math.cos((t - C.sliver - 0.2) * 7))); s.glowRing = 0.35 * win(t, C.short - 0.1, C.sliver, 0.2, 0.3); s.gapGlow = win(t, C.short - 0.1, C.sliver, 0.25, 0.3); break; }
       default: break;
     }
     return s;
@@ -105,7 +105,7 @@ export function makeChoreo(tl) {
       case 'giant_press': return mixC(prof(0.3, 11.5, 1.5), prof(0.4, 10.8, 1.45), ee);
       case 'giant_open': return mixC({ pos: g(4.6, 2.0, 5.4), target: g(0.4, 0.55, 0), fov: 36 }, { pos: g(4.3, 1.9, 5.0), target: g(0.5, 0.55, 0), fov: 36 }, ee);
       case 'giant_return': return mixC(prof(-0.6, 17.5, 1.9), prof(-0.6, 16.8, 1.85), ee);
-      case 'payoff': return mixC(prof(0.2, 7.5, 1.0), prof(PC.tipX1 + 0.4, 7.5, 1.0), seg(t, C.travel + 0.35, C.sliver - 0.15, E.io));
+      case 'payoff': return mixC(prof(0.2, 7.5, 1.0), prof(PC.tipX1 + 0.4, 7.5 - 1.4 * seg(t, C.sliver - 0.15, 26.45, E.io), 1.0), seg(t, C.travel + 0.35, C.sliver - 0.15, E.io));   // slow push-in after the move
       case 'cafe_cta': return { pos: V(0.0, 1.72, 2.4).lerp(V(0.02, 1.82, 2.8), ee), target: V(-0.02, 1.36, -0.35).lerp(V(0.0, 1.4, -0.42), ee), fov: 46 };
       default: return { pos: V(0, 1.5, 1.5), target: V(0, 1.2, 0), fov: 35 };
     }

@@ -1,0 +1,208 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.6,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 0.946,
+      "text": "One click. How?",
+      "words": 3,
+      "words_per_s": 3.35,
+      "voice_over_bed_db": 19.9
+    },
+    {
+      "id": "l02",
+      "start": 2.6,
+      "end": 5.241,
+      "text": "Each click feeds out the same tiny length of lead.",
+      "words": 10,
+      "words_per_s": 3.79,
+      "voice_over_bed_db": 18.8
+    },
+    {
+      "id": "l03",
+      "start": 5.7,
+      "end": 7.546,
+      "text": "Inside, little jaws grip the lead.",
+      "words": 6,
+      "words_per_s": 3.25,
+      "voice_over_bed_db": 18.5
+    },
+    {
+      "id": "l04",
+      "start": 7.95,
+      "end": 11.025,
+      "text": "A spring pulls them back into a ring that squeezes them shut.",
+      "words": 12,
+      "words_per_s": 3.9,
+      "voice_over_bed_db": 18.8
+    },
+    {
+      "id": "l05",
+      "start": 11.4,
+      "end": 15.396,
+      "text": "Click: jaws, ring and lead slide forward until the ring hits a stop.",
+      "words": 13,
+      "words_per_s": 3.25,
+      "voice_over_bed_db": 16.2
+    },
+    {
+      "id": "l06",
+      "start": 15.75,
+      "end": 18.477,
+      "text": "The jaws keep going, spring open and let go.",
+      "words": 9,
+      "words_per_s": 3.3,
+      "voice_over_bed_db": 16.7
+    },
+    {
+      "id": "l07",
+      "start": 18.9,
+      "end": 22.549,
+      "text": "A rubber grip holds the lead while the spring pulls the jaws back.",
+      "words": 13,
+      "words_per_s": 3.56,
+      "voice_over_bed_db": 16.2
+    },
+    {
+      "id": "l08",
+      "start": 23.0,
+      "end": 25.357,
+      "text": "That short ring travel is the sliver you get.",
+      "words": 9,
+      "words_per_s": 3.82,
+      "voice_over_bed_db": 16.9
+    },
+    {
+      "id": "l09",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 84,
+  "speech_s": 24.47,
+  "overall_words_per_s": 2.8,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.44,
+      "beat": 0.88,
+      "sfx": "knock (frame-0 hook)"
+    },
+    {
+      "t": 0.72,
+      "beat": 1.44,
+      "sfx": "ring stops, jaws spring open"
+    },
+    {
+      "t": 1.58,
+      "beat": 3.16,
+      "sfx": "ring home: grip restored"
+    },
+    {
+      "t": 2.15,
+      "beat": 4.3,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.78,
+      "beat": 5.56,
+      "sfx": "caf\u00e9 pencil clicks"
+    },
+    {
+      "t": 5.25,
+      "beat": 10.5,
+      "sfx": "cut to the giant clutch (ends before l03)"
+    },
+    {
+      "t": 6.47,
+      "beat": 12.94,
+      "sfx": "jaws tag"
+    },
+    {
+      "t": 8.04,
+      "beat": 16.08,
+      "sfx": "spring tag"
+    },
+    {
+      "t": 8.23,
+      "beat": 16.46,
+      "sfx": "spring tugs the jaws into the ring"
+    },
+    {
+      "t": 9.48,
+      "beat": 18.96,
+      "sfx": "ring tag"
+    },
+    {
+      "t": 12.0,
+      "beat": 24.0,
+      "sfx": "jaws, ring and lead slide forward"
+    },
+    {
+      "t": 14.82,
+      "beat": 29.64,
+      "sfx": "ring hits the stop"
+    },
+    {
+      "t": 15.99,
+      "beat": 31.98,
+      "sfx": "jaws keep going"
+    },
+    {
+      "t": 17.07,
+      "beat": 34.14,
+      "sfx": "jaws spring open, release the lead"
+    },
+    {
+      "t": 19.03,
+      "beat": 38.06,
+      "sfx": "rubber grip tag"
+    },
+    {
+      "t": 20.87,
+      "beat": 41.74,
+      "sfx": "spring pulls the jaws back"
+    },
+    {
+      "t": 22.1,
+      "beat": 44.2,
+      "sfx": "ring home: jaws grip again"
+    },
+    {
+      "t": 23.56,
+      "beat": 47.12,
+      "sfx": "ring travel"
+    },
+    {
+      "t": 24.48,
+      "beat": 48.96,
+      "sfx": "sliver"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.51,
+  "voice_gain": 1.0
+}

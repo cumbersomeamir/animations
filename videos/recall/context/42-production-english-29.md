@@ -77,10 +77,18 @@ Same verified wording as E13–E28: "Download Recall to turn your study material
 
 ## Progress
 - 2026-12-02: topic kept; sources verified; two frame-0 candidates (B chosen); narration; scene + choreography; preview passes; mix
-  −14.6 LUFS, −1.6 dBTP, voice +16.2…+19.9 dB; checkpoint pushed; full render.
+  −14.6 LUFS, −1.6 dBTP, voice +16.2…+19.9 dB; checkpoint pushed; full render (all checks passed); one motion fix via partial
+  re-render; final QA passed; committed and pushed.
 
 ## QA summary (verification results; details in the output folder's qa/QA.md)
-- (filled in after the full render)
+- Final MP4 sha256 `69934728…5572`, 9,060,616 bytes; thumbnail sha256 `6889c88a…c13e`.
+- 25/25 automated checks pass; narration sync (all 9 lines within 0.1 ms) and caption sync (12 groups, 0.00–0.06 s) pass.
+- H.264 High 1080x1920 yuv420p 30 fps, 900 decoded frames, video/audio/container 30.000000 s, full decode clean; AAC-LC 48 kHz stereo.
+- −14.6 LUFS, −1.5 dBTP, LRA 2.0, 0 clipped samples; ASR WER 0.0; pill captions y 342–465, frame-0 hook y 354–591 (deliberately large).
+- Thumbnail: two candidates compared at 160 px; B exported; frame 0 = thumbnail (pill rows excluded: mean abs diff 1.46/255); final
+  thumbnail re-checked at 160 px beside E27/E28.
+- Motion fix: the payoff ended on a 1.77 s near-static hold (slow push-in + sliver pulse added); partial re-render of frames 730–793,
+  neighbours md5-identical, re-mux, QA re-run → longest static run 20 frames.
 
 ## Publishing caption
 `production/30s/2026-12-02-english-29/publishing-caption.txt` (from `script.json`; exact transcript + illustration note + 3 sources +

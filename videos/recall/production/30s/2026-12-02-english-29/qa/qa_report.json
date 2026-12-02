@@ -1,0 +1,429 @@
+{
+  "file": "production/30s/2026-12-02-english-29/recall-30s-english29-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "2215315"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "191537"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 9060616,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 2.0,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8341931700706482,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "One click how. Each click feeds out the same tiny length of lead. Inside, little jaws grip the lead. A spring pulls them back into a ring that squeezes them shut. Click, jaws, ring, and lead slide forward until the ring hits a stop. The jaws keep going, spring open, and let go. A rubber grip holds the lead while the spring pulls the jaws back. That short-ring travel is the sliver you get. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "One",
+        "t": 0.0
+      },
+      {
+        "w": "click",
+        "t": 0.2
+      },
+      {
+        "w": "how.",
+        "t": 0.44
+      },
+      {
+        "w": "Each",
+        "t": 2.28
+      },
+      {
+        "w": "click",
+        "t": 2.76
+      },
+      {
+        "w": "feeds",
+        "t": 2.98
+      },
+      {
+        "w": "out",
+        "t": 3.28
+      },
+      {
+        "w": "the",
+        "t": 3.5
+      },
+      {
+        "w": "same",
+        "t": 3.64
+      },
+      {
+        "w": "tiny",
+        "t": 3.9
+      },
+      {
+        "w": "length",
+        "t": 4.26
+      },
+      {
+        "w": "of",
+        "t": 4.7
+      },
+      {
+        "w": "lead.",
+        "t": 4.8
+      },
+      {
+        "w": "Inside,",
+        "t": 5.72
+      },
+      {
+        "w": "little",
+        "t": 6.32
+      },
+      {
+        "w": "jaws",
+        "t": 6.46
+      },
+      {
+        "w": "grip",
+        "t": 6.62
+      },
+      {
+        "w": "the",
+        "t": 6.92
+      },
+      {
+        "w": "lead.",
+        "t": 7.1
+      },
+      {
+        "w": "A",
+        "t": 7.98
+      },
+      {
+        "w": "spring",
+        "t": 8.0
+      },
+      {
+        "w": "pulls",
+        "t": 8.22
+      },
+      {
+        "w": "them",
+        "t": 8.5
+      },
+      {
+        "w": "back",
+        "t": 8.76
+      },
+      {
+        "w": "into",
+        "t": 9.0
+      },
+      {
+        "w": "a",
+        "t": 9.24
+      },
+      {
+        "w": "ring",
+        "t": 9.42
+      },
+      {
+        "w": "that",
+        "t": 9.64
+      },
+      {
+        "w": "squeezes",
+        "t": 9.88
+      },
+      {
+        "w": "them",
+        "t": 10.36
+      },
+      {
+        "w": "shut.",
+        "t": 10.54
+      },
+      {
+        "w": "Click,",
+        "t": 11.46
+      },
+      {
+        "w": "jaws,",
+        "t": 11.82
+      },
+      {
+        "w": "ring,",
+        "t": 12.62
+      },
+      {
+        "w": "and",
+        "t": 12.96
+      },
+      {
+        "w": "lead",
+        "t": 13.0
+      },
+      {
+        "w": "slide",
+        "t": 13.18
+      },
+      {
+        "w": "forward",
+        "t": 13.44
+      },
+      {
+        "w": "until",
+        "t": 13.84
+      },
+      {
+        "w": "the",
+        "t": 14.2
+      },
+      {
+        "w": "ring",
+        "t": 14.32
+      },
+      {
+        "w": "hits",
+        "t": 14.48
+      },
+      {
+        "w": "a",
+        "t": 14.76
+      },
+      {
+        "w": "stop.",
+        "t": 14.9
+      },
+      {
+        "w": "The",
+        "t": 15.78
+      },
+      {
+        "w": "jaws",
+        "t": 15.82
+      },
+      {
+        "w": "keep",
+        "t": 16.02
+      },
+      {
+        "w": "going,",
+        "t": 16.28
+      },
+      {
+        "w": "spring",
+        "t": 17.06
+      },
+      {
+        "w": "open,",
+        "t": 17.2
+      },
+      {
+        "w": "and",
+        "t": 17.52
+      },
+      {
+        "w": "let",
+        "t": 17.82
+      },
+      {
+        "w": "go.",
+        "t": 17.96
+      },
+      {
+        "w": "A",
+        "t": 18.96
+      },
+      {
+        "w": "rubber",
+        "t": 18.96
+      },
+      {
+        "w": "grip",
+        "t": 19.14
+      },
+      {
+        "w": "holds",
+        "t": 19.48
+      },
+      {
+        "w": "the",
+        "t": 19.76
+      },
+      {
+        "w": "lead",
+        "t": 20.04
+      },
+      {
+        "w": "while",
+        "t": 20.26
+      },
+      {
+        "w": "the",
+        "t": 20.8
+      },
+      {
+        "w": "spring",
+        "t": 20.92
+      },
+      {
+        "w": "pulls",
+        "t": 21.16
+      },
+      {
+        "w": "the",
+        "t": 21.5
+      },
+      {
+        "w": "jaws",
+        "t": 21.74
+      },
+      {
+        "w": "back.",
+        "t": 21.9
+      },
+      {
+        "w": "That",
+        "t": 22.98
+      },
+      {
+        "w": "short",
+        "t": 23.12
+      },
+      {
+        "w": "-ring",
+        "t": 23.32
+      },
+      {
+        "w": "travel",
+        "t": 23.54
+      },
+      {
+        "w": "is",
+        "t": 23.8
+      },
+      {
+        "w": "the",
+        "t": 24.34
+      },
+      {
+        "w": "sliver",
+        "t": 24.48
+      },
+      {
+        "w": "you",
+        "t": 24.76
+      },
+      {
+        "w": "get.",
+        "t": 24.94
+      },
+      {
+        "w": "Download",
+        "t": 25.16
+      },
+      {
+        "w": "Recall",
+        "t": 26.6
+      },
+      {
+        "w": "to",
+        "t": 27.14
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.9
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.6
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 212.57595825195312,
+    "right": 867.4240417480469,
+    "top": 341.5,
+    "bottom": 590.58
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 1.229,
+    "min_frame_diff": 0.0,
+    "longest_static_run_frames": 20,
+    "max_frame_diff": 86.57,
+    "max_diff_at_s": 26.467
+  },
+  "luma_min_mean_max": [
+    28.7,
+    59.5,
+    117.2
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}
