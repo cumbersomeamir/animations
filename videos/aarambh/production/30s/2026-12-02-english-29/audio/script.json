@@ -1,0 +1,49 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {},
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "A gust can tip a glider. Buzzards recover by twisting their wingtips.",
+   "tts": "A gust can tip a glider. Buzzards recover by twisting their wingtips."
+  },
+  {
+   "id": "S2",
+   "start": 4.65,
+   "text": "Wilbur Wright asked: how can a stiff wing twist?",
+   "tts": "Wilbur Wright asked: how can a stiff wing twist?"
+  },
+  {
+   "id": "S3",
+   "start": 7.45,
+   "text": "He pressed an empty box at two corners. The other two moved: one up, one down.",
+   "tts": "He pressed an empty box at two corners. The other two moved: one up, one down."
+  },
+  {
+   "id": "S4",
+   "start": 12.95,
+   "text": "Wings built like that box could warp: the side angled up lifts, leveling the machine.",
+   "tts": "Wings built like that box could warp: the side angled up lifts, leveling the machine."
+  },
+  {
+   "id": "S5",
+   "start": 18.25,
+   "text": "They tested it on a kite, then gliders at Kitty Hawk.",
+   "tts": "They tested it on a kite, then gliders at Kitty Hawk."
+  },
+  {
+   "id": "S6",
+   "start": 21.6,
+   "text": "Lesson: test big ideas on something small.",
+   "tts": "Lesson: test big ideas on something small."
+  },
+  {
+   "id": "S7",
+   "start": 27.1,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

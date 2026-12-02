@@ -444,3 +444,18 @@ Changes to the recipe above:
 - **Hook motion timing:** a portrait light sweep keyed to a name that is spoken after the hard cut never shows. Key hook motion to words spoken before the cut.
 
 - 30 (2026-12-01, english-28): Louis Pasteur and the swan-neck flask, "WHY DID IT STAY CLEAR?" (replaces a second Percy Spencer episode, suggested again): boiled broth still spoiled, many said life arose in it; is it the air, or the dust in it? he boiled broth in a flask with a long, bent neck; air could still get in but dust settled in the bend; the broth stayed clear (the real flask, Wellcome); snap the neck off and in a day or two it spoiled; lesson: to find a real cause, separate the suspects (Pasteur, lecture of 19 May 1861; Wellcome Collection; Nadar portrait). Record: `42-production-30s-english28-01.md`
+
+## English-29 notes, 2026-12-02
+- **George de Mestral suggested again** (with a ready-made frame-0 idea): episode 03 covered him, so the brief's rule ("a materially different verified subject … including a fresh truthful thumbnail") applied. Replaced with the Wright brothers' wing warping, with its own thumbnail.
+- **Thumbnail art direction workflow:**
+  - render two frame-0 candidates from the same code (`--candidates`);
+  - grid them at 160 px wide beside the last four episodes;
+  - measure subject-region luminance spread;
+  - pick the one that reads at feed size and promises the payoff; record the decision in `qa/thumbnail_candidates.txt` (+ `qa/thumbnail_phone_grid.png`);
+  - make the hook animate the winner.
+- **What reads at 160 px:** a dark silhouette against a bright field beats a mid-tone object on dark green. Thin subjects (a glider seen edge-on) vanish, so show surfaces (a camera from below). Crop portraits to face and collar. One round of revision made both candidates far stronger; the first round should not be the last.
+- **Simple 3D without libraries:** project points with roll/yaw/pitch and perspective, build quads, sort by depth (painter's algorithm). A twist about the long axis (box) or a spanwise warp (wings) is one angle per section. Keep warp small at large scales, or the tips turn into spikes.
+- **Source wording matters:** the Smithsonian says Wilbur "pressed down on opposite corners", not "twisted the box". The patent gives the lift mechanism verbatim ("the side … presenting the larger angle of incidence will tend to lift").
+- **Incoming pages need content during the push** (again): the kite now starts as the push begins.
+
+- 31 (2026-12-02, english-29): the Wright brothers and wing warping, "THE TWIST THAT FLEW" (replaces a second George de Mestral episode, suggested again; thumbnail chosen from two candidates at phone-grid size): a gust can tip a glider, buzzards recover by twisting their wingtips; how can a stiff wing twist? Wilbur pressed an empty box at two corners, the other two moved one up, one down; wings built like that box could warp, the side angled up lifts and levels the machine (their patent); tested on a kite, then gliders at Kitty Hawk (real 1902 photo); lesson: test big ideas on something small (Wilbur to Chanute 1900; Smithsonian; US 821,393). Record: `43-production-30s-english29-01.md`

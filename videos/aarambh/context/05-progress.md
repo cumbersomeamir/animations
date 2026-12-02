@@ -236,3 +236,13 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
 - **Open:** a human listen ("Snap" may sound like "snapped").
 - **Read first next time:** 25 (incl. both addenda), then 11 and 42.
+
+## 2026-12-02: english-29 #01 (English; tenth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 28 was complete and pushed (`50b16e0`; its MP4 hash on the remote matches record 42); no batch-29 folder existed; 58 GB free disk; the environment survived (CTA md5 unchanged).
+- **Topic replacement:** George de Mestral (suggested, with a burr frame-0 idea) is episode 03's subject, so, per the brief, the episode uses a materially different subject with a fresh thumbnail: the Wright brothers' wing warping. Reasoning in 43.
+- **Thumbnail:** two frame-0 candidates (A box, B glider silhouette) were compared at phone-grid size beside the last four episodes; B won and only B was exported (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`). The hook animates the same glider.
+- `videos/aarambh/production/30s/2026-12-02-english-29/aarambh-30s-english29-01.mp4` (sha256 `57c10c1e0087fc7ed17eb5976e9ad05f7eb2eb46a6f94577358bb8846c96312d`) and thumbnail = frame 0 (sha256 `8dd4398fcb93c30d86ee813c807058435b5118f84a48ca14de5518056e6eeb55`).
+  - Story: the glider tipped by a gust and levelled by twisted tips → STIFF, "?" → the box pressed at two corners (1899) → their patent drawing; the box opens into warping wings; "lifts", LEVEL → the kite (1899), the real 1902 Kitty Hawk photo → lesson "test it small first" → Aarambh CTA.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`.
+- **Open:** a human listen.
+- **Read first next time:** 25 (incl. both addenda), then 11 and 43.

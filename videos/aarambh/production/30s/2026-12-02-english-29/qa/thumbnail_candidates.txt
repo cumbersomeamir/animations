@@ -1,0 +1,13 @@
+Thumbnail / frame-0 candidates, compared at phone-grid size (160 px wide, qa/thumbnail_phone_grid.png, beside the last four episodes).
+
+candidate A: subject-region luminance mean 129.8, sd 51.7 (tonal separation inside the subject area); surround mean 84.0
+candidate B: subject-region luminance mean 148.7, sd 73.4 (tonal separation inside the subject area); surround mean 137.2
+headline: "THE TWIST / THAT FLEW", Inter 800 up to 150 px on 1080 -> cap height about 16 px at 160 px wide (readable); same words and placement in both candidates
+
+decision: B (wing). Reasons:
+- one dominant subject with a bold dark silhouette against a bright sky field; the strongest tonal separation at 160 px (sd above);
+- it reads as flight at a glance, so it promises the payoff ("THAT FLEW"); A reads as a box and needs the story to explain it;
+- it stands apart from the last four thumbnails in the grid (all deep green with paper prints);
+- the hook can animate exactly this glider (a gust tips it further, the warped tips level it), so the opening pays off the thumbnail.
+A is kept only as the comparison render (build/cand, not exported); the box appears in the story (scene 3) instead.
+exported thumbnail = frame 0 of the final render = candidate B (mean abs difference vs the candidate B render 0.42/255).
