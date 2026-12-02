@@ -11,15 +11,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 S = json.load(open(os.path.join(HERE, "script.json")))
 L = {l["id"]: l["text"] for l in S["lines"]}
 SOURCES = [
-    ("Stanley Works (E. C. Rutty), US Patent 3,942,738, Coilable rule", "https://patents.google.com/patent/US3942738A/en"),
-    ("Milwaukee Electric Tool, US Patent 11,092,418, spiral spring retraction system", "https://patents.google.com/patent/US11092418B2/en"),
-    ("Cooper Brands, US Patent 7,555,845, Automatic locking tape measure", "https://patents.google.com/patent/US7555845B2/en"),
+    ("Pentel, US Patent 4,140,408, Push type mechanical pencil", "https://patents.google.com/patent/US4140408A/en"),
+    ("Kotobuki, US Patent 4,386,865, Automatic sharp pencil", "https://patents.google.com/patent/US4386865A/en"),
+    ("Kotobuki, US Patent 4,714,365, Mechanical pencil", "https://patents.google.com/patent/US4714365A/en"),
 ]
 text = "\n\n".join([
     L["l01"],
     " ".join(L[k] for k in ("l02", "l03", "l04", "l05", "l06", "l07", "l08")),
     L["l09"],
-    "The tape measure is a simplified model; designs vary (some brake the reel, some put the spring beside it), and sizes and speeds are illustrative.",
+    "The pencil is a simplified cut-away (proportions compressed, the lead steps exaggerated); chucks have two, three or more jaws depending on the maker.",
     "Sources:\n" + "\n".join(f"{t}: {u}" for t, u in SOURCES),
     "#howitworks #engineering #everydayscience",
 ]) + "\n"
