@@ -1,0 +1,473 @@
+{
+ "fps": 30,
+ "frames": 900,
+ "duration": 30.0,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l01",
+   "start": 0.05
+  },
+  {
+   "id": "l02",
+   "start": 2.6
+  },
+  {
+   "id": "l03",
+   "start": 5.7
+  },
+  {
+   "id": "l04",
+   "start": 7.95
+  },
+  {
+   "id": "l05",
+   "start": 11.4
+  },
+  {
+   "id": "l06",
+   "start": 15.75
+  },
+  {
+   "id": "l07",
+   "start": 18.9
+  },
+  {
+   "id": "l08",
+   "start": 23.0
+  },
+  {
+   "id": "l09",
+   "start": 26.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook_giant",
+   "t0": 0,
+   "t1": 2.4
+  },
+  {
+   "id": "cafe_react",
+   "t0": 2.4,
+   "t1": 5.5
+  },
+  {
+   "id": "giant_jaws",
+   "t0": 5.5,
+   "t1": 7.8
+  },
+  {
+   "id": "giant_ring",
+   "t0": 7.8,
+   "t1": 11.2
+  },
+  {
+   "id": "giant_press",
+   "t0": 11.2,
+   "t1": 15.6
+  },
+  {
+   "id": "giant_open",
+   "t0": 15.6,
+   "t1": 18.7
+  },
+  {
+   "id": "giant_return",
+   "t0": 18.7,
+   "t1": 22.8
+  },
+  {
+   "id": "payoff",
+   "t0": 22.8,
+   "t1": 26.45
+  },
+  {
+   "id": "cafe_cta",
+   "t0": 26.45,
+   "t1": 30.0
+  }
+ ],
+ "cues": {
+  "click1": 0.17,
+  "how": 0.43,
+  "click2": 2.78,
+  "same": 3.64,
+  "tiny": 3.88,
+  "lead2": 4.78,
+  "jaws3": 6.42,
+  "grip": 6.62,
+  "spring4": 7.99,
+  "pulls": 8.23,
+  "ring4": 9.43,
+  "squeezes": 9.87,
+  "click5": 11.4,
+  "jaws5": 11.82,
+  "slide": 13.18,
+  "until": 13.82,
+  "ring5": 14.32,
+  "stop": 14.9,
+  "keep": 15.99,
+  "springopen": 17.07,
+  "letgo": 17.81,
+  "rubber": 18.98,
+  "holds": 19.46,
+  "while": 20.28,
+  "spring7": 20.92,
+  "pulls7": 21.12,
+  "back7": 21.9,
+  "short": 23.12,
+  "travel": 23.56,
+  "sliver": 24.48,
+  "cta": 26.45,
+  "smile2": 27.0,
+  "end": 29.0
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "lines": [
+    [
+     [
+      "ONE CLICK.",
+      0
+     ]
+    ],
+    [
+     [
+      "HOW?",
+      1
+     ]
+    ]
+   ],
+   "title": true
+  },
+  {
+   "start": 2.6,
+   "end": 5.5,
+   "lines": [
+    [
+     [
+      "Each click feeds out the",
+      0
+     ]
+    ],
+    [
+     [
+      "same ",
+      0
+     ],
+     [
+      "tiny length",
+      1
+     ],
+     [
+      " of lead.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 5.7,
+   "end": 7.8,
+   "lines": [
+    [
+     [
+      "Inside, little ",
+      0
+     ],
+     [
+      "jaws",
+      1
+     ]
+    ],
+    [
+     [
+      "grip the lead.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 7.95,
+   "end": 9.26,
+   "lines": [
+    [
+     [
+      "A ",
+      0
+     ],
+     [
+      "spring",
+      1
+     ],
+     [
+      " pulls them",
+      0
+     ]
+    ],
+    [
+     [
+      "back into",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 9.26,
+   "end": 11.2,
+   "lines": [
+    [
+     [
+      "a ",
+      0
+     ],
+     [
+      "ring",
+      1
+     ],
+     [
+      " that",
+      0
+     ]
+    ],
+    [
+     [
+      "squeezes them shut.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 11.4,
+   "end": 13.76,
+   "lines": [
+    [
+     [
+      "Click: jaws, ring and lead",
+      0
+     ]
+    ],
+    [
+     [
+      "slide ",
+      0
+     ],
+     [
+      "forward",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 13.76,
+   "end": 15.6,
+   "lines": [
+    [
+     [
+      "until the ring",
+      0
+     ]
+    ],
+    [
+     [
+      "hits a ",
+      0
+     ],
+     [
+      "stop.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 15.75,
+   "end": 18.7,
+   "lines": [
+    [
+     [
+      "The jaws keep going,",
+      0
+     ]
+    ],
+    [
+     [
+      "spring open",
+      1
+     ],
+     [
+      " and let go.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 18.9,
+   "end": 20.220000000000002,
+   "lines": [
+    [
+     [
+      "A ",
+      0
+     ],
+     [
+      "rubber grip",
+      1
+     ]
+    ],
+    [
+     [
+      "holds the lead",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 20.220000000000002,
+   "end": 22.8,
+   "lines": [
+    [
+     [
+      "while the spring",
+      0
+     ]
+    ],
+    [
+     [
+      "pulls the jaws back.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 23.0,
+   "end": 26.45,
+   "lines": [
+    [
+     [
+      "That short ",
+      0
+     ],
+     [
+      "ring travel",
+      1
+     ]
+    ],
+    [
+     [
+      "is the ",
+      0
+     ],
+     [
+      "sliver",
+      1
+     ],
+     [
+      " you get.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 26.45,
+   "end": 30.0,
+   "lines": [
+    [
+     [
+      "Download ",
+      0
+     ],
+     [
+      "Recall",
+      1
+     ],
+     [
+      " to turn your",
+      0
+     ]
+    ],
+    [
+     [
+      "study material into lessons.",
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "music_sections": [
+  [
+   0,
+   5.5,
+   [
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   5.5,
+   11.2,
+   [
+    50,
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   11.2,
+   18.7,
+   [
+    48,
+    53,
+    55,
+    58
+   ]
+  ],
+  [
+   18.7,
+   22.8,
+   [
+    46,
+    50,
+    53,
+    57
+   ]
+  ],
+  [
+   22.8,
+   26.45,
+   [
+    45,
+    48,
+    52,
+    57
+   ]
+  ],
+  [
+   26.45,
+   30.0,
+   [
+    46,
+    50,
+    53,
+    55,
+    62
+   ]
+  ]
+ ]
+}

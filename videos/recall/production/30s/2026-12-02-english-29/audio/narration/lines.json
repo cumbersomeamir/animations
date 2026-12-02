@@ -1,0 +1,79 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "One click. How?",
+      "file": "l01.wav",
+      "duration": 0.896,
+      "sr": 24000,
+      "words_per_s": 3.35
+    },
+    {
+      "id": "l02",
+      "text": "Each click feeds out the same tiny length of lead.",
+      "file": "l02.wav",
+      "duration": 2.641,
+      "sr": 24000,
+      "words_per_s": 3.79
+    },
+    {
+      "id": "l03",
+      "text": "Inside, little jaws grip the lead.",
+      "file": "l03.wav",
+      "duration": 1.846,
+      "sr": 24000,
+      "words_per_s": 3.25
+    },
+    {
+      "id": "l04",
+      "text": "A spring pulls them back into a ring that squeezes them shut.",
+      "file": "l04.wav",
+      "duration": 3.075,
+      "sr": 24000,
+      "words_per_s": 3.9
+    },
+    {
+      "id": "l05",
+      "text": "Click: jaws, ring and lead slide forward until the ring hits a stop.",
+      "file": "l05.wav",
+      "duration": 3.996,
+      "sr": 24000,
+      "words_per_s": 3.25
+    },
+    {
+      "id": "l06",
+      "text": "The jaws keep going, spring open and let go.",
+      "file": "l06.wav",
+      "duration": 2.727,
+      "sr": 24000,
+      "words_per_s": 3.3
+    },
+    {
+      "id": "l07",
+      "text": "A rubber grip holds the lead while the spring pulls the jaws back.",
+      "file": "l07.wav",
+      "duration": 3.649,
+      "sr": 24000,
+      "words_per_s": 3.56
+    },
+    {
+      "id": "l08",
+      "text": "That short ring travel is the sliver you get.",
+      "file": "l08.wav",
+      "duration": 2.357,
+      "sr": 24000,
+      "words_per_s": 3.82
+    },
+    {
+      "id": "l09",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l09.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}
