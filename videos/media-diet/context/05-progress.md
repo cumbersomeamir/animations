@@ -591,3 +591,12 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   `src/index.html?hook=A|B` (scratch copy of thumb.mjs with the query string).
 - Unresolved: not yet watched or listened to by a human. Caches (node_modules, .cache/venv, .cache/models) now live in this episode
   folder (git-ignored); a container restart clears them again. Earlier outputs untouched.
+
+## Checkpoint 2026-12-03 — english-30 / batch 30 (authorised 3 Dec; topic + sources recorded; rendering on disk)
+- Start state: container restarted, disk intact (checkout at remote tip f3a5b6e; batch 29 complete; episode-29 dependencies present);
+  nothing rendering. Dependencies reused via symlinks.
+- Candidates: Fujifilm X-T6 white focus pixels (Fujifilm release 2 Dec 2026) → chosen; Insta360 Ace Pro 3 and NVIDIA Kyber Galaxy
+  rejected. Record context/45; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: A (macro mosaic) vs B (sensor + loupe on a white pixel), same hook "WHY WHITE / PIXELS?", compared in a 160-px grid → B.
+- Script 83 words / 26.4 s (Whisper-exact; "X-T6" spoken "ex tee six"). Scene: camera body push-in, mosaic, filter absorption rays,
+  green vs white focus pixel, lamp-halving proof with AF threshold, dim-room AF lock, CTA. Next: render, spike scan, build, QA, push.

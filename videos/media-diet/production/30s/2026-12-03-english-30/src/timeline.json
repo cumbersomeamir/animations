@@ -1,0 +1,191 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "Why white pixels?",
+   "cues": [
+    [
+     "WHY WHITE",
+     "PIXELS?"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 2.0,
+   "say": "Fujifilm's new ex tee six adds them to its sensor to help it focus.",
+   "cues": [
+    [
+     "Fujifilm's new X-T6 adds them",
+     "to its sensor to help it focus."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 6.56,
+   "say": "Normally each pixel wears a red, green or blue filter.",
+   "cues": [
+    [
+     "Normally each pixel wears",
+     "a red, green or blue filter."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 10.27,
+   "say": "A green filter throws away the red and blue light.",
+   "cues": [
+    [
+     "A green filter throws away",
+     "the red and blue light."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 13.33,
+   "say": "The old focus pixels were green. The new white ones let red, green and blue in.",
+   "cues": [
+    [
+     "The old focus pixels were green."
+    ],
+    [
+     "The new white ones let",
+     "red, green and blue in."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 18.56,
+   "say": "Fujifilm says autofocus now works one stop darker: half the light.",
+   "cues": [
+    [
+     "Fujifilm says autofocus now works",
+     "one stop darker: half the light."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 23.31,
+   "say": "So in a dim room, it can still lock focus.",
+   "cues": [
+    [
+     "So in a dim room,",
+     "it can still lock focus."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 26.01,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 1.92,
+   "beat": "frame 0 / thumbnail (winning candidate): macro of a colour-filter mosaic under falling light; two white focus pixels blaze among dim red/green/blue ones; hook \"WHY WHITE / PIXELS?\""
+  },
+  {
+   "id": "S2",
+   "in": 1.92,
+   "out": 6.48,
+   "beat": "generic mirrorless body, lens off: push into the mount until the sensor fills the frame; a ring marks a white pixel at \"sensor\"; \"X-T6: white focus pixels\" + Fujifilm 2 Dec 2026 chip"
+  },
+  {
+   "id": "S3",
+   "in": 6.48,
+   "out": 10.19,
+   "beat": "macro mosaic: red, green and blue filters drop onto the pixel wells in turn; \"a color filter on every pixel\""
+  },
+  {
+   "id": "S4",
+   "in": 10.19,
+   "out": 13.25,
+   "beat": "one green pixel: a white beam splits into red, green and blue rays; red and blue stop dead at the filter with a flash, green reaches the well, which fills slowly; \"green filter: red + blue blocked\""
+  },
+  {
+   "id": "S5",
+   "in": 13.25,
+   "out": 15.36,
+   "beat": "the old focus pixel is green (AF tag); its well fills only partway; \"X-T5 focus pixels: green\""
+  },
+  {
+   "id": "S6",
+   "in": 15.36,
+   "out": 18.48,
+   "beat": "the new white focus pixel: all three rays pass, the well fills bright and high; \"X-T6 focus pixels: white\""
+  },
+  {
+   "id": "S7",
+   "in": 18.48,
+   "out": 23.23,
+   "beat": "proof: a lamp over a green and a white focus pixel dims to half at \"one stop\"; the green well drops below the AF line (✗), the white well stays above (✓); \"1 stop darker = ½ the light\" + Fujifilm chip"
+  },
+  {
+   "id": "S8",
+   "in": 23.23,
+   "out": 25.93,
+   "beat": "payoff: dim room, over the shoulder of the camera; the rear screen's AF box hunts, then locks green at \"lock\"; \"focus locked\""
+  },
+  {
+   "id": "S9",
+   "in": 25.93,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "xt6": 3.0,
+  "sensor": 4.88,
+  "focus": 5.8,
+  "wears": 7.7,
+  "red": 8.2,
+  "green": 8.7,
+  "blue": 9.26,
+  "throws": 11.15,
+  "rb": 12.01,
+  "oldpix": 14.15,
+  "white": 15.95,
+  "rgbIn": 16.67,
+  "onestop": 20.8,
+  "half": 22.28,
+  "dim": 23.79,
+  "lock": 24.91,
+  "sign": 26.2
+ }
+}
