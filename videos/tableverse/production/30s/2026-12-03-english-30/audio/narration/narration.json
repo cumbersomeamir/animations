@@ -1,0 +1,78 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "Shh! Don't drop it!",
+      "seconds": 1.452,
+      "frames": 43.6
+    },
+    "v02": {
+      "text": "Grandpa Giant turns sixty today. The mice need sixty bells!",
+      "seconds": 4.0,
+      "frames": 120.0
+    },
+    "v03": {
+      "text": "Six mice, two sticks each, five bells on every stick.",
+      "seconds": 3.192,
+      "frames": 95.8
+    },
+    "v04": {
+      "text": "Too many to count one by one? Pair up the sticks!",
+      "seconds": 2.557,
+      "frames": 76.7
+    },
+    "v05": {
+      "text": "Two fives make ten.",
+      "seconds": 1.103,
+      "frames": 33.1
+    },
+    "c1": {
+      "text": "Ten!",
+      "seconds": 0.474,
+      "frames": 14.2
+    },
+    "c2": {
+      "text": "Twenty!",
+      "seconds": 0.633,
+      "frames": 19.0
+    },
+    "c3": {
+      "text": "Thirty!",
+      "seconds": 0.516,
+      "frames": 15.5
+    },
+    "c4": {
+      "text": "Forty!",
+      "seconds": 0.547,
+      "frames": 16.4
+    },
+    "c5": {
+      "text": "Fifty!",
+      "seconds": 0.586,
+      "frames": 17.6
+    },
+    "c6": {
+      "text": "Sixty!",
+      "seconds": 0.63,
+      "frames": 18.9
+    },
+    "v06": {
+      "text": "Six mice times ten bells is sixty!",
+      "seconds": 2.107,
+      "frames": 63.2
+    },
+    "v07": {
+      "text": "Ring! Happy birthday, Grandpa!",
+      "seconds": 1.781,
+      "frames": 53.4
+    },
+    "v08": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}

@@ -1,0 +1,4 @@
+thumbnail vs decoded MP4 frame 0: mean abs diff per RGB channel [2.03 3.52 2.76] / 255; PSNR 35.2 dB
+winner (candidate A): cover subject (the mouse + tipping bell sticks) covers 7.4% of the frame (the giant's face fills most of the rest); subject luma 172 vs surround 136 (difference 36/255)
+hook: "DON'T DROP IT!" 156 px Fredoka 700, cap height 110 px = 16.3 px at 160 px wide (candidate B "60 BELLS? SHH!": 140 px, 14.7 px); deep #160A64 on #FFFDF8 16.4:1, purple #911FF9 5.5:1
+phone-grid comparison (160 x 284 tiles beside the four previous covers): A chosen over B (subject 7.4% vs 0.9%, larger hook, the giant's face as one bold shape); only A is exported

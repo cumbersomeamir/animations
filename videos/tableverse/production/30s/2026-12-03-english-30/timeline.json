@@ -1,0 +1,584 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1-hook",
+      "from": 0,
+      "to": 60,
+      "name": "Close: a mouse on the giant's nose, a bell stick tipping — caught! \"DON'T DROP IT!\""
+    },
+    {
+      "id": "S2-giant",
+      "from": 60,
+      "to": 180,
+      "name": "Wide: Grandpa Giant asleep (snore bubble); the mouse orchestra on the headboard"
+    },
+    {
+      "id": "S3-groups",
+      "from": 180,
+      "to": 280,
+      "name": "Medium on the mice: 6 mice, 2 sticks each, 5 bells on every stick"
+    },
+    {
+      "id": "S4-pair",
+      "from": 280,
+      "to": 360,
+      "name": "Close: counting one by one makes a mouse dizzy — pair the sticks!"
+    },
+    {
+      "id": "S5-ten",
+      "from": 360,
+      "to": 420,
+      "name": "Close on one mouse: two fives make a ten-block; sign 2 × 5 = 10"
+    },
+    {
+      "id": "S6-tens",
+      "from": 420,
+      "to": 540,
+      "name": "Wide: the ten-blocks ring in turn — 10, 20, 30, 40, 50, 60"
+    },
+    {
+      "id": "S7-sixty",
+      "from": 540,
+      "to": 620,
+      "name": "Six tens; the sign turns to 6 × 10 = 60"
+    },
+    {
+      "id": "S8-smile",
+      "from": 620,
+      "to": 720,
+      "name": "Close: all sixty bells ring — the bubble pops, the giant wakes and smiles"
+    },
+    {
+      "id": "S9-party",
+      "from": 720,
+      "to": 800,
+      "name": "Wide: happy birthday — the mice dance, the giant beams"
+    },
+    {
+      "id": "S10-cta",
+      "from": 800,
+      "to": 900,
+      "name": "Page turns to the TableVerse card"
+    }
+  ],
+  "vo": {
+    "v01": 2,
+    "v02": 62,
+    "v03": 188,
+    "v04": 290,
+    "v05": 370,
+    "c1": 420,
+    "c2": 440,
+    "c3": 460,
+    "c4": 480,
+    "c5": 500,
+    "c6": 520,
+    "v06": 548,
+    "v07": 628,
+    "v08": 838
+  },
+  "vo_clip": {},
+  "captions": [
+    [
+      [
+        "Grandpa Giant turns 60!",
+        "The mice need 60 bells!"
+      ],
+      62,
+      186
+    ],
+    [
+      [
+        "6 mice, 2 sticks each,",
+        "5 bells on every stick."
+      ],
+      188,
+      286
+    ],
+    [
+      [
+        "Too many to count?",
+        "Pair up the sticks!"
+      ],
+      290,
+      368
+    ],
+    [
+      [
+        "Two fives make 10."
+      ],
+      370,
+      416
+    ],
+    [
+      [
+        "10!"
+      ],
+      420,
+      440
+    ],
+    [
+      [
+        "10, 20!"
+      ],
+      440,
+      460
+    ],
+    [
+      [
+        "10, 20, 30!"
+      ],
+      460,
+      480
+    ],
+    [
+      [
+        "10, 20, 30, 40!"
+      ],
+      480,
+      500
+    ],
+    [
+      [
+        "10, 20, 30, 40, 50!"
+      ],
+      500,
+      520
+    ],
+    [
+      [
+        "10, 20, 30, 40, 50, 60!"
+      ],
+      520,
+      544
+    ],
+    [
+      [
+        "6 mice times 10 bells",
+        "is 60!"
+      ],
+      548,
+      622
+    ],
+    [
+      [
+        "Ring! Happy birthday,",
+        "Grandpa!"
+      ],
+      628,
+      712
+    ],
+    [
+      [
+        "Play and learn tables",
+        "with TableVerse."
+      ],
+      838,
+      900
+    ]
+  ],
+  "sfx": [
+    [
+      "whoosh",
+      4,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "jingle",
+      22,
+      {
+        "n": 3,
+        "soft": true
+      }
+    ],
+    [
+      "boing",
+      28,
+      {
+        "pitch": 1.4,
+        "soft": true
+      }
+    ],
+    [
+      "puff",
+      34,
+      {}
+    ],
+    [
+      "flap",
+      40,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "snore",
+      70,
+      {}
+    ],
+    [
+      "snore",
+      160,
+      {}
+    ],
+    [
+      "snore",
+      250,
+      {}
+    ],
+    [
+      "hop",
+      66,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "plop",
+      96,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "tick",
+      188,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "tick",
+      191,
+      {
+        "pitch": 1.05
+      }
+    ],
+    [
+      "tick",
+      194,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "tick",
+      197,
+      {
+        "pitch": 1.15
+      }
+    ],
+    [
+      "tick",
+      200,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "tick",
+      203,
+      {
+        "pitch": 1.25
+      }
+    ],
+    [
+      "whoosh",
+      209,
+      {
+        "dur": 10
+      }
+    ],
+    [
+      "jingle",
+      215,
+      {
+        "n": 6,
+        "soft": true
+      }
+    ],
+    [
+      "ding",
+      240,
+      {
+        "pitch": 1.4
+      }
+    ],
+    [
+      "ding",
+      246,
+      {
+        "pitch": 1.48
+      }
+    ],
+    [
+      "ding",
+      252,
+      {
+        "pitch": 1.5599999999999998
+      }
+    ],
+    [
+      "ding",
+      258,
+      {
+        "pitch": 1.64
+      }
+    ],
+    [
+      "ding",
+      264,
+      {
+        "pitch": 1.72
+      }
+    ],
+    [
+      "tick",
+      296,
+      {
+        "pitch": 1.6
+      }
+    ],
+    [
+      "tick",
+      299,
+      {
+        "pitch": 1.6400000000000001
+      }
+    ],
+    [
+      "tick",
+      302,
+      {
+        "pitch": 1.6800000000000002
+      }
+    ],
+    [
+      "tick",
+      305,
+      {
+        "pitch": 1.7200000000000002
+      }
+    ],
+    [
+      "tick",
+      308,
+      {
+        "pitch": 1.76
+      }
+    ],
+    [
+      "tick",
+      311,
+      {
+        "pitch": 1.8
+      }
+    ],
+    [
+      "tick",
+      314,
+      {
+        "pitch": 1.84
+      }
+    ],
+    [
+      "tick",
+      317,
+      {
+        "pitch": 1.8800000000000001
+      }
+    ],
+    [
+      "tick",
+      320,
+      {
+        "pitch": 1.9200000000000002
+      }
+    ],
+    [
+      "tick",
+      323,
+      {
+        "pitch": 1.96
+      }
+    ],
+    [
+      "tick",
+      326,
+      {
+        "pitch": 2
+      }
+    ],
+    [
+      "tick",
+      329,
+      {
+        "pitch": 2.04
+      }
+    ],
+    [
+      "boing",
+      326,
+      {
+        "pitch": 0.8,
+        "soft": true
+      }
+    ],
+    [
+      "clunk",
+      352,
+      {}
+    ],
+    [
+      "jingle",
+      354,
+      {
+        "n": 8
+      }
+    ],
+    [
+      "light",
+      372,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "flap",
+      380,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      388,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "jingle",
+      420,
+      {
+        "n": 10,
+        "pitch": 1
+      }
+    ],
+    [
+      "jingle",
+      440,
+      {
+        "n": 10,
+        "pitch": 1.06
+      }
+    ],
+    [
+      "jingle",
+      460,
+      {
+        "n": 10,
+        "pitch": 1.12
+      }
+    ],
+    [
+      "jingle",
+      480,
+      {
+        "n": 10,
+        "pitch": 1.18
+      }
+    ],
+    [
+      "jingle",
+      500,
+      {
+        "n": 10,
+        "pitch": 1.24
+      }
+    ],
+    [
+      "jingle",
+      520,
+      {
+        "n": 10,
+        "pitch": 1.3
+      }
+    ],
+    [
+      "flap",
+      566,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "chime",
+      574,
+      {
+        "step": 2
+      }
+    ],
+    [
+      "jingle",
+      628,
+      {
+        "n": 30,
+        "big": true
+      }
+    ],
+    [
+      "pop",
+      630,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "yawn",
+      636,
+      {}
+    ],
+    [
+      "sparkle",
+      652,
+      {}
+    ],
+    [
+      "chime",
+      660,
+      {
+        "step": 3
+      }
+    ],
+    [
+      "page",
+      800,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      812,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "sparkle",
+      816,
+      {}
+    ]
+  ],
+  "pause": [
+    0,
+    0
+  ]
+}

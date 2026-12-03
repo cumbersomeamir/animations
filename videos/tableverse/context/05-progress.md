@@ -453,7 +453,35 @@ script, sources: 27-episode-only-7-guests.md.
   thumbnail = decoded frame 0 (PSNR 36.6 dB); columns of 5 checked on contact sheet + 51 frames + stills.
   Machine-only listening; frame-based viewing; no OCR in this session.
 
+## 2026-12-03 batch english-30 — "Sixty Bells for Grandpa Giant" (delivered)
+Brief (verbatim essentials), active-work/duplicate/disk checks, topic decision, cover comparison, history table,
+script, sources: 28-episode-sixty-bells.md.
+- Session check first: no job active; batch 29 complete on the remote (ff48ce9, MP4 + thumbnail; tree clean); no
+  2026-12-03-english-30 path locally or remotely; disk 26 GB free (frames stream into ffmpeg).
+- Topic decision: proposal "four baskets of four bells = 16" = batch 21's 4 × 4 and feedback-01's equal groups →
+  substantially different subject: multiplying three numbers / associative law (England NC Y4 statutory "multiplying
+  together three numbers", notes "(2 × 3) × 4 = 2 × (3 × 4)" and "2 x 6 x 5 = 10 x 6 = 60"; CCSS 3.OA.B.5): 6 mice × 2
+  sticks × 5 bells → 2 × 5 = 10 → 6 × 10 = 60 bells for Grandpa Giant's 60th. Differs from batch 29 in core question,
+  setting (giant's bedroom vs raccoon party) and mechanism (regrouping three factors into tens vs a pictogram key). Kept:
+  the mouse orchestra (approved mouse), bells, the sleeping giant's smile, the near-drop (now the cover).
+- Cover: A (close, mouse on the giant's nose bridge, bell stick tipping, "DON'T DROP IT!", 156 px) vs B (wide bedroom,
+  "60 BELLS? SHH!", 140 px) on a 160 px phone grid with the last four covers + measured (cap 16.3 vs 14.7 px; subject
+  7.4 % vs 0.9 %; Δ luma 16 → 36 after moving the mouse onto the dark bridge, gold bells, spotlight, lilac cap band) →
+  A only; grid kept in the scratchpad. The stick is caught on "drop" at 0.9 s.
+- Creative: new giant (nightcap, beard, snore bubble, waking eyes, big smile) + bell sticks (muted/lit/ringing) in
+  src/giant.mjs; six approved mice on the headboard; dizzy one-by-one count; pairing into ten-blocks with "10" tags;
+  signs 2 × 5 = 10 → 6 × 10 = 60; the ring, bubble pop and wake; F-major score at 90 bpm (20-frame beat; longest count
+  19 frames); handbell jingle foley.
+- Commands: see production/30s/2026-12-03-english-30/README.md (render ≈ 80 s).
+- Paths: production/30s/2026-12-03-english-30/ — tableverse-30s-english30-01.mp4 (sha256 628def2f2a10ea5d035b93729c5f9b2bfe9dc55b8a77465464f316b8d60434d8) +
+  tableverse-30s-english30-01-thumbnail.png (= frame 0, candidate A); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p, AAC 48 kHz, full decode of the final file 0 errors, −16.7 LUFS,
+  −2.2 dBTP; whole-file ASR matches the script; nine window ASR cuts match; VO stem silent in all 15 gaps; captions
+  x 174–826 / y 294–450 (two shortened after an overflow); signs ≤ y 1496 in every shot (raised after first sitting at
+  ≈ 1700); all 9 cuts hard on the 20-frame grid (20–191×); thumbnail = decoded frame 0 (PSNR 35.2 dB); groups checked
+  on contact sheet + 53 frames + stills. Machine-only listening; frame-based viewing; no OCR in this session.
+
 ## Unresolved / next
-- Await user review of english20-01 … english29-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–29 each repeated covered maths; replacements are documented in context/18–27. Any next brief must also differ
-  from batch 29's pictogram-key/raccoon-party subject (core question, setting, mechanism).
+- Await user review of english20-01 … english30-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–30 each repeated covered maths; replacements are documented in context/18–28. Any next brief must also differ
+  from batch 30's three-number-multiplication/giant's-bedroom subject (core question, setting, mechanism).
