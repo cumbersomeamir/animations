@@ -166,10 +166,11 @@ const UPY = V3(0, 1, 0);
 // ------------------------------------------------------------------ one pixel = well (photodiode) + colour filter + microlens (generic illustration)
 function makePixel(type, s = 1) {
   const g = new THREE.Group(); g.scale.setScalar(s);
-  const well = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.26, 0.34), new THREE.MeshStandardMaterial({ color: '#1d2147', transparent: true, opacity: 0.62, roughness: 0.5 })); well.position.y = 0.13; well.castShadow = true; g.add(well);
+  const well = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.26, 0.34), new THREE.MeshStandardMaterial({ color: '#1d2147', transparent: true, opacity: 0.62, roughness: 0.5, depthWrite: false })); well.position.y = 0.13; well.castShadow = true; g.add(well);
   const fillM = new THREE.Mesh(new THREE.BoxGeometry(0.24, 1, 0.24), glowMat(COL[type], 0.9)); g.add(fillM);
   const filt = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.05, 0.34), new THREE.MeshStandardMaterial({ color: COL[type], emissive: COL[type], emissiveIntensity: 0.25, roughness: 0.4, transparent: true, opacity: type === 'W' ? 0.9 : 0.95 })); filt.position.y = 0.285; filt.castShadow = true; g.add(filt);
   const lens = new THREE.Mesh(new THREE.SphereGeometry(0.17, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#eaf6ff', transparent: true, opacity: 0.4, roughness: 0.08, metalness: 0.1 })); lens.scale.y = 0.55; lens.position.y = 0.31; g.add(lens);
+  well.renderOrder = 1; fillM.renderOrder = 3; filt.renderOrder = 2; lens.renderOrder = 4;   // fixed draw order: the glow inside a well never sorts behind its translucent wall
   const px = { g, well, fillM, filt, lens, type, level: 0 };
   setLevel(px, 0); return px;
 }
