@@ -459,3 +459,13 @@ Changes to the recipe above:
 - **Incoming pages need content during the push** (again): the kite now starts as the push begins.
 
 - 31 (2026-12-02, english-29): the Wright brothers and wing warping, "THE TWIST THAT FLEW" (replaces a second George de Mestral episode, suggested again; thumbnail chosen from two candidates at phone-grid size): a gust can tip a glider, buzzards recover by twisting their wingtips; how can a stiff wing twist? Wilbur pressed an empty box at two corners, the other two moved one up, one down; wings built like that box could warp, the side angled up lifts and levels the machine (their patent); tested on a kite, then gliders at Kitty Hawk (real 1902 photo); lesson: test big ideas on something small (Wilbur to Chanute 1900; Smithsonian; US 821,393). Record: `43-production-30s-english29-01.md`
+
+## English-30 notes, 2026-12-03
+- **Stephanie Kwolek suggested again** (with a "cloudy flask" cover idea): episode 19 covered her, including the cloudy liquid. Replaced with William Harvey's one-way vein valves, with its own cover.
+- **Primary source first:** Fordham's Willis translation gave every voiced claim verbatim (ch. IX, XIII, XIV, dedication). Note what the source does not claim: Harvey credits Fabricius with first depicting the valves, so the video never says he discovered them.
+- **Ring real figures on measured points:** guessed knot positions missed the woodcut's knots; measure them on a full-resolution still before animating rings or a dive.
+- **Cover choice:** a specific, truthful action (his own arm test) beat a generic diagram; a warm diagonal subject on deep green read well at 160 px. Avoid repeating the previous cover's device (a bright halo).
+- **Loud low thumps and AAC:** a synthesised heartbeat pushed the AAC true peak above −1.5 dBTP. Lower the thump gain and normalise the WAV to −2.0 dBTP.
+- **Incoming pages need content during the transition** (third time): the lesson arm now appears as the slide begins.
+
+- 32 (2026-12-03, english-30): William Harvey and the one-way valves, "ONE WAY ONLY" (replaces a second Stephanie Kwolek episode, suggested again; cover chosen from two candidates at phone-grid size): he pressed a vein in a bound arm and one stretch stayed empty; why couldn't blood flow back in? valves inside veins open one way only, toward the heart (his real 1628 figures); in half an hour the heart pumps more blood than the body holds; so the same blood must travel in a circle; lesson: trust what you can test, not just what is written (De Motu Cordis, Willis translation, ch. IX, XIII, XIV and the dedication). Record: `44-production-30s-english30-01.md`

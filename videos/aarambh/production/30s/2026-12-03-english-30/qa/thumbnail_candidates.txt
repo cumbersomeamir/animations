@@ -1,0 +1,16 @@
+Thumbnail / frame-0 candidates, compared at phone-grid size (160 px wide, qa/thumbnail_phone_grid.png, beside the last four episodes).
+
+Both candidates: hook "ONE WAY / ONLY" (3 words, Inter 800 up to 168 px on 1080 -> cap height about 18 px at 160 px wide), the Mijtens portrait as a taped print, the deep-green brand palette.
+Candidate A ("ARM"): a giant bound forearm on a diagonal, a vein with three gold-glowing valve knots, an index finger pressing near the wrist, the stretch beyond the next valve emptied (pale), a gold arrow toward the elbow (the heart).
+Candidate B ("VALVE"): a giant vein cut open, gold flaps pointing up, red cells passing up, a blocked downward arrow; second round adds a cream backdrop for separation.
+
+Round 1 (rejected B, revised A): B was dark red on dark green (subject-region luminance sd 31.6) and its flaps did not read; A read best (sd 66.8) but its fist looked like a blob and the finger like a lollipop.
+Round 2 (final): A subject-region luminance mean 101.0 sd 69.2 | B subject-region luminance mean 126.0 sd 57.8
+
+decision: A (arm). Reasons:
+- strongest tonal separation at 160 px (warm skin diagonal on deep green) with one dominant subject and a bold silhouette;
+- it is Harvey's own demonstration (De Motu Cordis, ch. XIII, Figurae 1-2), so it is specific and truthful; B is a generic diagram;
+- it stands apart from the last four thumbnails; B's bright halo repeats the device of episode 29's cover;
+- the opening narration ("William Harvey pressed a vein in a bound arm. One stretch stayed empty.") is exactly what the cover shows, and the hook animates it (press, pulse toward the heart, bracket on the empty stretch).
+B is kept only as the comparison render (build/cand, not exported); its valve cut-away becomes scene 4 of the story.
+exported thumbnail = frame 0 of the final render = candidate A (mean abs difference vs the candidate A render 0.37/255).

@@ -246,3 +246,13 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`.
 - **Open:** a human listen.
 - **Read first next time:** 25 (incl. both addenda), then 11 and 43.
+
+## 2026-12-03: english-30 #01 (English; eleventh under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 29 was complete and pushed (`c0b4a11`; its MP4 hash on the remote matches record 43); no batch-30 folder existed; 58 GB free disk; the environment survived (CTA md5 unchanged).
+- **Topic replacement:** Stephanie Kwolek (suggested, with a cloudy-flask cover idea) is episode 19's subject, so, per the brief, the episode uses a substantially different subject with a fresh cover: William Harvey's one-way vein valves (1628). Reasoning in 44.
+- **Thumbnail:** two frame-0 candidates (A arm test, B valve cut-away) were compared at phone-grid size beside the last four episodes; A won and only A was exported (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`). The hook animates the same arm.
+- `videos/aarambh/production/30s/2026-12-03-english-30/aarambh-30s-english30-01.mp4` (sha256 `68e24835bc97dc2ed4ce2edaf7ec538698b4d8af48d5a1485cf343e77e6c7d6d`) and thumbnail = frame 0 (sha256 `9faa550b83f80d1b4b19210df64da740b946a5f4cf161bccb89d165064107558`).
+  - Story: the finger presses, the stretch stays empty → a bead stopped at a valve, "?" → his real 1628 figures, rings on the knots, a dive into a valve: OPEN, SHUT, toward the heart → the math: HALF AN HOUR, 1,000+ beats, MORE than the body holds → A CIRCLE → lesson "test what's written" → Aarambh CTA.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`.
+- **Open:** a human listen.
+- **Read first next time:** 25 (incl. both addenda), then 11 and 44.

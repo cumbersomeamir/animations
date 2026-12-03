@@ -1,0 +1,49 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {},
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "William Harvey pressed a vein in a bound arm. One stretch stayed empty.",
+   "tts": "William Harvey pressed a vein in a bound arm. One stretch stayed empty."
+  },
+  {
+   "id": "S2",
+   "start": 4.65,
+   "text": "Why couldn't blood flow back in?",
+   "tts": "Why couldn't blood flow back in?"
+  },
+  {
+   "id": "S3",
+   "start": 6.6,
+   "text": "Tiny valves inside veins open one way only: toward the heart.",
+   "tts": "Tiny valves inside veins open one way only: toward the heart."
+  },
+  {
+   "id": "S4",
+   "start": 11.45,
+   "text": "He also did the math: in half an hour, the heart pumps more blood than the body holds.",
+   "tts": "He also did the math: in half an hour, the heart pumps more blood than the body holds."
+  },
+  {
+   "id": "S5",
+   "start": 17.0,
+   "text": "So the same blood must travel in a circle.",
+   "tts": "So the same blood must travel in a circle."
+  },
+  {
+   "id": "S6",
+   "start": 20.2,
+   "text": "Lesson: trust what you can test, not just what is written.",
+   "tts": "Lesson: trust what you can test, not just what is written."
+  },
+  {
+   "id": "S7",
+   "start": 27.1,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

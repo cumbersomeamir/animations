@@ -1,0 +1,376 @@
+{
+ "model": "faster-whisper tiny.en int8",
+ "words": [
+  {
+   "w": "William",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "w": "Harvey",
+   "start": 0.44,
+   "end": 0.84
+  },
+  {
+   "w": "pressed",
+   "start": 0.84,
+   "end": 1.14
+  },
+  {
+   "w": "a",
+   "start": 1.14,
+   "end": 1.36
+  },
+  {
+   "w": "vein",
+   "start": 1.36,
+   "end": 1.52
+  },
+  {
+   "w": "in",
+   "start": 1.52,
+   "end": 1.68
+  },
+  {
+   "w": "a",
+   "start": 1.68,
+   "end": 1.88
+  },
+  {
+   "w": "bound",
+   "start": 1.88,
+   "end": 2.08
+  },
+  {
+   "w": "arm,",
+   "start": 2.08,
+   "end": 2.42
+  },
+  {
+   "w": "one",
+   "start": 2.86,
+   "end": 3.14
+  },
+  {
+   "w": "stretch",
+   "start": 3.14,
+   "end": 3.42
+  },
+  {
+   "w": "stayed",
+   "start": 3.42,
+   "end": 3.76
+  },
+  {
+   "w": "empty.",
+   "start": 3.76,
+   "end": 4.18
+  },
+  {
+   "w": "Why",
+   "start": 4.74,
+   "end": 4.96
+  },
+  {
+   "w": "couldn't",
+   "start": 4.96,
+   "end": 5.2
+  },
+  {
+   "w": "blood",
+   "start": 5.2,
+   "end": 5.46
+  },
+  {
+   "w": "flow",
+   "start": 5.46,
+   "end": 5.66
+  },
+  {
+   "w": "back",
+   "start": 5.66,
+   "end": 5.94
+  },
+  {
+   "w": "in?",
+   "start": 5.94,
+   "end": 6.38
+  },
+  {
+   "w": "Tiny",
+   "start": 7.02,
+   "end": 7.02
+  },
+  {
+   "w": "valves",
+   "start": 7.02,
+   "end": 7.42
+  },
+  {
+   "w": "inside",
+   "start": 7.42,
+   "end": 7.94
+  },
+  {
+   "w": "veins",
+   "start": 7.94,
+   "end": 8.34
+  },
+  {
+   "w": "open",
+   "start": 8.34,
+   "end": 8.74
+  },
+  {
+   "w": "one",
+   "start": 8.74,
+   "end": 9.04
+  },
+  {
+   "w": "way",
+   "start": 9.04,
+   "end": 9.3
+  },
+  {
+   "w": "only,",
+   "start": 9.3,
+   "end": 9.8
+  },
+  {
+   "w": "toward",
+   "start": 10.04,
+   "end": 10.28
+  },
+  {
+   "w": "the",
+   "start": 10.28,
+   "end": 10.52
+  },
+  {
+   "w": "heart.",
+   "start": 10.52,
+   "end": 10.82
+  },
+  {
+   "w": "He",
+   "start": 11.5,
+   "end": 11.68
+  },
+  {
+   "w": "also",
+   "start": 11.68,
+   "end": 12.04
+  },
+  {
+   "w": "did",
+   "start": 12.04,
+   "end": 12.22
+  },
+  {
+   "w": "the",
+   "start": 12.22,
+   "end": 12.4
+  },
+  {
+   "w": "math.",
+   "start": 12.4,
+   "end": 12.72
+  },
+  {
+   "w": "In",
+   "start": 13.08,
+   "end": 13.28
+  },
+  {
+   "w": "half",
+   "start": 13.28,
+   "end": 13.48
+  },
+  {
+   "w": "an",
+   "start": 13.48,
+   "end": 13.68
+  },
+  {
+   "w": "hour,",
+   "start": 13.68,
+   "end": 13.92
+  },
+  {
+   "w": "the",
+   "start": 14.04,
+   "end": 14.2
+  },
+  {
+   "w": "heart",
+   "start": 14.2,
+   "end": 14.46
+  },
+  {
+   "w": "pumps",
+   "start": 14.46,
+   "end": 14.7
+  },
+  {
+   "w": "more",
+   "start": 14.7,
+   "end": 15.08
+  },
+  {
+   "w": "blood",
+   "start": 15.08,
+   "end": 15.42
+  },
+  {
+   "w": "than",
+   "start": 15.42,
+   "end": 15.54
+  },
+  {
+   "w": "the",
+   "start": 15.54,
+   "end": 15.8
+  },
+  {
+   "w": "body",
+   "start": 15.8,
+   "end": 16.0
+  },
+  {
+   "w": "holds.",
+   "start": 16.0,
+   "end": 16.46
+  },
+  {
+   "w": "So",
+   "start": 17.06,
+   "end": 17.22
+  },
+  {
+   "w": "the",
+   "start": 17.22,
+   "end": 17.38
+  },
+  {
+   "w": "same",
+   "start": 17.38,
+   "end": 17.68
+  },
+  {
+   "w": "blood",
+   "start": 17.68,
+   "end": 17.94
+  },
+  {
+   "w": "must",
+   "start": 17.94,
+   "end": 18.22
+  },
+  {
+   "w": "travel",
+   "start": 18.22,
+   "end": 18.52
+  },
+  {
+   "w": "in",
+   "start": 18.52,
+   "end": 18.72
+  },
+  {
+   "w": "a",
+   "start": 18.72,
+   "end": 18.9
+  },
+  {
+   "w": "circle.",
+   "start": 18.9,
+   "end": 19.32
+  },
+  {
+   "w": "Lesson,",
+   "start": 20.42,
+   "end": 20.84
+  },
+  {
+   "w": "trust",
+   "start": 20.88,
+   "end": 21.1
+  },
+  {
+   "w": "what",
+   "start": 21.1,
+   "end": 21.26
+  },
+  {
+   "w": "you",
+   "start": 21.26,
+   "end": 21.38
+  },
+  {
+   "w": "can",
+   "start": 21.38,
+   "end": 21.6
+  },
+  {
+   "w": "test,",
+   "start": 21.6,
+   "end": 21.96
+  },
+  {
+   "w": "not",
+   "start": 22.26,
+   "end": 22.46
+  },
+  {
+   "w": "just",
+   "start": 22.46,
+   "end": 22.64
+  },
+  {
+   "w": "what",
+   "start": 22.64,
+   "end": 22.76
+  },
+  {
+   "w": "is",
+   "start": 22.76,
+   "end": 23.94
+  },
+  {
+   "w": "written.",
+   "start": 23.94,
+   "end": 23.94
+  },
+  {
+   "w": "Download",
+   "start": 26.56,
+   "end": 27.52
+  },
+  {
+   "w": "RM",
+   "start": 27.52,
+   "end": 28.06
+  },
+  {
+   "w": "to",
+   "start": 28.06,
+   "end": 28.54
+  },
+  {
+   "w": "support",
+   "start": 28.54,
+   "end": 28.92
+  },
+  {
+   "w": "livelihood",
+   "start": 28.92,
+   "end": 29.32
+  },
+  {
+   "w": "tools.",
+   "start": 29.32,
+   "end": 29.8
+  }
+ ],
+ "text": "William Harvey pressed a vein in a bound arm, one stretch stayed empty. Why couldn't blood flow back in? Tiny valves inside veins open one way only, toward the heart. He also did the math. In half an hour, the heart pumps more blood than the body holds. So the same blood must travel in a circle. Lesson, trust what you can test, not just what is written. Download RM to support livelihood tools."
+}

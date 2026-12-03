@@ -1,0 +1,4 @@
+faster-whisper small.en (int8), final export, no prompt:
+William Harvey pressed a vein in a bound arm. One stretch stayed empty. Why couldn't blood flow back in? Tiny valves inside veins open one way only, toward the heart. He also did the math. In half an hour, the heart pumps more blood than the body holds. So the same blood must travel in a circle. Lesson, trust what you can test, not just what is written. Download R.U.M.B. to support Livelihood tools.
+faster-whisper small.en (int8), final export, with a name prompt ("William Harvey. Aarambh."):
+William Harvey pressed a vein in a bound arm. One stretch stayed empty. Why couldn't blood flow back in? Tiny valves inside veins open one way only, toward the heart. He also did the math. In half an hour, the heart pumps more blood than the body holds. So the same blood must travel in a circle. Lesson. Trust what you can test, not just what is written. Download Aarambh to support Livelihood tools.
