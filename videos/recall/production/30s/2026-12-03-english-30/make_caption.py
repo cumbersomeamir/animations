@@ -11,15 +11,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 S = json.load(open(os.path.join(HERE, "script.json")))
 L = {l["id"]: l["text"] for l in S["lines"]}
 SOURCES = [
-    ("Pentel, US Patent 4,140,408, Push type mechanical pencil", "https://patents.google.com/patent/US4140408A/en"),
-    ("Kotobuki, US Patent 4,386,865, Automatic sharp pencil", "https://patents.google.com/patent/US4386865A/en"),
-    ("Kotobuki, US Patent 4,714,365, Mechanical pencil", "https://patents.google.com/patent/US4714365A/en"),
+    ("Snap-on, US Patent 7,174,818, Click-type torque wrench", "https://patents.google.com/patent/US7174818B1/en"),
+    ("Tohnichi, US Patent 5,617,766, Torque wrench device", "https://patents.google.com/patent/US5617766A/en"),
+    ("Snap-on torque wrench instructions", "https://public.snapon.com/R_RRD/pdfs/ZQDTQTEINT.PDF"),
 ]
 text = "\n\n".join([
     L["l01"],
     " ".join(L[k] for k in ("l02", "l03", "l04", "l05", "l06", "l07", "l08")),
     L["l09"],
-    "The pencil is a simplified cut-away (proportions compressed, the lead steps exaggerated); chucks have two, three or more jaws depending on the maker.",
+    "The wrench is a simplified cut-away of a common trip-block design; makers name the parts differently, and the swing at the click is exaggerated.",
     "Sources:\n" + "\n".join(f"{t}: {u}" for t, u in SOURCES),
     "#howitworks #engineering #everydayscience",
 ]) + "\n"
