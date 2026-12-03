@@ -13,8 +13,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
 - **Topic:** the proposed carry-bag question **is episode 19** ("₹18 for their bag?"). Replaced by customer liability
   in unauthorised electronic banking transactions (RBI section D). Record:
   `context/episodes/2026-12-03-english30-online-fraud-liability.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
-  thumbnail are committed.
+- CHECKPOINT (before the full render, commit 05ddeca): sources, narration, audio lines, timeline, scene, notes and
+  the winning thumbnail were committed.
+- DELIVERED:
+  - `production/30s/2026-12-03-english-30/courtlens-30s-english30-01.mp4`
+    sha256 `1f34e9af7015c6d13ca797bc156b6c10bec761cb83242c88e542e75eecfeb762`
+  - `courtlens-30s-english30-01-thumbnail.png`
+    sha256 `dcffba790513ef15dc31d4e811749556024a3b57b7c95f23e851ae12250a2084`
+  - QA: `production/30s/2026-12-03-english-30/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-03-english-30/notes/LEGAL-SOURCES.md`)
 - **RBI (Commercial Banks – RBC) Directions 2025**, section D (updated as on 1 Oct 2026; fetched 3 Dec; section D text
@@ -64,8 +70,26 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english30-01.mp4 ../courtlens-30s-english30-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.0 LUFS, true peak −2.4 dBFS; 10/10 lines at +3 ms; CTA 26.95–29.90 s.
+- ASR WER 0.012 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Hook y 311–530 (intended); regular captions y 305–448; y<280 clear (darkest 182).
+- Frame 0 vs thumbnail mean abs diff 1.63/255.
+- **Band check:** found the PROOF sheet brushing the caption band at 16.1 s. Fixed by re-rendering frames 475–500
+  (boundary frames byte-identical), then `SKIP_FRAMES=1 ./build.sh`, and all checks were re-run.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Scope:** commercial banks only (other bank types' directions not read).
+- **Hook size:** the large hook is kept as in batch 29, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26 and 28 remain open.
+- The desktop review folder is not reachable from this environment. The MP4 is delivered in the repo and attached in
+  chat.
+
 ### Next
-- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build30/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-02 (english-29, batch 29): "₹99 to cancel?": an app can't charge a one-way cancellation fee
 

@@ -409,7 +409,7 @@
       }
       if (t >= E.proof - 0.3) {                                         // …and the PROOF folder lands on the bank's side
         const pk = eob(P(t, E.proof - 0.3, E.proof + 0.2), 1.0);
-        proofDoc(ctx, CX + 200, lerp(560, 760, pk), 0.8, lerp(-0.3, 0.08, pk));
+        ctx.save(); ctx.globalAlpha *= clamp(P(t, E.proof - 0.3, E.proof - 0.1) * 1.0); proofDoc(ctx, CX + 200, lerp(660, 760, pk), 0.8, lerp(-0.3, 0.08, pk)); ctx.restore();   // starts below the caption band
         if (t >= E.proof + 0.25) badge(ctx, CX + 290, 660, spring(t - E.proof - 0.25, 2, 0.5), true, 36);
       }
       pill(ctx, 'BANK MUST PROVE', CX, PILL_Y, spring(t - E.proofLab, 1.6, 0.6), { icon: 'ok' });

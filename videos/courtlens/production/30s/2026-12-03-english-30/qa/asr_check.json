@@ -1,0 +1,495 @@
+{
+ "full_wer": 0.012,
+ "heard": "Stolen online. Your loss. A debit you never made hits your account. RBI's rules for banks say. if it's no fault of yours or the banks. Report it within three working days, and you lose nothing. The bank must credit it back within 10 working days. And if it blames you, the bank has to prove it. Shared your OTP, then the loss is yours until you report it. Strange debit. Report it to your bank right away. Follow Courtlands for everyday Indian law explained.",
+ "per_line": [
+  {
+   "id": "l1",
+   "script": "Stolen online. Your loss?",
+   "heard": "Stolen online. Your loss.",
+   "wer": 0.0
+  },
+  {
+   "id": "l2",
+   "script": "A debit you never made hits your account.",
+   "heard": "A debit you never made hits your account.",
+   "wer": 0.0
+  },
+  {
+   "id": "l3",
+   "script": "RBI's rules for banks say:",
+   "heard": "RBI's rules for banks say.",
+   "wer": 0.0
+  },
+  {
+   "id": "l4",
+   "script": "if it's no fault of yours or the bank's,",
+   "heard": "if it's no fault of yours or the banks.",
+   "wer": 0.0
+  },
+  {
+   "id": "l5",
+   "script": "report it within three working days, and you lose nothing.",
+   "heard": "Report it within three working days, and you lose nothing.",
+   "wer": 0.0
+  },
+  {
+   "id": "l6",
+   "script": "The bank must credit it back within ten working days.",
+   "heard": "The bank must credit it back within 10 working days.",
+   "wer": 0.0
+  },
+  {
+   "id": "l7",
+   "script": "And if it blames you, the bank has to prove it.",
+   "heard": "And if it blames you, the bank has to prove it.",
+   "wer": 0.0
+  },
+  {
+   "id": "l8",
+   "script": "Shared your OTP? Then the loss is yours, until you report it.",
+   "heard": "Shared your OTP, then the loss is yours until you report it.",
+   "wer": 0.0
+  },
+  {
+   "id": "l9",
+   "script": "Strange debit? Report it to your bank right away.",
+   "heard": "Strange debit. Report it to your bank right away.",
+   "wer": 0.0
+  },
+  {
+   "id": "l10",
+   "script": "Follow Courtlens for everyday Indian law explained.",
+   "heard": "Follow Courtlands for everyday Indian law explained.",
+   "wer": 0.143
+  }
+ ],
+ "words": [
+  [
+   "Stolen",
+   0.0,
+   0.5
+  ],
+  [
+   "online.",
+   0.5,
+   0.96
+  ],
+  [
+   "Your",
+   1.2,
+   1.32
+  ],
+  [
+   "loss.",
+   1.32,
+   1.64
+  ],
+  [
+   "A",
+   1.8,
+   2.3
+  ],
+  [
+   "debit",
+   2.3,
+   2.46
+  ],
+  [
+   "you",
+   2.46,
+   2.64
+  ],
+  [
+   "never",
+   2.64,
+   2.92
+  ],
+  [
+   "made",
+   2.92,
+   3.18
+  ],
+  [
+   "hits",
+   3.18,
+   3.44
+  ],
+  [
+   "your",
+   3.44,
+   3.66
+  ],
+  [
+   "account.",
+   3.66,
+   3.96
+  ],
+  [
+   "RBI's",
+   4.15,
+   5.05
+  ],
+  [
+   "rules",
+   5.05,
+   5.25
+  ],
+  [
+   "for",
+   5.25,
+   5.47
+  ],
+  [
+   "banks",
+   5.47,
+   5.75
+  ],
+  [
+   "say.",
+   5.75,
+   6.03
+  ],
+  [
+   "if",
+   6.05,
+   6.41
+  ],
+  [
+   "it's",
+   6.41,
+   6.65
+  ],
+  [
+   "no",
+   6.65,
+   6.83
+  ],
+  [
+   "fault",
+   6.83,
+   7.03
+  ],
+  [
+   "of",
+   7.03,
+   7.25
+  ],
+  [
+   "yours",
+   7.25,
+   7.47
+  ],
+  [
+   "or",
+   7.47,
+   7.69
+  ],
+  [
+   "the",
+   7.69,
+   7.85
+  ],
+  [
+   "banks.",
+   7.85,
+   8.09
+  ],
+  [
+   "Report",
+   8.2,
+   8.82
+  ],
+  [
+   "it",
+   8.82,
+   8.98
+  ],
+  [
+   "within",
+   8.98,
+   9.2
+  ],
+  [
+   "three",
+   9.2,
+   9.48
+  ],
+  [
+   "working",
+   9.48,
+   9.8
+  ],
+  [
+   "days,",
+   9.8,
+   10.24
+  ],
+  [
+   "and",
+   10.52,
+   10.72
+  ],
+  [
+   "you",
+   10.72,
+   10.86
+  ],
+  [
+   "lose",
+   10.86,
+   11.06
+  ],
+  [
+   "nothing.",
+   11.06,
+   11.36
+  ],
+  [
+   "The",
+   11.55,
+   11.89
+  ],
+  [
+   "bank",
+   11.89,
+   12.17
+  ],
+  [
+   "must",
+   12.17,
+   12.39
+  ],
+  [
+   "credit",
+   12.39,
+   12.63
+  ],
+  [
+   "it",
+   12.63,
+   12.85
+  ],
+  [
+   "back",
+   12.85,
+   13.05
+  ],
+  [
+   "within",
+   13.05,
+   13.29
+  ],
+  [
+   "10",
+   13.29,
+   13.57
+  ],
+  [
+   "working",
+   13.57,
+   13.93
+  ],
+  [
+   "days.",
+   13.93,
+   14.31
+  ],
+  [
+   "And",
+   14.45,
+   14.77
+  ],
+  [
+   "if",
+   14.77,
+   14.91
+  ],
+  [
+   "it",
+   14.91,
+   15.05
+  ],
+  [
+   "blames",
+   15.05,
+   15.35
+  ],
+  [
+   "you,",
+   15.35,
+   15.69
+  ],
+  [
+   "the",
+   15.91,
+   15.99
+  ],
+  [
+   "bank",
+   15.99,
+   16.19
+  ],
+  [
+   "has",
+   16.19,
+   16.41
+  ],
+  [
+   "to",
+   16.41,
+   16.59
+  ],
+  [
+   "prove",
+   16.59,
+   16.73
+  ],
+  [
+   "it.",
+   16.73,
+   16.95
+  ],
+  [
+   "Shared",
+   17.05,
+   17.61
+  ],
+  [
+   "your",
+   17.61,
+   17.87
+  ],
+  [
+   "OTP,",
+   17.87,
+   18.39
+  ],
+  [
+   "then",
+   18.95,
+   19.13
+  ],
+  [
+   "the",
+   19.13,
+   19.37
+  ],
+  [
+   "loss",
+   19.37,
+   19.53
+  ],
+  [
+   "is",
+   19.53,
+   19.85
+  ],
+  [
+   "yours",
+   19.85,
+   20.17
+  ],
+  [
+   "until",
+   20.17,
+   20.47
+  ],
+  [
+   "you",
+   20.47,
+   20.71
+  ],
+  [
+   "report",
+   20.71,
+   20.97
+  ],
+  [
+   "it.",
+   20.97,
+   21.23
+  ],
+  [
+   "Strange",
+   21.8,
+   22.56
+  ],
+  [
+   "debit.",
+   22.56,
+   22.98
+  ],
+  [
+   "Report",
+   23.32,
+   23.58
+  ],
+  [
+   "it",
+   23.58,
+   23.74
+  ],
+  [
+   "to",
+   23.74,
+   23.82
+  ],
+  [
+   "your",
+   23.82,
+   24.0
+  ],
+  [
+   "bank",
+   24.0,
+   24.2
+  ],
+  [
+   "right",
+   24.2,
+   24.48
+  ],
+  [
+   "away.",
+   24.48,
+   24.84
+  ],
+  [
+   "Follow",
+   26.75,
+   27.35
+  ],
+  [
+   "Courtlands",
+   27.35,
+   27.87
+  ],
+  [
+   "for",
+   27.87,
+   28.19
+  ],
+  [
+   "everyday",
+   28.19,
+   28.63
+  ],
+  [
+   "Indian",
+   28.63,
+   29.01
+  ],
+  [
+   "law",
+   29.01,
+   29.27
+  ],
+  [
+   "explained.",
+   29.27,
+   29.85
+  ]
+ ],
+ "words_outside_captions": [],
+ "caption_alignment_pass": true
+}
