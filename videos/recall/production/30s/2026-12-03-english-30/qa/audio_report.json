@@ -1,0 +1,213 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.59,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 0.767,
+      "text": "Why the click?",
+      "words": 3,
+      "words_per_s": 4.18,
+      "voice_over_bed_db": 17.2
+    },
+    {
+      "id": "l02",
+      "start": 2.25,
+      "end": 5.526,
+      "text": "Set it, pull, and at the right torque it clicks. Then you stop.",
+      "words": 13,
+      "words_per_s": 3.97,
+      "voice_over_bed_db": 15.9
+    },
+    {
+      "id": "l03",
+      "start": 5.75,
+      "end": 8.622,
+      "text": "Inside the tube, a strong spring pushes a plunger.",
+      "words": 9,
+      "words_per_s": 3.13,
+      "voice_over_bed_db": 16.5
+    },
+    {
+      "id": "l04",
+      "start": 8.8,
+      "end": 11.902,
+      "text": "It traps a small block against the end of the head's pivot arm.",
+      "words": 13,
+      "words_per_s": 4.19,
+      "voice_over_bed_db": 18.8
+    },
+    {
+      "id": "l05",
+      "start": 12.1,
+      "end": 14.644,
+      "text": "That holds the head straight, in line with the tube.",
+      "words": 10,
+      "words_per_s": 3.93,
+      "voice_over_bed_db": 17.2
+    },
+    {
+      "id": "l06",
+      "start": 14.85,
+      "end": 19.942,
+      "text": "Above the setting, the arm wins: it tips the block, pivots, and smacks the tube. Click.",
+      "words": 16,
+      "words_per_s": 3.14,
+      "voice_over_bed_db": 15.9
+    },
+    {
+      "id": "l07",
+      "start": 20.15,
+      "end": 23.928,
+      "text": "Turning the handle squeezes the spring, so it takes more torque to click.",
+      "words": 13,
+      "words_per_s": 3.44,
+      "voice_over_bed_db": 17.2
+    },
+    {
+      "id": "l08",
+      "start": 24.15,
+      "end": 25.883,
+      "text": "Let go, and the spring resets it.",
+      "words": 7,
+      "words_per_s": 4.04,
+      "voice_over_bed_db": 17.4
+    },
+    {
+      "id": "l09",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 93,
+  "speech_s": 26.4,
+  "overall_words_per_s": 3.1,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.1,
+      "beat": 0.2,
+      "sfx": "spring resets the block (frame-0 hook)"
+    },
+    {
+      "t": 1.12,
+      "beat": 2.24,
+      "sfx": "the click"
+    },
+    {
+      "t": 1.35,
+      "beat": 2.7,
+      "sfx": "pull back to the whole wrench"
+    },
+    {
+      "t": 1.9,
+      "beat": 3.8,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.5,
+      "beat": 5.0,
+      "sfx": "caf\u00e9: pulling the wrench"
+    },
+    {
+      "t": 3.87,
+      "beat": 7.74,
+      "sfx": "caf\u00e9 wrench clicks"
+    },
+    {
+      "t": 5.45,
+      "beat": 10.9,
+      "sfx": "cut to the giant cut-away"
+    },
+    {
+      "t": 7.14,
+      "beat": 14.28,
+      "sfx": "spring"
+    },
+    {
+      "t": 7.24,
+      "beat": 14.48,
+      "sfx": "spring tag"
+    },
+    {
+      "t": 8.08,
+      "beat": 16.16,
+      "sfx": "plunger tag"
+    },
+    {
+      "t": 9.57,
+      "beat": 19.14,
+      "sfx": "trip block tag"
+    },
+    {
+      "t": 11.25,
+      "beat": 22.5,
+      "sfx": "pivot arm tag"
+    },
+    {
+      "t": 12.78,
+      "beat": 25.56,
+      "sfx": "in line"
+    },
+    {
+      "t": 16.73,
+      "beat": 33.46,
+      "sfx": "the arm tips the block"
+    },
+    {
+      "t": 18.57,
+      "beat": 37.14,
+      "sfx": "the arm strikes the tube: click"
+    },
+    {
+      "t": 20.51,
+      "beat": 41.02,
+      "sfx": "handle turned"
+    },
+    {
+      "t": 20.73,
+      "beat": 41.46,
+      "sfx": "spring squeezed"
+    },
+    {
+      "t": 22.82,
+      "beat": 45.64,
+      "sfx": "more torque tag"
+    },
+    {
+      "t": 23.97,
+      "beat": 47.94,
+      "sfx": "click (reset shot opens on it)"
+    },
+    {
+      "t": 24.82,
+      "beat": 49.64,
+      "sfx": "spring resets it"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.452,
+  "voice_gain": 1.0
+}

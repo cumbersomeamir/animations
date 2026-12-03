@@ -75,6 +75,7 @@ export function buildGiantWrench(scene, origin) {
   const bolt = shadow(new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.5, 0.5, 6), steel)); bolt.rotation.x = Math.PI / 2; bolt.position.set(TW.headX, 0, -1.7); G.add(bolt);
   const block = shadow(box(7, 5, 1.2, flat('#5B636B', { metalness: 0.35, roughness: 0.55 }))); block.position.set(TW.headX - 1.5, 0, -2.55); G.add(block);
   const base = [socket, bolt, block];
+  const turnWithWrench = [socket, bolt];   // socket and bolt head turn with the wrench while tightening
   // impact flash where the lever tip meets the tube wall (the click)
   const cv = document.createElement('canvas'); cv.width = cv.height = 128; const c2 = cv.getContext('2d'); const gr = c2.createRadialGradient(64, 64, 2, 64, 64, 64);
   gr.addColorStop(0, 'rgba(240,255,190,1)'); gr.addColorStop(0.3, 'rgba(199,243,107,0.6)'); gr.addColorStop(1, 'rgba(199,243,107,0)'); c2.fillStyle = gr; c2.fillRect(0, 0, 128, 128);
@@ -87,6 +88,7 @@ export function buildGiantWrench(scene, origin) {
     const brk = st.brk || 0;                       // 0..1 break-over (toggle tipped, head swung)
     const phi = -TW.breakDeg * Math.PI / 180 * brk; // head swing (lever tip moves to +y wall)
     W.rotation.z = st.turn || 0;
+    for (const b of turnWithWrench) b.rotation.set(Math.PI / 2, st.turn || 0, 0);
     headG.rotation.z = phi;
     // lever tip position after swing
     const tipX = TW.pivotX + (TW.leverX1 - TW.pivotX) * Math.cos(phi), tipY = (TW.leverX1 - TW.pivotX) * Math.sin(phi);

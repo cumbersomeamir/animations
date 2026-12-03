@@ -83,7 +83,7 @@ function applyFrame(f, forceT) {
   S.back.intensity = set === 'giant' ? 2.2 : 0; S.back.target.position.copy(G); S.back.position.copy(G.clone().add(V(-6, 4, -6)));
   // ---------------- overlay anchors
   const pin = (k, pt, tg) => { P[k] = project(pt); P[k + 'T'] = project(tg); };
-  const Wp = p => G.clone().add(p);
+  const Wp = p => S.Gw.local.localToWorld(p.clone());   // follows the wrench's turn
   const Gp = S.Gw.P;
   if (id === 'giant_spring') { pin('spring', Wp(Gp.springMid).add(V(0, 0.55, 0)), Wp(Gp.springMid).add(V(-1.3, 2.4, 0))); pin('plunger', Wp(Gp.plunger), Wp(Gp.plunger).add(V(1.4, 1.6, 0))); }
   if (id === 'giant_block') { pin('block', Wp(Gp.toggle).add(V(0, 0.32, 0)), Wp(Gp.toggle).add(V(-0.9, 1.5, 0))); pin('arm', Wp(V(TW.leverX1 + 0.9, 0.21, 0.3)), Wp(V(TW.leverX1 + 2.0, 1.4, 0.3))); }

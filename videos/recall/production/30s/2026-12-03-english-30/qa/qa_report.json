@@ -1,0 +1,465 @@
+{
+  "file": "production/30s/2026-12-03-english-30/recall-30s-english30-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "1899705"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "192835"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 7881952,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 2.3,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8376411199569702,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "Why the click? Set it pull and at the right torque it clicks. Then you stop. Inside the tube, a strong spring pushes a plunger. It traps a small block against the end of the head's pivot arm. That holds the head straight, in line with the tube. Above the setting, the arm wins. It tips the block, pivots, and smacks the tube. Click, turning the handle squeezes the spring. So it takes more torque to click. Let go and the spring resets it. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "Why",
+        "t": 0.0
+      },
+      {
+        "w": "the",
+        "t": 0.18
+      },
+      {
+        "w": "click?",
+        "t": 0.32
+      },
+      {
+        "w": "Set",
+        "t": 1.98
+      },
+      {
+        "w": "it",
+        "t": 2.42
+      },
+      {
+        "w": "pull",
+        "t": 2.56
+      },
+      {
+        "w": "and",
+        "t": 2.78
+      },
+      {
+        "w": "at",
+        "t": 3.08
+      },
+      {
+        "w": "the",
+        "t": 3.18
+      },
+      {
+        "w": "right",
+        "t": 3.24
+      },
+      {
+        "w": "torque",
+        "t": 3.44
+      },
+      {
+        "w": "it",
+        "t": 3.7
+      },
+      {
+        "w": "clicks.",
+        "t": 3.86
+      },
+      {
+        "w": "Then",
+        "t": 4.76
+      },
+      {
+        "w": "you",
+        "t": 4.84
+      },
+      {
+        "w": "stop.",
+        "t": 4.96
+      },
+      {
+        "w": "Inside",
+        "t": 5.82
+      },
+      {
+        "w": "the",
+        "t": 5.88
+      },
+      {
+        "w": "tube,",
+        "t": 6.16
+      },
+      {
+        "w": "a",
+        "t": 6.76
+      },
+      {
+        "w": "strong",
+        "t": 6.94
+      },
+      {
+        "w": "spring",
+        "t": 7.18
+      },
+      {
+        "w": "pushes",
+        "t": 7.5
+      },
+      {
+        "w": "a",
+        "t": 7.86
+      },
+      {
+        "w": "plunger.",
+        "t": 8.04
+      },
+      {
+        "w": "It",
+        "t": 8.78
+      },
+      {
+        "w": "traps",
+        "t": 8.88
+      },
+      {
+        "w": "a",
+        "t": 9.04
+      },
+      {
+        "w": "small",
+        "t": 9.28
+      },
+      {
+        "w": "block",
+        "t": 9.52
+      },
+      {
+        "w": "against",
+        "t": 9.82
+      },
+      {
+        "w": "the",
+        "t": 10.24
+      },
+      {
+        "w": "end",
+        "t": 10.5
+      },
+      {
+        "w": "of",
+        "t": 10.68
+      },
+      {
+        "w": "the",
+        "t": 10.84
+      },
+      {
+        "w": "head's",
+        "t": 10.9
+      },
+      {
+        "w": "pivot",
+        "t": 11.2
+      },
+      {
+        "w": "arm.",
+        "t": 11.38
+      },
+      {
+        "w": "That",
+        "t": 12.12
+      },
+      {
+        "w": "holds",
+        "t": 12.2
+      },
+      {
+        "w": "the",
+        "t": 12.4
+      },
+      {
+        "w": "head",
+        "t": 12.64
+      },
+      {
+        "w": "straight,",
+        "t": 12.78
+      },
+      {
+        "w": "in",
+        "t": 13.56
+      },
+      {
+        "w": "line",
+        "t": 13.64
+      },
+      {
+        "w": "with",
+        "t": 13.84
+      },
+      {
+        "w": "the",
+        "t": 14.08
+      },
+      {
+        "w": "tube.",
+        "t": 14.18
+      },
+      {
+        "w": "Above",
+        "t": 14.9
+      },
+      {
+        "w": "the",
+        "t": 14.98
+      },
+      {
+        "w": "setting,",
+        "t": 15.14
+      },
+      {
+        "w": "the",
+        "t": 15.38
+      },
+      {
+        "w": "arm",
+        "t": 15.64
+      },
+      {
+        "w": "wins.",
+        "t": 15.86
+      },
+      {
+        "w": "It",
+        "t": 16.76
+      },
+      {
+        "w": "tips",
+        "t": 16.82
+      },
+      {
+        "w": "the",
+        "t": 16.98
+      },
+      {
+        "w": "block,",
+        "t": 17.2
+      },
+      {
+        "w": "pivots,",
+        "t": 17.62
+      },
+      {
+        "w": "and",
+        "t": 17.98
+      },
+      {
+        "w": "smacks",
+        "t": 18.14
+      },
+      {
+        "w": "the",
+        "t": 18.48
+      },
+      {
+        "w": "tube.",
+        "t": 18.7
+      },
+      {
+        "w": "Click,",
+        "t": 19.54
+      },
+      {
+        "w": "turning",
+        "t": 20.02
+      },
+      {
+        "w": "the",
+        "t": 20.32
+      },
+      {
+        "w": "handle",
+        "t": 20.5
+      },
+      {
+        "w": "squeezes",
+        "t": 20.74
+      },
+      {
+        "w": "the",
+        "t": 21.36
+      },
+      {
+        "w": "spring.",
+        "t": 21.56
+      },
+      {
+        "w": "So",
+        "t": 22.38
+      },
+      {
+        "w": "it",
+        "t": 22.48
+      },
+      {
+        "w": "takes",
+        "t": 22.58
+      },
+      {
+        "w": "more",
+        "t": 22.74
+      },
+      {
+        "w": "torque",
+        "t": 22.98
+      },
+      {
+        "w": "to",
+        "t": 23.24
+      },
+      {
+        "w": "click.",
+        "t": 23.46
+      },
+      {
+        "w": "Let",
+        "t": 24.12
+      },
+      {
+        "w": "go",
+        "t": 24.22
+      },
+      {
+        "w": "and",
+        "t": 24.44
+      },
+      {
+        "w": "the",
+        "t": 24.78
+      },
+      {
+        "w": "spring",
+        "t": 24.88
+      },
+      {
+        "w": "resets",
+        "t": 25.08
+      },
+      {
+        "w": "it.",
+        "t": 25.52
+      },
+      {
+        "w": "Download",
+        "t": 25.84
+      },
+      {
+        "w": "Recall",
+        "t": 26.64
+      },
+      {
+        "w": "to",
+        "t": 27.12
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.9
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.62
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 214.2003173828125,
+    "right": 865.5996704101562,
+    "top": 341.5,
+    "bottom": 590.58
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 1.471,
+    "min_frame_diff": 0.0061,
+    "longest_static_run_frames": 16,
+    "max_frame_diff": 92.91,
+    "max_diff_at_s": 2.167
+  },
+  "luma_min_mean_max": [
+    27.6,
+    67.2,
+    125.1
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}

@@ -66,10 +66,18 @@ Same verified wording as E13–E29: "Download Recall to turn your study material
 
 ## Progress
 - 2026-12-03: topic kept; sources verified; two frame-0 candidates (A chosen); narration (two rewrites); scene + choreography; preview
-  passes; mix −14.59 LUFS, −1.6 dBTP, voice +15.9…+18.8 dB; checkpoints pushed; full render.
+  passes; mix −14.59 LUFS, −1.6 dBTP, voice +15.9…+18.8 dB; checkpoints pushed; full render (one check failed: static run); fixed via partial re-render; final QA
+  passed; committed and pushed.
 
 ## QA summary (verification results; details in the output folder's qa/QA.md)
-- (filled in after the full render)
+- Final MP4 sha256 `f77621d1…ddb9`, 7,881,952 bytes; thumbnail sha256 `c4e312f9…435f`.
+- 25/25 automated checks pass; narration sync (all 9 lines within 0.1 ms) and caption sync (14 groups, 0.00–0.06 s) pass.
+- H.264 High 1080x1920 yuv420p 30 fps, 900 decoded frames, video/audio/container 30.000000 s, full decode clean; AAC-LC 48 kHz stereo.
+- −14.6 LUFS, −1.5 dBTP, LRA 2.3, 0 clipped samples; ASR WER 0.0; pill captions y 342–465, frame-0 hook y ≈ 354–591 (deliberately large).
+- Thumbnail: two candidates compared at 160 px; A exported; frame 0 = thumbnail (pill rows excluded: mean abs diff 1.39/255); final
+  thumbnail re-checked at 160 px beside E28/E29.
+- Fix after the full render: `no_static_run_over_2s` failed (2.3 s still in the wide "in line" shot); the bolt now turns while the head
+  stays in line; partial re-render of frames 360–440, neighbours md5-identical, re-mux, QA re-run → 25/25, longest static run 16 frames.
 
 ## Publishing caption
 `production/30s/2026-12-03-english-30/publishing-caption.txt` (from `script.json`; exact transcript + illustration note + 3 sources +

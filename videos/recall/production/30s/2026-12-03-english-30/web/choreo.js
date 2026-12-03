@@ -33,7 +33,7 @@ export function makeChoreo(tl) {
         s.glowSpring = 0.35 * key(t, [[0, 1], [0.5, 0.4], [C.hookClick, 0.6], [2.15, 0.3]]); s.glowToggle = 0.3; s.base = false; break;
       case 'giant_spring': s.glowSpring = 0.6 * win(t, C.spring3 - 0.1, 8.65, 0.2, 0.1); break;
       case 'giant_block': s.glowToggle = 0.7 * win(t, C.block4 - 0.1, 12.0, 0.2, 0.1); break;
-      case 'giant_straight': s.axis = win(t, C.straight5 - 0.1, 14.7, 0.25, 0.1); break;
+      case 'giant_straight': s.axis = win(t, C.straight5 - 0.1, 14.7, 0.25, 0.1); s.turn = 0.16 * seg(t, 12.0, 14.7, E.io); break;   // pulled: the bolt turns, the head stays in line
       case 'giant_break':
         s.brk = key(t, [[0, 0], [C.arm6, 0], [C.arm6 + 0.4, 0.08], [C.tips6, 0.1], [C.pivots6 + 0.3, 0.55, E.io], [C.strike - 0.06, 0.6], [C.strike, 1, E.in], [20, 1]]);
         s.flash = spike(t, C.strike, 0.7); s.flashSize = 1.2; s.glowToggle = 0.6 * win(t, C.tips6 - 0.2, 20.0, 0.2, 0.1); break;
@@ -78,7 +78,7 @@ export function makeChoreo(tl) {
       case 'cafe_react': return mixC({ pos: V(-0.5, 1.55, 1.25), target: V(0.0, 1.32, -0.35), fov: 52 }, { pos: V(-0.45, 1.56, 1.12), target: V(0.0, 1.34, -0.37), fov: 52 }, ee);
       case 'giant_spring': return mixC(prof(-5.6, 9.6, 1.5), prof(-5.3, 9.0, 1.45), ee);
       case 'giant_block': return mixC(prof(-2.0, 6.4, 1.25), prof(-1.9, 5.8, 1.2), ee);
-      case 'giant_straight': return mixC(prof(-4.3, 34.0, 0.3), prof(-4.2, 32.5, 0.3), ee);
+      case 'giant_straight': return mixC(prof(-4.3, 34.0, 0.3), prof(-4.0, 29.5, 0.3), ee);
       case 'giant_break': return mixC(prof(-1.7, 5.6, 1.1), prof(-1.6, 4.8, 1.0), seg(t, 14.7, C.strike, E.io));
       case 'giant_adjust': return mixC(prof(-7.2, 8.2, 1.4), prof(-6.9, 7.6, 1.35), ee);
       case 'giant_reset': return mixC(prof(-2.4, 7.0, 1.3), prof(-2.3, 6.5, 1.25), ee);

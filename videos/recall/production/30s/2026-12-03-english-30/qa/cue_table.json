@@ -1,0 +1,130 @@
+{
+  "cues": {
+    "click1": 0.31,
+    "pull2": 2.55,
+    "torque2": 3.45,
+    "clicks2": 3.87,
+    "then2": 4.71,
+    "stop2": 4.97,
+    "tube3": 6.17,
+    "spring3": 7.19,
+    "pushes3": 7.53,
+    "plunger3": 8.03,
+    "traps": 8.88,
+    "block4": 9.52,
+    "against4": 9.86,
+    "pivot4": 11.2,
+    "arm4": 11.38,
+    "head5": 12.64,
+    "straight5": 12.78,
+    "line5": 13.62,
+    "above6": 14.85,
+    "arm6": 15.65,
+    "it6": 16.81,
+    "tips6": 16.83,
+    "pivots6": 17.61,
+    "smacks6": 18.15,
+    "tube6": 18.69,
+    "click6": 19.51,
+    "turning7": 20.15,
+    "handle7": 20.51,
+    "squeezes7": 20.73,
+    "spring7": 21.57,
+    "so7": 22.39,
+    "more7": 22.77,
+    "click7": 23.45,
+    "letgo8": 24.25,
+    "spring8": 24.87,
+    "resets8": 25.07,
+    "cta": 26.45,
+    "smile2": 27.0,
+    "end": 29.0,
+    "hookClick": 1.12,
+    "strike": 18.57
+  },
+  "shots": [
+    {
+      "id": "hook_giant",
+      "t0": 0,
+      "t1": 2.15
+    },
+    {
+      "id": "cafe_react",
+      "t0": 2.15,
+      "t1": 5.6
+    },
+    {
+      "id": "giant_spring",
+      "t0": 5.6,
+      "t1": 8.65
+    },
+    {
+      "id": "giant_block",
+      "t0": 8.65,
+      "t1": 12.0
+    },
+    {
+      "id": "giant_straight",
+      "t0": 12.0,
+      "t1": 14.7
+    },
+    {
+      "id": "giant_break",
+      "t0": 14.7,
+      "t1": 20.0
+    },
+    {
+      "id": "giant_adjust",
+      "t0": 20.0,
+      "t1": 24.0
+    },
+    {
+      "id": "giant_reset",
+      "t0": 24.0,
+      "t1": 26.45
+    },
+    {
+      "id": "cafe_cta",
+      "t0": 26.45,
+      "t1": 30.0
+    }
+  ],
+  "narration": [
+    {
+      "id": "l01",
+      "start": 0.05
+    },
+    {
+      "id": "l02",
+      "start": 2.25
+    },
+    {
+      "id": "l03",
+      "start": 5.75
+    },
+    {
+      "id": "l04",
+      "start": 8.8
+    },
+    {
+      "id": "l05",
+      "start": 12.1
+    },
+    {
+      "id": "l06",
+      "start": 14.85
+    },
+    {
+      "id": "l07",
+      "start": 20.15
+    },
+    {
+      "id": "l08",
+      "start": 24.15
+    },
+    {
+      "id": "l09",
+      "start": 26.45
+    }
+  ]
+}
