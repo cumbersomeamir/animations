@@ -65,5 +65,12 @@ Every take transcribed exactly by Whisper medium ("X-T6" written as "X-T6" was f
 Dependencies reused from episode 29 via symlinks (node_modules, .cache/venv, .cache/models); `build/cues.py` holds a single-cue hook until
 the next cue; frames and encode on disk; scratch in the session scratchpad.
 
-## QA / limits
-(filled in at delivery; details in the output folder's QA.md)
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 42fb1e6116ac6391d575ff23330f915ab89a803f64362bce03abb363bf0a0d07 (12.9 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.1 LUFS / −2.0 dBTP; captions ink y 356–593,
+x 184–895; labels x 189–891, y 1345–1476; 0 violations; caption↔speech 9/9; Whisper 1.0 full pass and per line; 14 chunk starts
+continuous; full 900-frame spike scan clean. Thumbnail = frame 0 = candidate B as JPEG (SHA-256 ce86f33a…f2c), mean abs diff vs encoded
+frame 0 = 2.27/255. Cuts 1.92 · 6.48 · 10.19 · 13.25 · 15.36 · 18.48 · 23.23 · 25.93 s.
+Fixes: candidate framing; "X-T6" pronunciation; hook held to the first cut; spike scan found the white well's fill hidden by
+transparency sorting → wells no longer write depth, frames 180–719 re-rendered.
+Limits: Fujifilm's own one-stop figure; illustrative pixel layout and AF-threshold model; not yet watched or listened to by a human.

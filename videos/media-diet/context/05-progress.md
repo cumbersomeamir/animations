@@ -600,3 +600,15 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
 - Frame zero: A (macro mosaic) vs B (sensor + loupe on a white pixel), same hook "WHY WHITE / PIXELS?", compared in a 160-px grid → B.
 - Script 83 words / 26.4 s (Whisper-exact; "X-T6" spoken "ex tee six"). Scene: camera body push-in, mosaic, filter absorption rays,
   green vs white focus pixel, lamp-halving proof with AF threshold, dim-room AF lock, CTA. Next: render, spike scan, build, QA, push.
+
+## Checkpoint 2026-12-03 — english-30 / batch 30 delivered (produced on disk)
+- production/30s/2026-12-03-english-30/media-diet-30s-english30-01.mp4 (SHA-256 42fb1e6116ac6391d575ff23330f915ab89a803f64362bce03abb363bf0a0d07,
+  12.9 MB, CRF 20) + thumbnail-english30-01.jpg (= frame 0 = frame-zero candidate B; A not exported); record context/45; context/11 log
+  row → delivered; QA.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.1 LUFS /
+  −2.0 dBTP; captions y 356–593, x 184–895; labels y 1345–1476; 0 violations; caption↔speech 9/9; Whisper 1.0 full + per line; 14 chunk
+  starts continuous; full-frame spike scan clean; contact sheets inspected (JPEG previews).
+- Commands (in production/30s/2026-12-03-english-30): `TMPDIR=<scratch>/tmp bash build/render_chunks.sh …` (3 workers) →
+  `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english30-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
+- Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored) and are symlinked;
+  a disk wipe would need the install steps in that README. Earlier outputs untouched.

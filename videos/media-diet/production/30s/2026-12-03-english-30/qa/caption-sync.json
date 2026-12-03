@@ -1,0 +1,137 @@
+[
+ {
+  "line": "V1",
+  "text": "WHY WHITE / PIXELS?",
+  "cue": [
+   0.0,
+   1.9
+  ],
+  "speech": [
+   0.072,
+   1.067
+  ],
+  "lead_s": 0.072,
+  "tail_s": 0.833,
+  "ok": true
+ },
+ {
+  "line": "V2",
+  "text": "Fujifilm's new X-T6 adds them / to its sensor to help it focus.",
+  "cue": [
+   1.92,
+   6.46
+  ],
+  "speech": [
+   2.032,
+   6.217
+  ],
+  "lead_s": 0.112,
+  "tail_s": 0.243,
+  "ok": true
+ },
+ {
+  "line": "V3",
+  "text": "Normally each pixel wears / a red, green or blue filter.",
+  "cue": [
+   6.48,
+   10.17
+  ],
+  "speech": [
+   6.581,
+   9.913
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.257,
+  "ok": true
+ },
+ {
+  "line": "V4",
+  "text": "A green filter throws away / the red and blue light.",
+  "cue": [
+   10.19,
+   13.23
+  ],
+  "speech": [
+   10.29,
+   12.981
+  ],
+  "lead_s": 0.1,
+  "tail_s": 0.249,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "The old focus pixels were green.",
+  "cue": [
+   13.25,
+   15.34
+  ],
+  "speech": [
+   13.365,
+   15.108
+  ],
+  "lead_s": 0.115,
+  "tail_s": 0.232,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "The new white ones let / red, green and blue in.",
+  "cue": [
+   15.36,
+   18.46
+  ],
+  "speech": [
+   15.612,
+   18.213
+  ],
+  "lead_s": 0.252,
+  "tail_s": 0.247,
+  "ok": true
+ },
+ {
+  "line": "V6",
+  "text": "Fujifilm says autofocus now works / one stop darker: half the light.",
+  "cue": [
+   18.48,
+   23.21
+  ],
+  "speech": [
+   18.607,
+   22.958
+  ],
+  "lead_s": 0.127,
+  "tail_s": 0.252,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "So in a dim room, / it can still lock focus.",
+  "cue": [
+   23.23,
+   25.91
+  ],
+  "speech": [
+   23.331,
+   25.66
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.25,
+  "ok": true
+ },
+ {
+  "line": "V8",
+  "text": "Follow Media Diet for the / physics behind the headlines.",
+  "cue": [
+   25.93,
+   29.433
+  ],
+  "speech": [
+   26.064,
+   29.087
+  ],
+  "lead_s": 0.134,
+  "tail_s": 0.346,
+  "ok": true
+ }
+]
