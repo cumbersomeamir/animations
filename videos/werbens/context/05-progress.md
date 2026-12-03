@@ -142,3 +142,14 @@
   stands behind the sinking columns); sha256 93c0e3bc; 0 decode errors, −15.0 LUFS, DOM every frame 0 issues; QA.md notes a harmless
   inactive scale-in (mid-line `//` comment; off-screen when it appears). Check `grep -n "//.*);" src/*.part.js` before each render.
   Next: english-30 (batch30). Re-read CLAUDE.md and this file first.
+- English-30 (batch30 2026-12-03-english-30) IN PROGRESS `production/30s/2026-12-03-english-30/werbens-30s-english30-01.mp4`
+  (how Blendtec's Will It Blend? turned a demo into a repeatable series: 2006, the founder blending odd things on camera, five videos
+  for $50, six million views in six days, same question / new object / visible verdict, over 120 videos and 219 million views by
+  Jan 2013; "WILL IT BLEND?"; not covered before — nearest #05 (single demo) and #17 (free samples); Blendtec About page, blog Q&A
+  (Jan 4, 2013) and Will It Blend? page — www.willitblend.com did not resolve, not worked around; context/46).
+  Done: topic check, sources + claim tags, brand re-check (identical to 2026-12-02), narration (L1 rephrased after "asks"; `say`
+  fields for $50 and 6), WORD_FIX L1/L2/L3/L5/L6 (words_fix now ends each pinned word at the next onset), audio (new `motor` foley,
+  −15.0 LUFS), scene (original test bench; new camera grammar "the test bench"), frame-0 A vs B at 160 px → B (frontal back-lit),
+  stills passes s1–s6 fixed, `node src/qa_dom.mjs 3` → 0 issues, thumbnail exported, `qa/thumbnail-phone-grid.png`.
+  Next: grep comment check → `node src/render.mjs --video` → mux (build.sh) → `bash qa.sh` → `node src/qa_dom.mjs 1` →
+  `node src/asr_mix.mjs werbens-30s-english30-01.mp4`; review cuts; QA.md; context/46 §9; commit + push. Re-read CLAUDE.md and this file first.
