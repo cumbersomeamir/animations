@@ -1,0 +1,42 @@
+{
+ "reference": "How can a radio hear a fainter signal? Listen to less. Noise covers every frequency, like a steady hiss. Listen to a wider slice, and more noise gets in. A quarter of the slice lets in a quarter of the noise. LTE phones must hear signals four times fainter on five megahertz than twenty. So narrow listening hears weaker signals, if the message fits. Download Meshline for private nearby messages, even offline.",
+ "asr": "How can a radio hear a fainter signal listen to less? Noise covers every frequency like a steady hiss. Listen to a wider slice and more noise gets in. A quarter of the slice lets in a quarter of the noise. LTE phones must hear signals four times fainter on five megahertz than 20. So narrow listening hears weaker signals if the message fits. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.014,
+ "segments": [
+  [
+   0.0,
+   4.0,
+   "How can a radio hear a fainter signal listen to less?"
+  ],
+  [
+   4.0,
+   8.0,
+   "Noise covers every frequency like a steady hiss."
+  ],
+  [
+   8.0,
+   11.0,
+   "Listen to a wider slice and more noise gets in."
+  ],
+  [
+   11.0,
+   15.0,
+   "A quarter of the slice lets in a quarter of the noise."
+  ],
+  [
+   15.0,
+   21.0,
+   "LTE phones must hear signals four times fainter on five megahertz than 20."
+  ],
+  [
+   21.0,
+   25.0,
+   "So narrow listening hears weaker signals if the message fits."
+  ],
+  [
+   25.0,
+   30.0,
+   "Download Meshline for private nearby messages, even offline."
+  ]
+ ]
+}

@@ -284,6 +284,7 @@ This is reference for later rounds. **No automation has been created.** Each rou
 | 29 | 2026-11-30-english-27 | Why tap to pay only works when you almost touch (NFC ≤ 4 cm; inductive coils; near field rolls off 60 dB/decade, so each doubling leaves ~1/8; hold close over the mark), **English** + thumbnail | `production/30s/2026-11-30-english-27/meshline-30s-english27-01.mp4` |
 | 30 | 2026-12-01-english-28 | Why raising an antenna can bring a signal back (first Fresnel zone; ~1.8 m at mid-path over 100 m at 2.4 GHz; an edge on the line ≈ 6 dB; clear ~60%), **English** + thumbnail | `production/30s/2026-12-01-english-28/meshline-30s-english28-01.mp4` |
 | 31 | 2026-12-02-english-29 | How phones measure distance by timing radio (Wi-Fi RTT: round trip × speed of light; ~30 cm per ns; 20 ns there and back ≈ 3 m; three access points typically 1–2 m; peer Wi-Fi Aware with no other connectivity), **English** + thumbnail | `production/30s/2026-12-02-english-29/meshline-30s-english29-01.mp4` |
+| 32 | 2026-12-03-english-30 | Why listening to a narrower slice hears a weaker signal (noise power ∝ bandwidth, ITU-R P.372; a quarter of the slice, a quarter of the noise; LTE REFSENS −100 dBm at 5 MHz vs −94 dBm at 20 MHz; the message must fit), **English** + thumbnail | `production/30s/2026-12-03-english-30/meshline-30s-english30-01.mp4` |
 
 ## Production notes 2026-11-15, batch english-18 (specific adjustments only; the standing briefs still apply)
 - **Topics now taken:** route breaks and rediscovery under mobility (20). Still unused planned titles: what 5G changes; how a phone picks a tower.
@@ -344,3 +345,8 @@ This is reference for later rounds. **No automation has been created.** Each rou
 - **Topics now taken:** time of flight / Wi-Fi RTT ranging and positioning (31).
 - **Frame-zero candidates:** two candidates in one source (`FZ` switch), compared at 160 px among earlier thumbnails (`thumb_grid.py`); only the winner is exported.
 - **Framing:** also check the sheet's bottom edge (cam.y + 920/(60·z) ≤ 40).
+
+## Production notes 2026-12-03, batch english-30 (specific adjustments only; the standing briefs still apply)
+- **Topics now taken:** receiver noise bandwidth / filter width vs noise (32). Adjacent to english-25 (coding gain); keep future "beat the noise" topics on a different mechanism.
+- **Immediate payoff:** the opening scene acts out the thumbnail's promise within about 3 s (here: slit opens, noise floods; slit closes, heard).
+- **Camera vs readout:** a close frame-zero camera must ease out before the instrument fades in.

@@ -149,3 +149,6 @@
 
 ## Production 2026-12-02-english-29 (English, how phones measure distance by timing radio): complete
 - See `42-production-30s-english29-01.md`; output sha256 `3864ffdbebcbc91e356a6d054198ecc8179e98448574958ece4ca878214d7350`; thumbnail = frame-zero composition (candidate A of two).
+
+## Production 2026-12-03-english-30 (English, why listening to a narrower slice hears a weaker signal): complete
+- See `43-production-30s-english30-01.md`; output sha256 `989b80c0e4ecfa5f93f0407c062e0c33b2456017efe6a34c5c143a965cb940ea`; thumbnail = frame-zero composition (candidate A of two).

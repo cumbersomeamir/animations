@@ -112,3 +112,6 @@
 
 ## Production 2026-12-02-english-29 (English, Wi-Fi round-trip-time ranging; requested diffraction topic replaced as a repeat of batch 30 / english-28)
 - Done. Output `production/30s/2026-12-02-english-29/meshline-30s-english29-01.mp4`, sha256 `3864ffdb…7350`, plus a thumbnail equal to frame zero (winner of two candidates compared at 160 px in a phone grid, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `42-production-30s-english29-01.md`.
+
+## Production 2026-12-03-english-30 (English, receiver noise bandwidth: a narrower slice lets in less noise; LTE 5 vs 20 MHz; kept, never a core topic)
+- Done. Output `production/30s/2026-12-03-english-30/meshline-30s-english30-01.mp4`, sha256 `989b80c0…40ea`, plus a thumbnail equal to frame zero (candidate A "CUT THE NOISE", chosen at 160 px over B, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `43-production-30s-english30-01.md`.

@@ -1,0 +1,376 @@
+{
+ "l1": [
+  {
+   "w": "How",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "can",
+   "start": 0.12,
+   "end": 0.22
+  },
+  {
+   "w": "a",
+   "start": 0.22,
+   "end": 0.3
+  },
+  {
+   "w": "radio",
+   "start": 0.3,
+   "end": 0.62
+  },
+  {
+   "w": "hear",
+   "start": 0.62,
+   "end": 0.9
+  },
+  {
+   "w": "a",
+   "start": 0.9,
+   "end": 1.04
+  },
+  {
+   "w": "fainter",
+   "start": 1.04,
+   "end": 1.32
+  },
+  {
+   "w": "signal?",
+   "start": 1.32,
+   "end": 1.7
+  },
+  {
+   "w": "Listen",
+   "start": 2.32,
+   "end": 2.32
+  },
+  {
+   "w": "to",
+   "start": 2.32,
+   "end": 2.52
+  },
+  {
+   "w": "less.",
+   "start": 2.52,
+   "end": 2.7
+  }
+ ],
+ "l2": [
+  {
+   "w": "Noise",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "w": "covers",
+   "start": 0.22,
+   "end": 0.54
+  },
+  {
+   "w": "every",
+   "start": 0.54,
+   "end": 0.88
+  },
+  {
+   "w": "frequency,",
+   "start": 0.88,
+   "end": 1.42
+  },
+  {
+   "w": "like",
+   "start": 1.82,
+   "end": 1.96
+  },
+  {
+   "w": "a",
+   "start": 1.96,
+   "end": 2.06
+  },
+  {
+   "w": "steady",
+   "start": 2.06,
+   "end": 2.24
+  },
+  {
+   "w": "hiss.",
+   "start": 2.24,
+   "end": 2.76
+  }
+ ],
+ "l3": [
+  {
+   "w": "Listen",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "w": "to",
+   "start": 0.22,
+   "end": 0.42
+  },
+  {
+   "w": "a",
+   "start": 0.42,
+   "end": 0.52
+  },
+  {
+   "w": "wider",
+   "start": 0.52,
+   "end": 0.72
+  },
+  {
+   "w": "slice,",
+   "start": 0.72,
+   "end": 1.2
+  },
+  {
+   "w": "and",
+   "start": 1.56,
+   "end": 1.74
+  },
+  {
+   "w": "more",
+   "start": 1.74,
+   "end": 1.88
+  },
+  {
+   "w": "noise",
+   "start": 1.88,
+   "end": 2.14
+  },
+  {
+   "w": "gets",
+   "start": 2.14,
+   "end": 2.48
+  },
+  {
+   "w": "in.",
+   "start": 2.48,
+   "end": 2.7
+  }
+ ],
+ "l4": [
+  {
+   "w": "A",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "w": "quarter",
+   "start": 0.06,
+   "end": 0.28
+  },
+  {
+   "w": "of",
+   "start": 0.28,
+   "end": 0.5
+  },
+  {
+   "w": "the",
+   "start": 0.5,
+   "end": 0.58
+  },
+  {
+   "w": "slice",
+   "start": 0.58,
+   "end": 0.82
+  },
+  {
+   "w": "lets",
+   "start": 0.82,
+   "end": 1.52
+  },
+  {
+   "w": "in",
+   "start": 1.52,
+   "end": 1.72
+  },
+  {
+   "w": "a",
+   "start": 1.72,
+   "end": 1.76
+  },
+  {
+   "w": "quarter",
+   "start": 1.76,
+   "end": 2.04
+  },
+  {
+   "w": "of",
+   "start": 2.04,
+   "end": 2.26
+  },
+  {
+   "w": "the",
+   "start": 2.26,
+   "end": 2.34
+  },
+  {
+   "w": "noise.",
+   "start": 2.34,
+   "end": 2.62
+  }
+ ],
+ "l5": [
+  {
+   "w": "LTE",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "w": "phones",
+   "start": 0.28,
+   "end": 0.82
+  },
+  {
+   "w": "must",
+   "start": 0.82,
+   "end": 1.26
+  },
+  {
+   "w": "hear",
+   "start": 1.26,
+   "end": 1.48
+  },
+  {
+   "w": "signals",
+   "start": 1.48,
+   "end": 1.9
+  },
+  {
+   "w": "four",
+   "start": 1.9,
+   "end": 2.26
+  },
+  {
+   "w": "times",
+   "start": 2.26,
+   "end": 2.62
+  },
+  {
+   "w": "fainter",
+   "start": 2.62,
+   "end": 3.06
+  },
+  {
+   "w": "on",
+   "start": 3.06,
+   "end": 3.22
+  },
+  {
+   "w": "five",
+   "start": 3.22,
+   "end": 3.54
+  },
+  {
+   "w": "megahertz",
+   "start": 3.54,
+   "end": 4.24
+  },
+  {
+   "w": "than",
+   "start": 4.24,
+   "end": 4.62
+  },
+  {
+   "w": "20.",
+   "start": 4.62,
+   "end": 4.92
+  }
+ ],
+ "l6": [
+  {
+   "w": "So",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "narrow",
+   "start": 0.14,
+   "end": 0.3
+  },
+  {
+   "w": "listening",
+   "start": 0.3,
+   "end": 0.76
+  },
+  {
+   "w": "hears",
+   "start": 0.76,
+   "end": 1.12
+  },
+  {
+   "w": "weaker",
+   "start": 1.12,
+   "end": 1.36
+  },
+  {
+   "w": "signals",
+   "start": 1.36,
+   "end": 1.9
+  },
+  {
+   "w": "if",
+   "start": 1.9,
+   "end": 2.5
+  },
+  {
+   "w": "the",
+   "start": 2.5,
+   "end": 2.62
+  },
+  {
+   "w": "message",
+   "start": 2.62,
+   "end": 2.84
+  },
+  {
+   "w": "fits.",
+   "start": 2.84,
+   "end": 3.2
+  }
+ ],
+ "l7": [
+  {
+   "w": "Download",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "Meshline",
+   "start": 0.32,
+   "end": 0.9
+  },
+  {
+   "w": "for",
+   "start": 0.9,
+   "end": 1.14
+  },
+  {
+   "w": "private",
+   "start": 1.14,
+   "end": 1.46
+  },
+  {
+   "w": "nearby",
+   "start": 1.46,
+   "end": 1.7
+  },
+  {
+   "w": "messages,",
+   "start": 1.7,
+   "end": 2.26
+  },
+  {
+   "w": "even",
+   "start": 2.84,
+   "end": 3.14
+  },
+  {
+   "w": "offline.",
+   "start": 3.14,
+   "end": 3.4
+  }
+ ]
+}
