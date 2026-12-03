@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        3.13
+      ],
+      "script": "Why did one bucket of ice water spread to millions?",
+      "heard": "Why did one bucket of ice water spread to millions?",
+      "words": "10/10"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        3.15,
+        7.49
+      ],
+      "script": "In 2014, each person got soaked and named who was next.",
+      "heard": "In 2014, each person got soaked and named who was next.",
+      "words": "10/10"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7.5,
+        11.37
+      ],
+      "script": "The named had 24 hours: take the bucket, or donate.",
+      "heard": "The named had 24 hours, take the bucket or donate.",
+      "words": "9/9"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        11.4,
+        14.9
+      ],
+      "script": "A name made it personal; the deadline made it urgent.",
+      "heard": "A name made it personal. The deadline made it urgent.",
+      "words": "10/10"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        14.9,
+        17.67
+      ],
+      "script": "And each public video carried the next names.",
+      "heard": "and each public video carried the next names.",
+      "words": "8/8"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        17.7,
+        21.79
+      ],
+      "script": "In four weeks, donations were 34 times the year before.",
+      "heard": "In four weeks, donations were 34 times the year before.",
+      "words": "9/9"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        21.8,
+        26.52
+      ],
+      "script": "So build the next invitation into every share: a name and a deadline.",
+      "heard": "So build the next invitation into every share. A name and a deadline.",
+      "words": "13/13"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Why did one bucket of ice water spread to millions? In 2014, each person got soaked and named who was next. The named had 24 hours, take the bucket or donate. A name made it personal, the deadline made it urgent, and each public video carried the next names. In four weeks, donations were 34 times the year before. So build the next invitation into every share. A name and a deadline. Follow Wurbans to decode how brands sell."
+}

@@ -125,8 +125,22 @@ Established Meshline/Recall narrator: Kokoro-82M v1.0 q8, af_bella 0.7 + am_puck
 | Payoff | 21.7–26.25 s | crane over the fan | the nomination fan grows 1 → 3 → 9 → 27 on "build the next invitation"; links pulse on "every share"; a tag on "a name", a clock on "a deadline" (BUILT-IN NEXT) | riser, shimmer, card, tick |
 | CTA | 26.25–30 s | to the CTA tile | stage sinks 26.25 s; logo tile pops up 26.38–26.74 s; wordmark 27.55 s | slide, tile thud, closing chord |
 
-## 9. QA (final export)
-To be filled in after the final render.
+## 9. QA (final export) — details and evidence in the output folder's `QA.md` and `qa/`
+**Output:** `production/30s/2026-12-02-english-29/werbens-30s-english29-01.mp4`, sha256 `93c0e3bc…4cb75ed0`, 6,866,439 bytes
+(render 2). Thumbnail `…-thumbnail.png` (sha256 `66954ad3…22e4c653`) and `.jpg` (sha256 `4e762bb6…206516f3fd`).
+- **Streams:** 30.000000 s format/video/audio; 900 frames; h264 High 1080×1920 yuv420p 30/1; AAC-LC 48 kHz stereo; 0 decode errors;
+  render log: no page errors, only 4 Chromium "GPU stall due to ReadPixels" driver performance notices (new in this container).
+- **Audio:** −15.0 LUFS, peak −1.9 dBFS, LRA 1.9 LU, flat factor 0; stems voice −20.9, music −31.6, foley −36.3 LUFS; float mix
+  and stems 0 NaN/Inf.
+- **ASR (Whisper base.en, final mix):** L1–L7 match the script; L8 "Werbens" heard "Warbins". ASR only, no human listen.
+- **DOM, every frame (900):** pill x 121–879 / y 293–447; headline 13 frames y 330–777; labels x 161–839 / y 562–1456; 0 issues.
+  Caption groups 13, shortest 1.55 s.
+- **Thumbnail:** frame 0 = A3 (A refined) after the 160 px phone-grid comparison with B (§7); `qa/thumbnail-phone-grid.png`.
+- **Visual review:** every move and the ending in the final MP4 (`qa/cuts.png`, `qa/cuts-b.png`, `qa/transition-sheet.png`).
+- **Render 1 rejected after review:** nearly empty frames at 15.3–15.7 s (the camera reached the video wall before the tiles) and
+  22.0–22.4 s (the camera crossed empty floor from the columns to the tree). Fixed in render 2 (§10). Render 2 delivered.
+- **Earlier outputs:** 31 earlier MP4s unchanged (re-hashed against their git blobs). **Not performed:** human listening, real-time
+  viewing, on-device test; als.org not read directly (automated access refused).
 
 ## 10. Progress / provenance log (this round)
 1. Checked for an active render (none), batch-28 state (pushed), batch-29 duplicates (none); re-read CLAUDE.md, 05-progress, all
@@ -143,3 +157,15 @@ To be filled in after the final render.
    comparison, A refined (A3) and chosen; stills passes `build/s1`–`build/s3`: stronger splash with crown, flash and a flying
    bucket, uncorrelated spray, wider nominee shot with closer pedestals, columns camera pulled back, tree rebuilt as a portrait fan,
    payoff tag and clock moved into frame; audio −15.0 LUFS.
+8. Checkpoint 235d40f (no build files). Render 1 (stream checks passed: 30.000 s, 900 frames, 0 decode errors, −15.0 LUFS): frame
+   review rejected 15.3–15.7 s and 22.0–22.4 s (nearly empty frames during camera moves); outputs copied to the scratchpad
+   (`english29-render1-superseded`); not committed.
+9. Fixes: the video tiles rise while the camera turns to the wall (`T.vids` 14.85) and are hidden before the columns; the
+   nomination fan now stands directly behind the columns (`TREE_G` 0.75, 0, −0.98) and the columns sink as it grows (21.95–22.5 s),
+   one continuous crane; the tree starts at 22.15 s. A mid-line `//` comment had silently disabled the tree placement — moved to its
+   own line. Stills re-checked.
+10. Render 2 (484.6 s) → mux → `qa.sh` → `qa_dom.mjs 1` (0 issues) → `asr_mix.mjs`; frame review clean; QA.md written; 31 earlier
+    MP4s re-hashed against their git blobs (unchanged); delivered. While writing the notes, a second mid-line `//` comment was found in
+    the column block (the stand's scale-in is inactive); it becomes visible off-screen at 17.6 s and enters by the pan, so nothing
+    visible changes; recorded in QA.md §7 rather than re-rendered. Lesson kept: never end a code line with a `//` comment before more
+    code — check with `grep -n "//.*);" src/*.part.js` before each render.

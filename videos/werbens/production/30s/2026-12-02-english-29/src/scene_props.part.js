@@ -106,7 +106,8 @@ const treePeople = new THREE.InstancedMesh(new THREE.CapsuleGeometry(0.017, 0.03
 const TREE_COL = [new THREE.Color(C3.mint), new THREE.Color(C3.mintw), new THREE.Color("#7C8BA1"), new THREE.Color(C3.teal)]; TREE.forEach((n, i) => treePeople.setColorAt(i, TREE_COL[n.d]));
 const linkPos = new Float32Array((TREE.length - 1) * 6); TREE.forEach((n, i) => { if (i === 0) return; const a = TREE[n.parent].p, b = n.p, o = (i - 1) * 6; linkPos.set([a.x, 0.004, a.z, b.x, 0.004, b.z], o); });
 const linkGeo = new THREE.BufferGeometry(); linkGeo.setAttribute("position", new THREE.BufferAttribute(linkPos, 3)); const linkMat = new THREE.LineBasicMaterial({ color: C.mint, toneMapped: false, transparent: true, opacity: 0.9 });
-const links = new THREE.LineSegments(linkGeo, linkMat); links.renderOrder = 2; stage.add(links); const TREE_G = v3(0, 0, -1.05); treePeople.position.copy(TREE_G); links.position.copy(TREE_G);
+const links = new THREE.LineSegments(linkGeo, linkMat); links.renderOrder = 2; stage.add(links); // the fan sits directly behind the donation columns: one continuous crane from the columns over the fan
+const TREE_G = v3(0.75, 0, -0.98); treePeople.position.copy(TREE_G); links.position.copy(TREE_G);
 const treeBuckets = [0, 1, 2, 3].map(() => { const b = makeBucket(0.4); b.visible = false; stage.add(b); return b; });
 const treeTag = new THREE.Group(); { treeTag.add(box(0.085, 0.032, 0.004, M.ink, 0, 0, -0.0025, 0.004)); const f = new THREE.Mesh(new THREE.PlaneGeometry(0.083, 0.031), new THREE.MeshBasicMaterial({ map: TAG_TEX[0], toneMapped: false, transparent: true })); treeTag.add(f); } stage.add(treeTag);
 const treeClock = new THREE.Group(); { treeClock.add(new THREE.Mesh(new THREE.RingGeometry(0.03, 0.036, 48), new THREE.MeshBasicMaterial({ color: C.mint, toneMapped: false, side: THREE.DoubleSide })));

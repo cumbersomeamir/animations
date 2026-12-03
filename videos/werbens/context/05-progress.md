@@ -132,10 +132,13 @@
   worked around; original street diorama; new camera grammar "the street"; frame 0 = thumbnail; render 2 after a review (the panel
   grows out of the roof instead of an empty-sky rise); sha256 7c10b9a6; context/44).
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
-- English-29 (batch29 2026-12-02-english-29) IN PROGRESS `production/30s/2026-12-02-english-29/werbens-30s-english29-01.mp4`
+- English-29 (batch29 2026-12-02-english-29) DELIVERED `production/30s/2026-12-02-english-29/werbens-30s-english29-01.mp4`
   + thumbnail (the ALS Ice Bucket Challenge, 2014: each person soaked and named who was next; the named had 24 hours to take the bucket
   or donate; public videos carried the next names; $88.5M vs $2.6M in the same four weeks a year apart (34×); "WHO'S NEXT?"; not covered
   before; ALS Association releases on PR Newswire + Facebook newsroom — als.org blocked, not worked around; frame 0 chosen from two
   candidates at 160 px; original splash stage; new camera grammar "the splash"; context/45). The container was re-provisioned:
   node_modules installed in this project (`npm ci --onnxruntime-node-install-cuda=skip`), assembler in `src/assemble.py`.
-  Done: research, brand re-check, script, narration + timing, audio, scene, frame-0 A/B, stills. Next: DOM QA, render, review, QA.md, push.
+  Render 2 after a review (render 1 had nearly empty frames at 15.3–15.7 s and 22.0–22.4 s: tiles now rise during the turn, the fan
+  stands behind the sinking columns); sha256 93c0e3bc; 0 decode errors, −15.0 LUFS, DOM every frame 0 issues; QA.md notes a harmless
+  inactive scale-in (mid-line `//` comment; off-screen when it appears). Check `grep -n "//.*);" src/*.part.js` before each render.
+  Next: english-30 (batch30). Re-read CLAUDE.md and this file first.

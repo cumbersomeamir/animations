@@ -24,12 +24,12 @@ export const T = {
   // proof 1: the tag glows on "name … personal"; the ring tightens and brightens on "deadline … urgent" (NAMED + TIMED)
   nameGlow: 11.93, personal: 12.47, deadline: 13.18, urgent: 14.21, namedLab: [12.3, 14.75],
   // proof 2: public video tiles rise into a wall on "public video"; the next names pop under each on "next names"
-  vids: [15.5, 16.4], nextNames: [16.81, 17.45],
+  vids: [14.85, 15.55], nextNames: [16.81, 17.45],
   // proof 3: the same four weeks, a year apart: the 2013 column on "donations", the 2014 column grows on "34 times" (34×)
   weeks: 18.21, colA: 18.82, colB: [19.73, 20.7], timesLab: [19.73, 21.65],
   // payoff: crane over the nomination tree; it grows on "build the next invitation"; links pulse on "every share"; a tag on "a name",
   // a clock on "a deadline" (BUILT-IN NEXT)
-  tree: [22.41, 23.7], share: 23.71, tagT: 24.83, clockT: 25.62, payLab: [22.4, 26.1],
+  tree: [22.15, 23.7], share: 23.71, tagT: 24.83, clockT: 25.62, payLab: [22.4, 26.1],
   // CTA: the stage sinks; app.werbens.com logo tile pops up; wordmark on "Werbens"
   ctaClear: [26.25, 26.6], tile: [26.38, 26.74], lockup: 27.55,
 };

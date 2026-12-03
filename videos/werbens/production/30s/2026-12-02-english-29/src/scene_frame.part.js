@@ -10,10 +10,10 @@ const P1 = K([0.05, 0.42, 0.95], [0.0, 0.12, -0.3]), P1b = K([0.04, 0.4, 0.9], [
 const N0 = K([-0.26, 0.25, 0.78], [-0.26, 0.11, -0.36]), N0b = K([-0.24, 0.16, 0.2], [-0.26, 0.11, -0.42]), N0c = K([-0.25, 0.155, 0.17], [-0.26, 0.11, -0.42]);
 const V1 = K([0.0, 0.33, -0.2], [0.0, 0.32, -0.95]), V1b = K([0.0, 0.33, -0.24], [0.0, 0.32, -0.95]);
 const C1 = K([0.75, 0.33, 0.78], [0.75, 0.27, -0.35]), C1b = K([0.74, 0.34, 0.74], [0.75, 0.28, -0.35]);
-const T1 = K([0.0, 1.25, -0.68], [0.0, 0.0, -1.32]), T1b = K([0.0, 1.18, -0.72], [0.0, 0.0, -1.32]); // the fan runs up the portrait frame
+const T1 = K([0.75, 1.25, -0.61], [0.75, 0.0, -1.25]), T1b = K([0.75, 1.18, -0.65], [0.75, 0.0, -1.25]); // the fan runs up the portrait frame
 const CTAV = K([0, 0.28, 1.3], [0, 0.098, 0]), CTAV2 = K([0, 0.28, 1.26], [0, 0.098, 0]);
-const CAMS = [[0, ...F0], [1.2, ...H1], [2.6, ...H1], [4.6, ...P1], [7.0, ...P1b], [8.2, ...N0], [11.2, ...N0], [12.0, ...N0b], [14.7, ...N0c], [15.6, ...V1], [17.4, ...V1b],
-  [18.2, ...C1], [21.5, ...C1b], [22.5, ...T1], [26.0, ...T1b], [26.75, ...CTAV], [30, ...CTAV2]];
+const CAMS = [[0, ...F0], [1.2, ...H1], [2.6, ...H1], [4.6, ...P1], [7.0, ...P1b], [8.2, ...N0], [11.2, ...N0], [12.0, ...N0b], [14.7, ...N0c], [15.75, ...V1], [17.4, ...V1b],
+  [18.2, ...C1], [21.6, ...C1b], [22.45, ...T1], [26.0, ...T1b], [26.75, ...CTAV], [30, ...CTAV2]];
 function cameraAt(t) { if (THUMB || t <= 0) return { pos: v3(...F0[0]), tgt: v3(...F0[1]) };
   let i = CAMS.findIndex((k) => k[0] > t); if (i < 0) i = CAMS.length; if (i === 0) i = 1;
   const a = CAMS[Math.min(i - 1, CAMS.length - 1)], b = CAMS[Math.min(i, CAMS.length - 1)], u = a === b ? 0 : E.inOut(clamp((t - a[0]) / (b[0] - a[0])));
@@ -68,16 +68,16 @@ function frame(t) {
     choiceGlow.forEach((g) => (g.visible = g.material.opacity > 0.01 && t < 12.2)); const cd = ramp(t, T.donate, T.donate + 0.45, E.in); coinJ.position.y = lerp(0.16, 0.1, cd); coinJ.visible = cd < 0.999 && cp > 0.01; }
 
   // --- public video tiles rise into a wall; the next names pop under each
-  vids.forEach((g, i) => { const u = ramp(t, T.vids[0] + i * 0.08, T.vids[0] + 0.55 + i * 0.08, E.inOut), src = NOM_AT[i % 3].clone().add(v3(0, 0.1, 0)); g.visible = u > 0.001 && cl < 1 && t < 22.6;
+  vids.forEach((g, i) => { const u = ramp(t, T.vids[0] + i * 0.06, T.vids[0] + 0.6 + i * 0.06, E.inOut), src = NOM_AT[i % 3].clone().add(v3(0, 0.1, 0)); g.visible = u > 0.001 && cl < 1 && t < 18.3; // rise while the camera turns to the wall; gone before the columns
     g.position.copy(arc(src, VID_AT(i), u, 0.15)); g.scale.setScalar(Math.max(0.001, lerp(0.3, 1, u))); g.userData.mini.forEach((m, j) => { const s = E.outBack(ramp(t, T.nextNames[0] + i * 0.06 + j * 0.05, T.nextNames[0] + 0.25 + i * 0.06 + j * 0.05)); m.visible = s > 0.01; m.scale.setScalar(Math.max(0.001, s)); }); });
 
   // --- donation columns (same four weeks, a year apart; heights in proportion)
-  { const on = ramp(t, 17.6, 18.2); colG.visible = on > 0.001 && cl < 1; colG.scale.setScalar(Math.max(0.001, E.out(on)));
+  { const on = ramp(t, 17.6, 18.2), sink = ramp(t, 21.95, 22.5, E.inOut); colG.visible = on > 0.001 && cl < 1 && sink < 0.999; colG.position.y = -0.55 * sink; // sinks as the fan grows behind it colG.scale.setScalar(Math.max(0.001, E.out(on)));
     const ha = COLMAX * (2.6 / 88.5) * E.outBack(ramp(t, T.colA, T.colA + 0.3)), hb = COLMAX * E.inOut(ramp(t, ...T.colB)); colA.scale.y = Math.max(0.001, ha); colA.position.y = 0.012 + ha / 2; colB.scale.y = Math.max(0.001, hb); colB.position.y = 0.012 + hb / 2;
     plateA.position.set(-0.08, 0.05 + ha, 0.0); plateA.visible = t >= T.colA; plateB.position.set(0.08, 0.05 + hb, 0.0); plateB.visible = t >= T.colB[0] + 0.1; datePlate.visible = t >= T.weeks - 0.1; }
 
   // --- payoff: the nomination tree grows by generation; links pulse on "every share"; a name tag and a clock at the root
-  { const gen = (d) => ramp(t, T.tree[0] + (d - 1) * 0.42, T.tree[0] + (d - 1) * 0.42 + 0.45, E.out); const any = t >= T.tree[0] - 0.05 && cl < 1;
+  { const gen = (d) => ramp(t, T.tree[0] + (d - 1) * 0.42, T.tree[0] + (d - 1) * 0.42 + 0.45, E.out); const any = t >= 21.95 && cl < 1; // the root appears on "So"
     TREE.forEach((n, i) => { const s = (n.d === 0 ? (any ? 1 : 0) : gen(n.d)) * (n.d === 3 ? 0.6 : 1); tmpM.compose(n.p.clone().add(v3(0, 0.025 * Math.max(0.0001, s), 0)), ID_Q, tmpS.set(1, Math.max(0.0001, s), 1).multiplyScalar(Math.max(0.0001, s))); treePeople.setMatrixAt(i, tmpM); });
     treePeople.instanceMatrix.needsUpdate = true; treePeople.visible = any; links.visible = any; const lp = ramp(t, T.tree[0], T.tree[1]); links.geometry.setDrawRange(0, Math.floor(lp * (TREE.length - 1)) * 2); linkMat.opacity = 0.75 + 0.25 * pulse(t, T.share, 0.6);
     treeBuckets.forEach((b, i) => { b.visible = false; });
