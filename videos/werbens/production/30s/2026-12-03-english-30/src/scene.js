@@ -238,11 +238,20 @@ const W0 = K([0.0, 0.99, 0.58], [0.0, 0.98, -0.72]), W1 = K([0.0, 1.29, 2.246], 
 const P1 = K([0.17, 0.57, 1.211], [0.0, 0.265, 0.0]), P1b = K([0.155, 0.55, 1.13], [0.0, 0.262, 0.0]);
 const CTAV = K([0, 0.28, 1.3], [0, 0.098, 0]), CTAV2 = K([0, 0.28, 1.26], [0, 0.098, 0]);
 const CAMS = [[0, ...F0], [0.45, ...F0], [0.95, ...H1], [1.45, ...H2], [3.3, ...H2b], [4.9, ...S1], [6.8, ...S1b], [7.75, ...R1], [8.35, ...R1], [9.0, ...TL], [10.6, ...TLb], [11.6, ...TL2], [13.2, ...TL2],
-  [13.95, ...B1], [17.3, ...B1b], [18.3, ...W0], [20.7, ...W1], [22.45, ...W1b], [23.3, ...P1], [26.0, ...P1b], [26.75, ...CTAV], [30, ...CTAV2]];
+  [13.95, ...B1], [17.3, ...B1b], [18.3, ...W0], [19.9, ...W1], [22.45, ...W1b], [23.3, ...P1], [26.0, ...P1b], [26.75, ...CTAV], [30, ...CTAV2]];
 function cameraAt(t) { if (THUMB || t <= 0) return { pos: v3(...F0[0]), tgt: v3(...F0[1]) };
   let i = CAMS.findIndex((k) => k[0] > t); if (i < 0) i = CAMS.length; if (i === 0) i = 1;
   const a = CAMS[Math.min(i - 1, CAMS.length - 1)], b = CAMS[Math.min(i, CAMS.length - 1)], u = a === b ? 0 : E.inOut(clamp((t - a[0]) / (b[0] - a[0])));
   return { pos: v3(...a[1].map((v, k) => lerp(v, b[1][k], u))), tgt: v3(...a[2].map((v, k) => lerp(v, b[2][k], u))) }; }
+// render 2: keep the caption pill on clear ground (context/46 §9). For each wall tile, project its top edge along the camera path:
+// it may not appear while the camera puts it in the caption band (y < 470 px; the camera only pulls back from W0, so this is monotonic),
+// and it collapses just before the crane down to the payoff carries it into the band (a top-down sweep, all gone by 23.2 s).
+const bandTimes = (pts, t0, t1, wantFirst) => { const c = new THREE.PerspectiveCamera(camera.fov, camera.aspect, camera.near, camera.far), q = new THREE.Vector3(), out = pts.map(() => (wantFirst ? 23.2 : 0));
+  for (let f = Math.round(t0 * 30); f <= Math.round(t1 * 30); f++) { const t = f / 30, k = cameraAt(t); c.position.copy(k.pos); c.lookAt(k.tgt); c.updateMatrixWorld(); c.updateProjectionMatrix();
+    pts.forEach((p, i) => { q.copy(p).add(v3(0, 0.04, 0)).project(c); const y = (1 - q.y) / 2 * 1920, x = (q.x + 1) / 2 * 1080; const inBand = y < 470 && x > 60 && x < 1020;
+      if (inBand && wantFirst) out[i] = Math.min(out[i], t); else if (inBand && !wantFirst) out[i] = t + 1 / 30; }); }
+  return out; };
+const WALL_CLEAR = bandTimes(WALL.map((w) => w.p), 17.3, 22, false), WALL_GONE = bandTimes(WALL.map((w) => w.p), 22.4, 23.2, true), FIVE_GONE = bandTimes(FIRST5.map((cr) => WALL_AT(...cr)), 22.4, 23.2, true);
 const tmpM = new THREE.Matrix4(), tmpS = new THREE.Vector3(), tmpQ = new THREE.Quaternion(), ID_Q = new THREE.Quaternion();
 const arc = (a, b, u, h) => a.clone().lerp(b, u).add(v3(0, h * Math.sin(Math.PI * u), 0));
 const MOTOR = [T.blend1, T.blend2, [T.verdict + 0.15, T.see + 0.25]];
@@ -308,7 +317,7 @@ function frame(t) {
   tiles5.forEach((g, i) => { const t0 = T.tiles[0] + i * 0.08, u = ramp(t, t0, t0 + 0.45, E.inOut), w = ramp(t, 13.3 + i * 0.04, 13.9 + i * 0.04, E.inOut);
     g.visible = t > t0 && cl < 1; const row = ROW_AT(i), slot = WALL_AT(...FIRST5[i]), park = slot.clone().add(v3(0, 0.9, 0.25)), v = ramp(t, T.wallIn[0] + i * 0.05, T.wallIn[1] - 0.2 + i * 0.05, E.out);
     g.position.copy(v > 0 ? park.lerp(slot, v) : w > 0 ? arc(row, park, w, 0.2) : arc(lens, row, u, 0.1)); /* parked above the frame during the format loop, then they drop into the wall */
-    g.scale.setScalar(Math.max(0.001, lerp(0.5, 1, u) * lerp(1, WTS, w))); g.rotation.set(0, (1 - u) * -0.35, 0);
+    g.scale.setScalar(Math.max(0.001, lerp(0.5, 1, u) * lerp(1, WTS, w) * (1 - E.in(ramp(t, FIVE_GONE[i] - 0.15, FIVE_GONE[i]))))); if (t >= FIVE_GONE[i]) g.visible = false; /* render 2: the wall clears for the payoff */ g.rotation.set(0, (1 - u) * -0.35, 0);
     const glow = 0.9 * ramp(t, T.views[0] + 0.2, T.views[1]) * (1 - ramp(t, 13.2, 13.6)) + 0.8 * win(t, T.glow219, 22.4, 0.2, 0.5); g.userData.f.material.color.setScalar((1 + glow) * (1 - 0.6 * ramp(t, 22.5, 23.2)) * (1 - cl)); });
   { const d = ramp(t, T.tag50 - 0.05, T.tag50 + 0.3, E.out), gone = ramp(t, T.days[0] - 0.25, T.days[0] + 0.05); tag50.visible = d > 0.001 && gone < 0.999 && cl < 1;
     tag50.position.set(-0.085, lerp(1.1, 0.585, d) + 0.5 * gone * gone, -0.02); tag50.rotation.set(0, 0, 0.25 * Math.sin((t - T.tag50) * 7) * Math.exp(-(t - T.tag50) * 2.2) * (t > T.tag50 ? 1 : 0)); }
@@ -332,10 +341,10 @@ function frame(t) {
 
   // --- proof 2: the wall of 120 grows around the first five; it glows on "219 million views"; dims behind the payoff
   { const bright = (1 + 0.7 * win(t, T.glow219, 22.4, 0.2, 0.5)) * (1 - 0.62 * ramp(t, 22.5, 23.2)) * (1 - cl), col = new THREE.Color(1, 1, 1).multiplyScalar(bright);
-    WALL.forEach((w, k) => { const tk = T.wall[0] + (T.wall[1] - T.wall[0] - 0.25) * (w.d / wallMax), s = E.outBack(ramp(t, tk, tk + 0.25)); const sc = Math.max(0.0001, s);
+    WALL.forEach((w, k) => { const tk = T.wall[0] + (T.wall[1] - T.wall[0] - 0.25) * Math.pow(w.d / wallMax, 1.5) /* render 2: inner ring first, from "6" */, tg = Math.max(tk, WALL_CLEAR[k]), s = E.outBack(ramp(t, tg, tg + 0.25)) * (1 - E.in(ramp(t, WALL_GONE[k] - 0.15, WALL_GONE[k]))); const sc = Math.max(0.0001, s); /* render 2: the wall shrinks away as the camera cranes down, so the payoff captions sit on clear ground */
       tmpM.compose(w.p, ID_Q, tmpS.set(sc, sc, sc)); wallTiles.setMatrixAt(k, tmpM); tmpM.compose(w.p.clone().add(v3(0, 0, -0.003)), ID_Q, tmpS.set(sc, sc, sc)); wallBack.setMatrixAt(k, tmpM); wallTiles.setColorAt(k, col); });
     wallTiles.instanceMatrix.needsUpdate = true; wallBack.instanceMatrix.needsUpdate = true; if (wallTiles.instanceColor) wallTiles.instanceColor.needsUpdate = true;
-    const any = t >= T.wall[0] && cl < 1; wallTiles.visible = any; wallBack.visible = any; wallGlow.material.opacity = 0.4 * win(t, T.glow219, 22.4, 0.2, 0.5); wallGlow.visible = wallGlow.material.opacity > 0.01; }
+    const any = t >= T.wall[0] && t < 23.25 && cl < 1; wallTiles.visible = any; wallBack.visible = any; wallGlow.material.opacity = 0.4 * win(t, T.glow219, 22.4, 0.2, 0.5); wallGlow.visible = wallGlow.material.opacity > 0.01; }
 
   // --- payoff: your product rises where the blender stood; a WILL IT …? card; people gather; a loop arrow on "answered again"
   { const ex = 1 - ramp(t, T.ctaClear[0] - 0.05, T.ctaClear[0] + 0.15, E.inBack), pi = E.outBack(ramp(t, T.swap[0] + 0.3, T.swap[1])) * ex; PRODUCT.visible = pi > 0.002 && cl < 1; PRODUCT.scale.setScalar(Math.max(0.001, pi)); /* the payoff props clear before the CTA tile rises */ PRODUCT.rotation.y = -0.25 + 0.1 * Math.sin(t * 0.8);

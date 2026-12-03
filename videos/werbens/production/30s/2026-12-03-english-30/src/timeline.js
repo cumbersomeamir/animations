@@ -25,8 +25,9 @@ export const T = {
   // proof 1: the format loop at the jar: the question card on "each episode", it pulses on "same question" (SAME QUESTION); the carousel
   // turns to a new object on "new object"; it drops on "a verdict" and the dust shows the result on "you can see"
   card: 13.55, sameQ: 14.56, labSame: [14.6, 16.05], newObj: [15.18, 15.7], verdict: 16.17, see: 16.97,
-  // proof 2: crane back: the five tiles sit in a wall that grows to 120 over "6 years on: over 120 videos"; it glows on "219 million views" (219M VIEWS)
-  wallIn: [17.55, 18.4], wall: [18.05, 20.4], glow219: 20.72, lab219: [20.8, 22.45],
+  // proof 2: crane back: the five tiles drop in ahead of the camera and lead it to the wall (render 2: no empty frames on the way), which
+  // grows to 120 from "6" over "6 years on: over 120 videos" (inner ring first); it glows on "219 million views" (219M VIEWS)
+  wallIn: [17.15, 17.9], wall: [17.6, 20.3], glow219: 20.72, lab219: [20.8, 22.45],
   // payoff: down to the bench: the blender sinks and your product rises on "turn your demo"; a WILL IT …? card drops on "question";
   // people gather on "people"; a loop arrow circles it on "answered again" (REPEATABLE)
   swap: [22.75, 23.45], qCard: 24.06, people: 24.74, loop: [25.32, 26.1], labRep: [24.8, 26.15],
@@ -58,7 +59,7 @@ export const SFX = [
   { t: T.views[0], type: "riser", dur: 1.0, gain: 0.03 }, ...[0, 1, 2, 3, 4, 5, 6, 7].map((i) => ({ t: T.views[0] + 0.05 + i * 0.1, type: "plink", gain: 0.016, pan: -0.4 + (i % 5) * 0.2 })),
   { t: T.card, type: "whoosh", dur: 0.6, gain: 0.03 }, { t: T.sameQ + 0.05, type: "glow", gain: 0.03 }, { t: T.newObj[0] + 0.02, type: "roll", gain: 0.03 },
   { t: T.verdict + 0.12, type: "clank", gain: 0.035 }, { t: T.verdict + 0.15, type: "motor", dur: 0.9, gain: 0.04 }, { t: T.see + 0.02, type: "puff", gain: 0.035 },
-  { t: T.wallIn[0], type: "whoosh", dur: 0.8, gain: 0.03 }, ...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => ({ t: T.wall[0] + i * 0.15, type: "plink", gain: 0.014, pan: -0.45 + (i % 10) * 0.1 })),
+  { t: T.wallIn[0] + 0.15, type: "whoosh", dur: 0.8, gain: 0.03 }, ...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => ({ t: T.wall[0] + 0.25 + i * 0.15, type: "plink", gain: 0.014, pan: -0.45 + (i % 10) * 0.1 })),
   { t: T.glow219, type: "shimmer", dur: 0.9, gain: 0.035 }, { t: T.lab219[0] + 0.1, type: "tag", gain: 0.04 },
   { t: T.swap[0], type: "sink", gain: 0.035 }, { t: T.swap[0] + 0.35, type: "pop", gain: 0.035 }, { t: T.qCard + 0.12, type: "tag", gain: 0.04 },
   ...[0, 1, 2, 3, 4, 5].map((i) => ({ t: T.people + i * 0.05, type: "plop", gain: 0.02, pan: -0.5 + i * 0.2 })), { t: T.loop[0], type: "zip", dur: 0.6, gain: 0.03 },

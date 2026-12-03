@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        2.91
+      ],
+      "script": "Will it blend? Blendtec tried it on everything.",
+      "heard": "Will it blend? Blendtec tried it on everything.",
+      "words": "8/8"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        3.25,
+        7.82
+      ],
+      "script": "In 2006, its founder began blending odd things on camera.",
+      "heard": "In 2006, its founder began blending odd things on camera.",
+      "words": "9/9"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7.85,
+        10.5
+      ],
+      "script": "The first five videos cost $50.",
+      "heard": "The first five videos cost $50.",
+      "words": "5/5"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        10.5,
+        13.21
+      ],
+      "script": "Six days later: six million views.",
+      "heard": "Six days later, 6 million views.",
+      "words": "6/6"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        13.2,
+        17.61
+      ],
+      "script": "Each episode: same question, new object, a verdict you can see.",
+      "heard": "Each episode, same question new object a verdict you can see.",
+      "words": "11/11"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        17.6,
+        22.71
+      ],
+      "script": "6 years on: over 120 videos, 219 million views.",
+      "heard": "6 years on, over 120 videos, 219 million views.",
+      "words": "6/6"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        22.7,
+        26.43
+      ],
+      "script": "Turn your demo into a question people want answered again.",
+      "heard": "Turn your demo into a question. People want answered again.",
+      "words": "10/10"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Will it blend? Blendtec tried it on everything. In 2006, its founder began blending odd things on camera. The first five videos cost $50. Six days later, six million views. Each episode, same question, new object, a verdict you can see. Six years on, over 120 videos, 219 million views. Turn your demo into a question people want answered again. Follow Wurbans to decode how brands sell."
+}
