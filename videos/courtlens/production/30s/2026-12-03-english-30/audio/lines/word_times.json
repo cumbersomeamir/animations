@@ -1,0 +1,497 @@
+{
+ "l1": {
+  "script": "Stolen online. Your loss?",
+  "heard": "Stolen online, your loss.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Stolen",
+    0.0,
+    0.44
+   ],
+   [
+    "online,",
+    0.44,
+    0.9
+   ],
+   [
+    "your",
+    1.16,
+    1.28
+   ],
+   [
+    "loss.",
+    1.28,
+    1.58
+   ]
+  ]
+ },
+ "l2": {
+  "script": "A debit you never made hits your account.",
+  "heard": "A debit you never made hits your account.",
+  "wer": 0.0,
+  "words": [
+   [
+    "A",
+    0.0,
+    0.3
+   ],
+   [
+    "debit",
+    0.3,
+    0.46
+   ],
+   [
+    "you",
+    0.46,
+    0.64
+   ],
+   [
+    "never",
+    0.64,
+    0.9
+   ],
+   [
+    "made",
+    0.9,
+    1.18
+   ],
+   [
+    "hits",
+    1.18,
+    1.44
+   ],
+   [
+    "your",
+    1.44,
+    1.66
+   ],
+   [
+    "account.",
+    1.66,
+    1.9
+   ]
+  ]
+ },
+ "l3": {
+  "script": "RBI's rules for banks say:",
+  "heard": "RBI's rules for banks say.",
+  "wer": 0.0,
+  "words": [
+   [
+    "RBI's",
+    0.0,
+    0.7
+   ],
+   [
+    "rules",
+    0.7,
+    0.9
+   ],
+   [
+    "for",
+    0.9,
+    1.14
+   ],
+   [
+    "banks",
+    1.14,
+    1.4
+   ],
+   [
+    "say.",
+    1.4,
+    1.68
+   ]
+  ]
+ },
+ "l4": {
+  "script": "if it's no fault of yours or the bank's,",
+  "heard": "if it's no fault of yours or the bank's.",
+  "wer": 0.0,
+  "words": [
+   [
+    "if",
+    0.0,
+    0.14
+   ],
+   [
+    "it's",
+    0.14,
+    0.4
+   ],
+   [
+    "no",
+    0.4,
+    0.58
+   ],
+   [
+    "fault",
+    0.58,
+    0.78
+   ],
+   [
+    "of",
+    0.78,
+    1.0
+   ],
+   [
+    "yours",
+    1.0,
+    1.2
+   ],
+   [
+    "or",
+    1.2,
+    1.44
+   ],
+   [
+    "the",
+    1.44,
+    1.62
+   ],
+   [
+    "bank's.",
+    1.62,
+    1.9
+   ]
+  ]
+ },
+ "l5": {
+  "script": "report it within three working days, and you lose nothing.",
+  "heard": "Report it within three working days, and you lose nothing.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Report",
+    0.0,
+    0.42
+   ],
+   [
+    "it",
+    0.42,
+    0.58
+   ],
+   [
+    "within",
+    0.58,
+    0.78
+   ],
+   [
+    "three",
+    0.78,
+    1.08
+   ],
+   [
+    "working",
+    1.08,
+    1.42
+   ],
+   [
+    "days,",
+    1.42,
+    1.82
+   ],
+   [
+    "and",
+    2.12,
+    2.3
+   ],
+   [
+    "you",
+    2.3,
+    2.46
+   ],
+   [
+    "lose",
+    2.46,
+    2.66
+   ],
+   [
+    "nothing.",
+    2.66,
+    2.92
+   ]
+  ]
+ },
+ "l6": {
+  "script": "The bank must credit it back within ten working days.",
+  "heard": "The bank must credit it back within 10 working days.",
+  "wer": 0.0,
+  "words": [
+   [
+    "The",
+    0.0,
+    0.2
+   ],
+   [
+    "bank",
+    0.2,
+    0.4
+   ],
+   [
+    "must",
+    0.4,
+    0.64
+   ],
+   [
+    "credit",
+    0.64,
+    0.88
+   ],
+   [
+    "it",
+    0.88,
+    1.08
+   ],
+   [
+    "back",
+    1.08,
+    1.3
+   ],
+   [
+    "within",
+    1.3,
+    1.52
+   ],
+   [
+    "10",
+    1.52,
+    1.82
+   ],
+   [
+    "working",
+    1.82,
+    2.18
+   ],
+   [
+    "days.",
+    2.18,
+    2.5
+   ]
+  ]
+ },
+ "l7": {
+  "script": "And if it blames you, the bank has to prove it.",
+  "heard": "And if it blames you, the bank has to prove it.",
+  "wer": 0.0,
+  "words": [
+   [
+    "And",
+    0.0,
+    0.12
+   ],
+   [
+    "if",
+    0.12,
+    0.26
+   ],
+   [
+    "it",
+    0.26,
+    0.42
+   ],
+   [
+    "blames",
+    0.42,
+    0.7
+   ],
+   [
+    "you,",
+    0.7,
+    1.02
+   ],
+   [
+    "the",
+    1.26,
+    1.36
+   ],
+   [
+    "bank",
+    1.36,
+    1.54
+   ],
+   [
+    "has",
+    1.54,
+    1.76
+   ],
+   [
+    "to",
+    1.76,
+    1.94
+   ],
+   [
+    "prove",
+    1.94,
+    2.08
+   ],
+   [
+    "it.",
+    2.08,
+    2.28
+   ]
+  ]
+ },
+ "l8": {
+  "script": "Shared your OTP? Then the loss is yours, until you report it.",
+  "heard": "Shared your OTP, then the loss is yours until you report it.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Shared",
+    0.0,
+    0.36
+   ],
+   [
+    "your",
+    0.36,
+    0.64
+   ],
+   [
+    "OTP,",
+    0.64,
+    1.14
+   ],
+   [
+    "then",
+    1.62,
+    1.88
+   ],
+   [
+    "the",
+    1.88,
+    2.1
+   ],
+   [
+    "loss",
+    2.1,
+    2.28
+   ],
+   [
+    "is",
+    2.28,
+    2.58
+   ],
+   [
+    "yours",
+    2.58,
+    2.9
+   ],
+   [
+    "until",
+    2.9,
+    3.22
+   ],
+   [
+    "you",
+    3.22,
+    3.46
+   ],
+   [
+    "report",
+    3.46,
+    3.72
+   ],
+   [
+    "it.",
+    3.72,
+    3.88
+   ]
+  ]
+ },
+ "l9": {
+  "script": "Strange debit? Report it to your bank right away.",
+  "heard": "Strange debit. Report it to your bank right away.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Strange",
+    0.0,
+    0.56
+   ],
+   [
+    "debit.",
+    0.56,
+    0.96
+   ],
+   [
+    "Report",
+    1.32,
+    1.56
+   ],
+   [
+    "it",
+    1.56,
+    1.74
+   ],
+   [
+    "to",
+    1.74,
+    1.8
+   ],
+   [
+    "your",
+    1.8,
+    1.98
+   ],
+   [
+    "bank",
+    1.98,
+    2.18
+   ],
+   [
+    "right",
+    2.18,
+    2.46
+   ],
+   [
+    "away.",
+    2.46,
+    2.76
+   ]
+  ]
+ },
+ "l10": {
+  "script": "Follow Courtlens for everyday Indian law explained.",
+  "heard": "Follow Courtlands for everyday Indian law explained.",
+  "wer": 0.143,
+  "words": [
+   [
+    "Follow",
+    0.0,
+    0.44
+   ],
+   [
+    "Courtlands",
+    0.44,
+    0.92
+   ],
+   [
+    "for",
+    0.92,
+    1.24
+   ],
+   [
+    "everyday",
+    1.24,
+    1.68
+   ],
+   [
+    "Indian",
+    1.68,
+    2.04
+   ],
+   [
+    "law",
+    2.04,
+    2.32
+   ],
+   [
+    "explained.",
+    2.32,
+    2.92
+   ]
+  ]
+ }
+}

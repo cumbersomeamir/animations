@@ -4,6 +4,69 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-03 (english-30, batch 30): "Stolen? Your loss?": online-fraud liability (RBI)
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at 7b63fd0
+  - **no batch-30 folder or file locally or remotely**; no render active; disk 26 GB free
+- **Topic:** the proposed carry-bag question **is episode 19** ("₹18 for their bag?"). Replaced by customer liability
+  in unauthorised electronic banking transactions (RBI section D). Record:
+  `context/episodes/2026-12-03-english30-online-fraud-liability.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail are committed.
+
+### Verified facts (details: `production/30s/2026-12-03-english-30/notes/LEGAL-SOURCES.md`)
+- **RBI (Commercial Banks – RBC) Directions 2025**, section D (updated as on 1 Oct 2026; fetched 3 Dec; section D text
+  identical to the 30 Nov copy):
+  - 67(2) zero liability for a third-party breach reported within three working days
+  - 68(1) shared credentials: the entire loss is yours until you report
+  - 72 shadow credit within 10 working days of your report
+  - 75 the bank bears the burden of proof
+  - Notes: 68(2) / Table 1 caps for 4–7 days; 69; 71; 73 (90 days).
+
+### Creative decisions
+- **Thumbnail A/B:**
+  - **A won:** a phone with a red "DEBITED −₹20,000" alert, balance ₹4,000 and a broken padlock (subject RMS
+    contrast 0.294 vs 0.206; dark silhouette 1228 vs 751; red accent 2052 vs 203).
+  - B (a phishing hook pulling a note) was rejected, partly for truthfulness: it implies shared credentials, which
+    is the case where the loss is the viewer's.
+  - Only A is exported. The grid is in scratch at
+    `/tmp/claude-0/-home-user-animations/26c71293-3026-5150-a819-735137bad454/scratchpad/cand30/grid160_x3.png`
+    (not committed).
+- **Opening payoff:** the alert pulses and the notes fly out through the broken lock.
+- **Beats:**
+  - RBI / ONLINE FRAUD stamp
+  - YOU/BANK ✓, working-day strip, report on day 2, ₹0 shield (YOU LOSE ₹0)
+  - 10-day bar, money back in, balance restored (CREDITED BACK)
+  - "?" at you, PROOF on the bank's side (BANK MUST PROVE)
+  - OTP bubble, leaking money stopped by REPORTED (LOSS UNTIL REPORTED)
+  - REPORT button tap (REPORT IT TODAY)
+  - unchanged CTA
+- **Narration:** 25.1 s of speech. l7 (burden of proof, para 75) was added to fill a gap; l8 was tightened.
+- **Mix gain:** 5.9 dB (the pre-render mix measured −15.6 LUFS at 6.3 dB).
+- **Stills fixes:**
+  - B's line crossed the headline
+  - both candidates showed a balance inconsistent with the debit (now ₹4,000)
+  - the credit-back beat landed during the fade-out (now on "within ten working days")
+  - the day strip faded in under the moving cards
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-03-english-30/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand30 candA.png; VARIANT=B node render.cjs thumb $S/cand30 candB.png
+node render.cjs thumb .. courtlens-30s-english30-01-thumbnail.png      # = A (default)
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build30 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english30-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english30-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english30-01.mp4 ../courtlens-30s-english30-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Next
+- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+
 ## Round 2026-12-02 (english-29, batch 29): "₹99 to cancel?": an app can't charge a one-way cancellation fee
 
 ### Status
