@@ -86,18 +86,16 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
   const boxes = [], push = b => b && boxes.push(b);
   const T = (k, text, a, opt = {}) => P[k] && push(tag(g, text, P[k + 'T'].x, P[k + 'T'].y, a, opt));
   const SKY = '#9FD8F0';
-  T('jaws', 'jaws', o.jawsTag, { size: 56 });
-  T('spring', 'spring', o.springTag, { color: PAPER, size: 56 });
-  T('ring', 'ring', o.ringTag, { size: 56 });
-  T('stop', 'stop', o.stopTag, { size: 56 });
-  T('rubber', 'rubber grip', o.rubberTag, { size: 52 });
-  const br = (a, b, alpha) => { if (!a || !b || alpha < 0.01) return; const dx = b.x - a.x, dy = b.y - a.y, L = Math.hypot(dx, dy) || 1, nx = -dy / L * 16, ny = dx / L * 16;
-    g.save(); g.globalAlpha = alpha; g.lineCap = 'round';
-    for (const [w, c] of [[9, INK], [4, LIME]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(a.x + nx, a.y + ny); g.lineTo(a.x - nx, a.y - ny); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.moveTo(b.x + nx, b.y + ny); g.lineTo(b.x - nx, b.y - ny); g.stroke(); }
-    g.restore(); };
-  br(P.b1a, P.b1b, o.br1 || 0); br(P.b2a, P.b2b, o.br2 || 0);
-  T('travel', 'ring travel', o.travelTag, { size: 50 });
-  T('sliver', 'sliver', o.sliverTag, { size: 56 });
+  T('spring', 'spring', o.springTag, { size: 56 });
+  T('plunger', 'plunger', o.plungerTag, { color: PAPER, size: 56 });
+  T('block', 'trip block', o.blockTag, { size: 54 });
+  T('arm', 'pivot arm', o.armTag, { color: PAPER, size: 54 });
+  if (P.axA && P.axB && (o.axis || 0) > 0.01) { g.save(); g.globalAlpha = o.axis; g.lineCap = 'round'; g.setLineDash([26, 18]);
+    for (const [w, c] of [[11, INK], [5, LIME]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(P.axA.x, P.axA.y); g.lineTo(P.axB.x, P.axB.y); g.stroke(); }
+    g.restore(); }
+  T('click', 'CLICK!', o.clickTag, { size: 64 });
+  T('handle', 'handle', o.handleTag, { color: PAPER, size: 54 });
+  T('more', 'more torque', o.moreTag, { size: 52 });
   if (o.brand > 0.01 && icon) {
     g.save(); g.globalAlpha = o.brand; g.font = `700 36px ${BRAND_FONT}`;
     const tw = g.measureText('Recall').width, w = 14 + 46 + 14 + tw + 26, x = 540 - w / 2, y = 568;
@@ -113,7 +111,7 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
 }
 
 /** The separate vertical thumbnail (1080x1920): the hook's close-up with 2–4 large words. */
-export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant clutch: glowing graphite point framed by three jaws + title words) is already drawn; add the Recall pill
+export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant click mechanism at the moment of the click + title words) is already drawn; add the Recall pill
   if (!icon) return;
   g.save(); g.scale(W / 1080, H / 1920);
   g.font = `700 36px ${BRAND_FONT}`;

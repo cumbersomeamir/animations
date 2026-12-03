@@ -1,0 +1,79 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why the click?",
+      "file": "l01.wav",
+      "duration": 0.717,
+      "sr": 24000,
+      "words_per_s": 4.18
+    },
+    {
+      "id": "l02",
+      "text": "Set it, pull, and at the right torque it clicks. Then you stop.",
+      "file": "l02.wav",
+      "duration": 3.276,
+      "sr": 24000,
+      "words_per_s": 3.97
+    },
+    {
+      "id": "l03",
+      "text": "Inside the tube, a strong spring pushes a plunger.",
+      "file": "l03.wav",
+      "duration": 2.872,
+      "sr": 24000,
+      "words_per_s": 3.13
+    },
+    {
+      "id": "l04",
+      "text": "It traps a small block against the end of the head's pivot arm.",
+      "file": "l04.wav",
+      "duration": 3.102,
+      "sr": 24000,
+      "words_per_s": 4.19
+    },
+    {
+      "id": "l05",
+      "text": "That holds the head straight, in line with the tube.",
+      "file": "l05.wav",
+      "duration": 2.544,
+      "sr": 24000,
+      "words_per_s": 3.93
+    },
+    {
+      "id": "l06",
+      "text": "Above the setting, the arm wins: it tips the block, pivots, and smacks the tube. Click.",
+      "file": "l06.wav",
+      "duration": 5.092,
+      "sr": 24000,
+      "words_per_s": 3.14
+    },
+    {
+      "id": "l07",
+      "text": "Turning the handle squeezes the spring, so it takes more torque to click.",
+      "file": "l07.wav",
+      "duration": 3.778,
+      "sr": 24000,
+      "words_per_s": 3.44
+    },
+    {
+      "id": "l08",
+      "text": "Let go, and the spring resets it.",
+      "file": "l08.wav",
+      "duration": 1.734,
+      "sr": 24000,
+      "words_per_s": 4.04
+    },
+    {
+      "id": "l09",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l09.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}

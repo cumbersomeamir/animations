@@ -1,4 +1,4 @@
-"""Score + event-locked foley + English narration mix for Recall english-29 (how a mechanical pencil advances just a sliver of lead;
+"""Score + event-locked foley + English narration mix for Recall english-30 (how a click torque wrench tells your hand to stop;
 Low-poly Everyday Discovery).
 
 Everything except the narration is synthesised here (numpy/scipy). Same accepted engine, levels and loudness chain as
@@ -285,33 +285,48 @@ def tink(f=2600.0, d=0.35):
     return (np.sin(2 * np.pi * f * t) * np.exp(-t / 0.05) + 0.5 * np.sin(2 * np.pi * f * 1.53 * t) * np.exp(-t / 0.03)) * 0.4
 
 
+def torque_click(big=1.0):
+    """The arm striking the tube: a sharp metallic click with a short hollow body knock (illustrative)."""
+    t = ta(0.25)
+    return (np.sin(2 * np.pi * 3300 * t) * np.exp(-t / 0.006) + 0.7 * np.sin(2 * np.pi * 1450 * t) * np.exp(-t / 0.018)
+            + 0.55 * big * np.sin(2 * np.pi * 240 * t) * np.exp(-t / 0.045) + 0.5 * bp(RNG.standard_normal(len(t)), 2500, 9000) * np.exp(-t / 0.004)) * 0.75
+
+
+def ratchet(n=6, gap=0.055):
+    """Ratchet pawl ticks while turning the handle."""
+    out = np.zeros(int(SR * (n * gap + 0.1)))
+    for k in range(n):
+        c = tick(4200 - 120 * k, 0.04) * 0.5; i = int(k * gap * SR); out[i:i + len(c)] += c[: len(out) - i]
+    return out
+
+
 def build_sfx():
     fx = np.zeros((N, 2))
     sh = {s["id"]: (s["t0"], s["t1"]) for s in TL["shots"]}
-    # hook: one giant click (times mirror web/choreo.js CYC.hook_giant)
-    place(fx, lock_click(), 0.44, 0.16, 0.0, "knock (frame-0 hook)")
-    place(fx, tink(2900), 0.72, 0.14, 0.1, "ring stops, jaws spring open")
-    place(fx, tape_whir(0.18, 50, 50, 1500, 6000), 0.5, 0.05, 0.0, None)
-    place(fx, lock_click() * 0.7, 1.58, 0.12, -0.1, "ring home: grip restored")
+    # hook (times mirror web/choreo.js): reset, then the click
+    place(fx, spring_creak(0.45) * 0.8, 0.1, 0.35, -0.1, "spring resets the block (frame-0 hook)")
+    place(fx, thunk() * 0.5, 0.46, 0.08, 0.0, None)
+    place(fx, torque_click(1.2), C["hookClick"], 0.3, 0.1, "the click")
+    place(fx, whoosh(0.6, 250, 900) * 0.3, 1.35, 0.08, 0.0, "pull back to the whole wrench")
     place(fx, whoosh(0.3, 500, 1500) * 0.4, sh["cafe_react"][0] - 0.25, 0.12, 0, "cut to the café")
-    for k, tc in enumerate([C["click2"], 3.25, 3.75]):
-        place(fx, lock_click(), tc, 0.08, 0.25, "café pencil clicks" if k == 0 else None)
-    place(fx, whoosh(0.3, 400, 1300) * 0.45, sh["giant_jaws"][0] - 0.25, 0.14, 0, "cut to the giant clutch (ends before l03)")
-    place(fx, tick(2200, 0.05), C["jaws3"] + 0.05, 0.07, 0.3, "jaws tag")
-    place(fx, spring_creak(0.7), C["pulls"], 0.45, -0.2, "spring tugs the jaws into the ring")
-    place(fx, tick(2000, 0.05), C["spring4"] + 0.05, 0.06, -0.3, "spring tag")
-    place(fx, tick(2400, 0.05), C["ring4"] + 0.05, 0.07, 0.3, "ring tag")
-    place(fx, tape_whir(2.8, 8, 10, 900, 4000), 12.0, 0.04, 0.1, "jaws, ring and lead slide forward")
-    place(fx, tink(2400), C["stop"] - 0.08, 0.16, 0.1, "ring hits the stop")
-    place(fx, thunk() * 0.5, C["stop"] - 0.08, 0.08, 0.1, None)
-    place(fx, whoosh(0.5, 300, 900) * 0.3, C["keep"], 0.07, 0.0, "jaws keep going")
-    place(fx, tink(3100), C["springopen"], 0.16, -0.1, "jaws spring open, release the lead")
-    place(fx, tink(3500, 0.25) * 0.6, C["springopen"] + 0.07, 0.1, 0.15, None)
-    place(fx, tick(1800, 0.05), C["rubber"] + 0.05, 0.06, 0.3, "rubber grip tag")
-    place(fx, spring_creak(0.9), C["spring7"] - 0.05, 0.4, -0.2, "spring pulls the jaws back")
-    place(fx, lock_click() * 0.8, C["back7"] + 0.2, 0.12, -0.1, "ring home: jaws grip again")
-    place(fx, blip(1318.5), C["travel"], 0.08, 0.2, "ring travel")
-    place(fx, blip(1567.98), C["sliver"], 0.08, -0.2, "sliver")
+    place(fx, ratchet(5, 0.07), 2.5, 0.04, 0.2, "café: pulling the wrench")
+    place(fx, torque_click(0.6), C["clicks2"], 0.14, 0.2, "café wrench clicks")
+    place(fx, whoosh(0.3, 400, 1300) * 0.45, sh["giant_spring"][0] - 0.15, 0.08, 0, "cut to the giant cut-away")
+    place(fx, spring_creak(0.8), C["spring3"] - 0.05, 0.4, -0.2, "spring")
+    place(fx, tick(2200, 0.05), C["spring3"] + 0.05, 0.06, -0.3, "spring tag")
+    place(fx, tick(2000, 0.05), C["plunger3"] + 0.05, 0.06, 0.3, "plunger tag")
+    place(fx, tick(2400, 0.05), C["block4"] + 0.05, 0.07, -0.3, "trip block tag")
+    place(fx, tick(2600, 0.05), C["pivot4"] + 0.05, 0.06, 0.3, "pivot arm tag")
+    place(fx, blip(1318.5), C["straight5"], 0.07, 0.0, "in line")
+    place(fx, spring_creak(1.2) * 0.8, C["tips6"] - 0.1, 0.1, 0.1, "the arm tips the block")
+    place(fx, torque_click(1.4), C["strike"], 0.24, 0.1, "the arm strikes the tube: click")
+    place(fx, tink(2400, 0.3) * 0.5, C["strike"] + 0.02, 0.05, 0.2, None)
+    place(fx, ratchet(8, 0.09), C["handle7"], 0.06, -0.2, "handle turned")
+    place(fx, spring_creak(1.4), C["squeezes7"], 0.4, -0.2, "spring squeezed")
+    place(fx, tick(2400, 0.05), C["more7"] + 0.05, 0.06, 0.3, "more torque tag")
+    place(fx, torque_click(0.8), 23.97, 0.16, 0.1, "click (reset shot opens on it)")
+    place(fx, spring_creak(0.6), C["spring8"] - 0.05, 0.35, -0.1, "spring resets it")
+    place(fx, thunk() * 0.5, C["resets8"] + 0.4, 0.08, 0.0, None)
     place(fx, pop() * 0.6, C["cta"] + 0.3, 0.1, 0, "Recall mark")
     place(fx, ding(1567.98) * 0.6, C["smile2"] + 0.1, 0.1, 0, "smile")
     place(fx, ding(1318.5) * 0.5, C["end"] + 0.15, 0.1, 0, None)

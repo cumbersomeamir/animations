@@ -3,28 +3,133 @@
  "frames": 900,
  "duration": 30.0,
  "language": "en",
- "narration": [],
- "shots": [
+ "narration": [
   {
-   "id": "candA",
-   "t0": 0,
-   "t1": 1.0
+   "id": "l01",
+   "start": 0.05
   },
   {
-   "id": "candB",
-   "t0": 1.0,
-   "t1": 2.0
+   "id": "l02",
+   "start": 2.25
+  },
+  {
+   "id": "l03",
+   "start": 5.75
+  },
+  {
+   "id": "l04",
+   "start": 8.8
+  },
+  {
+   "id": "l05",
+   "start": 12.1
+  },
+  {
+   "id": "l06",
+   "start": 14.85
+  },
+  {
+   "id": "l07",
+   "start": 20.15
+  },
+  {
+   "id": "l08",
+   "start": 24.15
+  },
+  {
+   "id": "l09",
+   "start": 26.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook_giant",
+   "t0": 0,
+   "t1": 2.15
+  },
+  {
+   "id": "cafe_react",
+   "t0": 2.15,
+   "t1": 5.6
+  },
+  {
+   "id": "giant_spring",
+   "t0": 5.6,
+   "t1": 8.65
+  },
+  {
+   "id": "giant_block",
+   "t0": 8.65,
+   "t1": 12.0
+  },
+  {
+   "id": "giant_straight",
+   "t0": 12.0,
+   "t1": 14.7
+  },
+  {
+   "id": "giant_break",
+   "t0": 14.7,
+   "t1": 20.0
+  },
+  {
+   "id": "giant_adjust",
+   "t0": 20.0,
+   "t1": 24.0
+  },
+  {
+   "id": "giant_reset",
+   "t0": 24.0,
+   "t1": 26.45
   },
   {
    "id": "cafe_cta",
-   "t0": 2.0,
+   "t0": 26.45,
    "t1": 30.0
   }
  ],
  "cues": {
+  "click1": 0.31,
+  "pull2": 2.55,
+  "torque2": 3.45,
+  "clicks2": 3.87,
+  "then2": 4.71,
+  "stop2": 4.97,
+  "tube3": 6.17,
+  "spring3": 7.19,
+  "pushes3": 7.53,
+  "plunger3": 8.03,
+  "traps": 8.88,
+  "block4": 9.52,
+  "against4": 9.86,
+  "pivot4": 11.2,
+  "arm4": 11.38,
+  "head5": 12.64,
+  "straight5": 12.78,
+  "line5": 13.62,
+  "above6": 14.85,
+  "arm6": 15.65,
+  "it6": 16.81,
+  "tips6": 16.83,
+  "pivots6": 17.61,
+  "smacks6": 18.15,
+  "tube6": 18.69,
+  "click6": 19.51,
+  "turning7": 20.15,
+  "handle7": 20.51,
+  "squeezes7": 20.73,
+  "spring7": 21.57,
+  "so7": 22.39,
+  "more7": 22.77,
+  "click7": 23.45,
+  "letgo8": 24.25,
+  "spring8": 24.87,
+  "resets8": 25.07,
   "cta": 26.45,
   "smile2": 27.0,
-  "end": 29.0
+  "end": 29.0,
+  "hookClick": 1.12,
+  "strike": 18.57
  },
  "captions": [
   {
@@ -45,17 +150,345 @@
     ]
    ],
    "title": true
+  },
+  {
+   "start": 2.25,
+   "end": 4.65,
+   "lines": [
+    [
+     [
+      "Set it, pull, and at the",
+      0
+     ]
+    ],
+    [
+     [
+      "right torque it ",
+      0
+     ],
+     [
+      "clicks.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 4.65,
+   "end": 5.6,
+   "lines": [
+    [
+     [
+      "Then you ",
+      0
+     ],
+     [
+      "stop.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 5.75,
+   "end": 8.65,
+   "lines": [
+    [
+     [
+      "Inside the tube, a strong",
+      0
+     ]
+    ],
+    [
+     [
+      "spring",
+      1
+     ],
+     [
+      " pushes a ",
+      0
+     ],
+     [
+      "plunger.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 9.799999999999999,
+   "lines": [
+    [
+     [
+      "It traps a small ",
+      0
+     ],
+     [
+      "block",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 9.799999999999999,
+   "end": 12.0,
+   "lines": [
+    [
+     [
+      "against the end of",
+      0
+     ]
+    ],
+    [
+     [
+      "the head's ",
+      0
+     ],
+     [
+      "pivot arm.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 12.1,
+   "end": 14.7,
+   "lines": [
+    [
+     [
+      "That holds the head straight,",
+      0
+     ]
+    ],
+    [
+     [
+      "in line",
+      1
+     ],
+     [
+      " with the tube.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 14.85,
+   "end": 16.75,
+   "lines": [
+    [
+     [
+      "Above the setting,",
+      0
+     ]
+    ],
+    [
+     [
+      "the ",
+      0
+     ],
+     [
+      "arm wins:",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 16.75,
+   "end": 19.450000000000003,
+   "lines": [
+    [
+     [
+      "it tips the block, pivots,",
+      0
+     ]
+    ],
+    [
+     [
+      "and ",
+      0
+     ],
+     [
+      "smacks the tube.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 19.450000000000003,
+   "end": 20.0,
+   "lines": [
+    [
+     [
+      "Click.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 20.15,
+   "end": 22.330000000000002,
+   "lines": [
+    [
+     [
+      "Turning the handle",
+      0
+     ]
+    ],
+    [
+     [
+      "squeezes",
+      1
+     ],
+     [
+      " the spring,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 22.330000000000002,
+   "end": 24.0,
+   "lines": [
+    [
+     [
+      "so it takes ",
+      0
+     ],
+     [
+      "more torque",
+      1
+     ]
+    ],
+    [
+     [
+      "to click.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 24.15,
+   "end": 26.45,
+   "lines": [
+    [
+     [
+      "Let go, and the",
+      0
+     ]
+    ],
+    [
+     [
+      "spring ",
+      0
+     ],
+     [
+      "resets",
+      1
+     ],
+     [
+      " it.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 26.45,
+   "end": 30.0,
+   "lines": [
+    [
+     [
+      "Download ",
+      0
+     ],
+     [
+      "Recall",
+      1
+     ],
+     [
+      " to turn your",
+      0
+     ]
+    ],
+    [
+     [
+      "study material into lessons.",
+      0
+     ]
+    ]
+   ]
   }
  ],
  "music_sections": [
   [
    0,
-   30,
+   5.6,
    [
     53,
     57,
     60,
     64
+   ]
+  ],
+  [
+   5.6,
+   12.0,
+   [
+    50,
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   12.0,
+   20.0,
+   [
+    48,
+    53,
+    55,
+    58
+   ]
+  ],
+  [
+   20.0,
+   24.0,
+   [
+    46,
+    50,
+    53,
+    57
+   ]
+  ],
+  [
+   24.0,
+   26.45,
+   [
+    45,
+    48,
+    52,
+    57
+   ]
+  ],
+  [
+   26.45,
+   30.0,
+   [
+    46,
+    50,
+    53,
+    55,
+    62
    ]
   ]
  ]
