@@ -421,3 +421,16 @@ icon should be taken from play store or app store"
   background job (not `( … ) &` inside one), or they are killed half-way.
 - Sources: when an organisation's own site blocks automated reading (HTTP 403), drop it and use its statement as quoted by a news report, named as
   such; prefer the organisation's own page where it can be read (Central Texas Food Bank).
+
+## Update 2026-12-03 (batch 30) — english-30 lessons
+- Topic gate: donated shoes — size, condition, sorting — is covered by english-09 (record 22) and the size question of record 12; replace such
+  proposals and their covers. Winter smog / cloth vs N95 masks / outdoor workers now covered by english-30.
+- ASR as an intelligibility proxy catches real ambiguities: "close-fitted" was heard as "clothes fit it" in a cloth-vs-mask video → "well-fitted";
+  a short verb before a spelled letter merges in the mix ("choose N95" → "jews …", "pick N95" → "pecan …") → put a word between them ("choose the
+  N95 type"). Test candidate wordings through the real mix (voice + music), not only the voice track. Letters such as "N" stay "and"/"in" for the
+  small model; keep them on screen and in captions.
+- Kokoro reads plural acronyms badly ("N95s" → "N ninety-five z"): say "N95 masks".
+- Two-candidate thumbnails: make the candidates genuinely different concepts (person vs magnified mechanism); judge at 160 px for instant
+  readability of the story, not just boldness — a bold abstract (a striped lens) can lose to a clear human silhouette.
+- Puppet heads are translucent: give a close-up head an opaque backing and keep dark shades off the face (put them where the hero contrast is).
+- Scenes that introduce several people on later words need them present (dimmed) from the slide-in, or the scene stands empty.
