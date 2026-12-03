@@ -1,0 +1,253 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 1.453,
+   "type": "confirm"
+  },
+  {
+   "t": 2.843,
+   "type": "wipe"
+  },
+  {
+   "t": 3.464,
+   "type": "tick"
+  },
+  {
+   "t": 3.864,
+   "type": "tick"
+  },
+  {
+   "t": 4.264,
+   "type": "tick"
+  },
+  {
+   "t": 4.664,
+   "type": "tick"
+  },
+  {
+   "t": 5.064,
+   "type": "tick"
+  },
+  {
+   "t": 5.464,
+   "type": "tick"
+  },
+  {
+   "t": 5.864,
+   "type": "tick"
+  },
+  {
+   "t": 6.014,
+   "type": "reject"
+  },
+  {
+   "t": 6.661,
+   "type": "wipe"
+  },
+  {
+   "t": 6.731,
+   "type": "pop"
+  },
+  {
+   "t": 8.09,
+   "type": "stamp"
+  },
+  {
+   "t": 8.39,
+   "type": "tap"
+  },
+  {
+   "t": 8.49,
+   "type": "tap"
+  },
+  {
+   "t": 8.59,
+   "type": "tap"
+  },
+  {
+   "t": 8.69,
+   "type": "tap"
+  },
+  {
+   "t": 8.79,
+   "type": "tap"
+  },
+  {
+   "t": 9.353,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 10.381,
+   "type": "wipe"
+  },
+  {
+   "t": 12.096,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 12.371,
+   "type": "pop"
+  },
+  {
+   "t": 13.531,
+   "type": "wipe"
+  },
+  {
+   "t": 13.802,
+   "type": "slide"
+  },
+  {
+   "t": 14.902,
+   "type": "chime"
+  },
+  {
+   "t": 15.618,
+   "type": "wipe"
+  },
+  {
+   "t": 15.918,
+   "type": "tick"
+  },
+  {
+   "t": 16.038,
+   "type": "tick"
+  },
+  {
+   "t": 16.158,
+   "type": "tick"
+  },
+  {
+   "t": 16.278,
+   "type": "tick"
+  },
+  {
+   "t": 16.381,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 16.398,
+   "type": "tick"
+  },
+  {
+   "t": 17.906,
+   "type": "reject"
+  },
+  {
+   "t": 19.306,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 20.418,
+   "type": "confirm"
+  },
+  {
+   "t": 21.611,
+   "type": "wipe"
+  },
+  {
+   "t": 21.661,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 22.281,
+   "type": "pop"
+  },
+  {
+   "t": 22.924,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 23.544,
+   "type": "pop"
+  },
+  {
+   "t": 24.069,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 24.689,
+   "type": "pop"
+  },
+  {
+   "t": 25.538,
+   "type": "chime"
+  },
+  {
+   "t": 26.6,
+   "type": "wipe"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.182,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "misspelled": 0.178,
+  "shop": 1.015,
+  "found1": 1.553,
+  "how": 2.24,
+  "exact": 2.964,
+  "letters": 4.414,
+  "typo2": 5.314,
+  "nothing": 6.064,
+  "postgres": 6.781,
+  "trigram": 7.278,
+  "cuts": 8.24,
+  "pieces3": 9.653,
+  "typo4": 10.558,
+  "real": 11.308,
+  "share": 12.196,
+  "seven": 12.471,
+  "twelve": 12.883,
+  "close": 13.902,
+  "count": 14.527,
+  "match": 14.952,
+  "test": 15.906,
+  "thousand": 16.481,
+  "exact6": 18.006,
+  "one6": 18.993,
+  "trigrams6": 19.406,
+  "nine": 20.518,
+  "ten": 20.981,
+  "building": 21.731,
+  "matchP": 22.974,
+  "typos7": 24.119,
+  "way": 25.069,
+  "follow": 27,
+  "tb": 27.282,
+  "scenes": [
+   0,
+   2.843,
+   6.661,
+   10.381,
+   13.531,
+   15.618,
+   21.611,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

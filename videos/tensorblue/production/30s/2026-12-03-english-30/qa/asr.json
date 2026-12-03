@@ -1,0 +1,500 @@
+{
+ "model": "base.en",
+ "transcript": "You misspelled it, the shop still found it. How? Exact search needs the exact letters, so a typo finds nothing. Postgres trigrams search cuts words into three letter pieces. The typo and the real words still share seven of twelve. That's close enough to count as a match. Our test a thousand typos. Exact search found one, trigrams almost nine in ten. Building search. Match the pieces, and typos find their way. Follow TensorBlue for software explained simply.",
+ "reference": "You misspelled it. The shop still found it. How? Exact search needs the exact letters, so a typo finds nothing. Postgres trigram search cuts words into three-letter pieces. The typo and the real word still share seven of twelve. That's close enough to count as a match. Our test: a thousand typos. Exact search found one; trigrams, almost nine in ten. Building search? Match the pieces, and typos find their way. Follow Tensorblue for software explained simply.",
+ "wer": 0.0256,
+ "matched_words": 74,
+ "scripted_words": 77,
+ "mean_abs_start_drift_s": 0.126,
+ "max_abs_start_drift_s": 1.74,
+ "low_confidence_words": [
+  {
+   "w": "seven",
+   "t0": 12.36,
+   "t1": 12.74,
+   "p": 0.575
+  },
+  {
+   "w": "a",
+   "t0": 16.1,
+   "t1": 16.44,
+   "p": 0.57
+  },
+  {
+   "w": "Follow",
+   "t0": 25.26,
+   "t1": 27.16,
+   "p": 0.219
+  }
+ ],
+ "words": [
+  {
+   "w": "You",
+   "t0": 0.0,
+   "t1": 0.18,
+   "p": 0.813
+  },
+  {
+   "w": "misspelled",
+   "t0": 0.18,
+   "t1": 0.6,
+   "p": 0.976
+  },
+  {
+   "w": "it,",
+   "t0": 0.6,
+   "t1": 0.8,
+   "p": 0.994
+  },
+  {
+   "w": "the",
+   "t0": 0.92,
+   "t1": 0.98,
+   "p": 0.988
+  },
+  {
+   "w": "shop",
+   "t0": 0.98,
+   "t1": 1.16,
+   "p": 0.956
+  },
+  {
+   "w": "still",
+   "t0": 1.16,
+   "t1": 1.48,
+   "p": 0.986
+  },
+  {
+   "w": "found",
+   "t0": 1.48,
+   "t1": 1.78,
+   "p": 0.982
+  },
+  {
+   "w": "it.",
+   "t0": 1.78,
+   "t1": 1.94,
+   "p": 0.999
+  },
+  {
+   "w": "How?",
+   "t0": 2.36,
+   "t1": 2.42,
+   "p": 0.91
+  },
+  {
+   "w": "Exact",
+   "t0": 3.1,
+   "t1": 3.24,
+   "p": 0.768
+  },
+  {
+   "w": "search",
+   "t0": 3.24,
+   "t1": 3.46,
+   "p": 0.735
+  },
+  {
+   "w": "needs",
+   "t0": 3.46,
+   "t1": 3.78,
+   "p": 0.995
+  },
+  {
+   "w": "the",
+   "t0": 3.78,
+   "t1": 3.98,
+   "p": 0.996
+  },
+  {
+   "w": "exact",
+   "t0": 3.98,
+   "t1": 4.14,
+   "p": 0.999
+  },
+  {
+   "w": "letters,",
+   "t0": 4.14,
+   "t1": 4.62,
+   "p": 0.998
+  },
+  {
+   "w": "so",
+   "t0": 5.04,
+   "t1": 5.28,
+   "p": 0.979
+  },
+  {
+   "w": "a",
+   "t0": 5.28,
+   "t1": 5.32,
+   "p": 0.996
+  },
+  {
+   "w": "typo",
+   "t0": 5.32,
+   "t1": 5.54,
+   "p": 0.92
+  },
+  {
+   "w": "finds",
+   "t0": 5.54,
+   "t1": 5.94,
+   "p": 0.994
+  },
+  {
+   "w": "nothing.",
+   "t0": 5.94,
+   "t1": 6.32,
+   "p": 0.997
+  },
+  {
+   "w": "Postgres",
+   "t0": 6.98,
+   "t1": 7.14,
+   "p": 0.863
+  },
+  {
+   "w": "trigrams",
+   "t0": 7.14,
+   "t1": 7.72,
+   "p": 0.739
+  },
+  {
+   "w": "search",
+   "t0": 7.72,
+   "t1": 8.0,
+   "p": 0.815
+  },
+  {
+   "w": "cuts",
+   "t0": 8.0,
+   "t1": 8.4,
+   "p": 0.856
+  },
+  {
+   "w": "words",
+   "t0": 8.4,
+   "t1": 8.72,
+   "p": 0.992
+  },
+  {
+   "w": "into",
+   "t0": 8.72,
+   "t1": 9.0,
+   "p": 0.995
+  },
+  {
+   "w": "three",
+   "t0": 9.0,
+   "t1": 9.34,
+   "p": 0.901
+  },
+  {
+   "w": "letter",
+   "t0": 9.34,
+   "t1": 9.56,
+   "p": 0.671
+  },
+  {
+   "w": "pieces.",
+   "t0": 9.56,
+   "t1": 9.86,
+   "p": 0.996
+  },
+  {
+   "w": "The",
+   "t0": 10.54,
+   "t1": 10.56,
+   "p": 0.992
+  },
+  {
+   "w": "typo",
+   "t0": 10.56,
+   "t1": 10.76,
+   "p": 0.96
+  },
+  {
+   "w": "and",
+   "t0": 10.76,
+   "t1": 11.2,
+   "p": 0.954
+  },
+  {
+   "w": "the",
+   "t0": 11.2,
+   "t1": 11.3,
+   "p": 0.991
+  },
+  {
+   "w": "real",
+   "t0": 11.3,
+   "t1": 11.44,
+   "p": 0.991
+  },
+  {
+   "w": "words",
+   "t0": 11.44,
+   "t1": 11.78,
+   "p": 0.63
+  },
+  {
+   "w": "still",
+   "t0": 11.78,
+   "t1": 12.12,
+   "p": 0.993
+  },
+  {
+   "w": "share",
+   "t0": 12.12,
+   "t1": 12.36,
+   "p": 0.995
+  },
+  {
+   "w": "seven",
+   "t0": 12.36,
+   "t1": 12.74,
+   "p": 0.575
+  },
+  {
+   "w": "of",
+   "t0": 12.74,
+   "t1": 12.86,
+   "p": 0.996
+  },
+  {
+   "w": "twelve.",
+   "t0": 12.86,
+   "t1": 13.0,
+   "p": 0.815
+  },
+  {
+   "w": "That's",
+   "t0": 13.66,
+   "t1": 13.88,
+   "p": 0.991
+  },
+  {
+   "w": "close",
+   "t0": 13.88,
+   "t1": 14.02,
+   "p": 0.999
+  },
+  {
+   "w": "enough",
+   "t0": 14.02,
+   "t1": 14.3,
+   "p": 1.0
+  },
+  {
+   "w": "to",
+   "t0": 14.3,
+   "t1": 14.52,
+   "p": 0.999
+  },
+  {
+   "w": "count",
+   "t0": 14.52,
+   "t1": 14.68,
+   "p": 0.999
+  },
+  {
+   "w": "as",
+   "t0": 14.68,
+   "t1": 14.9,
+   "p": 0.992
+  },
+  {
+   "w": "a",
+   "t0": 14.9,
+   "t1": 14.96,
+   "p": 0.999
+  },
+  {
+   "w": "match.",
+   "t0": 14.96,
+   "t1": 15.16,
+   "p": 0.996
+  },
+  {
+   "w": "Our",
+   "t0": 15.82,
+   "t1": 15.84,
+   "p": 0.94
+  },
+  {
+   "w": "test",
+   "t0": 15.84,
+   "t1": 16.1,
+   "p": 0.978
+  },
+  {
+   "w": "a",
+   "t0": 16.1,
+   "t1": 16.44,
+   "p": 0.57
+  },
+  {
+   "w": "thousand",
+   "t0": 16.44,
+   "t1": 16.82,
+   "p": 0.976
+  },
+  {
+   "w": "typos.",
+   "t0": 16.82,
+   "t1": 17.22,
+   "p": 0.993
+  },
+  {
+   "w": "Exact",
+   "t0": 18.04,
+   "t1": 18.3,
+   "p": 0.993
+  },
+  {
+   "w": "search",
+   "t0": 18.3,
+   "t1": 18.56,
+   "p": 0.934
+  },
+  {
+   "w": "found",
+   "t0": 18.56,
+   "t1": 18.86,
+   "p": 0.996
+  },
+  {
+   "w": "one,",
+   "t0": 18.86,
+   "t1": 19.16,
+   "p": 0.942
+  },
+  {
+   "w": "trigrams",
+   "t0": 19.48,
+   "t1": 19.86,
+   "p": 0.992
+  },
+  {
+   "w": "almost",
+   "t0": 19.86,
+   "t1": 20.28,
+   "p": 0.925
+  },
+  {
+   "w": "nine",
+   "t0": 20.28,
+   "t1": 20.7,
+   "p": 0.951
+  },
+  {
+   "w": "in",
+   "t0": 20.7,
+   "t1": 20.9,
+   "p": 0.905
+  },
+  {
+   "w": "ten.",
+   "t0": 20.9,
+   "t1": 21.14,
+   "p": 0.918
+  },
+  {
+   "w": "Building",
+   "t0": 21.74,
+   "t1": 21.96,
+   "p": 0.963
+  },
+  {
+   "w": "search.",
+   "t0": 21.96,
+   "t1": 22.22,
+   "p": 0.984
+  },
+  {
+   "w": "Match",
+   "t0": 23.04,
+   "t1": 23.12,
+   "p": 0.985
+  },
+  {
+   "w": "the",
+   "t0": 23.12,
+   "t1": 23.3,
+   "p": 0.999
+  },
+  {
+   "w": "pieces,",
+   "t0": 23.3,
+   "t1": 23.52,
+   "p": 0.996
+  },
+  {
+   "w": "and",
+   "t0": 24.08,
+   "t1": 24.1,
+   "p": 0.996
+  },
+  {
+   "w": "typos",
+   "t0": 24.1,
+   "t1": 24.46,
+   "p": 0.999
+  },
+  {
+   "w": "find",
+   "t0": 24.46,
+   "t1": 24.78,
+   "p": 0.987
+  },
+  {
+   "w": "their",
+   "t0": 24.78,
+   "t1": 25.02,
+   "p": 0.999
+  },
+  {
+   "w": "way.",
+   "t0": 25.02,
+   "t1": 25.26,
+   "p": 1.0
+  },
+  {
+   "w": "Follow",
+   "t0": 25.26,
+   "t1": 27.16,
+   "p": 0.219
+  },
+  {
+   "w": "TensorBlue",
+   "t0": 27.16,
+   "t1": 27.74,
+   "p": 0.84
+  },
+  {
+   "w": "for",
+   "t0": 27.74,
+   "t1": 28.0,
+   "p": 0.983
+  },
+  {
+   "w": "software",
+   "t0": 28.0,
+   "t1": 28.26,
+   "p": 0.938
+  },
+  {
+   "w": "explained",
+   "t0": 28.26,
+   "t1": 28.74,
+   "p": 0.971
+  },
+  {
+   "w": "simply.",
+   "t0": 28.74,
+   "t1": 29.34,
+   "p": 0.965
+  }
+ ]
+}

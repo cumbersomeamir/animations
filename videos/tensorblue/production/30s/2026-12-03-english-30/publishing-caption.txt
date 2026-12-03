@@ -1,0 +1,16 @@
+TYPO. STILL FOUND. How a shop search finds "chocolate" when you type "choclate".
+
+You misspelled it. The shop still found it. How? Exact search needs the exact letters, so a typo finds nothing. Postgres trigram search cuts words into three-letter pieces. The typo and the real word still share seven of twelve. That's close enough to count as a match.
+
+Our test: a thousand typos. Exact search found one; trigrams, almost nine in ten. Building search? Match the pieces, and typos find their way.
+
+Our test (real PostgreSQL 16 with its pg_trgm extension, on our own 205-product grocery list): we made 1,025 single-letter typos (5 kinds per product). A basic contains-search (ILIKE '%typo%') found the intended product for 1 of them. Trigram search (the % operator, best similarity first) put the intended product on top for 902 (88%). "choclate" and "chocolate" share 7 of their 12 distinct trigrams, so their similarity is 7/12 = 0.58, above the default threshold of 0.3. Swapped letters and very short words were missed more often.
+
+Note: the shop cards, letter tiles, meter and board in the video are our own illustration; no shop or app is named as using this.
+
+Sources:
+- PostgreSQL 16 documentation, F.35 pg_trgm (trigrams, similarity(), the % operator, pg_trgm.similarity_threshold default 0.3, and suggesting spellings for misspelled search words): https://www.postgresql.org/docs/16/pgtrgm.html
+
+Follow Tensorblue for software explained simply.
+
+#AppDevelopment #SystemDesign #SoftwareExplained

@@ -1,0 +1,77 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)",
+  "Postgres": "pˈOstɡɹɛs (not in the misaki lexicon; 'POST-gres', the project's own short name)"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "at": 0.1,
+   "text": "You misspelled it. The shop still found it. How?",
+   "after": 0.3
+  },
+  {
+   "id": "L2",
+   "at": 0.0,
+   "text": "Exact search needs the exact letters, so a typo finds nothing.",
+   "after": 0.25
+  },
+  {
+   "id": "L3",
+   "at": 0.0,
+   "text": "[Postgres](/pˈOstɡɹɛs/) trigram search cuts words into three-letter pieces.",
+   "after": 0.25
+  },
+  {
+   "id": "L4",
+   "at": 0.0,
+   "text": "The typo and the real word still share seven of twelve.",
+   "after": 0.25
+  },
+  {
+   "id": "L5",
+   "at": 0.0,
+   "text": "That's close enough to count as a match.",
+   "after": 0.3
+  },
+  {
+   "id": "L6",
+   "at": 0.0,
+   "text": "Our test: a thousand typos. Exact search found one; trigrams, almost nine in ten.",
+   "after": 0.3
+  },
+  {
+   "id": "L7",
+   "at": 0.0,
+   "text": "Building search?",
+   "after": 0.4
+  },
+  {
+   "id": "L7B",
+   "at": 0.0,
+   "text": "Match the pieces, and typos find their way.",
+   "after": 0.3
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.",
+   "after": 0.3
+  }
+ ]
+}

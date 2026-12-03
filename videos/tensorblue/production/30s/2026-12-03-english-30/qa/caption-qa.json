@@ -1,0 +1,227 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "You misspelled it."
+   ],
+   "t0": 0.04,
+   "tEnd": 0.85,
+   "frame": 19,
+   "box": {
+    "x0": 272,
+    "x1": 724,
+    "y0": 344,
+    "y1": 396,
+    "n": 7527
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The shop still found it.",
+    "How?"
+   ],
+   "t0": 0.85,
+   "tEnd": 2.9,
+   "frame": 44,
+   "box": {
+    "x0": 212,
+    "x1": 784,
+    "y0": 312,
+    "y1": 417,
+    "n": 11649
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Exact search needs",
+    "the exact letters,"
+   ],
+   "t0": 2.9,
+   "tEnd": 5.08,
+   "frame": 105,
+   "box": {
+    "x0": 248,
+    "x1": 752,
+    "y0": 314,
+    "y1": 426,
+    "n": 15461
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "so a typo finds nothing."
+   ],
+   "t0": 5.08,
+   "tEnd": 6.72,
+   "frame": 170,
+   "box": {
+    "x0": 195,
+    "x1": 803,
+    "y0": 343,
+    "y1": 396,
+    "n": 10040
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Postgres trigram search",
+    "cuts words into"
+   ],
+   "t0": 6.72,
+   "tEnd": 9.09,
+   "frame": 220,
+   "box": {
+    "x0": 191,
+    "x1": 809,
+    "y0": 311,
+    "y1": 416,
+    "n": 17210
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "three-letter pieces."
+   ],
+   "t0": 9.09,
+   "tEnd": 10.44,
+   "frame": 291,
+   "box": {
+    "x0": 250,
+    "x1": 745,
+    "y0": 344,
+    "y1": 396,
+    "n": 8183
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The typo and the real word",
+    "still share seven of twelve."
+   ],
+   "t0": 10.44,
+   "tEnd": 13.59,
+   "frame": 331,
+   "box": {
+    "x0": 152,
+    "x1": 845,
+    "y0": 315,
+    "y1": 417,
+    "n": 22111
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "That’s close enough",
+    "to count as a match."
+   ],
+   "t0": 13.59,
+   "tEnd": 15.68,
+   "frame": 426,
+   "box": {
+    "x0": 237,
+    "x1": 759,
+    "y0": 313,
+    "y1": 415,
+    "n": 16537
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test: a thousand typos."
+   ],
+   "t0": 15.68,
+   "tEnd": 17.95,
+   "frame": 488,
+   "box": {
+    "x0": 148,
+    "x1": 850,
+    "y0": 345,
+    "y1": 394,
+    "n": 11281
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Exact search found one;",
+    "trigrams, almost nine in ten."
+   ],
+   "t0": 17.95,
+   "tEnd": 21.67,
+   "frame": 556,
+   "box": {
+    "x0": 137,
+    "x1": 858,
+    "y0": 311,
+    "y1": 428,
+    "n": 21527
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building search?"
+   ],
+   "t0": 21.67,
+   "tEnd": 22.91,
+   "frame": 668,
+   "box": {
+    "x0": 287,
+    "x1": 713,
+    "y0": 343,
+    "y1": 396,
+    "n": 7562
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Match the pieces, and",
+    "typos find their way."
+   ],
+   "t0": 22.91,
+   "tEnd": 26.95,
+   "frame": 705,
+   "box": {
+    "x0": 215,
+    "x1": 784,
+    "y0": 312,
+    "y1": 428,
+    "n": 18291
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

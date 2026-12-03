@@ -1,0 +1,13 @@
+{
+  "name": "tensorblue-30s-english30-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Original Blue Receipt Theatre canvas renderer + toy3d depth module for Tensorblue 30s english-30 episode 01 (typo-tolerant search with PostgreSQL pg_trgm: three-letter pieces, shared trigrams, similarity threshold).",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.1.0"
+  }
+}

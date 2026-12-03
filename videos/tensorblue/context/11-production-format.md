@@ -288,6 +288,21 @@ Practical system design · useful new GitHub tools · research explained through
     - Fetch samba.org pages with curl's default user agent; the site rejects browser-like user-agent strings with 403.
   - Notes: `43-production-30s-english29-01.md`.
 
+- **2026-12-03 brief (batch30) — english-30:**
+  - **Topic replaced.** The proposal ("How an app keeps its screen smooth while loading hundreds of rows", list virtualization) repeats english-14: a feed of 10,000 posts with only a handful of live rows, using RecyclerView, Compose lazy lists and iOS cell reuse, and rows flying round a phone. The proposed "rows flowing through one phone / ONLY THESE EXIST?" cover was replaced with it.
+  - **Chosen instead:** typo-tolerant search with PostgreSQL `pg_trgm` (official PostgreSQL 16 docs).
+    - Our test ran the real extension (PostgreSQL 16.15, pg_trgm 1.6) on a throwaway local cluster with 1,025 seeded typos of 205 products.
+    - A plain `ILIKE` contains-search found the intended product for 1; trigram `%` + similarity put it on top for 902 (88 %).
+    - "choclate" vs "chocolate": 7 shared of 12 trigrams = 0.58, above the default threshold of 0.3.
+    - Payoff: "match the pieces, and typos find their way".
+  - **Frame zero:** **TYPO. / STILL FOUND.** over a big "choclate" search bar and a green "chocolate" card. Candidate A (hero search bar) beat B (phone overview), whose screen text is illegible at 160 px. The ✓ lands on "found" at 1.55 s.
+  - **Practices added:**
+    - **Run the real thing when it's already in the container.** PostgreSQL 16 ran as a throwaway cluster: `initdb` as `postgres`, a Unix socket only, removed in `finally`. Assert a documented example (`show_trgm('cat')`) and the default setting before trusting the numbers.
+    - **A narrated number needs something on the board at once.** While "a thousand typos" was spoken the board was empty; it now shows real samples from the test, which clear before the bars.
+    - **Rows of small tiles:** put both rows at near-equal depth, so perspective doesn't widen the front one into the right-hand controls. Centre the stage under the x 500 headline.
+    - **ASR plurals at word junctions** ("trigram‿search" → "trigrams search") are expected and are not phantom words. Confirm on `voice.wav` alone and record them; don't rewrite for them.
+  - Notes: `44-production-30s-english30-01.md`.
+
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/
 - https://www.instagram.com/p/DfKmIL6C5vq/

@@ -1,0 +1,137 @@
+{
+ "what": "Real PostgreSQL pg_trgm on a throwaway local cluster; our own 205-word catalogue and seeded single-edit typos.",
+ "postgres_version": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+ "pg_trgm_version": "1.6",
+ "similarity_threshold": "0.3",
+ "seed": 20261203,
+ "doc_check_show_trgm_cat": "{\"  c\",\" ca\",\"at \",cat}",
+ "catalogue_size": 205,
+ "queries": 1025,
+ "plain_ilike_found": 1,
+ "plain_ilike_found_pct": 0.1,
+ "trigram_top1_found": 902,
+ "trigram_top1_found_pct": 88.0,
+ "by_kind": {
+  "drop": {
+   "n": 205,
+   "plain": 1,
+   "trgm": 181
+  },
+  "swap": {
+   "n": 205,
+   "plain": 0,
+   "trgm": 134
+  },
+  "double": {
+   "n": 205,
+   "plain": 0,
+   "trgm": 205
+  },
+  "neighbour": {
+   "n": 205,
+   "plain": 0,
+   "trgm": 181
+  },
+  "insert": {
+   "n": 205,
+   "plain": 0,
+   "trgm": 201
+  }
+ },
+ "example": {
+  "typed": "choclate",
+  "want": "chocolate",
+  "trigrams_typed": [
+   "  c",
+   " ch",
+   "ate",
+   "cho",
+   "cla",
+   "hoc",
+   "lat",
+   "ocl",
+   "te "
+  ],
+  "trigrams_want": [
+   "  c",
+   " ch",
+   "ate",
+   "cho",
+   "col",
+   "hoc",
+   "lat",
+   "oco",
+   "ola",
+   "te "
+  ],
+  "similarity": 0.5833333,
+  "plain_hits": 0,
+  "top_matches": "chocolate:0.583"
+ },
+ "gin_index_plan": "SET\nBitmap Heap Scan on products  (cost=43.98..48.01 rows=2 width=32)\n  Recheck Cond: (name % 'choclate'::text)\n  ->  Bitmap Index Scan on products_trgm  (cost=0.00..43.98 rows=2 width=0)\n        Index Cond: (name % 'choclate'::text)",
+ "samples": [
+  {
+   "kind": "drop",
+   "typed": "aples",
+   "want": "apples",
+   "top": "apples:0.63",
+   "found": true
+  },
+  {
+   "kind": "swap",
+   "typed": "aplpes",
+   "want": "apples",
+   "top": "-",
+   "found": false
+  },
+  {
+   "kind": "double",
+   "typed": "applles",
+   "want": "apples",
+   "top": "apples:0.67",
+   "found": true
+  },
+  {
+   "kind": "neighbour",
+   "typed": "appoes",
+   "want": "apples",
+   "top": "apples:0.40",
+   "found": true
+  },
+  {
+   "kind": "insert",
+   "typed": "arpples",
+   "want": "apples",
+   "top": "apples:0.50",
+   "found": true
+  },
+  {
+   "kind": "swap",
+   "typed": "apircots",
+   "want": "apricots",
+   "top": "apricots:0.38",
+   "found": true
+  },
+  {
+   "kind": "neighbour",
+   "typed": "bedf",
+   "want": "beef",
+   "top": "-",
+   "found": false
+  },
+  {
+   "kind": "drop",
+   "typed": "bie",
+   "want": "brie",
+   "top": "-",
+   "found": false
+  },
+  {
+   "kind": "insert",
+   "typed": "chod",
+   "want": "cod",
+   "top": "chorizo:0.30",
+   "found": false
+  }
+ ]
+}
