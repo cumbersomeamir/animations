@@ -1,0 +1,384 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-800-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+html,body{margin:0;background:#000} canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// WastePaisa english-30 episode 01 "Can an old seat belt sell again?" (discarded car seat belts -> cut from scrapped cars, scrubbed, sun-dried -> stitched on as tote shoulder straps -> buyers abroad; English).
+// Accepted 'Scrap Shop X-ray' renderer copied from 2026-12-02-english-29/src/scene.html (round-02 lineage, with the english-27 caption auto-shrink),
+// kept as-is (point-cloud shop, camera grammar, mascot, caption panel and CTA layout). Captions centred at x 500 in y ~290-460.
+// New: two frame-zero candidates (A wide tote hanging from its seat-belt strap, B buckle macro that pulls back; the winner is HERO_PICK), woven webbing ribbon,
+// chrome latch plate, buckle housing, felt tote with box-X stitching, scrapped hatchbacks, car seat, scissors, wash tub, sun-drying line, weight block, cost bar.
+// Every frame is a pure function of t.
+const W = 1080, H = 1920, BASE = '/production/30s/2026-12-03-english-30';
+const cv = document.getElementById('c'); const g = cv.getContext('2d');
+const C = { bg: '#07090b', dot: '233,241,242', cyan: '143,211,224', warm: '#f46d12', warmRGB: '244,109,18', cream: '#fef7ee', green: '#1a6535', ink: '#1d130e',
+  tin: '#c4c9cf', tinLight: '#dde1e5', tinDark: '#959ca4', copper: '#d9822b', copperDark: '#a85a1c', alu: '#cfd4da', aluDark: '#8f969e', glove: '#ee7a1e',
+  sheath: '#3a4048', panel: 'rgba(8,10,12,0.74)' };
+const timing = await (await fetch(`${BASE}/audio/narration/timing.json`)).json();
+const icon = new Image(); icon.src = '/assets/icon.png'; await icon.decode();
+await document.fonts.load('800 58px "Baloo 2"'); await document.fonts.load('700 30px "Baloo 2"');
+await document.fonts.load('800 62px "Baloo 2"', 'कबाड़ ₹'); await document.fonts.load('700 40px "Baloo 2"', 'कबाड़ ₹');
+if (!document.fonts.check('800 62px "Baloo 2"', 'कबाड़') || !document.fonts.check('700 40px "Baloo 2"', 'कबाड़')) throw new Error('Devanagari Baloo 2 face not loaded');
+
+// ---------- helpers ----------
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let r = Math.imul(a ^ (a >>> 15), 1 | a); r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r; return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; }
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const ease = (k) => k * k * (3 - 2 * k);
+const easeOut = (k) => 1 - Math.pow(1 - k, 3);
+const back = (k) => { const s = 1.6; return 1 + (s + 1) * Math.pow(k - 1, 3) + s * Math.pow(k - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function textC(s, x, y, size, col, weight = 800) { g.font = `${weight} ${size}px "Baloo 2"`; g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y); }
+function label(s, x, y, a, o = {}) { // short readable label on a dark chip, optional leader line to a point
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.font = `700 ${o.size || 32}px "Baloo 2"`; const w = g.measureText(s).width + 36, h = (o.size || 32) + 20;
+  if (o.to) { g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y); g.lineTo(o.to[0], o.to[1]); g.stroke(); g.beginPath(); g.arc(o.to[0], o.to[1], 7, 0, 7); g.fillStyle = o.warm ? C.warm : C.cream; g.fill(); }
+  rr(x - w / 2, y - h / 2, w, h, h / 2); g.fillStyle = o.warm ? C.warm : 'rgba(18,22,26,0.92)'; g.fill(); g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.35)'; g.lineWidth = 2; g.stroke();
+  g.fillStyle = o.warm ? '#1d130e' : C.cream; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y + 2); g.restore();
+}
+
+// ---------- point-cloud scrap shop (world space, seeded once, never re-randomised) ----------
+const PTS = [];
+function line3(a, b, step, warm = false, cyan = false) { const d = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]); const n = Math.max(2, Math.round(d / step));
+  for (let i = 0; i <= n; i++) { const u = i / n; PTS.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, warm ? 2 : cyan ? 1 : 0]); } }
+function box3(x0, y0, z0, x1, y1, z1, step, warm, cyan) { const P = [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]];
+  [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(([i, j]) => line3(P[i], P[j], step, warm, cyan)); }
+function coil3(cx, cy, z, r, step) { const n = Math.round(2 * Math.PI * r / step); for (let k = 0; k < 2; k++) for (let i = 0; i < n; i++) { const a = i / n * 6.283; PTS.push([cx + Math.cos(a) * (r - k * 0.05), cy + Math.sin(a) * (r - k * 0.05), z, 1]); } }
+(() => {
+  const S = 0.075;
+  for (let x = -4.5; x <= 4.5; x += 1.0) line3([x, 0, -1.5], [x, 0, -9], S * 1.4); // floor plan grid
+  for (let z = -1.5; z >= -9; z -= 1.0) line3([-4.5, 0, z], [4.5, 0, z], S * 1.4);
+  box3(-4.5, 0, -9, 4.5, 3.4, -9, S); // back wall outline
+  for (const side of [-1, 1]) { const xa = side * 1.7, xb = side * 4.2; // shelving units with scrap on them
+    for (const y of [0.05, 0.75, 1.45, 2.15, 2.85]) line3([Math.min(xa, xb), y, -7.6], [Math.max(xa, xb), y, -7.6], S), line3([Math.min(xa, xb), y, -6.9], [Math.max(xa, xb), y, -6.9], S);
+    for (const x of [xa, (xa + xb) / 2, xb]) line3([x, 0, -7.6], [x, 2.85, -7.6], S), line3([x, 0, -6.9], [x, 2.85, -6.9], S);
+    const r = rng(side > 0 ? 7 : 9);
+    for (const y of [0.05, 0.75, 1.45, 2.15]) for (let i = 0; i < 3; i++) { const x = Math.min(xa, xb) + 0.4 + i * 0.8 + r() * 0.2;
+      if (r() < 0.5) coil3(x, y + 0.28, -7.25, 0.24, S * 0.8); else box3(x - 0.25, y, -7.5, x + 0.25, y + 0.45, -7.0, S); } }
+  box3(-2.3, 0, -3.6, 2.3, 1.0, -2.6, S * 0.9); // the X-ray counter (warm top edge = the small accent)
+  line3([-2.3, 1.0, -2.6], [2.3, 1.0, -2.6], S * 0.5, true); line3([-2.3, 1.0, -3.6], [2.3, 1.0, -3.6], S * 0.5, true);
+  box3(-0.4, 3.0, -4.6, 0.4, 3.1, -4.2, S * 0.6, true); // hanging scan lamp
+})();
+const CAM = [[0, [0, 1.95, 3.6]], [1.82, [0, 1.6, 2.4]], [5.58, [0.2, 1.7, 2.6]], [8.78, [-0.25, 1.5, 2.0]], [12.8, [0.2, 1.85, 3.1]], [16.62, [0, 2.35, 3.7]], [21.72, [0.15, 2.0, 3.2]], [27.0, [0, 2.05, 5.0]], [30, [0, 2.05, 5.5]]]; // same moves, re-timed to this episode
+function camAt(t) { for (let i = 1; i < CAM.length; i++) if (t <= CAM[i][0]) { const [ta, a] = CAM[i - 1], [tb, b] = CAM[i]; const k = ease(clamp((t - ta) / (tb - ta))); return a.map((v, j) => lerp(v, b[j], k)); } return CAM[CAM.length - 1][1]; }
+function pointCloud(t, dim) {
+  const [cx, cy, cz] = camAt(t), f = 1050;
+  g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const vg = g.createRadialGradient(W / 2, H * 0.55, 100, W / 2, H * 0.55, 1200); vg.addColorStop(0, 'rgba(30,40,46,0.55)'); vg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  for (const [x, y, z, k] of PTS) {
+    const d = cz - z; if (d < 0.4) continue;
+    const sx = W / 2 + f * (x - cx) / d, sy = H * 0.56 - f * (y - cy) / d;
+    if (sx < -10 || sx > W + 10 || sy < -10 || sy > H + 10) continue;
+    const a = clamp(3.4 / d, 0.24, 0.85) * dim, r = clamp(4.2 / d + 0.9, 1.2, 2.7);
+    g.fillStyle = k === 2 ? `rgba(${C.warmRGB},${Math.min(1, a * 1.6)})` : k === 1 ? `rgba(${C.cyan},${a})` : `rgba(${C.dot},${a * 0.8})`;
+    g.beginPath(); g.arc(sx, sy, r, 0, 6.283); g.fill();
+  }
+}
+
+// ---------- the accepted simplified open-lid can mascot (cylinder, lid, two eyes, two arms) ----------
+function mascot(x, base, s, p) {
+  const bw = 170 * s, bh = 215 * s, X = x, Y = base - (p.hop || 0), top = Y - bh;
+  const shoulder = (side) => [X + side * bw / 2, top + bh * 0.56];
+  const hand = (side, a) => { const [sx, sy] = shoulder(side); return [sx + Math.cos(a[0]) * a[1] * s * side, sy + Math.sin(a[0]) * a[1] * s]; };
+  const arm = (side, a, white) => { const [sx, sy] = shoulder(side), [hx, hy] = hand(side, a); g.beginPath(); g.moveTo(sx, sy);
+    g.quadraticCurveTo(sx + side * 40 * s, (sy + hy) / 2 + 30 * s, hx, hy); g.strokeStyle = white ? '#fff6e8' : '#c47a42'; g.lineWidth = (white ? 24 : 11) * s; g.lineCap = 'round'; g.stroke();
+    g.beginPath(); g.arc(hx, hy, (white ? 25 : 17) * s, 0, 7); g.fillStyle = white ? '#fff6e8' : C.glove; g.fill(); };
+  const lidA = p.lid ?? -0.5;
+  const drawLid = (white) => { g.save(); g.translate(X - bw * 0.06, top - 4 * s); g.rotate(lidA); g.beginPath(); g.ellipse(0, -bw * 0.42, bw * 0.47 + (white ? 10 : 0), bw * 0.47 + (white ? 10 : 0), 0, 0, 7); g.fillStyle = white ? '#fff6e8' : C.tinLight; g.fill();
+    if (!white) { g.strokeStyle = C.tinDark; g.lineWidth = 6 * s; g.stroke(); } g.restore(); };
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 14 * s; g.shadowBlur = 24 * s;
+  drawLid(true); arm(-1, p.armR, true); arm(1, p.armL, true); rr(X - bw / 2 - 10 * s, top - 14 * s, bw + 20 * s, bh + 24 * s, 26 * s); g.fillStyle = '#fff6e8'; g.fill();
+  g.shadowColor = 'transparent'; drawLid(false);
+  rr(X - bw / 2, top, bw, bh, 18 * s); g.fillStyle = C.tin; g.fill();
+  g.fillStyle = C.tinLight; g.fillRect(X - bw / 2 + 12 * s, top + 6 * s, 22 * s, bh - 12 * s); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(X + bw / 2 - 30 * s, top + 6 * s, 22 * s, bh - 12 * s);
+  g.beginPath(); g.ellipse(X, top + 3 * s, bw / 2 - 4 * s, 13 * s, 0, 0, 7); g.fillStyle = C.tinDark; g.fill(); g.beginPath(); g.ellipse(X, top + 5 * s, bw / 2 - 16 * s, 8 * s, 0, 0, 7); g.fillStyle = '#5c6168'; g.fill();
+  const ly = top + bh * 0.52; g.fillStyle = C.cream; g.fillRect(X - bw / 2, ly, bw, bh * 0.34); g.fillStyle = C.warm; g.fillRect(X - bw / 2, ly, bw, 10 * s); g.fillStyle = C.green; g.fillRect(X - bw / 2, ly + bh * 0.34 - 7 * s, bw, 7 * s);
+  for (const side of [-1, 1]) { const ex = X + side * bw * 0.22, ey = top + bh * 0.3; g.beginPath(); g.ellipse(ex, ey, 27 * s, 30 * s, 0, 0, 7); g.fillStyle = '#fffaf0'; g.fill();
+    const [lx, lyy] = p.look || [0, 0]; g.beginPath(); g.arc(ex + lx * 9 * s, ey + lyy * 9 * s, 12 * s, 0, 7); g.fillStyle = C.ink; g.fill(); g.beginPath(); g.arc(ex + lx * 9 * s + 4 * s, ey + lyy * 9 * s - 5 * s, 3.5 * s, 0, 7); g.fillStyle = '#fff'; g.fill();
+    if (p.blink) { g.fillStyle = C.tin; g.fillRect(ex - 30 * s, ey - 32 * s, 60 * s, 62 * s * p.blink); }
+    if (p.stern) { g.strokeStyle = C.ink; g.lineWidth = 6 * s; g.beginPath(); g.moveTo(ex - 22 * s, ey - 38 * s - side * 6 * s); g.lineTo(ex + 22 * s, ey - 38 * s + side * 6 * s); g.stroke(); } }
+  arm(-1, p.armR, false); arm(1, p.armL, false);
+  g.restore();
+  return { hand: (side) => hand(side, side > 0 ? p.armL : p.armR) };
+}
+
+// ---------- shared props ----------
+function xrayClip(x0, y0, x1, y1, reveal, draw) { // draw() inside the part of the box the scan has passed, plus scan bar
+  if (reveal <= 0) return; const rx = x0 + (x1 - x0) * reveal; g.save(); g.beginPath(); g.rect(x0, y0, rx - x0, y1 - y0); g.clip(); draw(); g.restore();
+  if (reveal < 1) { g.fillStyle = 'rgba(143,211,224,0.35)'; g.fillRect(rx - 10, y0, 20, y1 - y0); g.fillStyle = 'rgba(200,240,250,0.95)'; g.fillRect(rx - 2, y0, 4, y1 - y0); }
+}
+function ticket(x, y, rot, title, value, a, w = 320) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(rot); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  rr(-w / 2, -96, w, 192, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -72, 9, 0, 7); g.fillStyle = '#07090b'; g.fill();
+  textC(title, 0, -26, 38, C.ink, 800); textC(value, 0, 40, 62, C.warm, 800); g.restore(); }
+function priceTag(x, y, line1, line2, a, sway = 0) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(sway); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; rr(-120, -60, 240, 120, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; textC(line1, 0, -20, 32, C.ink, 800); textC(line2, 0, 28, 50, C.warm, 800); g.restore(); }
+function stamp(x, y, text, k, rot = -0.12, size = 48) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 44;
+  rr(-w / 2, -size * 0.75, w, size * 1.5, 14); g.fillStyle = 'rgba(18,22,26,0.85)'; g.fill(); g.strokeStyle = C.warm; g.lineWidth = 5; g.stroke(); textC(text, 0, 4, size, C.warm, 800); g.restore(); }
+const fly = (x0, y0, x1, y1, k, arc = 120) => [lerp(x0, x1, k), lerp(y0, y1, k) - Math.sin(Math.PI * k) * arc];
+// ---------- seat-belt props (solid foreground objects): woven belt webbing ribbon, chrome latch plate, buckle housing with red button, vivid felt tote with box-X stitched anchors, scrapped hatchback, car seat, scissors, wash tub, sun and drying line, weight block, cost bar ----------
+const SB = { web: '#2b2f34', webHi: '#565c64', chrome: '#d9dee3', chromeLo: '#737b84', chromeHi: '#f7f9fb', housing: '#262a2f', housingHi: '#4f565e', red: '#d8342a', bag: '#f46d12', car: '#39414a', seat: '#3b3f46', seatHi: '#535961', iron: '#4d545c', tub: '#4f6f86' };
+function spot(x, y, r, a = 1) { // soft key light pooling behind the subject (depth + lighting)
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; const gr = g.createRadialGradient(x, y, 10, x, y, r); gr.addColorStop(0, 'rgba(255,236,214,0.16)'); gr.addColorStop(0.55, 'rgba(255,236,214,0.06)'); gr.addColorStop(1, 'rgba(255,236,214,0)');
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function shade(c, k) { const p = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return `rgb(${p.map((v) => Math.round(Math.min(255, v * k))).join(',')})`; }
+function mixc(a, b, k) { const p = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), q = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16)); return '#' + p.map((v, i) => Math.round(lerp(v, q[i], k)).toString(16).padStart(2, '0')).join(''); }
+function bez3(p0, p1, p2, p3, n = 48) { const P = []; for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u; P.push([v * v * v * p0[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * p3[0], v * v * v * p0[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * p3[1]]); } return P; }
+function dense(P, s = 4) { const O = [P[0]]; for (let i = 1; i < P.length; i++) { const [ax, ay] = P[i - 1], [bx, by] = P[i], d = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.round(d / s)); for (let j = 1; j <= n; j++) O.push([ax + (bx - ax) * j / n, ay + (by - ay) * j / n]); } return O; }
+function ribbon(P0, w, o = {}) { /* woven seat-belt webbing along a polyline: body, twill hatching, centre sheen, edge highlights */
+  const P = dense(P0, 4); if (P.length < 2) return; const L = [], R = [], T = [];
+  for (let i = 0; i < P.length; i++) { const a = P[Math.max(0, i - 1)], b = P[Math.min(P.length - 1, i + 1)]; let tx = b[0] - a[0], ty = b[1] - a[1]; const d = Math.hypot(tx, ty) || 1; tx /= d; ty /= d; T.push([tx, ty]); L.push([P[i][0] - ty * w / 2, P[i][1] + tx * w / 2]); R.push([P[i][0] + ty * w / 2, P[i][1] - tx * w / 2]); }
+  g.save(); g.globalAlpha *= o.a ?? 1; if (o.shadow !== false) { g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; }
+  g.beginPath(); g.moveTo(L[0][0], L[0][1]); for (const p of L) g.lineTo(p[0], p[1]); for (let i = R.length - 1; i >= 0; i--) g.lineTo(R[i][0], R[i][1]); g.closePath(); g.fillStyle = o.col || SB.web; g.fill(); g.shadowColor = 'transparent';
+  g.save(); g.clip(); g.strokeStyle = 'rgba(0,0,0,0.34)'; g.lineWidth = Math.max(1.5, w / 22); const every = Math.max(1, Math.round(Math.max(5, w / 6) / 4)), s = w * 0.35;
+  for (let i = 0; i < P.length; i += every) { const [tx, ty] = T[i]; g.beginPath(); g.moveTo(L[i][0] + tx * s, L[i][1] + ty * s); g.lineTo(R[i][0] - tx * s, R[i][1] - ty * s); g.stroke(); }
+  g.strokeStyle = 'rgba(255,255,255,0.08)'; g.lineWidth = w * 0.3; g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.stroke(); g.restore();
+  g.strokeStyle = 'rgba(255,255,255,0.24)'; g.lineWidth = 2; for (const E of [L, R]) { g.beginPath(); E.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.stroke(); }
+  g.restore(); }
+function latch(x, y, ang, s, a = 1) { /* chrome seat-belt latch plate (tongue points down, local +y), dark plastic cover with the webbing slot on top */
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(ang); g.scale(s, s);
+  g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 8; g.shadowBlur = 14;
+  const gr = g.createLinearGradient(-60, 0, 60, 0); gr.addColorStop(0, SB.chromeLo); gr.addColorStop(0.3, SB.chromeHi); gr.addColorStop(0.55, SB.chrome); gr.addColorStop(1, SB.chromeLo);
+  g.beginPath(); g.moveTo(-62, -80); g.lineTo(62, -80); g.quadraticCurveTo(70, -80, 68, -70); g.lineTo(58, -14); g.lineTo(34, -2); g.lineTo(34, 78); g.quadraticCurveTo(34, 92, 20, 92); g.lineTo(-20, 92); g.quadraticCurveTo(-34, 92, -34, 78); g.lineTo(-34, -2); g.lineTo(-58, -14); g.lineTo(-68, -70); g.quadraticCurveTo(-70, -80, -62, -80); g.closePath(); g.fillStyle = gr; g.fill(); g.shadowColor = 'transparent';
+  g.beginPath(); g.moveTo(-66, -84); g.lineTo(66, -84); g.lineTo(57, -24); g.lineTo(-57, -24); g.closePath(); g.fillStyle = SB.housing; g.fill(); g.strokeStyle = SB.housingHi; g.lineWidth = 3; g.stroke();
+  rr(-46, -70, 92, 14, 7); g.fillStyle = '#0b0c0e'; g.fill();
+  rr(-12, 40, 24, 30, 6); g.fillStyle = 'rgba(10,12,14,0.85)'; g.fill();
+  g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = 3; g.beginPath(); g.moveTo(-25, 2); g.lineTo(-25, 80); g.stroke();
+  g.restore(); }
+function buckle(x, y, ang, s) { /* seat-belt buckle housing: black body with a rim light, mouth at the top (local y -60), red release button */
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s);
+  g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  const gr = g.createLinearGradient(-72, 0, 72, 0); gr.addColorStop(0, '#15181b'); gr.addColorStop(0.35, SB.housingHi); gr.addColorStop(0.6, SB.housing); gr.addColorStop(1, '#101215');
+  rr(-72, -60, 144, 180, 26); g.fillStyle = gr; g.fill(); g.shadowColor = 'transparent';
+  g.strokeStyle = 'rgba(255,255,255,0.3)'; g.lineWidth = 3; rr(-72, -60, 144, 180, 26); g.stroke();
+  rr(-44, -66, 88, 16, 6); g.fillStyle = '#060708'; g.fill(); g.fillStyle = SB.chromeLo; g.fillRect(-40, -66, 80, 4);
+  rr(-50, 2, 100, 72, 14); g.fillStyle = SB.red; g.fill(); rr(-44, 8, 88, 18, 9); g.fillStyle = 'rgba(255,255,255,0.25)'; g.fill();
+  textC('PRESS', 0, 48, 22, 'rgba(255,240,230,0.85)', 800);
+  g.restore(); }
+function tote(x, top, w, h, o = {}) { /* vivid felt tote, front view: side shading, felt speckle, base shadow, top hem with stitching */
+  g.save(); g.globalAlpha *= o.a ?? 1; const col = o.col || SB.bag;
+  g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 18; g.shadowBlur = 30;
+  const gr = g.createLinearGradient(x - w / 2, 0, x + w / 2, 0); gr.addColorStop(0, shade(col, 0.62)); gr.addColorStop(0.2, col); gr.addColorStop(0.45, mixc(col, '#ffffff', 0.14)); gr.addColorStop(0.8, col); gr.addColorStop(1, shade(col, 0.6));
+  g.beginPath(); g.moveTo(x - w / 2, top); g.lineTo(x + w / 2, top); g.lineTo(x + w / 2 - w * 0.02, top + h - 30); g.quadraticCurveTo(x + w / 2 - w * 0.03, top + h, x + w / 2 - 40, top + h); g.lineTo(x - w / 2 + 40, top + h); g.quadraticCurveTo(x - w / 2 + w * 0.03, top + h, x - w / 2 + w * 0.02, top + h - 30); g.closePath(); g.fillStyle = gr; g.fill(); g.shadowColor = 'transparent';
+  g.save(); g.clip(); const R = rng(o.seed || 11), n = Math.round(300 * (w * h) / 380000); g.fillStyle = 'rgba(255,255,255,0.07)'; for (let i = 0; i < n; i++) g.fillRect(x - w / 2 + R() * w, top + R() * h, 2, 2);
+  const hg = g.createLinearGradient(0, top + h * 0.7, 0, top + h); hg.addColorStop(0, 'rgba(0,0,0,0)'); hg.addColorStop(1, 'rgba(0,0,0,0.28)'); g.fillStyle = hg; g.fillRect(x - w / 2, top + h * 0.7, w, h * 0.3);
+  const hb = Math.max(10, h * 0.075); g.fillStyle = shade(col, 0.84); g.fillRect(x - w / 2, top, w, hb); if (w > 200) { g.setLineDash([10, 8]); g.strokeStyle = 'rgba(255,240,225,0.55)'; g.lineWidth = 2.5; g.beginPath(); g.moveTo(x - w / 2 + 12, top + hb - 8); g.lineTo(x + w / 2 - 12, top + hb - 8); g.stroke(); g.setLineDash([]); }
+  g.restore(); g.restore(); }
+function boxX(x, y, w, h, k = 1, col = 'rgba(255,240,225,0.85)') { /* box-X stitch, drawn progressively (k 0..1) */
+  if (k <= 0) return; const P = [[x - w / 2, y - h / 2], [x + w / 2, y - h / 2], [x + w / 2, y + h / 2], [x - w / 2, y + h / 2], [x - w / 2, y - h / 2], [x + w / 2, y + h / 2], [x + w / 2, y - h / 2], [x - w / 2, y + h / 2]];
+  const segs = []; let tot = 0; for (let i = 1; i < P.length; i++) { const d = Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]); segs.push([P[i - 1], P[i], d]); tot += d; }
+  let left = tot * clamp(k), head = P[0]; g.save(); g.setLineDash([7, 6]); g.strokeStyle = col; g.lineWidth = 3; g.lineCap = 'round'; g.beginPath();
+  for (const [a, b, d] of segs) { if (left <= 0) break; const u = Math.min(1, left / d); g.moveTo(a[0], a[1]); head = [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u]; g.lineTo(head[0], head[1]); left -= d; }
+  g.stroke(); g.setLineDash([]); if (k < 1) { g.fillStyle = C.chromeHi || '#f7f9fb'; g.beginPath(); g.arc(head[0], head[1], 6, 0, 7); g.fill(); } g.restore(); }
+function hatch(x, base, s, o = {}) { /* scrapped hatchback, side view: shell, dark windows, empty wheel arches on blocks, rust patches; o.hole = missing front door */
+  g.save(); g.globalAlpha *= o.a ?? 1; g.translate(x, base); g.scale(s, s); if (o.blur) g.filter = `blur(${o.blur}px)`;
+  g.beginPath(); g.moveTo(-300, -40); g.lineTo(-300, -120); g.quadraticCurveTo(-296, -150, -260, -156); g.lineTo(-170, -165); g.lineTo(-90, -250); g.quadraticCurveTo(-70, -268, -40, -268); g.lineTo(150, -268); g.quadraticCurveTo(190, -266, 215, -230); g.lineTo(285, -150); g.quadraticCurveTo(300, -130, 300, -100); g.lineTo(300, -40); g.closePath();
+  g.fillStyle = o.col || SB.car; g.fill(); g.strokeStyle = 'rgba(255,255,255,0.12)'; g.lineWidth = 3; g.stroke();
+  for (const wx of [-185, 185]) { g.fillStyle = '#0b0d10'; g.beginPath(); g.arc(wx, -40, 60, Math.PI, 0); g.fill(); g.fillStyle = '#4a3a2a'; g.fillRect(wx - 32, -40, 64, 40); }
+  g.fillStyle = 'rgba(8,10,12,0.85)'; g.beginPath(); g.moveTo(-150, -172); g.lineTo(-82, -242); g.lineTo(20, -242); g.lineTo(20, -172); g.closePath(); g.fill(); g.beginPath(); g.moveTo(40, -172); g.lineTo(40, -242); g.lineTo(145, -242); g.quadraticCurveTo(175, -240, 190, -216); g.lineTo(238, -172); g.closePath(); g.fill();
+  if (o.hole) { g.fillStyle = 'rgba(6,8,10,0.92)'; rr(-150, -166, 168, 120, 8); g.fill(); }
+  const R = rng(o.seed || 5); g.fillStyle = 'rgba(122,74,42,0.55)'; for (let i = 0; i < 6; i++) { g.beginPath(); g.ellipse(-250 + R() * 500, -60 - R() * 80, 18 + R() * 26, 8 + R() * 10, R(), 0, 7); g.fill(); }
+  g.restore(); }
+function carSeat(x, base, s) { /* car seat, side profile facing right: cushion, reclined backrest, headrest, rails */
+  g.save(); g.translate(x, base); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  rr(-150, -110, 300, 92, 30); g.fillStyle = SB.seat; g.fill();
+  g.save(); g.translate(-112, -96); g.rotate(-0.24); rr(-48, -340, 104, 350, 42); g.fillStyle = SB.seatHi; g.fill(); rr(-30, -432, 80, 82, 26); g.fill(); g.restore();
+  g.shadowColor = 'transparent'; g.fillStyle = '#23272c'; g.fillRect(-150, -20, 300, 14); g.restore(); }
+function scissors(x, y, s, open, ang) { /* blades point to local -x from the pivot; warm loop handles to +x */
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 6; g.shadowBlur = 10;
+  for (const sd of [-1, 1]) { g.save(); g.rotate(sd * open * 0.42); g.fillStyle = sd > 0 ? SB.chrome : SB.chromeHi; g.beginPath(); g.moveTo(8, -7); g.lineTo(-120, -1); g.lineTo(-120, 3); g.lineTo(8, 9); g.closePath(); g.fill(); g.strokeStyle = C.warm; g.lineWidth = 11; g.beginPath(); g.ellipse(44, sd * 20, 26, 15, 0, 0, 7); g.stroke(); g.restore(); }
+  g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, 0, 7, 0, 7); g.fillStyle = SB.chromeLo; g.fill(); g.restore(); }
+function sun(x, y, r, t, a = 1) { if (a <= 0) return; g.save(); g.globalAlpha *= a; const gl = g.createRadialGradient(x, y, r * 0.5, x, y, r * 2.6); gl.addColorStop(0, 'rgba(255,200,90,0.45)'); gl.addColorStop(1, 'rgba(255,200,90,0)'); g.fillStyle = gl; g.fillRect(x - r * 2.6, y - r * 2.6, r * 5.2, r * 5.2);
+  g.strokeStyle = '#ffc24a'; g.lineWidth = 8; g.lineCap = 'round'; for (let i = 0; i < 12; i++) { const an = i / 12 * 6.283 + t * 0.6; g.beginPath(); g.moveTo(x + Math.cos(an) * r * 1.3, y + Math.sin(an) * r * 1.3); g.lineTo(x + Math.cos(an) * r * 1.7, y + Math.sin(an) * r * 1.7); g.stroke(); }
+  g.beginPath(); g.arc(x, y, r, 0, 7); g.fillStyle = '#ffc24a'; g.fill(); g.restore(); }
+function weight(x, top, label1, a = 1) { /* cast-iron weight block with a steel shackle on top */
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 16; g.shadowBlur = 26;
+  const gr = g.createLinearGradient(x - 220, 0, x + 220, 0); gr.addColorStop(0, '#2c3136'); gr.addColorStop(0.35, '#6a727b'); gr.addColorStop(0.6, SB.iron); gr.addColorStop(1, '#262a2f');
+  g.beginPath(); g.moveTo(x - 170, top + 40); g.lineTo(x + 170, top + 40); g.lineTo(x + 215, top + 330); g.lineTo(x - 215, top + 330); g.closePath(); g.fillStyle = gr; g.fill(); g.shadowColor = 'transparent';
+  g.strokeStyle = SB.chrome; g.lineWidth = 14; g.beginPath(); g.arc(x, top + 40, 46, Math.PI, 0); g.stroke();
+  textC(label1, x, top + 200, 104, C.cream, 800); g.restore(); }
+
+// ---------- frame-zero world (shared by both candidates): a blurred scrapped hatchback behind, a vivid tote, its seat-belt strap arcing up from the left anchor, the chrome latch plate about to clip into the buckle sewn on the bag's front ----------
+const HK = { mouthX: 700, mouthY: 1080 };
+function heroWorld(t) {
+  const ins = ease(prog(t, 0.22, 0.78)), click = prog(t, 0.78, 1.25), lift = 26 * easeOut(prog(t, 0.82, 1.3)), tt = t - 0.82, sway = tt > 0 ? Math.sin(tt * 9) * 0.014 * Math.exp(-tt * 2.5) : 0;
+  hatch(560, 1600, 1.7, { blur: 5, a: 0.8, col: '#2f363e', seed: 8 });
+  g.save(); const vg = g.createRadialGradient(560, 1200, 200, 560, 1200, 1100); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.5)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); g.restore();
+  g.save(); const halo = g.createRadialGradient(560, 1180, 60, 560, 1180, 640); halo.addColorStop(0, 'rgba(255,190,140,0.32)'); halo.addColorStop(0.6, 'rgba(255,190,140,0.10)'); halo.addColorStop(1, 'rgba(255,190,140,0)'); g.fillStyle = halo; g.fillRect(0, 500, W, 1400); g.restore();
+  g.save(); g.fillStyle = 'rgba(0,0,0,0.45)'; g.beginPath(); g.ellipse(545, 1652, 330 - lift, 34, 0, 0, 7); g.fill(); g.restore();
+  g.save(); g.translate(540, 640); g.rotate(sway); g.translate(-540, -640 - lift);
+  tote(540, 960, 580, 660, { seed: 3 });
+  ribbon([[330, 958], [330, 1110]], 50, { shadow: false }); boxX(330, 1052, 38, 72, 1);
+  ribbon([[700, 1250], [700, 1372]], 50, { shadow: false }); boxX(700, 1322, 38, 64, 1);
+  const LY = lerp(953, 1028, ins);
+  ribbon(bez3([330, 966], [330, 640], [700, LY - 330], [700, LY - 72]), 52);
+  latch(700, LY, 0, 1.0); buckle(700, 1140, 0, 1.0);
+  if (click > 0 && click < 1) { const mx = HK.mouthX, my = HK.mouthY; g.save(); g.globalAlpha *= 1 - click; g.strokeStyle = C.warm; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.arc(mx, my, 50 + click * 130, 0, 7); g.stroke();
+    for (let i = 0; i < 8; i++) { const an = i / 8 * 6.283 + 0.2, r0 = 80 + click * 70, r1 = r0 + 44; g.beginPath(); g.moveTo(mx + Math.cos(an) * r0, my + Math.sin(an) * r0); g.lineTo(mx + Math.cos(an) * r1, my + Math.sin(an) * r1); g.stroke(); } g.restore(); }
+  const tg = back(prog(t, 1.05, 1.4)); if (tg > 0) { const sw = Math.sin((t - 1.05) * 7) * 0.08 * Math.exp(-(t - 1.05) * 2); g.save(); g.strokeStyle = 'rgba(254,247,238,0.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(515, 712); g.lineTo(515 + sw * 120, 766); g.stroke(); g.restore();
+    g.save(); g.translate(515, 712); g.rotate(sw); g.scale(clamp(tg), clamp(tg)); priceTag(0, 120, 'SELLS FOR', '₹1,808', 1); g.restore(); }
+  g.restore(); }
+function heroA(t) { // CANDIDATE A (wide, one dominant subject): the whole vivid tote hanging from its seat-belt strap; the latch plate drops into the buckle on the bag's front, clicks, the bag lifts and a price tag swings in
+  g.save(); const k = 1.16 + 0.03 * prog(t, 0, 1.8); g.translate(560, 1150); g.scale(k, k); g.translate(-560, -1150); heroWorld(t); g.restore(); }
+function heroB(t) { // CANDIDATE B (macro): the buckle and the hovering latch plate fill the frame on a field of vivid orange felt; after the click the camera pulls back to the whole tote
+  const k = ease(prog(t, 0.95, 1.75)), sc = lerp(2.0, 1.16, k), sx = lerp(560, 560 + (HK.mouthX - 560) * 1.16, k), sy = lerp(1180, 1150 + (HK.mouthY - 1150) * 1.16, k);
+  g.save(); g.translate(sx, sy); g.scale(sc, sc); g.translate(-HK.mouthX, -HK.mouthY); heroWorld(t); g.restore(); }
+const HEROES = { A: heroA, B: heroB }; let HERO_PICK = 'A';
+function hero(t) { (HEROES[window.__heroPick || HERO_PICK])(t); }
+
+// ---------- scenes ----------
+function sHook(t, a) { g.save(); g.globalAlpha = a; hero(t); g.restore(); } // 0 - 1.82: thumbnail promise paid off: the latch clicks into the buckle on the bag, the bag hangs from its seat-belt strap, and a price tag swings in
+function sOperator(t, a) { // 1.82 - 5.58: a Gurugram brand (Jaggery, since 2015) turns scrapyard belts into bag straps: belts from scrapped cars in Delhi's Mayapuri scrapyards (The Better India 2022; Global Indian 2022; jaggerybags.com Bagtivism)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const yk = easeOut(prog(t, 1.9, 2.3)); g.save(); g.globalAlpha *= yk; hatch(280, 1560, 0.85, { col: '#3a424b', hole: true, seed: 3 }); hatch(296, 1342, 0.76, { col: '#323941', seed: 9 }); g.restore();
+  label('SCRAPYARD', 280, 1625, prog(t, 3.5, 3.7), { size: 34, warm: t > 3.5 && t < 4.5 });
+  const ck = back(prog(t, 2.05, 2.4)); if (ck > 0) { g.save(); g.translate(540, 690); g.scale(ck, ck); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-280, -82, 560, 164, 26); g.fillStyle = C.cream; g.fill(); g.restore();
+    textC('JAGGERY', 0, -24, 58, C.ink, 800); textC('GURUGRAM · BAGS SINCE 2015', 0, 36, 30, C.green, 800); g.restore(); }
+  const tk = back(prog(t, 2.65, 2.95)); if (tk > 0) { g.save(); g.translate(760, 1300); g.scale(clamp(tk), clamp(tk)); g.translate(-760, -1300); tote(760, 1150, 320, 340, { seed: 5 }); g.restore(); }
+  const grow = easeOut(prog(t, 3.5, 4.4)), set = ease(prog(t, 4.4, 4.85));
+  if (grow > 0) { const A = [[220, 1468], [260, 1040], [640, 860], [780, 1020]], B = [[670, 1152], [650, 880], [870, 880], [850, 1152]], cp = A.map((p, i) => [lerp(p[0], B[i][0], set), lerp(p[1], B[i][1], set)]);
+    const P = bez3(cp[0], cp[1], cp[2], cp[3], 60), n = Math.max(2, Math.round(P.length * grow)); ribbon(P.slice(0, n), 30); }
+  const sk = prog(t, 4.85, 5.35); if (sk > 0) { ribbon([[670, 1150], [670, 1215]], 30, { shadow: false }); ribbon([[850, 1150], [850, 1215]], 30, { shadow: false }); boxX(670, 1190, 24, 40, sk); boxX(850, 1190, 24, 40, sk); }
+  label('BAG STRAP', 760, 1560, prog(t, 4.85, 5.05), { size: 34, warm: true });
+  g.restore(); }
+function sStrength(t, a) { // 5.58 - 8.78: belt webbing is made to hold over a tonne and a half (US FMVSS 209 S4.2(b): webbing breaking strength at least 17,793 N upper torso / 22,241 N pelvic / 26,689 N Type 1, i.e. 1.8 t or more; S4.2(a): at least 46 mm wide)
+  g.save(); g.globalAlpha = a; spot(540, 1150, 820);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 16; rr(250, 588, 580, 44, 14); g.fillStyle = '#59616b'; g.fill(); g.restore(); g.strokeStyle = SB.chrome; g.lineWidth = 12; g.beginPath(); g.arc(540, 650, 22, Math.PI * 0.9, Math.PI * 2.1); g.stroke();
+  const dk = prog(t, 6.95, 7.35), arrived = t >= 7.35, st = arrived ? 16 * Math.exp(-(t - 7.35) * 5) * Math.sin((t - 7.35) * 28) : 0, top = 1120 - 320 * (1 - dk) * (1 - dk) + st, swing = arrived ? 0 : Math.sin(t * 2.4) * 18;
+  const wk = easeOut(prog(t, 5.75, 6.1)), bot = dk > 0 ? top + 40 - 46 : lerp(760, 1060, wk);
+  if (wk > 0) { ribbon([[512, 662], [512 + swing * 0.5, bot - 30], [540 + swing, bot]], 52); ribbon([[568, 662], [568 + swing * 0.5, bot - 30], [540 + swing, bot]], 52); }
+  const mk = prog(t, 6.15, 6.4); if (mk > 0) { g.save(); g.globalAlpha *= mk; g.strokeStyle = C.cream; g.lineWidth = 3; const y = 860; g.beginPath(); g.moveTo(482, y); g.lineTo(598, y); g.stroke(); for (const [x, d] of [[482, 1], [598, -1]]) { g.beginPath(); g.moveTo(x, y); g.lineTo(x + d * 14, y - 9); g.lineTo(x + d * 14, y + 9); g.closePath(); g.fillStyle = C.cream; g.fill(); } g.restore();
+    label('46 MM+ WIDE', 770, 860, mk, { size: 34, to: [610, 860] }); }
+  if (dk > 0) weight(540, top, '1.8 t', clamp(dk * 3));
+  const lk = prog(t, 7.71, 7.95); if (lk > 0) { const k = back(lk); g.save(); g.translate(540, 1560); g.scale(k, k); rr(-250, -46, 500, 92, 46); g.fillStyle = C.warm; g.fill(); textC('OVER 1.5 TONNES', 0, 4, 48, '#1d130e', 800); g.restore();
+    textC('US webbing minimum · FMVSS 209', 540, 1636, 26, `rgba(254,247,238,${0.75 * prog(t, 7.9, 8.1)})`, 700); }
+  const up = t > 7.71 ? 1 : 0; mascot(840, 1520, 0.62, { armL: up ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.9, 60], armR: up ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [0.9, 60], look: [-0.7, -0.8], lid: up ? -0.9 : -0.5, hop: up ? Math.max(0, Math.sin((t - 7.71) * 9)) * 10 : 0 });
+  g.restore(); }
+function sClean(t, a) { // 8.78 - 12.8: belts are cut from scrapped cars, scrubbed, then sun-dried (jaggerybags.com Bagtivism: waste workers disassemble scrap cars on site; belts get a scrub and dry naturally in the sun; Global Indian 2022: sorted, washed, sun-dried)
+  g.save(); g.globalAlpha = a; spot(520, 1200, 820);
+  const sk = easeOut(prog(t, 8.85, 9.2)); g.save(); g.globalAlpha *= sk; carSeat(300, 1330, 0.95); g.restore();
+  const cut = prog(t, 9.4, 9.6), fl = ease(prog(t, 10.1, 10.85)), inTub = t >= 10.85, TX = 560, TY = 1410;
+  if (!inTub) { const p0 = [218, 990], p1 = [422, 1250], mid = [(p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2], len = Math.hypot(p1[0] - p0[0], p1[1] - p0[1]), an0 = Math.atan2(p1[1] - p0[1], p1[0] - p0[0]);
+    const [cx, cy] = fly(mid[0], mid[1], TX, TY, fl, 260), an = lerp(an0, 0, fl), half = lerp(len / 2, 130, fl), lift = 40 * prog(t, 9.6, 10.1) * (1 - fl);
+    ribbon([[cx - Math.cos(an) * half, cy - Math.sin(an) * half - lift], [cx + Math.cos(an) * half, cy + Math.sin(an) * half - lift]], 40, { a: sk }); latch(cx + Math.cos(an) * (half + 50), cy + Math.sin(an) * (half + 50) - lift, an - Math.PI / 2, 0.45, sk); }
+  if (cut < 1 || t < 9.9) { const op = cut > 0 ? 1 - cut : 1; g.save(); g.globalAlpha *= sk * (1 - prog(t, 9.75, 9.95)); scissors(380, 1100, 0.9, op, 0.25); g.restore(); }
+  label('CUT FREE', 300, 1420, prog(t, 9.55, 9.75), { size: 34, warm: t > 9.55 && t < 10.85 });
+  const tk = easeOut(prog(t, 9.9, 10.3)); if (tk > 0) { g.save(); g.globalAlpha *= tk;
+    g.beginPath(); g.ellipse(TX, TY, 180, 40, 0, 0, 7); g.fillStyle = '#2b3d4a'; g.fill();
+    if (inTub) { g.save(); g.beginPath(); g.ellipse(TX, TY, 170, 34, 0, 0, 7); g.clip(); const wob = Math.sin(t * 9) * 6; ribbon([[TX - 140, TY + wob * 0.3], [TX + 140, TY - wob * 0.3]], 40, { shadow: false }); g.restore(); }
+    g.beginPath(); g.ellipse(TX, TY, 170, 34, 0, 0, 7); g.fillStyle = 'rgba(143,211,224,0.42)'; g.fill();
+    const R = rng(21), nb = inTub ? Math.round(10 + 24 * prog(t, 10.85, 11.5)) : 6; for (let i = 0; i < nb; i++) { const bx = TX + (R() - 0.5) * 300, by = TY - 6 - R() * 40 - ((t * 30 + R() * 40) % 30), br = 7 + R() * 12; g.beginPath(); g.arc(bx, by, br, 0, 7); g.fillStyle = 'rgba(250,252,255,0.75)'; g.fill(); g.strokeStyle = 'rgba(143,211,224,0.9)'; g.lineWidth = 2; g.stroke(); }
+    g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 18; g.beginPath(); g.moveTo(TX - 180, TY); g.lineTo(TX + 180, TY); g.lineTo(TX + 140, TY + 170); g.lineTo(TX - 140, TY + 170); g.closePath();
+    const gr = g.createLinearGradient(TX - 180, 0, TX + 180, 0); gr.addColorStop(0, '#34495a'); gr.addColorStop(0.4, '#6b8ea8'); gr.addColorStop(1, '#2e4252'); g.fillStyle = gr; g.fill(); g.restore();
+    g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 4; g.beginPath(); g.ellipse(TX, TY, 180, 40, 0, 0, Math.PI); g.stroke(); g.restore(); }
+  if (inTub && t < 11.75) { const bx = TX + Math.sin((t - 10.85) * 14) * 100; g.save(); g.translate(bx, TY - 30); g.rotate(-0.15); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 6; g.shadowBlur = 10; rr(-70, -26, 140, 34, 10); g.fillStyle = '#c47a42'; g.fill(); g.shadowColor = 'transparent'; g.fillStyle = '#f1e2c8'; for (let i = 0; i < 9; i++) g.fillRect(-62 + i * 15, 8, 6, 18); g.restore(); }
+  label('SCRUBBED', TX, 1630, prog(t, 10.9, 11.1), { size: 34, warm: t > 10.9 && t < 11.83 });
+  const dk = easeOut(prog(t, 11.7, 12.05)); if (dk > 0) { g.save(); g.globalAlpha *= dk; sun(800, 720, 54, t, 1);
+    g.strokeStyle = '#8a8f96'; g.lineWidth = 8; g.beginPath(); g.moveTo(640, 1240); g.lineTo(640, 900); g.moveTo(880, 1240); g.lineTo(880, 900); g.stroke(); g.lineWidth = 3; g.strokeStyle = 'rgba(254,247,238,0.7)'; g.beginPath(); g.moveTo(640, 915); g.quadraticCurveTo(760, 935, 880, 915); g.stroke();
+    for (let i = 0; i < 3; i++) { const x = 690 + i * 70, sw = Math.sin(t * 2.2 + i) * 8, y0 = 922 + (i === 1 ? 6 : 3); ribbon([[x, y0], [x + sw * 0.5, y0 + 150], [x + sw, y0 + 280]], 48, { a: clamp(dk * 2 - i * 0.3), col: ['#2b2f34', '#b9a582', '#5b6470'][i] }); g.fillStyle = '#c49a62'; g.fillRect(x - 7, y0 - 14, 14, 26); }
+    for (let i = 0; i < 4; i++) { const ph = (t * 0.8 + i / 4) % 1; g.save(); g.globalAlpha *= 0.4 * Math.sin(ph * Math.PI); g.strokeStyle = C.cream; g.lineWidth = 3; const sx = 670 + i * 60; g.beginPath(); g.moveTo(sx, 1230 - ph * 60); g.quadraticCurveTo(sx + 10, 1205 - ph * 60, sx, 1180 - ph * 60); g.stroke(); g.restore(); }
+    g.restore(); label('SUN-DRIED', 760, 1300, prog(t, 11.83, 12.03), { size: 34, warm: true }); }
+  g.restore(); }
+function sStrap(t, a) { // 12.8 - 16.62: stitched to tote bags (jaggerybags.com: The Good Tote, 'sturdy seat belt shoulder strap'), they sell to buyers as far as Japan (Global Indian 2022: customers in India, US, Australia, Japan, Italy, France, Switzerland; exporting to Italy, Japan, Switzerland, France)
+  g.save(); g.globalAlpha = a; spot(540, 1200, 820);
+  const bk = easeOut(prog(t, 12.82, 13.1)); g.save(); g.globalAlpha *= bk; tote(540, 980, 520, 560, { seed: 7 }); g.restore();
+  const dr = easeOut(prog(t, 12.85, 13.25)), dy = -320 * (1 - dr);
+  if (dr > 0) { ribbon([[380, 978 + dy * 0.3], [380, 1112 + dy * 0.3]], 46, { shadow: false, a: dr }); ribbon([[700, 978 + dy * 0.3], [700, 1112 + dy * 0.3]], 46, { shadow: false, a: dr });
+    ribbon(bez3([380, 984 + dy], [360, 640 + dy], [720, 640 + dy], [700, 984 + dy]), 46, { a: dr }); }
+  const s1 = prog(t, 13.0, 13.7), s2 = prog(t, 13.35, 14.05); boxX(380, 1056, 34, 74, s1); boxX(700, 1056, 34, 74, s2);
+  label('STITCHED', 540, 1610, prog(t, 13.05, 13.25) * (1 - prog(t, 14.5, 14.7)), { size: 34, warm: t > 13.05 && t < 14.4 });
+  const dests = [['FRANCE', 250, 690, 14.95, false], ['ITALY', 420, 600, 15.25, false], ['JAPAN', 740, 610, 15.87, true]];
+  for (const [nm, x, y, ts, big] of dests) { const k = ease(prog(t, ts - 0.5, ts)); if (k <= 0) continue; const x0 = 540, y0 = 930, cx = (x0 + x) / 2, cy = Math.min(y, y0) - 170, n = 40, m = Math.round(n * k);
+    g.save(); g.setLineDash([10, 9]); g.strokeStyle = big ? C.warm : 'rgba(254,247,238,0.7)'; g.lineWidth = big ? 5 : 3; g.beginPath(); for (let i = 0; i <= m; i++) { const u = i / n, v = 1 - u, px = v * v * x0 + 2 * v * u * cx + u * u * x, py = v * v * y0 + 2 * v * u * cy + u * u * y; i ? g.lineTo(px, py) : g.moveTo(px, py); } g.stroke(); g.setLineDash([]);
+    if (k < 1) { const u = m / n, v = 1 - u; g.beginPath(); g.arc(v * v * x0 + 2 * v * u * cx + u * u * x, v * v * y0 + 2 * v * u * cy + u * u * y, 9, 0, 7); g.fillStyle = big ? C.warm : C.cream; g.fill(); } g.restore();
+    label(nm, x, y, prog(t, ts, ts + 0.18), { size: big ? 46 : 32, warm: big }); }
+  label('BUYERS ABROAD', 540, 1610, prog(t, 14.9, 15.1), { size: 34 });
+  g.restore(); }
+function sSales(t, a) { // 16.62 - 21.72: assumed: ten totes at ₹1,800 (listed ₹1,808, jaggerybags.com The Good Tote, tax excluded) = ₹18,000 sales
+  g.save(); g.globalAlpha = a; spot(540, 1250, 800);
+  const tagK = back(prog(t, 16.8, 17.1)); if (tagK > 0) { g.save(); g.translate(260, 640); g.scale(tagK, tagK); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+  for (let i = 0; i < 10; i++) { const k = back(prog(t, 16.83 + i * 0.06, 17.13 + i * 0.06)); if (k <= 0) continue; const col = i % 5, row = Math.floor(i / 5), x = 220 + col * 150, top = 1160 + row * 220;
+    g.save(); g.translate(x, top + 65); g.scale(clamp(k), clamp(k)); g.translate(-x, -top - 65); tote(x, top, 120, 130, { seed: 20 + i }); ribbon(bez3([x - 34, top + 4], [x - 40, top - 70], [x + 40, top - 70], [x + 34, top + 4], 24), 13, { shadow: false, col: '#6b7179' }); g.restore(); }
+  const pk = back(prog(t, 17.67, 17.95)); if (pk > 0) { g.save(); g.translate(770, 700); g.rotate(-0.06); g.scale(pk, pk); priceTag(0, 0, 'EACH', '₹1,800', 1); g.restore(); textC('listed at ₹1,808', 770, 795, 28, `rgba(254,247,238,${0.75 * prog(t, 18.1, 18.3)})`, 700); }
+  const sk = back(prog(t, 19.5, 19.84)); if (sk > 0) { g.save(); g.translate(500, 930); g.scale(sk, sk); rr(-210, -56, 420, 112, 56); g.fillStyle = C.warm; g.fill(); textC('₹18,000', 0, 6, 70, '#1d130e', 800); g.restore(); textC('10 × ₹1,800 · SALES', 500, 1030, 36, `rgba(254,247,238,${prog(t, 20.0, 20.3)})`, 800); }
+  g.restore(); }
+function sProfit(t, a) { // 21.72 - 27.0: assumed batch costs: felt + belts ₹4,000, labour ₹4,000 (40 artisan-hours x ₹100), packing + shipping ₹2,000, selling (fees, ads, discounts) ₹3,500 = ₹13,500; about ₹4,500 left of ₹18,000
+  g.save(); g.globalAlpha = a; spot(560, 1120, 680);
+  const tagK = back(prog(t, 21.9, 22.15)); if (tagK > 0) { g.save(); g.translate(260, 640); g.scale(tagK, tagK); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+  const x0 = 640, w = 180, bot = 1540, tot = 18000, px = 750 / tot, top = bot - tot * px, rise = easeOut(prog(t, 21.8, 22.15));
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(x0, bot - tot * px * rise, w, tot * px * rise, 10); g.fillStyle = C.cream; g.fill(); g.restore();
+  textC('₹18,000', x0 + w / 2, top - 44, 48, `rgba(254,247,238,${rise})`, 800);
+  const parts = [['FELT + BELTS ₹4,000', 4000, '#7a5129', 22.16], ['LABOUR ₹4,000', 4000, '#3e6d8f', 22.64], ['PACKING ₹2,000', 2000, '#c49a62', 23.36], ['SELLING ₹3,500', 3500, '#59616b', 24.05]];
+  let y = bot; const LY = [1462, 1296, 1170, 1056];
+  parts.forEach(([name, v, col, ts], i) => { const h = v * px, k = prog(t, ts, ts + 0.3); if (k > 0) { g.save(); rr(x0, top, w, tot * px, 10); g.clip(); g.fillStyle = col; g.fillRect(x0, y - h * k, w, h * k); g.restore(); }
+    label(name, 330, LY[i], prog(t, ts, ts + 0.25), { size: 34, warm: t > ts && t < (parts[i + 1] ? parts[i + 1][3] : 24.74), to: [x0 + 4, y - h / 2] }); y -= h; });
+  const lk = prog(t, 24.74, 25.04); if (lk > 0) { g.save(); rr(x0, top, w, tot * px, 10); g.clip(); g.fillStyle = C.warm; g.fillRect(x0, top, w, (y - top) * lk + 1); g.restore();
+    const k = back(prog(t, 25.04, 25.4)); g.save(); g.translate(330, 880); g.scale(k, k); rr(-190, -46, 380, 92, 46); g.fillStyle = C.warm; g.fill(); textC('LEFT ≈ ₹4,500', 0, 4, 46, '#1d130e', 800); g.restore();
+    g.save(); g.globalAlpha *= clamp(k); g.strokeStyle = C.warm; g.lineWidth = 3; g.beginPath(); g.moveTo(520, 880); g.lineTo(x0 + 4, top + (y - top) / 2); g.stroke(); g.restore(); }
+  g.restore(); }
+function tick(x, y, s, k, col = C.warm) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = col; g.lineWidth = 14; g.lineCap = 'round'; g.lineJoin = 'round';
+  g.beginPath(); g.moveTo(-34, 0); const k1 = clamp(k * 2), k2 = clamp(k * 2 - 1); g.lineTo(-34 + 24 * k1, 26 * k1); if (k2 > 0) g.lineTo(-10 + 54 * k2, 26 - 66 * k2); g.stroke(); g.restore(); }
+// ---------- thumbnail (separate vertical image = the frame-zero composition + a 3-word hook sized for a 160 px-wide feed tile) ----------
+window.__thumbFor = (v) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent'; g.filter = 'none'; pointCloud(0, 1); HEROES[v](0);
+  g.save(); const tg = g.createLinearGradient(0, 140, 0, 640); tg.addColorStop(0, 'rgba(7,9,11,0.85)'); tg.addColorStop(1, 'rgba(7,9,11,0)'); g.fillStyle = tg; g.fillRect(0, 140, W, 500); g.restore();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.75)'; g.shadowBlur = 26; g.shadowOffsetY = 6; textC('THIS SELLS', 540, 300, 168, C.cream, 800); textC('AGAIN?', 540, 486, 210, C.warm, 800); g.restore();
+};
+window.renderThumb = () => window.__thumbFor(HERO_PICK);
+function sCTA(t, a) { // 27.0 - 30: accepted English CTA card
+  g.save(); g.globalAlpha = a;
+  const k = back(prog(t, 27.05, 27.5));
+  g.save(); g.translate(540, 900); g.scale(k, k); g.shadowColor = 'rgba(244,109,18,0.45)'; g.shadowBlur = 60; rr(-130, -130, 260, 260, 56); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent';
+  g.save(); rr(-120, -120, 240, 240, 50); g.clip(); g.drawImage(icon, -120, -120, 240, 240); g.restore(); g.restore();
+  textC('WastePaisa', 540, 1110, 80, C.cream, 800);
+  textC('Put your scrap to use', 540, 1190, 46, C.warm, 700);
+  mascot(895, 1465, 0.85, { armL: [-1.15 + Math.sin(t * 6) * 0.22, 95], armR: [1.2, 65], look: [-0.5, -0.3], lid: -0.5, hop: Math.max(0, Math.sin((t - 27) * 5)) * 8 * (t > 27 && t < 28.3 ? 1 : 0) });
+  g.restore();
+}
+const SCENES = [[sHook, 0, 1.82], [sOperator, 1.82, 5.58], [sStrength, 5.58, 8.78], [sClean, 8.78, 12.8], [sStrap, 12.8, 16.62], [sSales, 16.62, 21.72], [sProfit, 21.72, 27.0], [sCTA, 27.0, 30.1]];
+const XF = 0.35; // dissolve plus a depth push between scenes (incoming grows from 94 %, outgoing grows past 100 %), camera travel carries the move
+
+// ---------- captions (English): centred at x 500 so ink stays inside x 100-900 (clear of the right-side action rail), y ~350-520, max 2 lines ----------
+// A group is 'text' (onset by character share) or ['text', onset-in-seconds-from-line-start] taken from English ASR word times.
+const GROUPS = {
+  L1: ['Can an old [seat belt]|[sell again?]'],
+  L2: ['A [Gurugram brand] turns', ['[scrapyard belts]|into [bag straps.]', 1.54]],
+  L3: ['Belt webbing is made to hold', ['over [a tonne and a half.]', 1.74]],
+  L4: ['So belts are cut from|[scrapped cars,]', ['[scrubbed,] then [sun-dried.]', 1.98]],
+  L5: ['Stitched to [tote bags,]', ['they sell to buyers|as far as [Japan.]', 1.38]],
+  L6: ['Ten totes at [₹1,800]', ['make [₹18,000] in sales.', 2.46]],
+  L7: ['After felt, labour,|packing and selling,', ['about [₹4,500 is left.]', 2.88]],
+  L8: ['Join [WastePaisa]|and put your scrap to use.'],
+};
+const plain = (s) => s.replace(/[\[\]|]/g, ' ').replace(/\s+/g, ' ').trim();
+const CAPS = [];
+timing.lines.forEach((L) => { const gs = GROUPS[L.id].map((e) => (Array.isArray(e) ? e : [e, null])), tot = gs.reduce((a, [s]) => a + plain(s).length, 0); let acc = 0;
+  gs.forEach(([s, at], gi) => { const a = gi === 0 ? L.start - 0.1 : at != null ? L.start + at - 0.06 : L.start + L.duration * (acc / tot) - 0.06; acc += plain(s).length; CAPS.push({ id: `${L.id}.${gi}`, text: s, a, L }); }); });
+CAPS.forEach((c, i) => { const n = CAPS[i + 1]; c.b = n ? (n.L.id === c.L.id ? n.a : Math.min(n.a - 0.08, c.L.end + 0.9)) : 29.85; });
+CAPS[0].a = -0.2; // english-15..18: the hook words are fully visible at frame 0
+function caption(c, t) {
+  const big = c.L.id === 'L1', CX = 500, lines = c.text.split('|'); let fs = big ? 86 : 62; g.font = `800 ${fs}px "Baloo 2"`; const w0 = Math.max(...lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')).width)); if (w0 > 790) { fs = Math.floor(fs * 790 / w0); g.font = `800 ${fs}px "Baloo 2"`; } /* english-27: auto-shrink keeps ink inside x 100-900 */
+  const lh = Math.round((big ? 94 : 70) * fs / (big ? 86 : 62)), ms = lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')));
+  const asc = Math.max(...ms.map((m) => m.actualBoundingBoxAscent)), desc = Math.max(...ms.map((m) => m.actualBoundingBoxDescent));
+  const inkH = asc + desc + (lines.length - 1) * lh, top = 375 - inkH / 2, wMax = Math.max(...ms.map((m) => m.width));
+  const a = Math.min(clamp((t - c.a) / 0.12), clamp((c.b - t) / 0.1));
+  g.save(); g.globalAlpha = a; rr(CX - wMax / 2 - 30, top - 20, wMax + 60, inkH + 40, 26); g.fillStyle = C.panel; g.fill();
+  lines.forEach((l, i) => { const parts = l.split(/(\[[^\]]+\])/).filter(Boolean); let x = CX - ms[i].width / 2; const y = top + asc + i * lh; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    for (const p of parts) { const hl = p.startsWith('['); const s = p.replace(/[\[\]]/g, ''); g.fillStyle = hl ? C.warm : C.cream; g.fillText(s, x, y); x += g.measureText(s).width; } });
+  g.restore();
+  return { id: c.id, inkTop: +top.toFixed(1), inkBottom: +(top + inkH).toFixed(1), x0: +(CX - wMax / 2).toFixed(1), x1: +(CX + wMax / 2).toFixed(1), lines: lines.length };
+}
+
+window.renderAt = (t) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent';
+  const dim = t < 26.9 ? 1 : lerp(1, 0.5, prog(t, 26.9, 27.6));
+  pointCloud(t, dim);
+  const active = [];
+  for (const [f, a, b] of SCENES) { const fadeIn = a === 0 ? 1 : clamp((t - a) / XF), fadeOut = clamp((b + XF - t) / XF); const al = Math.min(fadeIn, fadeOut); if (t >= a - 0.001 && t < b + XF && al > 0) { const sc = fadeIn < 1 ? lerp(0.94, 1, ease(fadeIn)) : fadeOut < 1 ? lerp(1.06, 1, ease(fadeOut)) : 1; g.save(); g.translate(540, 1100); g.scale(sc, sc); g.translate(-540, -1100); f(t, al); g.restore(); active.push(f.name); } }
+  let cap = null; for (const c of CAPS) if (t >= c.a && t < c.b) cap = caption(c, t);
+  return { cap, scenes: active };
+};
+window.__ready = true;
+</script></body></html>

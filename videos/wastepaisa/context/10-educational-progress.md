@@ -840,6 +840,36 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   - UCC review abstract.
   - Episode record: `context/42-english-29-01.md`. No automation.
 
+## english-30 (2026-12-03-english-30) episode 01: COMPLETE (English)
+- **Topic kept (fresh):** discarded car seat belts recovered from scrapped cars and stitched on as tote shoulder straps. No earlier
+  seat-belt or car-interior episode; english-18/19 bags used other materials.
+  - Spine: can an old seat belt sell again? A Gurugram brand (Jaggery) turns scrapyard belts into bag straps. Belt webbing is made to hold
+    over a tonne and a half (US FMVSS 209). Belts are cut from scrapped cars, scrubbed, then sun-dried. Stitched to tote bags, they sell to
+    buyers as far as Japan.
+  - Assumed batch: 10 totes × ₹1,800 = ₹18,000 (revenue; listed ₹1,808). Felt + belts ₹4,000 + labour ₹4,000 (40 artisan-hours, R3) +
+    packing ₹2,000 + selling ₹3,500 = ₹13,500, leaving about ₹4,500.
+- **Start state:** english-29 pushed (7febe94); no active render; disk checked first (57 GB free); scratchpad toolchain still present.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates: A, the whole vivid tote with its seat-belt strap about to clip into the buckle on its front; B, a buckle
+    macro that pulls back.
+  - Both were compared at 160 px in a phone grid with e26–e29. A won: one object, bold silhouette, high contrast; B lost the bag and its
+    strap crossed the hook.
+  - Only A was exported. The opening scene pays it off: the latch clicks in on "belt", the bag lifts and a "SELLS FOR ₹1,808" tag swings in.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-03-english-30/wastepaisa-30s-english30-01.mp4`,
+  SHA-256 `20b0dbd0c1aca598ae75b4e6b8444fdc26aac90e9fab2fb5f23484fe863bd2a7`; thumbnail `wastepaisa-30s-english30-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.1 LUFS / −1.5 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 106.5–893.5, y 288–462; hook caption at frame 0.
+  - Vosk mean 0.924 (L2 0.67, but Whisper word-perfect on L2); Whisper differs only by "Stitch" and the brand spelling.
+  - 48 decoded frames across every cut.
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - The Better India Jan 2022 and Global Indian Feb 2022 (operator, Mayapuri sourcing, washing and sun-drying, export buyers).
+  - jaggerybags.com (process; Good Tote "seat belt shoulder strap" ₹1,808; 40 artisan-hours per 10 totes).
+  - 49 CFR 571.209 (≥46 mm, ≥17,793 N).
+  - Episode record: `context/43-english-30-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

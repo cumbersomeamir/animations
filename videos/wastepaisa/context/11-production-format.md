@@ -184,6 +184,8 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     and was already rejected in english-20; Vikaspedia/NRLM operator, ICAR-NIRJAFT 2016 extractor; assumed day with revenue vs net).
     Brewers' spent grain dried and milled into flour for bakers (english-29; fresh; Saving Grains/Loafer & Co via The Better India 2023,
     MDPI Foods 2025; assumed day with revenue vs profit).
+    Scrapped-car seat belts washed, sun-dried and stitched on as tote shoulder straps (english-30; fresh; Jaggery via The Better India
+    2022, Global Indian 2022 and jaggerybags.com, US FMVSS 209; assumed ten-tote batch with revenue vs profit).
   - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
     recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
     palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.

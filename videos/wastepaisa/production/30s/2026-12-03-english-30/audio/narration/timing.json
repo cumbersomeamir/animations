@@ -1,0 +1,83 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 27.363,
+  "words": 76,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Can an old seat belt sell again?",
+      "start": 0.1,
+      "phonemes": "kæn ɐn ˈoʊld sˈiːt bˈɛlt sˈɛl ɐɡˈɛn?",
+      "duration": 1.557,
+      "end": 1.657
+    },
+    {
+      "id": "L2",
+      "text": "A Gurugram brand turns scrapyard belts into bag straps.",
+      "start": 1.96,
+      "ph_sub": [
+        [
+          "ɡjˈʊɹɹəɡɹˌæm",
+          "ɡˈʊɹuːɡɹˌæm"
+        ]
+      ],
+      "phonemes": "ɐ ɡˈʊɹuːɡɹˌæm bɹˈænd tˈɜːnz skɹˈæpjɑːɹd bˈɛlts ˌɪntʊ bˈæɡ stɹˈæps.",
+      "duration": 3.456,
+      "end": 5.416
+    },
+    {
+      "id": "L3",
+      "text": "Belt webbing is made to hold over a tonne and a half.",
+      "tts": "Belt webbing is made to hold over a ton and a half.",
+      "start": 5.73,
+      "phonemes": "bˈɛlt wˈɛbɪŋ ɪz mˌeɪd tə hˈoʊld ˌoʊvɚɹ ɐ tˈʌn ænd ɐ hˈæf.",
+      "duration": 2.878,
+      "end": 8.608
+    },
+    {
+      "id": "L4",
+      "text": "So belts are cut from scrapped cars, scrubbed, then sun-dried.",
+      "start": 8.92,
+      "phonemes": "sˌoʊ bˈɛlts ɑːɹ kˈʌt fɹʌm skɹˈæpt kˈɑːɹz, skɹˈʌbd, ðˈɛn sˈʌndɹˈaɪd.",
+      "duration": 3.698,
+      "end": 12.618
+    },
+    {
+      "id": "L5",
+      "text": "Stitched to tote bags, they sell to buyers as far as Japan.",
+      "start": 12.93,
+      "phonemes": "stˈɪtʃt tə tˈoʊt bˈæɡz, ðeɪ sˈɛl tə bˈaɪɚz æz fˈɑːɹ æz dʒəpˈæn.",
+      "duration": 3.527,
+      "end": 16.457
+    },
+    {
+      "id": "L6",
+      "text": "Ten totes at ₹1,800 make ₹18,000 in sales.",
+      "tts": "Ten totes at eighteen hundred rupees make eighteen thousand rupees in sales.",
+      "start": 16.77,
+      "phonemes": "tˈɛn tˈoʊts æɾ ˈeɪtiːn hˈʌndɹɪd ɹˈuːpiːz mˌeɪk ˈeɪtiːn θˈaʊzənd ɹˈuːpiːz ɪn sˈeɪlz.",
+      "duration": 4.789,
+      "end": 21.559
+    },
+    {
+      "id": "L7",
+      "text": "After felt, labour, packing and selling, about ₹4,500 is left.",
+      "tts": "After felt, labor, packing and selling, about four thousand five hundred is left.",
+      "start": 21.86,
+      "phonemes": "ˈæftɚ fˈɛlt, lˈeɪbɚ, pˈækɪŋ ænd sˈɛlɪŋ, ɐbˌaʊt fˈɔːɹ θˈaʊzənd fˈaɪv hˈʌndɹɪd ɪz lˈɛft.",
+      "duration": 4.973,
+      "end": 26.833
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+English intelligibility and timing evidence: wastepaisa-30s-english30-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 1.00 | onset plan 0.10 heard 0.09 | offset plan 1.66 heard 1.65 | heard: can an old seat belt sell again
+   L2 word acc 0.67 | onset plan 1.96 heard 2.05 | offset plan 5.42 heard 5.41 | heard: gurugram brand turned scrapyard belts in a bag straps
+   L3 word acc 1.00 | onset plan 5.73 heard 5.70 | offset plan 8.61 heard 8.58 | heard: belt webbing is made to hold over a ton and a half
+   L4 word acc 1.00 | onset plan 8.92 heard 8.92 | offset plan 12.62 heard 12.61 | heard: so belts are cut from scrapped cars scrubbed then sun-dried
+   L5 word acc 0.92 | onset plan 12.93 heard 12.96 | offset plan 16.46 heard 16.44 | heard: stitch to tote bags they sell to buyers as far as japan
+   L6 word acc 0.92 | onset plan 16.77 heard 16.74 | offset plan 21.56 heard 21.57 | heard: ten totes at eighteen hundred rupees make eighteen thousand rupees and sales
+   L7 word acc 1.00 | onset plan 21.86 heard 21.86 | offset plan 26.83 heard 26.81 | heard: after felt labor packing and selling about four thousand five hundred is left
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.924; every offset within 0.03 s of plan; onsets within 0.03 s except L2 (heard from "Gurugram", the unstressed
+   "A" before it is not reported). Full record in qa/asr-english-vosk.json.
+   Misses: L2 "A", "turns" -> "turned", "into" -> "in a" (Whisper hears all three correctly); "stitched to" -> "stitch to" (the -ed merges
+   into "to", heard the same way by Whisper); "in sales" -> "and sales"; the brand is out of vocabulary.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   Can an old seat belt sell again? A GuruGram brand turns scrapyard belts into bag straps. Belt webbing is made to hold over a ton and a half. So belts are cut from scrapped cars, scrubbed, then sun dried. Stitch to tote bags, they sell to buyers as far as Japan. 10 totes at 1800 rupees make 18,000 rupees in sales. After felt, labor, packing and selling, about 4,500 is left. Join Waste Pisa and put your scrap to use.
+   Differences: "Stitched" -> "Stitch", and the brand spelling. Every other word matches the script, including "Gurugram".
+
+3) Draft-stage fixes found by ASR on the narration WAVs (both engines):
+   "Gurugram" (default G2P) was transcribed "gyrogram" -> phoneme substitution to "GOO-roo-gram";
+   "scrubbed and sun-dried" -> "scrubbed in sun dried" -> reworded "scrubbed, then sun-dried";
+   "Stitched onto totes" -> "stitched on a totes" -> reworded "Stitched to tote bags".
+
+4) Levels (qa/loudness.txt, qa/clipping.txt): -15.1 LUFS integrated, true peak -1.5 dBFS, LRA 2.6 LU, sample peak -1.46 dBFS,
+   flat factor 0 (no clipped runs). The latch click (0.78 s) is short and low and sits on "belt": L1 is 1.00 in both engines. The other
+   cues (rustle, whooshes, seat tap, tote thud, pops) sit between lines (audio/cues.json).

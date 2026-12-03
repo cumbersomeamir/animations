@@ -1,0 +1,49 @@
+{
+ "sfx_cues": [
+  [
+   0.78,
+   "latch clicks into the buckle (short and low: it lands on \"belt\"; checked with ASR on the export)"
+  ],
+  [
+   1.7,
+   "price tag settles (after \"again\", before \"A Gurugram\")"
+  ],
+  [
+   5.45,
+   "to the webbing test (between lines)"
+  ],
+  [
+   8.64,
+   "seat appears (between lines)"
+  ],
+  [
+   12.66,
+   "strap drops onto the tote (between lines)"
+  ],
+  [
+   16.5,
+   "totes land (between lines)"
+  ],
+  [
+   21.6,
+   "cost bar appears (between lines)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.40",
+  "input_tp": "-3.09",
+  "input_lra": "3.70",
+  "input_thresh": "-27.86",
+  "output_i": "-15.77",
+  "output_tp": "-1.50",
+  "output_lra": "2.50",
+  "output_thresh": "-26.20",
+  "normalization_type": "dynamic",
+  "target_offset": "0.77"
+ }
+}

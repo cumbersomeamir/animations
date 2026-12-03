@@ -1,0 +1,118 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english30-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.924,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Can an old seat belt sell again?",
+   "heard": "can an old seat belt sell again",
+   "word_acc": 1.0,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 1.657,
+   "heard_off": 1.65,
+   "missed": []
+  },
+  {
+   "id": "L2",
+   "ref": "A Gurugram brand turns scrapyard belts into bag straps.",
+   "heard": "gurugram brand turned scrapyard belts in a bag straps",
+   "word_acc": 0.667,
+   "plan_on": 1.96,
+   "heard_on": 2.05,
+   "plan_off": 5.416,
+   "heard_off": 5.41,
+   "missed": [
+    [
+     "a"
+    ],
+    [
+     "turns"
+    ],
+    [
+     "into"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "Belt webbing is made to hold over a ton and a half.",
+   "heard": "belt webbing is made to hold over a ton and a half",
+   "word_acc": 1.0,
+   "plan_on": 5.73,
+   "heard_on": 5.7,
+   "plan_off": 8.608,
+   "heard_off": 8.58,
+   "missed": []
+  },
+  {
+   "id": "L4",
+   "ref": "So belts are cut from scrapped cars, scrubbed, then sun-dried.",
+   "heard": "so belts are cut from scrapped cars scrubbed then sun-dried",
+   "word_acc": 1.0,
+   "plan_on": 8.92,
+   "heard_on": 8.92,
+   "plan_off": 12.618,
+   "heard_off": 12.61,
+   "missed": []
+  },
+  {
+   "id": "L5",
+   "ref": "Stitched to tote bags, they sell to buyers as far as Japan.",
+   "heard": "stitch to tote bags they sell to buyers as far as japan",
+   "word_acc": 0.917,
+   "plan_on": 12.93,
+   "heard_on": 12.96,
+   "plan_off": 16.457,
+   "heard_off": 16.44,
+   "missed": [
+    [
+     "stitched"
+    ]
+   ]
+  },
+  {
+   "id": "L6",
+   "ref": "Ten totes at eighteen hundred rupees make eighteen thousand rupees in sales.",
+   "heard": "ten totes at eighteen hundred rupees make eighteen thousand rupees and sales",
+   "word_acc": 0.917,
+   "plan_on": 16.77,
+   "heard_on": 16.74,
+   "plan_off": 21.559,
+   "heard_off": 21.57,
+   "missed": [
+    [
+     "in"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "After felt, labor, packing and selling, about four thousand five hundred is left.",
+   "heard": "after felt labor packing and selling about four thousand five hundred is left",
+   "word_acc": 1.0,
+   "plan_on": 21.86,
+   "heard_on": 21.86,
+   "plan_off": 26.833,
+   "heard_off": 26.81,
+   "missed": []
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}
