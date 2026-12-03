@@ -1,0 +1,12 @@
+Iceberg vs romaine: calculations (2026-12-03). Inputs: USDA SR Legacy per 100 g raw (research/fdc-169247-169248-lettuce-key-values.json, research/sr28-lettuce-rows.txt); US Daily Value for folate 400 ug DFE (21 CFR 101.9(c)(8)(iv), research/ecfr-21cfr101.9-folate-daily-value-2026-11-30.txt).
+
+                              romaine (FDC 169247)        iceberg (FDC 169248)
+Water, g / 100 g              94.61 (n 12) -> "95 %"       95.64 (n 44) -> "96 %"
+Folate, ug DFE / 100 g        136 (n 7, std error 32.7)    29 (n 23, range 2-63)
+Energy, kcal                  17                           14
+Folate ratio                  136 / 29 = 4.69 -> "almost five times" ("≈5× FOLATE")
+Share of the Daily Value      136 / 400 = 34 % -> "about a third"    29 / 400 = 7.25 % -> "under a tenth"   ("34%", "7%", per 100 g)
+Gems drawn to scale: 1 gem = 10 ug -> romaine 14 gems (13.6), iceberg 3 gems (2.9); day rings drawn to 34 % and 7.25 %.
+The "last few percent": 100 - water = 5.4 g (romaine) and 4.4 g (iceberg) of solids per 100 g; the dry caps in the video are scaled up to make that thin layer visible.
+Cross-check (not shown): green leaf FDC 169249 38 ug, red leaf FDC 168431 36 ug folate / 100 g; vitamin K romaine 102.5 vs iceberg 24.1 ug.
+Caveats: USDA averages; the sample sets are small or spread (iceberg n 23 ranges 2-63 ug), so "almost five times" describes the averages; folate as DFE (for raw foods equal to food folate).

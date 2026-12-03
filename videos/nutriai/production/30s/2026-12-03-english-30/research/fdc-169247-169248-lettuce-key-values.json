@@ -1,0 +1,282 @@
+{
+ "source": "FoodData_Central_sr_legacy_food_json_2021-10-28.zip (sha256 789240d42d51640b931782310403c415eb4aa03383d8f0a52f6315db80f96bc7), https://fdc.nal.usda.gov/download-datasets",
+ "extracted": "2026-12-03 (bulk file downloaded 2026-11-18)",
+ "foods": [
+  {
+   "fdcId": 168431,
+   "ndbNumber": 11257,
+   "description": "Lettuce, red leaf, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy": {
+     "amount": 13.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Folate, DFE": {
+     "amount": 36.0,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    },
+    "Vitamin A, RAE": {
+     "amount": 375,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 95.6,
+     "unit": "g",
+     "dataPoints": 8
+    },
+    "Folate, total": {
+     "amount": 36.0,
+     "unit": "\u00b5g",
+     "dataPoints": 8
+    },
+    "Fiber, total dietary": {
+     "amount": 0.9,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Vitamin K (phylloquinone)": {
+     "amount": 140,
+     "unit": "\u00b5g",
+     "dataPoints": 8
+    }
+   },
+   "portions": [
+    {
+     "modifier": "leaf outer",
+     "gramWeight": 17.0
+    },
+    {
+     "modifier": "leaf inner",
+     "gramWeight": 2.6
+    },
+    {
+     "modifier": "head",
+     "gramWeight": 309.0
+    },
+    {
+     "modifier": "NLEA serving",
+     "gramWeight": 85.0
+    },
+    {
+     "modifier": "cup shredded",
+     "gramWeight": 28.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169247,
+   "ndbNumber": 11251,
+   "description": "Lettuce, cos or romaine, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Vitamin A, RAE": {
+     "amount": 436,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    },
+    "Folate, DFE": {
+     "amount": 136,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    },
+    "Energy": {
+     "amount": 72.0,
+     "unit": "kJ",
+     "dataPoints": 0
+    },
+    "Folate, total": {
+     "amount": 136,
+     "unit": "\u00b5g",
+     "dataPoints": 7
+    },
+    "Water": {
+     "amount": 94.6,
+     "unit": "g",
+     "dataPoints": 12
+    },
+    "Vitamin K (phylloquinone)": {
+     "amount": 102,
+     "unit": "\u00b5g",
+     "dataPoints": 8
+    },
+    "Fiber, total dietary": {
+     "amount": 2.1,
+     "unit": "g",
+     "dataPoints": 11
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup shredded",
+     "gramWeight": 47.0
+    },
+    {
+     "modifier": "leaf inner",
+     "gramWeight": 6.0
+    },
+    {
+     "modifier": "head",
+     "gramWeight": 626.0
+    },
+    {
+     "modifier": "leaf outer",
+     "gramWeight": 28.0
+    },
+    {
+     "modifier": "NLEA serving",
+     "gramWeight": 85.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169248,
+   "ndbNumber": 11252,
+   "description": "Lettuce, iceberg (includes crisphead types), raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy": {
+     "amount": 58.0,
+     "unit": "kJ",
+     "dataPoints": 0
+    },
+    "Folate, DFE": {
+     "amount": 29.0,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    },
+    "Vitamin A, RAE": {
+     "amount": 25.0,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    },
+    "Vitamin K (phylloquinone)": {
+     "amount": 24.1,
+     "unit": "\u00b5g",
+     "dataPoints": 8
+    },
+    "Folate, total": {
+     "amount": 29.0,
+     "unit": "\u00b5g",
+     "dataPoints": 23
+    },
+    "Fiber, total dietary": {
+     "amount": 1.2,
+     "unit": "g",
+     "dataPoints": 14
+    },
+    "Water": {
+     "amount": 95.6,
+     "unit": "g",
+     "dataPoints": 44
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup, chopped (1/2\" pieces, loosely packed)",
+     "gramWeight": 57.0
+    },
+    {
+     "modifier": "head, large",
+     "gramWeight": 755.0
+    },
+    {
+     "modifier": "head, medium (6\" dia)",
+     "gramWeight": 539.0
+    },
+    {
+     "modifier": "leaf, large",
+     "gramWeight": 15.0
+    },
+    {
+     "modifier": "cup shredded",
+     "gramWeight": 72.0
+    },
+    {
+     "modifier": "leaf, small",
+     "gramWeight": 5.0
+    },
+    {
+     "modifier": "head, small",
+     "gramWeight": 324.0
+    },
+    {
+     "modifier": "NLEA Serving",
+     "gramWeight": 89.0
+    },
+    {
+     "modifier": "leaf, medium",
+     "gramWeight": 8.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169249,
+   "ndbNumber": 11253,
+   "description": "Lettuce, green leaf, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Fiber, total dietary": {
+     "amount": 1.3,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Vitamin K (phylloquinone)": {
+     "amount": 126,
+     "unit": "\u00b5g",
+     "dataPoints": 8
+    },
+    "Water": {
+     "amount": 95.0,
+     "unit": "g",
+     "dataPoints": 14
+    },
+    "Folate, DFE": {
+     "amount": 38.0,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    },
+    "Energy": {
+     "amount": 62.0,
+     "unit": "kJ",
+     "dataPoints": 0
+    },
+    "Folate, total": {
+     "amount": 38.0,
+     "unit": "\u00b5g",
+     "dataPoints": 8
+    },
+    "Vitamin A, RAE": {
+     "amount": 370,
+     "unit": "\u00b5g",
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "modifier": "head",
+     "gramWeight": 360.0
+    },
+    {
+     "modifier": "leaf inner",
+     "gramWeight": 4.8
+    },
+    {
+     "modifier": "leaf outer",
+     "gramWeight": 24.0
+    },
+    {
+     "modifier": "cup shredded",
+     "gramWeight": 36.0
+    }
+   ]
+  }
+ ]
+}

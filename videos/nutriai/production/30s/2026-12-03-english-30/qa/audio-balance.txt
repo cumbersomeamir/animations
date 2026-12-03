@@ -1,0 +1,5 @@
+Audio balance (pre-master stems build/mix.wav and build/voice.wav; background = mix - voice = ambient bed + foley), 50 ms windows
+speech windows: 404 of 600 (20.2 s); median voice -24.2 dBFS; median background while speaking -43.1 dBFS
+median voice-to-background ratio while speaking: 19.4 dB; windows with voice > -32 dBFS and ratio < 6 dB: 2
+background between lines: median -39.1 dBFS, max -34.2 dBFS; mix sample peak -3.0 dBFS (pre-master), clipped samples 0
+tight windows (s, voice dBFS, background dBFS): [(14.8, -31.700000762939453, -37.0), (22.3, -31.100000381469727, -36.900001525878906)]

@@ -1,0 +1,33 @@
+Iceberg lettuce:             caption   0.17s  speech   0.00s  diff +0.17
+is it just water?            caption   1.23s  speech   0.70s  diff +0.53
+Almost.                      caption   2.73s  speech   2.42s  diff +0.31
+It's 96% water.              caption   3.43s  speech   2.98s  diff +0.45
+But romaine is               caption   5.33s  speech   5.10s  diff +0.23
+95% water too.               caption   5.93s  speech   5.96s  diff -0.03
+The difference hides         caption   8.33s  speech   8.34s  diff -0.01
+in the last few percent:     caption   9.00s  speech   8.96s  diff +0.04
+romaine has almost           caption  10.80s  speech  10.78s  diff +0.02
+five times the folate.       caption  11.57s  speech  11.62s  diff -0.05
+Folate is a B vitamin        caption  14.03s  speech  12.68s  diff +1.35
+that helps your body         caption  15.90s  speech  15.34s  diff +0.56
+make new cells.              caption  16.50s  speech  16.52s  diff -0.02
+100 g of romaine             caption  18.23s  speech    n/as  diff n/a
+gives about a third          caption  19.57s  speech  19.56s  diff +0.01
+of a day's folate;           caption  20.43s  speech  20.38s  diff +0.05
+iceberg,                     caption  22.00s  speech  21.94s  diff +0.06
+under a tenth.               caption  22.87s  speech  22.74s  diff +0.13
+Same water,                  caption  24.20s  speech  24.26s  diff -0.06
+very different leaf.         caption  25.00s  speech  24.94s  diff +0.06
+Track your nutrition         caption  26.63s  speech  25.66s  diff +0.97
+with CalMeter                caption  27.27s  speech  27.20s  diff +0.07
+15 of 22 caption lines within ±0.25 s of the spoken word (base.en word timestamps)
+
+Voice-stem check (build/voice.wav, 10 ms RMS, speech = above -40 dBFS):
+  is it just water?        caption  1.23s  stem onset  1.23s (silence 1.10-1.23s)  diff +0.00
+  Almost.                  caption  2.73s  stem onset  2.72s (silence 2.29-2.72s)  diff +0.01
+  It's 96% water.          caption  3.43s  stem onset  3.42s (silence 3.30-3.42s)  diff +0.01
+  Folate is a B vitamin    caption 14.03s  stem onset 14.10s (silence 13.60-14.10s)  diff -0.07
+  that helps your body     caption 15.90s  stem onset 15.89s (silence 15.70-15.89s)  diff +0.01
+  100 g of romaine         caption 18.23s  stem onset 18.24s (silence 18.00-18.24s)  diff -0.01
+  Track your nutrition     caption 26.63s  stem onset 26.64s (silence 26.00-26.64s)  diff -0.01
+  Aligner artifacts: base.en stretched 'is', 'almost', "it's", 'that' and 'Track' back over the preceding pauses, matched the T4 'Folate' to the earlier 'folate.' (12.68 s), and '100 g' to the spoken 'A hundred' -> 22 of 22 caption lines within ±0.25 s of the voice-stem onset.

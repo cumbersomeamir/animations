@@ -1,0 +1,337 @@
+{
+ "_doc": "CalMeter English 30 s english-30 (batch 30, 2026-12-03): iceberg vs romaine, 'JUST WATER?'. The requested 'why toasted bread weighs less than the same slice before toasting' is water leaving a food (english-08 raisins, english-10 roasted chickpeas, english-13 rice, english-17 watermelon) and bread was english-27, so a substantially different subject was chosen (context/45): lettuce is ~95-96 % water either way, but romaine carries almost 5x iceberg's folate (USDA SR Legacy FDC 169247 romaine 136 ug DFE / 100 g, 94.6 g water; FDC 169248 iceberg 29 ug, 95.6 g water; US DV 400 ug DFE -> 34 % vs 7 %; MedlinePlus Folic acid: a B vitamin that helps the body make healthy new cells). Iceberg at sea (winner of two frame-0 candidates), twin water gauges, the last few percent (folate gems, 1 gem = 10 ug), cell division, day meters; captions 80 px in y 280-460. 30 fps, 900 frames. Caption frames from the take pauses (voice RMS) plus ASR word times (qa/asr-takes.txt).",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 2.7
+  },
+  {
+   "id": "T2",
+   "at": 5.3
+  },
+  {
+   "id": "T3",
+   "at": 8.3
+  },
+  {
+   "id": "T4",
+   "at": 14.0
+  },
+  {
+   "id": "T5",
+   "at": 18.2
+  },
+  {
+   "id": "T6",
+   "at": 24.2
+  },
+  {
+   "id": "T9",
+   "at": 26.6
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 62,
+   "lines": [
+    [
+     "Iceberg lettuce:",
+     5
+    ],
+    [
+     "is it just water?",
+     37
+    ]
+   ]
+  },
+  {
+   "in": 80,
+   "out": 148,
+   "lines": [
+    [
+     "Almost.",
+     82
+    ],
+    [
+     "It's 96% water.",
+     103
+    ]
+   ]
+  },
+  {
+   "in": 158,
+   "out": 236,
+   "lines": [
+    [
+     "But romaine is",
+     160
+    ],
+    [
+     "95% water too.",
+     178
+    ]
+   ]
+  },
+  {
+   "in": 248,
+   "out": 316,
+   "lines": [
+    [
+     "The difference hides",
+     250
+    ],
+    [
+     "in the last few percent:",
+     270
+    ]
+   ]
+  },
+  {
+   "in": 323,
+   "out": 406,
+   "lines": [
+    [
+     "romaine has almost",
+     324
+    ],
+    [
+     "five times the folate.",
+     347
+    ]
+   ]
+  },
+  {
+   "in": 418,
+   "out": 474,
+   "lines": [
+    [
+     "Folate is a B vitamin",
+     421
+    ]
+   ]
+  },
+  {
+   "in": 475,
+   "out": 534,
+   "lines": [
+    [
+     "that helps your body",
+     477
+    ],
+    [
+     "make new cells.",
+     495
+    ]
+   ]
+  },
+  {
+   "in": 544,
+   "out": 610,
+   "lines": [
+    [
+     "100 g of romaine",
+     547
+    ],
+    [
+     "gives about a third",
+     587
+    ]
+   ]
+  },
+  {
+   "in": 611,
+   "out": 658,
+   "lines": [
+    [
+     "of a day's folate;",
+     613
+    ]
+   ]
+  },
+  {
+   "in": 659,
+   "out": 716,
+   "lines": [
+    [
+     "iceberg,",
+     660
+    ],
+    [
+     "under a tenth.",
+     686
+    ]
+   ]
+  },
+  {
+   "in": 724,
+   "out": 782,
+   "lines": [
+    [
+     "Same water,",
+     726
+    ],
+    [
+     "very different leaf.",
+     750
+    ]
+   ]
+  },
+  {
+   "in": 797,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     799
+    ],
+    [
+     "with CalMeter",
+     818
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "fill": 84,
+  "k96": 103,
+  "whipAB": 150,
+  "romaine": 160,
+  "k95": 178,
+  "dive": 240,
+  "gems": 262,
+  "k5x": 347,
+  "whipCD": 410,
+  "cell": 440,
+  "split": 478,
+  "whipDE": 536,
+  "meterR": 560,
+  "k13": 600,
+  "meterI": 660,
+  "k110": 690,
+  "same": 726,
+  "cta": 784,
+  "ctaWord": 830,
+  "sFill": 86,
+  "sTick96": 146,
+  "sBoing": 162,
+  "sTick95": 232,
+  "sGems": 264,
+  "sChime": 400,
+  "sPop": 480,
+  "sPour": 562,
+  "sTick13": 640,
+  "sPour2": 662,
+  "sTick110": 716,
+  "sChime2": 770,
+  "sBoing2": 850
+ },
+ "sfx": [
+  {
+   "ev": "sFill",
+   "type": "pour",
+   "dur": 1.0,
+   "gain": -33
+  },
+  {
+   "ev": "sTick96",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "whipAB",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -31
+  },
+  {
+   "ev": "sTick95",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "dive",
+   "type": "whoosh",
+   "dur": 0.6,
+   "gain": -28
+  },
+  {
+   "ev": "sGems",
+   "type": "sprinkle",
+   "dur": 0.8,
+   "gain": -33
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -31
+  },
+  {
+   "ev": "whipCD",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sPop",
+   "type": "pop",
+   "gain": -29
+  },
+  {
+   "ev": "whipDE",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sPour",
+   "type": "pour",
+   "dur": 0.8,
+   "gain": -34
+  },
+  {
+   "ev": "sTick13",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "sPour2",
+   "type": "pour",
+   "dur": 0.5,
+   "gain": -35
+  },
+  {
+   "ev": "sTick110",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "sChime2",
+   "type": "chime",
+   "gain": -30
+  },
+  {
+   "ev": "cta",
+   "type": "swish",
+   "dur": 0.7,
+   "gain": -26
+  },
+  {
+   "ev": "sBoing2",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "no foley lands on a spoken number: ticks follow '96 percent water', '95 percent water too', 'a day's folate' and 'under a tenth'; the 5x chime follows 'folate.'"
+}

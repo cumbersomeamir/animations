@@ -1,0 +1,42 @@
+[
+ {
+  "id": "T0",
+  "text": "Iceberg lettuce: is it just water?"
+ },
+ {
+  "id": "T1",
+  "text": "Almost. It's ninety-six percent water."
+ },
+ {
+  "id": "T2",
+  "text": "But romaine is ninety-five percent water too."
+ },
+ {
+  "id": "T3",
+  "text": "The difference hides in the last few percent: romaine has almost five times the folate.",
+  "phonemes": "ðə dˈɪfɹəns hˈaɪdz ɪnðə lˈæst fjˈuː pɚsˈɛnt: ɹˈɑːmeɪn hɐz ˈɔːlmoʊst fˈaɪv tˈaɪmz ðə fˈoʊlˌeɪt.",
+  "_note": "Kokoro's phonemizer says 'FAH-late' (both ASR models misheard it at sentence edges); only that word's phonemes changed to fˈoʊlˌeɪt, the spoken words equal 'text'"
+ },
+ {
+  "id": "T4",
+  "text": "Folate is a B vitamin that helps your body make new cells.",
+  "phonemes": "fˈoʊlˌeɪt ɪz ɐ bˈiː vˈaɪɾəmɪn ðæt hˈɛlps jʊɹ bˈɑːdi mˌeɪk nˈuː sˈɛlz.",
+  "_note": "Kokoro's phonemizer says 'FAH-late' (both ASR models misheard it at sentence edges); only that word's phonemes changed to fˈoʊlˌeɪt, the spoken words equal 'text'"
+ },
+ {
+  "id": "T5",
+  "text": "A hundred grams of romaine gives about a third of a day's folate; iceberg, under a tenth.",
+  "phonemes": "ɐ hˈʌndɹɪd ɡɹˈæmz ʌv ɹˈɑːmeɪn ɡˈɪvz ɐbˌaʊt ɐ θˈɜːd əvə dˈeɪz fˈoʊlˌeɪt; ˈaɪsbɜːɡ, ˌʌndɚɹ ɐ tˈɛnθ.",
+  "_note": "Kokoro's phonemizer says 'FAH-late' (both ASR models misheard it at sentence edges); only that word's phonemes changed to fˈoʊlˌeɪt, the spoken words equal 'text'"
+ },
+ {
+  "id": "T6",
+  "text": "Same water, very different leaf."
+ },
+ {
+  "id": "T9",
+  "text": "Track your nutrition with CalMeter.",
+  "phonemes": "tɹˈæk jʊɹ njuːtɹˈɪʃən wɪð kˈælmˌiːtɚ.",
+  "_note": "cached CTA take from english-22/24-29 (byte-identical)"
+ }
+]
