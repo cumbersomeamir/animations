@@ -434,3 +434,15 @@ icon should be taken from play store or app store"
   readability of the story, not just boldness — a bold abstract (a striped lens) can lose to a clear human silhouette.
 - Puppet heads are translucent: give a close-up head an opaque backing and keep dark shades off the face (put them where the hero contrast is).
 - Scenes that introduce several people on later words need them present (dimmed) from the slide-in, or the scene stands empty.
+
+## Update 2026-12-04 (batch 31) — english-31 lessons
+- Topic gate: hygiene kits from donated soap/toothpaste are english-10's objects and donor action (give the charity's listed toiletries) — replace
+  such proposals. Newspaper as food packaging (FSSAI: ink, germs, packaging rules; share food on food-grade plates or boxes) now covered by english-31.
+- Make the two thumbnail candidates fair before judging: fix obvious construction faults in the weaker one first (e.g. food floating above a cone),
+  then compare at 160 px on legibility of the story, not on which one was finished better.
+- A small ASR model drops some words after a consonant ("printing ink" → "printing anc/eggs/inc"); "the ink" works. Test wording, keep the source
+  term on screen.
+- Hindi food words need stress fixes for Kokoro ("Pakoras" → voice-only "Puh-koras").
+- Caption tool: when ASR splits the first spoken word into two tokens, the drop-one alignment can start the first card late; the first card is now
+  clamped to the voice start (min 0.07 s).
+- Keep long source lines short and two-line, above the floor strip.

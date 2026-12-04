@@ -1,0 +1,80 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  4.05,
+  8.65,
+  11.25,
+  13.25,
+  16.75,
+  20.6,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_news": [
+   0.0,
+   3.7
+  ],
+  "B_regulator": [
+   3.7,
+   8.3
+  ],
+  "C_germs": [
+   8.3,
+   10.9
+  ],
+  "D_question": [
+   10.9,
+   12.9
+  ],
+  "E_rules": [
+   12.9,
+   16.4
+  ],
+  "F_oil": [
+   16.4,
+   20.3
+  ],
+  "G_payoff": [
+   20.3,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "pakoras": 0.09,
+  "newspaper": 0.75,
+  "ink": 2.04,
+  "food": 2.82,
+  "regulator": 4.8,
+  "warns": 5.7,
+  "ink2": 6.27,
+  "lead": 6.99,
+  "food2": 7.44,
+  "newspapers": 8.64,
+  "germs": 9.93,
+  "rules": 11.76,
+  "wrap": 14.22,
+  "cover": 14.73,
+  "serve": 15.21,
+  "even": 16.95,
+  "soak": 17.22,
+  "oil": 17.67,
+  "snacks": 18.51,
+  "share": 20.97,
+  "use": 21.9,
+  "grade": 22.44,
+  "plates": 22.74,
+  "boxes": 23.19,
+  "notnews": 23.94,
+  "done": 25.6,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Replacement topic (proposal = a charity turning donated soap, toothpaste and other items into hygiene kits: same items and donor action as english-10 / record 23, 'Rice: yes. Soap: no.', and the 'check the needs list' takeaway gated since 2026-11-06): newspaper used to wrap or serve food (FSSAI press releases 27 Sep 2023 and 5 Jun 2026; FSS (Packaging) Regulations, 2018). frame0 = winning thumbnail candidate (see QA.md); 0-3.7 hook (ink specks rise from newsprint into pakoras: immediate answer), 3.7-10.9 superhook (regulator: ink can carry lead; newspapers pick up germs), 10.9-12.9 question, 12.9-20.3 proof (rules: not to wrap, cover or serve food; not even to soak up oil), 20.3-26.9 payoff (share food on food-grade plates or boxes), 26.9-30 CTA."
+}
