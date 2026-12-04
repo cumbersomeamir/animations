@@ -13,8 +13,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
 - **Topic:** the proposed landlord water cut-off **repeats episode 11** (TN Act s.20 essential supplies, water listed).
   Replaced by the RTI Act (s.6(2) no reason; s.7 time limits; s.19 appeal). Record:
   `context/episodes/2026-12-04-english31-rti-no-reason.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
-  thumbnail are committed.
+- CHECKPOINT (before the full render, commit 111155c): sources, narration, audio lines, timeline, scene, notes and
+  the winning thumbnail were committed.
+- DELIVERED:
+  - `production/30s/2026-12-04-english-31/courtlens-30s-english31-01.mp4`
+    sha256 `bc63a5abc6eabdaf86ea483145e8e7a5969f428b7327624710640f321f0118b0`
+  - `courtlens-30s-english31-01-thumbnail.png`
+    sha256 `75e699723c02b8e4eaa9f027daf54a38bf525c6b8f16611b9aabe8e57c100314`
+  - QA: `production/30s/2026-12-04-english-31/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-04-english-31/notes/LEGAL-SOURCES.md`)
 - **RTI Act 2005** (Gazette text via PRS; GoI consolidated copy, Ministry of Heavy Industries, 17 May 2021):
@@ -57,8 +63,25 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english31-01.mp4 ../courtlens-30s-english31-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.1 LUFS, true peak −2.4 dBFS; 10/10 lines at +3 ms; CTA 26.95–29.90 s.
+- ASR WER 0.012 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Hook y 298–548 (intended); regular captions y 305–448, with no ink at the band edge; y<280 clear (darkest 178).
+- Frame 0 vs thumbnail mean abs diff 1.53/255.
+- Render: 900/900 frames in one pass. Frame review found no defect needing a re-render.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Sources:** the official RTI portal was unreachable. The text is from the Gazette copy (PRS) and the GoI
+  consolidated copy (Ministry of Heavy Industries, 2021). The DPDP s.44(3) commencement was not verified (not
+  narrated).
+- **Hook size:** the large hook is kept as in batches 29–30, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26 and 28 remain open.
+
 ### Next
-- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build31/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-03 (english-30, batch 30): "Stolen? Your loss?": online-fraud liability (RBI)
 

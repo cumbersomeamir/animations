@@ -1,0 +1,485 @@
+{
+ "full_wer": 0.012,
+ "heard": "Must you say why you want it? You file an RTI request and the office asks why. The Right to Information Act says. You don't have to give any reason. or personal details other than how to contact you. They must decide within 30 days. or 48 hours, if a life or liberty is at stake. No answer in time is a refusal. Appeal within 30 days. Asked why, skip it and keep your filing receipt. Follow Courtlands for everyday Indian law explained.",
+ "per_line": [
+  {
+   "id": "l1",
+   "script": "Must you say why you want it?",
+   "heard": "Must you say why you want it?",
+   "wer": 0.0
+  },
+  {
+   "id": "l2",
+   "script": "You file an R.T.I. request, and the office asks why.",
+   "heard": "You file an RTI request and the office asks why.",
+   "wer": 0.0
+  },
+  {
+   "id": "l3",
+   "script": "The Right to Information Act says:",
+   "heard": "The Right to Information Act says.",
+   "wer": 0.0
+  },
+  {
+   "id": "l4",
+   "script": "you don't have to give any reason,",
+   "heard": "You don't have to give any reason.",
+   "wer": 0.0
+  },
+  {
+   "id": "l5",
+   "script": "or personal details, other than how to contact you.",
+   "heard": "or personal details other than how to contact you.",
+   "wer": 0.0
+  },
+  {
+   "id": "l6",
+   "script": "They must decide within thirty days,",
+   "heard": "They must decide within 30 days.",
+   "wer": 0.0
+  },
+  {
+   "id": "l7",
+   "script": "or forty-eight hours, if a life or liberty is at stake.",
+   "heard": "or 48 hours, if a life or liberty is at stake.",
+   "wer": 0.0
+  },
+  {
+   "id": "l8",
+   "script": "No answer in time is a refusal. Appeal within thirty days.",
+   "heard": "No answer in time is a refusal. Appeal within 30 days.",
+   "wer": 0.0
+  },
+  {
+   "id": "l9",
+   "script": "Asked why? Skip it, and keep your filing receipt.",
+   "heard": "Asked why, skip it and keep your filing receipt.",
+   "wer": 0.0
+  },
+  {
+   "id": "l10",
+   "script": "Follow Courtlens for everyday Indian law explained.",
+   "heard": "Follow Courtlands for everyday Indian law explained.",
+   "wer": 0.143
+  }
+ ],
+ "words": [
+  [
+   "Must",
+   0.0,
+   0.28
+  ],
+  [
+   "you",
+   0.28,
+   0.44
+  ],
+  [
+   "say",
+   0.44,
+   0.64
+  ],
+  [
+   "why",
+   0.64,
+   0.82
+  ],
+  [
+   "you",
+   0.82,
+   1.06
+  ],
+  [
+   "want",
+   1.06,
+   1.18
+  ],
+  [
+   "it?",
+   1.18,
+   1.36
+  ],
+  [
+   "You",
+   1.45,
+   1.83
+  ],
+  [
+   "file",
+   1.83,
+   2.09
+  ],
+  [
+   "an",
+   2.09,
+   2.27
+  ],
+  [
+   "RTI",
+   2.27,
+   2.97
+  ],
+  [
+   "request",
+   2.97,
+   3.67
+  ],
+  [
+   "and",
+   3.67,
+   3.97
+  ],
+  [
+   "the",
+   3.97,
+   4.13
+  ],
+  [
+   "office",
+   4.13,
+   4.33
+  ],
+  [
+   "asks",
+   4.33,
+   4.69
+  ],
+  [
+   "why.",
+   4.69,
+   5.03
+  ],
+  [
+   "The",
+   5.2,
+   5.58
+  ],
+  [
+   "Right",
+   5.58,
+   5.8
+  ],
+  [
+   "to",
+   5.8,
+   6.0
+  ],
+  [
+   "Information",
+   6.0,
+   6.42
+  ],
+  [
+   "Act",
+   6.42,
+   6.64
+  ],
+  [
+   "says.",
+   6.64,
+   6.96
+  ],
+  [
+   "You",
+   7.05,
+   7.37
+  ],
+  [
+   "don't",
+   7.37,
+   7.61
+  ],
+  [
+   "have",
+   7.61,
+   7.81
+  ],
+  [
+   "to",
+   7.81,
+   7.97
+  ],
+  [
+   "give",
+   7.97,
+   8.09
+  ],
+  [
+   "any",
+   8.09,
+   8.29
+  ],
+  [
+   "reason.",
+   8.29,
+   8.65
+  ],
+  [
+   "or",
+   8.75,
+   9.19
+  ],
+  [
+   "personal",
+   9.19,
+   9.61
+  ],
+  [
+   "details",
+   9.61,
+   10.25
+  ],
+  [
+   "other",
+   10.25,
+   10.73
+  ],
+  [
+   "than",
+   10.73,
+   10.85
+  ],
+  [
+   "how",
+   10.85,
+   11.03
+  ],
+  [
+   "to",
+   11.03,
+   11.29
+  ],
+  [
+   "contact",
+   11.29,
+   11.63
+  ],
+  [
+   "you.",
+   11.63,
+   11.91
+  ],
+  [
+   "They",
+   11.95,
+   12.29
+  ],
+  [
+   "must",
+   12.29,
+   12.55
+  ],
+  [
+   "decide",
+   12.55,
+   12.95
+  ],
+  [
+   "within",
+   12.95,
+   13.19
+  ],
+  [
+   "30",
+   13.19,
+   13.49
+  ],
+  [
+   "days.",
+   13.49,
+   13.85
+  ],
+  [
+   "or",
+   13.95,
+   14.39
+  ],
+  [
+   "48",
+   14.39,
+   14.81
+  ],
+  [
+   "hours,",
+   14.81,
+   15.31
+  ],
+  [
+   "if",
+   15.59,
+   15.77
+  ],
+  [
+   "a",
+   15.77,
+   15.93
+  ],
+  [
+   "life",
+   15.93,
+   16.11
+  ],
+  [
+   "or",
+   16.11,
+   16.35
+  ],
+  [
+   "liberty",
+   16.35,
+   16.61
+  ],
+  [
+   "is",
+   16.61,
+   16.85
+  ],
+  [
+   "at",
+   16.85,
+   17.05
+  ],
+  [
+   "stake.",
+   17.05,
+   17.27
+  ],
+  [
+   "No",
+   17.4,
+   17.92
+  ],
+  [
+   "answer",
+   17.92,
+   18.24
+  ],
+  [
+   "in",
+   18.24,
+   18.5
+  ],
+  [
+   "time",
+   18.5,
+   18.72
+  ],
+  [
+   "is",
+   18.72,
+   18.94
+  ],
+  [
+   "a",
+   18.94,
+   19.14
+  ],
+  [
+   "refusal.",
+   19.14,
+   19.52
+  ],
+  [
+   "Appeal",
+   20.0,
+   20.42
+  ],
+  [
+   "within",
+   20.42,
+   20.66
+  ],
+  [
+   "30",
+   20.66,
+   20.96
+  ],
+  [
+   "days.",
+   20.96,
+   21.36
+  ],
+  [
+   "Asked",
+   21.8,
+   22.5
+  ],
+  [
+   "why,",
+   22.5,
+   22.72
+  ],
+  [
+   "skip",
+   23.0,
+   23.12
+  ],
+  [
+   "it",
+   23.12,
+   23.36
+  ],
+  [
+   "and",
+   23.36,
+   23.52
+  ],
+  [
+   "keep",
+   23.52,
+   23.68
+  ],
+  [
+   "your",
+   23.68,
+   23.92
+  ],
+  [
+   "filing",
+   23.92,
+   24.2
+  ],
+  [
+   "receipt.",
+   24.2,
+   24.66
+  ],
+  [
+   "Follow",
+   26.75,
+   27.35
+  ],
+  [
+   "Courtlands",
+   27.35,
+   27.87
+  ],
+  [
+   "for",
+   27.87,
+   28.19
+  ],
+  [
+   "everyday",
+   28.19,
+   28.63
+  ],
+  [
+   "Indian",
+   28.63,
+   28.99
+  ],
+  [
+   "law",
+   28.99,
+   29.27
+  ],
+  [
+   "explained.",
+   29.27,
+   29.85
+  ]
+ ],
+ "words_outside_captions": [],
+ "caption_alignment_pass": true
+}

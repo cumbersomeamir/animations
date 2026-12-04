@@ -1,0 +1,135 @@
+{
+  "spec": {
+    "format_duration": 30.0,
+    "size_bytes": 24539615,
+    "video": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_read_frames": "900",
+      "duration": "30.000000",
+      "color_space": "bt709"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "30.000000"
+    },
+    "pass": true
+  },
+  "full_decode": {
+    "returncode": 0,
+    "errors": "",
+    "pass": true
+  },
+  "loudness": {
+    "integrated_lufs": -16.1,
+    "lra_lu": 2.6,
+    "true_peak_dbfs": -2.4
+  },
+  "narration_timing": [
+    {
+      "id": "l1",
+      "planned_start": 0.05,
+      "measured_start": 0.053,
+      "offset_ms": 3.0,
+      "end": 1.365,
+      "similarity": 0.959
+    },
+    {
+      "id": "l2",
+      "planned_start": 1.65,
+      "measured_start": 1.653,
+      "offset_ms": 3.0,
+      "end": 5.074,
+      "similarity": 0.967
+    },
+    {
+      "id": "l3",
+      "planned_start": 5.4,
+      "measured_start": 5.403,
+      "offset_ms": 3.0,
+      "end": 7.045,
+      "similarity": 0.953
+    },
+    {
+      "id": "l4",
+      "planned_start": 7.25,
+      "measured_start": 7.253,
+      "offset_ms": 3.0,
+      "end": 8.724,
+      "similarity": 0.972
+    },
+    {
+      "id": "l5",
+      "planned_start": 8.95,
+      "measured_start": 8.953,
+      "offset_ms": 3.0,
+      "end": 11.892,
+      "similarity": 0.964
+    },
+    {
+      "id": "l6",
+      "planned_start": 12.15,
+      "measured_start": 12.153,
+      "offset_ms": 3.0,
+      "end": 13.952,
+      "similarity": 0.971
+    },
+    {
+      "id": "l7",
+      "planned_start": 14.15,
+      "measured_start": 14.153,
+      "offset_ms": 3.0,
+      "end": 17.32,
+      "similarity": 0.972
+    },
+    {
+      "id": "l8",
+      "planned_start": 17.6,
+      "measured_start": 17.603,
+      "offset_ms": 3.0,
+      "end": 21.446,
+      "similarity": 0.96
+    },
+    {
+      "id": "l9",
+      "planned_start": 22.0,
+      "measured_start": 22.003,
+      "offset_ms": 3.0,
+      "end": 24.721,
+      "similarity": 0.96
+    },
+    {
+      "id": "l10",
+      "planned_start": 26.95,
+      "measured_start": 26.953,
+      "offset_ms": 3.0,
+      "end": 29.901,
+      "similarity": 0.946
+    }
+  ],
+  "narration_pass": true,
+  "cta": {
+    "starts": 26.953,
+    "ends": 29.901,
+    "final_seconds_window": 3.05,
+    "pass": true
+  },
+  "captions": {
+    "count": 11,
+    "non_overlapping": true
+  },
+  "top_safe_zone": {
+    "frames_checked": 180,
+    "darkest_pixel": 178,
+    "pass": true
+  },
+  "all_pass": true
+}
