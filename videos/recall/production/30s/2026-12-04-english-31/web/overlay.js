@@ -86,16 +86,18 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
   const boxes = [], push = b => b && boxes.push(b);
   const T = (k, text, a, opt = {}) => P[k] && push(tag(g, text, P[k + 'T'].x, P[k + 'T'].y, a, opt));
   const SKY = '#9FD8F0';
-  T('spring', 'spring', o.springTag, { size: 56 });
-  T('plunger', 'plunger', o.plungerTag, { color: PAPER, size: 56 });
-  T('block', 'trip block', o.blockTag, { size: 54 });
-  T('arm', 'pivot arm', o.armTag, { color: PAPER, size: 54 });
-  if (P.axA && P.axB && (o.axis || 0) > 0.01) { g.save(); g.globalAlpha = o.axis; g.lineCap = 'round'; g.setLineDash([26, 18]);
-    for (const [w, c] of [[11, INK], [5, LIME]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(P.axA.x, P.axA.y); g.lineTo(P.axB.x, P.axB.y); g.stroke(); }
+  T('spool', 'spool', o.spoolTag, { size: 56 });
+  T('spring', 'spring', o.springTag, { color: PAPER, size: 56 });
+  if (P.arcA && P.arcB && (o.lagArc || 0) > 0.01) {   // the lag: from the spool's mark back to the wheel's mark
+    const a0 = Math.atan2(P.arcA.y - P.arcC.y, P.arcA.x - P.arcC.x), a1 = Math.atan2(P.arcB.y - P.arcC.y, P.arcB.x - P.arcC.x), r = Math.hypot(P.arcA.x - P.arcC.x, P.arcA.y - P.arcC.y);
+    g.save(); g.globalAlpha = o.lagArc; g.lineCap = 'round';
+    let d = a0 - a1; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI;
+    for (const [w, c] of [[14, INK], [7, LIME]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.arc(P.arcC.x, P.arcC.y, r, a1, a1 + d, d < 0); g.stroke(); }
     g.restore(); }
-  T('click', 'CLICK!', o.clickTag, { size: 64 });
-  T('handle', 'handle', o.handleTag, { color: PAPER, size: 54 });
-  T('more', 'more torque', o.moreTag, { size: 52 });
+  T('lag', 'lag', o.lagTag, { size: 56 });
+  T('pawl', 'pawl', o.pawlTag, { size: 56 });
+  T('ball', 'steel ball', o.ballTag, { color: PAPER, size: 52 });
+  T('arm', 'arm', o.armTag, { size: 56 });
   if (o.brand > 0.01 && icon) {
     g.save(); g.globalAlpha = o.brand; g.font = `700 36px ${BRAND_FONT}`;
     const tw = g.measureText('Recall').width, w = 14 + 46 + 14 + tw + 26, x = 540 - w / 2, y = 568;
@@ -111,7 +113,7 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
 }
 
 /** The separate vertical thumbnail (1080x1920): the hook's close-up with 2–4 large words. */
-export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant click mechanism at the moment of the click + title words) is already drawn; add the Recall pill
+export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant retractor: belt caught by the pawl + title words) is already drawn; add the Recall pill
   if (!icon) return;
   g.save(); g.scale(W / 1080, H / 1920);
   g.font = `700 36px ${BRAND_FONT}`;

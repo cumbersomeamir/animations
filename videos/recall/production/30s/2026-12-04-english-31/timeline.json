@@ -3,28 +3,136 @@
  "frames": 900,
  "duration": 30.0,
  "language": "en",
- "narration": [],
- "shots": [
+ "narration": [
   {
-   "id": "candA",
-   "t0": 0,
-   "t1": 1.0
+   "id": "l01",
+   "start": 0.05
   },
   {
-   "id": "candB",
-   "t0": 1.0,
-   "t1": 2.0
+   "id": "l02",
+   "start": 2.3
+  },
+  {
+   "id": "l03",
+   "start": 5.45
+  },
+  {
+   "id": "l04",
+   "start": 9.35
+  },
+  {
+   "id": "l05",
+   "start": 10.95
+  },
+  {
+   "id": "l06",
+   "start": 14.5
+  },
+  {
+   "id": "l07",
+   "start": 17.2
+  },
+  {
+   "id": "l08",
+   "start": 23.05
+  },
+  {
+   "id": "l09",
+   "start": 26.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook_giant",
+   "t0": 0,
+   "t1": 2.15
+  },
+  {
+   "id": "cafe_react",
+   "t0": 2.15,
+   "t1": 5.3
+  },
+  {
+   "id": "giant_spool",
+   "t0": 5.3,
+   "t1": 7.59
+  },
+  {
+   "id": "giant_spring",
+   "t0": 7.59,
+   "t1": 9.25
+  },
+  {
+   "id": "giant_wheel",
+   "t0": 9.25,
+   "t1": 10.85
+  },
+  {
+   "id": "giant_tug",
+   "t0": 10.85,
+   "t1": 14.4
+  },
+  {
+   "id": "giant_lock",
+   "t0": 14.4,
+   "t1": 17.05
+  },
+  {
+   "id": "giant_vehicle",
+   "t0": 17.05,
+   "t1": 22.95
+  },
+  {
+   "id": "giant_release",
+   "t0": 22.95,
+   "t1": 26.45
   },
   {
    "id": "cafe_cta",
-   "t0": 2.0,
+   "t0": 26.45,
    "t1": 30.0
   }
  ],
  "cues": {
+  "slowly2": 2.44,
+  "glides2": 3.0,
+  "tug2": 4.1,
+  "stops2": 4.4,
+  "belt3": 6.03,
+  "spool3": 6.89,
+  "kept3": 7.65,
+  "spring3": 8.61,
+  "toothed4": 9.41,
+  "turns4": 9.87,
+  "sens5": 11.11,
+  "tug5": 11.99,
+  "fast5": 12.17,
+  "wheel5": 12.97,
+  "lags5": 13.19,
+  "behind5": 13.65,
+  "lag6": 14.56,
+  "swings6": 14.76,
+  "pawl6": 15.4,
+  "teeth6": 16.5,
+  "vsens7": 17.48,
+  "brake7": 18.56,
+  "tilt7": 19.2,
+  "ball7": 20.0,
+  "rolls7": 20.34,
+  "its7": 21.4,
+  "arm7": 21.5,
+  "catches7": 21.74,
+  "wheel7": 22.4,
+  "lock8": 23.93,
+  "ease8": 24.65,
+  "lets8": 25.43,
   "cta": 26.45,
   "smile2": 27.0,
-  "end": 29.0
+  "end": 29.0,
+  "hookTug": 1.05,
+  "hookLock": 1.22,
+  "lock6": 16.48,
+  "lock7": 22.75
  },
  "captions": [
   {
@@ -45,17 +153,333 @@
     ]
    ],
    "title": true
+  },
+  {
+   "start": 2.3,
+   "end": 4.04,
+   "lines": [
+    [
+     [
+      "Pull slowly, it ",
+      0
+     ],
+     [
+      "glides.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 4.04,
+   "end": 5.3,
+   "lines": [
+    [
+     [
+      "Tug",
+      1
+     ],
+     [
+      ", and it ",
+      0
+     ],
+     [
+      "stops dead.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 5.45,
+   "end": 7.59,
+   "lines": [
+    [
+     [
+      "Inside, the belt wraps",
+      0
+     ]
+    ],
+    [
+     [
+      "around a ",
+      0
+     ],
+     [
+      "spool,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 7.59,
+   "end": 9.25,
+   "lines": [
+    [
+     [
+      "kept snug by a ",
+      0
+     ],
+     [
+      "spring.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 9.35,
+   "end": 10.85,
+   "lines": [
+    [
+     [
+      "A ",
+      0
+     ],
+     [
+      "toothed wheel",
+      1
+     ]
+    ],
+    [
+     [
+      "turns with it.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 10.95,
+   "end": 11.93,
+   "lines": [
+    [
+     [
+      "Belt-sensitive:",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 11.93,
+   "end": 14.4,
+   "lines": [
+    [
+     [
+      "tug fast, and that",
+      0
+     ]
+    ],
+    [
+     [
+      "wheel ",
+      0
+     ],
+     [
+      "lags behind.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 14.5,
+   "end": 17.05,
+   "lines": [
+    [
+     [
+      "The lag swings a big",
+      0
+     ]
+    ],
+    [
+     [
+      "pawl",
+      1
+     ],
+     [
+      " into the spool's teeth.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 17.2,
+   "end": 18.5,
+   "lines": [
+    [
+     [
+      "Vehicle-sensitive:",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 18.5,
+   "end": 21.34,
+   "lines": [
+    [
+     [
+      "brake hard or tilt,",
+      0
+     ]
+    ],
+    [
+     [
+      "and a steel ",
+      0
+     ],
+     [
+      "ball rolls.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 21.34,
+   "end": 22.95,
+   "lines": [
+    [
+     [
+      "Its arm ",
+      0
+     ],
+     [
+      "catches",
+      1
+     ],
+     [
+      " the wheel.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 23.05,
+   "end": 24.59,
+   "lines": [
+    [
+     [
+      "Same lag, same ",
+      0
+     ],
+     [
+      "lock.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 24.59,
+   "end": 26.45,
+   "lines": [
+    [
+     [
+      "Ease off, and it ",
+      0
+     ],
+     [
+      "lets go.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 26.45,
+   "end": 30.0,
+   "lines": [
+    [
+     [
+      "Download ",
+      0
+     ],
+     [
+      "Recall",
+      1
+     ],
+     [
+      " to turn your",
+      0
+     ]
+    ],
+    [
+     [
+      "study material into lessons.",
+      0
+     ]
+    ]
+   ]
   }
  ],
  "music_sections": [
   [
    0,
-   30,
+   5.3,
    [
     53,
     57,
     60,
     64
+   ]
+  ],
+  [
+   5.3,
+   10.85,
+   [
+    50,
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   10.85,
+   17.05,
+   [
+    48,
+    53,
+    55,
+    58
+   ]
+  ],
+  [
+   17.05,
+   22.95,
+   [
+    46,
+    50,
+    53,
+    57
+   ]
+  ],
+  [
+   22.95,
+   26.45,
+   [
+    45,
+    48,
+    52,
+    57
+   ]
+  ],
+  [
+   26.45,
+   30.0,
+   [
+    46,
+    50,
+    53,
+    55,
+    62
    ]
   ]
  ]

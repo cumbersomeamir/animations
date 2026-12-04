@@ -1,0 +1,79 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why it locks!",
+      "file": "l01.wav",
+      "duration": 0.798,
+      "sr": 24000,
+      "words_per_s": 3.76
+    },
+    {
+      "id": "l02",
+      "text": "Pull slowly, it glides. Tug, and it stops dead.",
+      "file": "l02.wav",
+      "duration": 2.925,
+      "sr": 24000,
+      "words_per_s": 3.08
+    },
+    {
+      "id": "l03",
+      "text": "Inside, the belt wraps around a spool, kept snug by a spring.",
+      "file": "l03.wav",
+      "duration": 3.688,
+      "sr": 24000,
+      "words_per_s": 3.25
+    },
+    {
+      "id": "l04",
+      "text": "A toothed wheel turns with it.",
+      "file": "l04.wav",
+      "duration": 1.39,
+      "sr": 24000,
+      "words_per_s": 4.32
+    },
+    {
+      "id": "l05",
+      "text": "Belt-sensitive: tug fast, and that wheel lags behind.",
+      "file": "l05.wav",
+      "duration": 3.336,
+      "sr": 24000,
+      "words_per_s": 2.4
+    },
+    {
+      "id": "l06",
+      "text": "The lag swings a big pawl into the spool's teeth.",
+      "file": "l06.wav",
+      "duration": 2.449,
+      "sr": 24000,
+      "words_per_s": 4.08
+    },
+    {
+      "id": "l07",
+      "text": "Vehicle-sensitive: brake hard or tilt, and a steel ball rolls. Its arm catches the wheel.",
+      "file": "l07.wav",
+      "duration": 5.632,
+      "sr": 24000,
+      "words_per_s": 2.66
+    },
+    {
+      "id": "l08",
+      "text": "Same lag, same lock. Ease off, and it lets go.",
+      "file": "l08.wav",
+      "duration": 3.038,
+      "sr": 24000,
+      "words_per_s": 3.29
+    },
+    {
+      "id": "l09",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l09.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}

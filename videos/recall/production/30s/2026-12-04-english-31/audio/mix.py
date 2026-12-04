@@ -1,4 +1,4 @@
-"""Score + event-locked foley + English narration mix for Recall english-30 (how a click torque wrench tells your hand to stop;
+"""Score + event-locked foley + English narration mix for Recall english-31 (why a retractable seat belt moves freely until you tug it;
 Low-poly Everyday Discovery).
 
 Everything except the narration is synthesised here (numpy/scipy). Same accepted engine, levels and loudness chain as
@@ -300,33 +300,47 @@ def ratchet(n=6, gap=0.055):
     return out
 
 
+def belt_lock(big=1.0):
+    """Pawl biting the lock teeth: a hard metallic clack with a short body knock (illustrative)."""
+    t = ta(0.3)
+    return (0.8 * np.sin(2 * np.pi * 2100 * t) * np.exp(-t / 0.012) + 0.6 * np.sin(2 * np.pi * 3700 * t) * np.exp(-t / 0.006)
+            + 0.6 * big * np.sin(2 * np.pi * 180 * t) * np.exp(-t / 0.05) + 0.5 * bp(RNG.standard_normal(len(t)), 2000, 9000) * np.exp(-t / 0.004)) * 0.75
+
+
+def ball_roll(d):
+    """A steel ball rolling in its cup: soft band-passed rumble with a wobble."""
+    t = ta(d)
+    return bp(RNG.standard_normal(len(t)), 300, 1600) * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t)) * np.sin(np.pi * t / d) * 0.5
+
+
 def build_sfx():
     fx = np.zeros((N, 2))
     sh = {s["id"]: (s["t0"], s["t1"]) for s in TL["shots"]}
-    # hook (times mirror web/choreo.js): reset, then the click
-    place(fx, spring_creak(0.45) * 0.8, 0.1, 0.35, -0.1, "spring resets the block (frame-0 hook)")
-    place(fx, thunk() * 0.5, 0.46, 0.08, 0.0, None)
-    place(fx, torque_click(1.2), C["hookClick"], 0.3, 0.1, "the click")
-    place(fx, whoosh(0.6, 250, 900) * 0.3, 1.35, 0.08, 0.0, "pull back to the whole wrench")
+    # hook (times mirror web/choreo.js): lets go, pays out, tug -> lock
+    place(fx, lock_click() * 0.6, 0.15, 0.1, 0.1, "pawl drops out (frame-0 hook)")
+    place(fx, tape_whir(0.6, 14, 18, 700, 3200), 0.45, 0.06, 0.0, "slow pay-out")
+    place(fx, tape_whir(0.17, 40, 70, 900, 4200), C["hookTug"], 0.1, 0.0, "sharp tug")
+    place(fx, belt_lock(1.2), C["hookLock"], 0.3, 0.1, "pawl bites the teeth: locked")
     place(fx, whoosh(0.3, 500, 1500) * 0.4, sh["cafe_react"][0] - 0.25, 0.12, 0, "cut to the café")
-    place(fx, ratchet(5, 0.07), 2.5, 0.04, 0.2, "café: pulling the wrench")
-    place(fx, torque_click(0.6), C["clicks2"], 0.14, 0.2, "café wrench clicks")
-    place(fx, whoosh(0.3, 400, 1300) * 0.45, sh["giant_spring"][0] - 0.15, 0.08, 0, "cut to the giant cut-away")
-    place(fx, spring_creak(0.8), C["spring3"] - 0.05, 0.4, -0.2, "spring")
-    place(fx, tick(2200, 0.05), C["spring3"] + 0.05, 0.06, -0.3, "spring tag")
-    place(fx, tick(2000, 0.05), C["plunger3"] + 0.05, 0.06, 0.3, "plunger tag")
-    place(fx, tick(2400, 0.05), C["block4"] + 0.05, 0.07, -0.3, "trip block tag")
-    place(fx, tick(2600, 0.05), C["pivot4"] + 0.05, 0.06, 0.3, "pivot arm tag")
-    place(fx, blip(1318.5), C["straight5"], 0.07, 0.0, "in line")
-    place(fx, spring_creak(1.2) * 0.8, C["tips6"] - 0.1, 0.1, 0.1, "the arm tips the block")
-    place(fx, torque_click(1.4), C["strike"], 0.24, 0.1, "the arm strikes the tube: click")
-    place(fx, tink(2400, 0.3) * 0.5, C["strike"] + 0.02, 0.05, 0.2, None)
-    place(fx, ratchet(8, 0.09), C["handle7"], 0.06, -0.2, "handle turned")
-    place(fx, spring_creak(1.4), C["squeezes7"], 0.4, -0.2, "spring squeezed")
-    place(fx, tick(2400, 0.05), C["more7"] + 0.05, 0.06, 0.3, "more torque tag")
-    place(fx, torque_click(0.8), 23.97, 0.16, 0.1, "click (reset shot opens on it)")
-    place(fx, spring_creak(0.6), C["spring8"] - 0.05, 0.35, -0.1, "spring resets it")
-    place(fx, thunk() * 0.5, C["resets8"] + 0.4, 0.08, 0.0, None)
+    place(fx, tape_whir(1.25, 10, 14, 1500, 6000), 2.35, 0.03, 0.2, "café belt glides out")
+    place(fx, belt_lock(0.6), C["tug2"] + 0.02, 0.1, 0.2, "café belt stops dead")
+    place(fx, whoosh(0.3, 400, 1300) * 0.4, sh["giant_spool"][0] - 0.2, 0.1, 0, "cut to the giant retractor")
+    place(fx, tape_whir(2.2, 10, 12, 700, 3200), 5.35, 0.04, 0.0, "spool turns")
+    place(fx, tick(2200, 0.05), C["spool3"] + 0.05, 0.06, -0.3, "spool tag")
+    place(fx, spring_creak(0.9), C["spring3"] - 0.1, 0.35, -0.2, "rewind spring")
+    place(fx, tape_whir(1.4, 14, 10, 700, 3200), 7.7, 0.04, 0.0, "belt winds back in")
+    place(fx, tick(2400, 0.05), C["toothed4"] + 0.05, 0.06, 0.3, "toothed wheel")
+    place(fx, tape_whir(0.55, 30, 80, 900, 4200), C["tug5"], 0.1, 0.0, "fast tug")
+    place(fx, tink(2900, 0.3) * 0.5, C["lags5"], 0.06, -0.2, "the wheel lags")
+    place(fx, spring_creak(0.6) * 0.6, C["swings6"], 0.15, 0.1, "the pawl swings in")
+    place(fx, belt_lock(1.4), C["lock6"], 0.3, 0.1, "locked")
+    place(fx, thunk() * 0.6, C["brake7"], 0.06, 0.0, "hard braking")
+    place(fx, ball_roll(0.8), C["rolls7"] - 0.35, 0.1, -0.2, "steel ball rolls")
+    place(fx, tick(2000, 0.05), C["catches7"] + 0.02, 0.08, -0.2, "arm catches the wheel")
+    place(fx, belt_lock(1.2), C["lock7"], 0.18, 0.1, "locked (vehicle-sensitive)")
+    place(fx, lock_click() * 0.6, C["ease8"] + 0.2, 0.06, 0.1, "eases off")
+    place(fx, thunk() * 0.4, C["lets8"] + 0.15, 0.04, 0.1, "pawl drops out")
+    place(fx, tape_whir(0.9, 12, 14, 700, 3200), C["lets8"] + 0.35, 0.03, 0.0, "free again")
     place(fx, pop() * 0.6, C["cta"] + 0.3, 0.1, 0, "Recall mark")
     place(fx, ding(1567.98) * 0.6, C["smile2"] + 0.1, 0.1, 0, "smile")
     place(fx, ding(1318.5) * 0.5, C["end"] + 0.15, 0.1, 0, None)

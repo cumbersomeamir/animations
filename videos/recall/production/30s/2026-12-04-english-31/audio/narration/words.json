@@ -1,0 +1,497 @@
+{
+ "model": "faster-whisper base.en int8",
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Why it locks!",
+   "asr": "Why it locks?",
+   "duration": 0.798,
+   "words": [
+    {
+     "w": "Why",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "w": "it",
+     "start": 0.12,
+     "end": 0.26
+    },
+    {
+     "w": "locks?",
+     "start": 0.26,
+     "end": 0.46
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "text": "Pull slowly, it glides. Tug, and it stops dead.",
+   "asr": "Pull slowly it glides, tug and it stops dead.",
+   "duration": 2.925,
+   "words": [
+    {
+     "w": "Pull",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "w": "slowly",
+     "start": 0.14,
+     "end": 0.44
+    },
+    {
+     "w": "it",
+     "start": 0.44,
+     "end": 0.7
+    },
+    {
+     "w": "glides,",
+     "start": 0.7,
+     "end": 1.2
+    },
+    {
+     "w": "tug",
+     "start": 1.8,
+     "end": 1.8
+    },
+    {
+     "w": "and",
+     "start": 1.8,
+     "end": 2.02
+    },
+    {
+     "w": "it",
+     "start": 2.02,
+     "end": 2.1
+    },
+    {
+     "w": "stops",
+     "start": 2.1,
+     "end": 2.38
+    },
+    {
+     "w": "dead.",
+     "start": 2.38,
+     "end": 2.68
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "text": "Inside, the belt wraps around a spool, kept snug by a spring.",
+   "asr": "Inside the belt wraps around a spool, kept snug by a spring.",
+   "duration": 3.688,
+   "words": [
+    {
+     "w": "Inside",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "w": "the",
+     "start": 0.26,
+     "end": 0.58
+    },
+    {
+     "w": "belt",
+     "start": 0.58,
+     "end": 0.76
+    },
+    {
+     "w": "wraps",
+     "start": 0.76,
+     "end": 0.98
+    },
+    {
+     "w": "around",
+     "start": 0.98,
+     "end": 1.36
+    },
+    {
+     "w": "a",
+     "start": 1.36,
+     "end": 1.44
+    },
+    {
+     "w": "spool,",
+     "start": 1.44,
+     "end": 1.84
+    },
+    {
+     "w": "kept",
+     "start": 2.2,
+     "end": 2.38
+    },
+    {
+     "w": "snug",
+     "start": 2.38,
+     "end": 2.74
+    },
+    {
+     "w": "by",
+     "start": 2.74,
+     "end": 3.06
+    },
+    {
+     "w": "a",
+     "start": 3.06,
+     "end": 3.16
+    },
+    {
+     "w": "spring.",
+     "start": 3.16,
+     "end": 3.38
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "text": "A toothed wheel turns with it.",
+   "asr": "A toothed wheel turns with it.",
+   "duration": 1.39,
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.06
+    },
+    {
+     "w": "toothed",
+     "start": 0.06,
+     "end": 0.4
+    },
+    {
+     "w": "wheel",
+     "start": 0.4,
+     "end": 0.52
+    },
+    {
+     "w": "turns",
+     "start": 0.52,
+     "end": 0.84
+    },
+    {
+     "w": "with",
+     "start": 0.84,
+     "end": 1.1
+    },
+    {
+     "w": "it.",
+     "start": 1.1,
+     "end": 1.26
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "text": "Belt-sensitive: tug fast, and that wheel lags behind.",
+   "asr": "Belt sensitive, tug fast and that wheel lags behind.",
+   "duration": 3.336,
+   "words": [
+    {
+     "w": "Belt",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "w": "sensitive,",
+     "start": 0.16,
+     "end": 0.54
+    },
+    {
+     "w": "tug",
+     "start": 1.04,
+     "end": 1.22
+    },
+    {
+     "w": "fast",
+     "start": 1.22,
+     "end": 1.58
+    },
+    {
+     "w": "and",
+     "start": 1.58,
+     "end": 1.88
+    },
+    {
+     "w": "that",
+     "start": 1.88,
+     "end": 2.02
+    },
+    {
+     "w": "wheel",
+     "start": 2.02,
+     "end": 2.24
+    },
+    {
+     "w": "lags",
+     "start": 2.24,
+     "end": 2.7
+    },
+    {
+     "w": "behind.",
+     "start": 2.7,
+     "end": 2.88
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "text": "The lag swings a big pawl into the spool's teeth.",
+   "asr": "The lag swings a big paw into the spool's teeth.",
+   "duration": 2.449,
+   "words": [
+    {
+     "w": "The",
+     "start": 0.0,
+     "end": 0.06
+    },
+    {
+     "w": "lag",
+     "start": 0.06,
+     "end": 0.26
+    },
+    {
+     "w": "swings",
+     "start": 0.26,
+     "end": 0.54
+    },
+    {
+     "w": "a",
+     "start": 0.54,
+     "end": 0.74
+    },
+    {
+     "w": "big",
+     "start": 0.74,
+     "end": 0.9
+    },
+    {
+     "w": "paw",
+     "start": 0.9,
+     "end": 1.14
+    },
+    {
+     "w": "into",
+     "start": 1.14,
+     "end": 1.4
+    },
+    {
+     "w": "the",
+     "start": 1.4,
+     "end": 1.54
+    },
+    {
+     "w": "spool's",
+     "start": 1.54,
+     "end": 2.0
+    },
+    {
+     "w": "teeth.",
+     "start": 2.0,
+     "end": 2.16
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "text": "Vehicle-sensitive: brake hard or tilt, and a steel ball rolls. Its arm catches the wheel.",
+   "asr": "Vehicle-sensitive, brake hard or tilt and a steel ball rolls, its arm catches the wheel.",
+   "duration": 5.632,
+   "words": [
+    {
+     "w": "Vehicle",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "w": "-sensitive,",
+     "start": 0.28,
+     "end": 0.7
+    },
+    {
+     "w": "brake",
+     "start": 1.36,
+     "end": 1.4
+    },
+    {
+     "w": "hard",
+     "start": 1.4,
+     "end": 1.76
+    },
+    {
+     "w": "or",
+     "start": 1.76,
+     "end": 2.0
+    },
+    {
+     "w": "tilt",
+     "start": 2.0,
+     "end": 2.26
+    },
+    {
+     "w": "and",
+     "start": 2.26,
+     "end": 2.54
+    },
+    {
+     "w": "a",
+     "start": 2.54,
+     "end": 2.6
+    },
+    {
+     "w": "steel",
+     "start": 2.6,
+     "end": 2.8
+    },
+    {
+     "w": "ball",
+     "start": 2.8,
+     "end": 3.14
+    },
+    {
+     "w": "rolls,",
+     "start": 3.14,
+     "end": 3.44
+    },
+    {
+     "w": "its",
+     "start": 4.2,
+     "end": 4.3
+    },
+    {
+     "w": "arm",
+     "start": 4.3,
+     "end": 4.54
+    },
+    {
+     "w": "catches",
+     "start": 4.54,
+     "end": 4.96
+    },
+    {
+     "w": "the",
+     "start": 4.96,
+     "end": 5.2
+    },
+    {
+     "w": "wheel.",
+     "start": 5.2,
+     "end": 5.38
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "text": "Same lag, same lock. Ease off, and it lets go.",
+   "asr": "Same lag, same lock, ease off and it lets go.",
+   "duration": 3.038,
+   "words": [
+    {
+     "w": "Same",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "lag,",
+     "start": 0.24,
+     "end": 0.48
+    },
+    {
+     "w": "same",
+     "start": 0.74,
+     "end": 0.88
+    },
+    {
+     "w": "lock,",
+     "start": 0.88,
+     "end": 1.2
+    },
+    {
+     "w": "ease",
+     "start": 1.6,
+     "end": 1.78
+    },
+    {
+     "w": "off",
+     "start": 1.78,
+     "end": 2.04
+    },
+    {
+     "w": "and",
+     "start": 2.04,
+     "end": 2.3
+    },
+    {
+     "w": "it",
+     "start": 2.3,
+     "end": 2.38
+    },
+    {
+     "w": "lets",
+     "start": 2.38,
+     "end": 2.52
+    },
+    {
+     "w": "go.",
+     "start": 2.52,
+     "end": 2.78
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "text": "Download Recall to turn your study material into lessons.",
+   "asr": "Download Recall to turn your study material into lessons.",
+   "duration": 3.283,
+   "words": [
+    {
+     "w": "Download",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "w": "Recall",
+     "start": 0.26,
+     "end": 0.64
+    },
+    {
+     "w": "to",
+     "start": 0.64,
+     "end": 1.26
+    },
+    {
+     "w": "turn",
+     "start": 1.26,
+     "end": 1.46
+    },
+    {
+     "w": "your",
+     "start": 1.46,
+     "end": 1.6
+    },
+    {
+     "w": "study",
+     "start": 1.6,
+     "end": 1.78
+    },
+    {
+     "w": "material",
+     "start": 1.78,
+     "end": 2.18
+    },
+    {
+     "w": "into",
+     "start": 2.18,
+     "end": 2.58
+    },
+    {
+     "w": "lessons.",
+     "start": 2.58,
+     "end": 2.82
+    }
+   ]
+  }
+ ]
+}
