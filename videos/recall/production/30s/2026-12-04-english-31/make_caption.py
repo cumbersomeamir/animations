@@ -11,15 +11,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 S = json.load(open(os.path.join(HERE, "script.json")))
 L = {l["id"]: l["text"] for l in S["lines"]}
 SOURCES = [
-    ("Snap-on, US Patent 7,174,818, Click-type torque wrench", "https://patents.google.com/patent/US7174818B1/en"),
-    ("Tohnichi, US Patent 5,617,766, Torque wrench device", "https://patents.google.com/patent/US5617766A/en"),
-    ("Snap-on torque wrench instructions", "https://public.snapon.com/R_RRD/pdfs/ZQDTQTEINT.PDF"),
+    ("NSK Autoliv, US Patent 6,726,141 (emergency locking retractor)", "https://patents.google.com/patent/US6726141B1/en"),
+    ("TRW, US Patent 5,014,926, Web sensitive and vehicle sensitive retractor", "https://patents.google.com/patent/US5014926A/en"),
+    ("US FMVSS No. 209 (49 CFR 571.209)", "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.209"),
 ]
 text = "\n\n".join([
     L["l01"],
     " ".join(L[k] for k in ("l02", "l03", "l04", "l05", "l06", "l07", "l08")),
     L["l09"],
-    "The wrench is a simplified cut-away of a common trip-block design; makers name the parts differently, and the swing at the click is exaggerated.",
+    "One locking mechanism is shown, simplified; designs differ (many use a two-stage sensor chain, and not all retractors have both sensors). Angles and speeds are exaggerated.",
     "Sources:\n" + "\n".join(f"{t}: {u}" for t, u in SOURCES),
     "#howitworks #engineering #everydayscience",
 ]) + "\n"
