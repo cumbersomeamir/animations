@@ -1,0 +1,233 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.56,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 0.848,
+      "text": "Why it locks!",
+      "words": 3,
+      "words_per_s": 3.76,
+      "voice_over_bed_db": 20.0
+    },
+    {
+      "id": "l02",
+      "start": 2.3,
+      "end": 5.225,
+      "text": "Pull slowly, it glides. Tug, and it stops dead.",
+      "words": 9,
+      "words_per_s": 3.08,
+      "voice_over_bed_db": 16.0
+    },
+    {
+      "id": "l03",
+      "start": 5.45,
+      "end": 9.138,
+      "text": "Inside, the belt wraps around a spool, kept snug by a spring.",
+      "words": 12,
+      "words_per_s": 3.25,
+      "voice_over_bed_db": 18.3
+    },
+    {
+      "id": "l04",
+      "start": 9.35,
+      "end": 10.74,
+      "text": "A toothed wheel turns with it.",
+      "words": 6,
+      "words_per_s": 4.32,
+      "voice_over_bed_db": 19.1
+    },
+    {
+      "id": "l05",
+      "start": 10.95,
+      "end": 14.286,
+      "text": "Belt-sensitive: tug fast, and that wheel lags behind.",
+      "words": 8,
+      "words_per_s": 2.4,
+      "voice_over_bed_db": 16.2
+    },
+    {
+      "id": "l06",
+      "start": 14.5,
+      "end": 16.948,
+      "text": "The lag swings a big pawl into the spool's teeth.",
+      "words": 10,
+      "words_per_s": 4.08,
+      "voice_over_bed_db": 17.3
+    },
+    {
+      "id": "l07",
+      "start": 17.2,
+      "end": 22.832,
+      "text": "Vehicle-sensitive: brake hard or tilt, and a steel ball rolls. Its arm catches the wheel.",
+      "words": 15,
+      "words_per_s": 2.66,
+      "voice_over_bed_db": 15.9
+    },
+    {
+      "id": "l08",
+      "start": 23.05,
+      "end": 26.088,
+      "text": "Same lag, same lock. Ease off, and it lets go.",
+      "words": 10,
+      "words_per_s": 3.29,
+      "voice_over_bed_db": 15.6
+    },
+    {
+      "id": "l09",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 82,
+  "speech_s": 26.54,
+  "overall_words_per_s": 2.73,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.15,
+      "beat": 0.3,
+      "sfx": "pawl drops out (frame-0 hook)"
+    },
+    {
+      "t": 0.45,
+      "beat": 0.9,
+      "sfx": "slow pay-out"
+    },
+    {
+      "t": 1.05,
+      "beat": 2.1,
+      "sfx": "sharp tug"
+    },
+    {
+      "t": 1.22,
+      "beat": 2.44,
+      "sfx": "pawl bites the teeth: locked"
+    },
+    {
+      "t": 1.9,
+      "beat": 3.8,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.35,
+      "beat": 4.7,
+      "sfx": "caf\u00e9 belt glides out"
+    },
+    {
+      "t": 4.12,
+      "beat": 8.24,
+      "sfx": "caf\u00e9 belt stops dead"
+    },
+    {
+      "t": 5.1,
+      "beat": 10.2,
+      "sfx": "cut to the giant retractor"
+    },
+    {
+      "t": 5.35,
+      "beat": 10.7,
+      "sfx": "spool turns"
+    },
+    {
+      "t": 6.94,
+      "beat": 13.88,
+      "sfx": "spool tag"
+    },
+    {
+      "t": 7.7,
+      "beat": 15.4,
+      "sfx": "belt winds back in"
+    },
+    {
+      "t": 8.51,
+      "beat": 17.02,
+      "sfx": "rewind spring"
+    },
+    {
+      "t": 9.46,
+      "beat": 18.92,
+      "sfx": "toothed wheel"
+    },
+    {
+      "t": 11.99,
+      "beat": 23.98,
+      "sfx": "fast tug"
+    },
+    {
+      "t": 13.19,
+      "beat": 26.38,
+      "sfx": "the wheel lags"
+    },
+    {
+      "t": 14.76,
+      "beat": 29.52,
+      "sfx": "the pawl swings in"
+    },
+    {
+      "t": 16.48,
+      "beat": 32.96,
+      "sfx": "locked"
+    },
+    {
+      "t": 18.56,
+      "beat": 37.12,
+      "sfx": "hard braking"
+    },
+    {
+      "t": 19.99,
+      "beat": 39.98,
+      "sfx": "steel ball rolls"
+    },
+    {
+      "t": 21.76,
+      "beat": 43.52,
+      "sfx": "arm catches the wheel"
+    },
+    {
+      "t": 22.75,
+      "beat": 45.5,
+      "sfx": "locked (vehicle-sensitive)"
+    },
+    {
+      "t": 24.85,
+      "beat": 49.7,
+      "sfx": "eases off"
+    },
+    {
+      "t": 25.58,
+      "beat": 51.16,
+      "sfx": "pawl drops out"
+    },
+    {
+      "t": 25.78,
+      "beat": 51.56,
+      "sfx": "free again"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.478,
+  "voice_gain": 1.0
+}

@@ -72,10 +72,17 @@ Same verified wording as E13–E30: "Download Recall to turn your study material
 
 ## Progress
 - 2026-12-04: topic kept; sources verified; two frame-0 candidates (B chosen); narration (two rewrites); scene + choreography; preview
-  passes; mix −14.56 LUFS, −1.6 dBTP, voice +15.6…+20.0 dB; checkpoints pushed; full render.
+  passes; mix −14.56 LUFS, −1.6 dBTP, voice +15.6…+20.0 dB; checkpoints pushed; full render (all checks passed first time); final QA; committed and pushed.
 
 ## QA summary (verification results; details in the output folder's qa/QA.md)
-- (filled in after the full render)
+- Final MP4 sha256 `e3ced9c4…a1e8`, 9,631,549 bytes; thumbnail sha256 `7d325be2…fe1e`.
+- 25/25 automated checks pass on the first full render; narration sync (all 9 lines within 0.2 ms) and caption sync (15 groups,
+  0.00–0.06 s) pass.
+- H.264 High 1080x1920 yuv420p 30 fps, 900 decoded frames, video/audio/container 30.000000 s, full decode clean; AAC-LC 48 kHz stereo.
+- −14.6 LUFS, −1.5 dBTP, LRA 1.7, 0 clipped samples; ASR WER 0.048 (homophones paw/pawl, break/brake, tooth/toothed + one insertion);
+  pill captions y 342–465, frame-0 hook y 354–591; longest static run 20 frames.
+- Thumbnail: two candidates compared at 160 px; B exported; frame 0 = thumbnail (pill rows excluded: mean abs diff 1.42/255); final
+  thumbnail re-checked at 160 px beside E29/E30.
 
 ## Publishing caption
 `production/30s/2026-12-04-english-31/publishing-caption.txt` (from `script.json`; exact transcript + illustration note + 3 sources +

@@ -1,0 +1,429 @@
+{
+  "file": "production/30s/2026-12-04-english-31/recall-30s-english31-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "2366365"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "192727"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 9631549,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 1.7,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8403060436248779,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "Why it locks. Pull slowly, it glides. Tug and it stops dead. Inside, the belt wraps around a spool, kept snug by a spring. A tooth wheel turns with it, belt sensitive, tug fast, and that wheel lags behind. The lag swings a big paw into the spool's teeth. Vehicle sensitive, break hard or tilt, and a steel ball rolls. Its arm catches the wheel. Same lag, same lock. Ease off, and it lets go. Take download Recall to turn your study material into lessons.",
+    "wer": 0.048,
+    "words": [
+      {
+        "w": "Why",
+        "t": 0.0
+      },
+      {
+        "w": "it",
+        "t": 0.18
+      },
+      {
+        "w": "locks.",
+        "t": 0.32
+      },
+      {
+        "w": "Pull",
+        "t": 1.96
+      },
+      {
+        "w": "slowly,",
+        "t": 2.44
+      },
+      {
+        "w": "it",
+        "t": 2.72
+      },
+      {
+        "w": "glides.",
+        "t": 3.0
+      },
+      {
+        "w": "Tug",
+        "t": 4.0
+      },
+      {
+        "w": "and",
+        "t": 4.14
+      },
+      {
+        "w": "it",
+        "t": 4.32
+      },
+      {
+        "w": "stops",
+        "t": 4.4
+      },
+      {
+        "w": "dead.",
+        "t": 4.64
+      },
+      {
+        "w": "Inside,",
+        "t": 5.52
+      },
+      {
+        "w": "the",
+        "t": 5.96
+      },
+      {
+        "w": "belt",
+        "t": 6.04
+      },
+      {
+        "w": "wraps",
+        "t": 6.2
+      },
+      {
+        "w": "around",
+        "t": 6.42
+      },
+      {
+        "w": "a",
+        "t": 6.78
+      },
+      {
+        "w": "spool,",
+        "t": 6.9
+      },
+      {
+        "w": "kept",
+        "t": 7.7
+      },
+      {
+        "w": "snug",
+        "t": 7.82
+      },
+      {
+        "w": "by",
+        "t": 8.16
+      },
+      {
+        "w": "a",
+        "t": 8.52
+      },
+      {
+        "w": "spring.",
+        "t": 8.6
+      },
+      {
+        "w": "A",
+        "t": 9.4
+      },
+      {
+        "w": "tooth",
+        "t": 9.4
+      },
+      {
+        "w": "wheel",
+        "t": 9.54
+      },
+      {
+        "w": "turns",
+        "t": 9.84
+      },
+      {
+        "w": "with",
+        "t": 10.22
+      },
+      {
+        "w": "it,",
+        "t": 10.46
+      },
+      {
+        "w": "belt",
+        "t": 10.86
+      },
+      {
+        "w": "sensitive,",
+        "t": 11.06
+      },
+      {
+        "w": "tug",
+        "t": 12.12
+      },
+      {
+        "w": "fast,",
+        "t": 12.16
+      },
+      {
+        "w": "and",
+        "t": 12.7
+      },
+      {
+        "w": "that",
+        "t": 12.82
+      },
+      {
+        "w": "wheel",
+        "t": 12.96
+      },
+      {
+        "w": "lags",
+        "t": 13.2
+      },
+      {
+        "w": "behind.",
+        "t": 13.52
+      },
+      {
+        "w": "The",
+        "t": 14.48
+      },
+      {
+        "w": "lag",
+        "t": 14.56
+      },
+      {
+        "w": "swings",
+        "t": 14.76
+      },
+      {
+        "w": "a",
+        "t": 15.04
+      },
+      {
+        "w": "big",
+        "t": 15.26
+      },
+      {
+        "w": "paw",
+        "t": 15.4
+      },
+      {
+        "w": "into",
+        "t": 15.62
+      },
+      {
+        "w": "the",
+        "t": 15.88
+      },
+      {
+        "w": "spool's",
+        "t": 16.04
+      },
+      {
+        "w": "teeth.",
+        "t": 16.5
+      },
+      {
+        "w": "Vehicle",
+        "t": 17.48
+      },
+      {
+        "w": "sensitive,",
+        "t": 17.48
+      },
+      {
+        "w": "break",
+        "t": 18.38
+      },
+      {
+        "w": "hard",
+        "t": 18.6
+      },
+      {
+        "w": "or",
+        "t": 18.98
+      },
+      {
+        "w": "tilt,",
+        "t": 19.2
+      },
+      {
+        "w": "and",
+        "t": 19.44
+      },
+      {
+        "w": "a",
+        "t": 19.74
+      },
+      {
+        "w": "steel",
+        "t": 19.8
+      },
+      {
+        "w": "ball",
+        "t": 20.02
+      },
+      {
+        "w": "rolls.",
+        "t": 20.32
+      },
+      {
+        "w": "Its",
+        "t": 21.4
+      },
+      {
+        "w": "arm",
+        "t": 21.5
+      },
+      {
+        "w": "catches",
+        "t": 21.74
+      },
+      {
+        "w": "the",
+        "t": 22.12
+      },
+      {
+        "w": "wheel.",
+        "t": 22.4
+      },
+      {
+        "w": "Same",
+        "t": 23.28
+      },
+      {
+        "w": "lag,",
+        "t": 23.28
+      },
+      {
+        "w": "same",
+        "t": 23.54
+      },
+      {
+        "w": "lock.",
+        "t": 23.92
+      },
+      {
+        "w": "Ease",
+        "t": 24.74
+      },
+      {
+        "w": "off,",
+        "t": 24.92
+      },
+      {
+        "w": "and",
+        "t": 25.28
+      },
+      {
+        "w": "it",
+        "t": 25.32
+      },
+      {
+        "w": "lets",
+        "t": 25.44
+      },
+      {
+        "w": "go.",
+        "t": 25.56
+      },
+      {
+        "w": "Download",
+        "t": 25.86
+      },
+      {
+        "w": "Recall",
+        "t": 26.74
+      },
+      {
+        "w": "to",
+        "t": 27.1
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.92
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.64
+      },
+      {
+        "w": "lessons.",
+        "t": 29.02
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 213.02801513671875,
+    "right": 867.8200073242188,
+    "top": 341.5,
+    "bottom": 590.58
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 1.575,
+    "min_frame_diff": 0.0376,
+    "longest_static_run_frames": 20,
+    "max_frame_diff": 79.41,
+    "max_diff_at_s": 2.167
+  },
+  "luma_min_mean_max": [
+    21.8,
+    76.0,
+    124.7
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}
