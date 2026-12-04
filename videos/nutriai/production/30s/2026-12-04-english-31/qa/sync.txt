@@ -1,0 +1,35 @@
+Lentils are                  caption   0.17s  speech   0.00s  diff +0.17
+full of iron.                caption   0.73s  speech   0.74s  diff -0.01
+So why add                   caption   1.90s  speech   1.76s  diff +0.14
+a squeeze of lemon?          caption   2.47s  speech   2.16s  diff +0.31
+One cup of                   caption   3.83s  speech   3.84s  diff -0.01
+cooked lentils               caption   4.33s  speech   4.34s  diff -0.01
+has about 6.5 mg             caption   5.57s  speech   5.08s  diff +0.49
+of iron.                     caption   7.17s  speech   7.14s  diff +0.03
+That's over a third          caption   8.47s  speech   8.28s  diff +0.19
+of a day's iron.             caption   9.10s  speech   9.12s  diff -0.02
+Your body uses iron          caption  10.57s  speech  10.42s  diff +0.15
+to make hemoglobin,          caption  11.67s  speech  11.68s  diff -0.01
+which carries oxygen         caption  13.37s  speech  13.22s  diff +0.15
+in your blood.               caption  14.20s  speech  14.30s  diff -0.10
+But iron from plants         caption  15.63s  speech  15.64s  diff -0.01
+is harder for your body      caption  17.13s  speech  16.52s  diff +0.61
+to absorb.                   caption  18.07s  speech  18.08s  diff -0.01
+Foods rich in vitamin C,     caption  19.47s  speech  19.82s  diff -0.35
+like lemon or tomatoes,      caption  21.57s  speech  21.48s  diff +0.09
+increase                     caption  23.33s  speech  23.24s  diff +0.09
+iron absorption.             caption  23.73s  speech  23.54s  diff +0.19
+So give your lentils         caption  25.43s  speech  25.48s  diff -0.05
+a squeeze.                   caption  26.10s  speech  26.08s  diff +0.02
+Track your nutrition         caption  27.20s  speech  26.44s  diff +0.76
+with CalMeter                caption  27.83s  speech  27.78s  diff +0.05
+20 of 25 caption lines within ±0.25 s of the spoken word (base.en word timestamps)
+
+Voice-stem check (build/voice.wav, 10 ms RMS, speech = above -40 dBFS):
+  Foods rich in vitamin C, caption 19.47s  stem onset 19.54s (silence 19.00-19.54s)  diff -0.07
+  Track your nutrition     caption 27.20s  stem onset 27.24s (silence 26.90-27.24s)  diff -0.04
+  is harder for your body  caption 17.13s  stem onset 17.13s (silence 16.88-17.13s)  diff +0.00
+  has about 6.5 mg         caption  5.57s  stem onset  5.55s (silence 5.22-5.55s)  diff +0.02
+  a squeeze of lemon?      caption  2.47s  base.en word "a" 2.38s (the aligner matched "add" at 2.16s); voice-stem energy: "add" ends in a dip at 2.40s, /s/ 2.44-2.54s, /k/ closure 2.56-2.60s  diff +0.09
+Result: 25 of 25 caption lines within ±0.25 s (20 by base.en word timestamps, 4 by the voice-stem onset after a pause, 1 by the base.en word "a" plus stem energy).
+ASR artifacts behind the 5 flags: base.en stretched "has" back over the pause after "lentils" (stem silence 5.22-5.55 s), "is" over the pause after "plants" (silence 16.88-17.13 s) and "Track" over the silence before the CTA; it placed "Foods" 0.28 s after the stem onset following the pause before T4; and the aligner matched "a" to "add".

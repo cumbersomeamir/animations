@@ -1,0 +1,18 @@
+USDA SR28 ASCII (sr28asc.zip, sha256 8308fd1d…ee70a; same release as SR Legacy), rows for NDB 16070 Lentils, mature seeds, cooked, boiled, without salt. Extracted 2026-12-04.
+FOOD_DES:
+~16070~^~1600~^~Lentils, mature seeds, cooked, boiled, without salt~^~LENTILS,MATURE SEEDS,CKD,BLD,WO/SALT~^~~^~~^~Y~^~~^0^~~^6.25^3.47^8.37^4.07
+NUT_DATA (NDB~Nutr_No~Nutr_Val~Num_Data_Pts~Std_Error~...): 208 energy kcal, 255 water g, 203 protein g, 291 fibre g, 303 iron mg
+~16070~^~203~^9.02^23^0.191^~1~^~~^~~^~~^^^^^^^~~^12/1986^
+~16070~^~208~^116^0^^~4~^~NC~^~~^~~^^^^^^^~~^04/2007^
+~16070~^~255~^69.64^23^0.753^~1~^~~^~~^~~^^^^^^^~~^12/1986^
+~16070~^~291~^7.9^0^^~1~^~~^~~^~~^^^^^^^~~^12/1986^
+~16070~^~303~^3.33^20^0.239^~1~^~~^~~^~~^^^^^^^~~^12/1986^
+NUTR_DEF:
+~203~^~g~^~PROCNT~^~Protein~^~2~^~600~
+~208~^~kcal~^~ENERC_KCAL~^~Energy~^~0~^~300~
+~255~^~g~^~WATER~^~Water~^~2~^~100~
+~291~^~g~^~FIBTG~^~Fiber, total dietary~^~1~^~1200~
+~303~^~mg~^~FE~^~Iron, Fe~^~2~^~5400~
+WEIGHT:
+~16070~^1^1^~cup~^198^^
+~16070~^2^1^~tbsp~^12.3^^

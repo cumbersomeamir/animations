@@ -1,0 +1,161 @@
+{
+ "source": "FoodData_Central_sr_legacy_food_json_2021-10-28.zip (sha256 789240d42d51640b931782310403c415eb4aa03383d8f0a52f6315db80f96bc7), https://fdc.nal.usda.gov/download-datasets",
+ "extracted": "2026-12-04 (bulk file downloaded 2026-11-18)",
+ "foods": [
+  {
+   "fdcId": 167747,
+   "ndbNumber": 9152,
+   "description": "Lemon juice, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Vitamin C, total ascorbic acid": {
+     "amount": 38.7,
+     "unit": "mg",
+     "dataPoints": 8
+    },
+    "Protein": {
+     "amount": 0.35,
+     "unit": "g",
+     "dataPoints": 6
+    },
+    "Energy": {
+     "amount": 22.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Fiber, total dietary": {
+     "amount": 0.3,
+     "unit": "g",
+     "dataPoints": 6
+    },
+    "Iron, Fe": {
+     "amount": 0.08,
+     "unit": "mg",
+     "dataPoints": 4
+    },
+    "Water": {
+     "amount": 92.3,
+     "unit": "g",
+     "dataPoints": 6
+    }
+   },
+   "portions": [
+    {
+     "modifier": "wedge yields",
+     "gramWeight": 5.9
+    },
+    {
+     "modifier": "lemon yields",
+     "gramWeight": 48.0
+    },
+    {
+     "modifier": "cup",
+     "gramWeight": 244.0
+    },
+    {
+     "modifier": "fl oz",
+     "gramWeight": 30.5
+    }
+   ]
+  },
+  {
+   "fdcId": 172420,
+   "ndbNumber": 16069,
+   "description": "Lentils, raw",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Fiber, total dietary": {
+     "amount": 10.7,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Iron, Fe": {
+     "amount": 6.51,
+     "unit": "mg",
+     "dataPoints": 38
+    },
+    "Protein": {
+     "amount": 24.6,
+     "unit": "g",
+     "dataPoints": 56
+    },
+    "Energy": {
+     "amount": 352,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Vitamin C, total ascorbic acid": {
+     "amount": 4.5,
+     "unit": "mg",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 8.26,
+     "unit": "g",
+     "dataPoints": 55
+    }
+   },
+   "portions": [
+    {
+     "modifier": "tablespoon",
+     "gramWeight": 12.0
+    },
+    {
+     "modifier": "cup",
+     "gramWeight": 192.0
+    }
+   ]
+  },
+  {
+   "fdcId": 172421,
+   "ndbNumber": 16070,
+   "description": "Lentils, mature seeds, cooked, boiled, without salt",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy": {
+     "amount": 116,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Protein": {
+     "amount": 9.02,
+     "unit": "g",
+     "dataPoints": 23
+    },
+    "Fiber, total dietary": {
+     "amount": 7.9,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Iron, Fe": {
+     "amount": 3.33,
+     "unit": "mg",
+     "dataPoints": 20
+    },
+    "Vitamin C, total ascorbic acid": {
+     "amount": 1.5,
+     "unit": "mg",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 69.6,
+     "unit": "g",
+     "dataPoints": 23
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup",
+     "gramWeight": 198.0
+    },
+    {
+     "modifier": "tbsp",
+     "gramWeight": 12.3
+    }
+   ]
+  }
+ ]
+}

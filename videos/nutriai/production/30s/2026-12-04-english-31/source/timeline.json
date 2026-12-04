@@ -1,0 +1,369 @@
+{
+ "_doc": "CalMeter English 30 s english-31 (batch 31, 2026-12-04): lentils + lemon, 'ADD A SQUEEZE?'. The requested 'why a whole orange and its juice feel different to eat' (portions and fibre; cover: an orange split between segments and a glass) repeats Hindi-03 (orange segments, fibre, vitamin C) and the pomegranate episode's 'bottled juice has almost no fibre' line, so an unrelated subject was chosen (context/46): plant iron and vitamin C (USDA SR Legacy FDC 172421 lentils cooked 3.33 mg iron / 100 g, cup 198 g -> 6.6 mg = 37 % of the 18 mg US DV; MedlinePlus Iron in diet: iron from plants is harder to absorb, vitamin C foods such as citrus and tomatoes increase iron absorption, iron makes hemoglobin which carries oxygen). Squeeze hook (winner of two frame-0 candidates), cup + day jar, red blood cells, the absorption wall with vitamin C springboards, squeeze payoff; captions 80 px in y 280-460. 30 fps, 900 frames. Caption frames from take pauses (voice RMS) plus ASR word times.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 3.8
+  },
+  {
+   "id": "T2",
+   "at": 8.45
+  },
+  {
+   "id": "T5",
+   "at": 10.55
+  },
+  {
+   "id": "T3",
+   "at": 15.6
+  },
+  {
+   "id": "T4",
+   "at": 19.45
+  },
+  {
+   "id": "T6",
+   "at": 25.4
+  },
+  {
+   "id": "T9",
+   "at": 27.2
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 55,
+   "lines": [
+    [
+     "Lentils are",
+     5
+    ],
+    [
+     "full of iron.",
+     22
+    ]
+   ]
+  },
+  {
+   "in": 56,
+   "out": 104,
+   "lines": [
+    [
+     "So why add",
+     57
+    ],
+    [
+     "a squeeze of lemon?",
+     74
+    ]
+   ]
+  },
+  {
+   "in": 112,
+   "out": 163,
+   "lines": [
+    [
+     "One cup of",
+     115
+    ],
+    [
+     "cooked lentils",
+     130
+    ]
+   ]
+  },
+  {
+   "in": 164,
+   "out": 242,
+   "lines": [
+    [
+     "has about 6.5 mg",
+     167
+    ],
+    [
+     "of iron.",
+     215
+    ]
+   ]
+  },
+  {
+   "in": 251,
+   "out": 306,
+   "lines": [
+    [
+     "That's over a third",
+     254
+    ],
+    [
+     "of a day's iron.",
+     273
+    ]
+   ]
+  },
+  {
+   "in": 314,
+   "out": 394,
+   "lines": [
+    [
+     "Your body uses iron",
+     317
+    ],
+    [
+     "to make hemoglobin,",
+     350
+    ]
+   ]
+  },
+  {
+   "in": 398,
+   "out": 460,
+   "lines": [
+    [
+     "which carries oxygen",
+     401
+    ],
+    [
+     "in your blood.",
+     426
+    ]
+   ]
+  },
+  {
+   "in": 466,
+   "out": 512,
+   "lines": [
+    [
+     "But iron from plants",
+     469
+    ]
+   ]
+  },
+  {
+   "in": 513,
+   "out": 575,
+   "lines": [
+    [
+     "is harder for your body",
+     514
+    ],
+    [
+     "to absorb.",
+     542
+    ]
+   ]
+  },
+  {
+   "in": 582,
+   "out": 643,
+   "lines": [
+    [
+     "Foods rich in vitamin C,",
+     584
+    ]
+   ]
+  },
+  {
+   "in": 645,
+   "out": 697,
+   "lines": [
+    [
+     "like lemon or tomatoes,",
+     647
+    ]
+   ]
+  },
+  {
+   "in": 698,
+   "out": 756,
+   "lines": [
+    [
+     "increase",
+     700
+    ],
+    [
+     "iron absorption.",
+     712
+    ]
+   ]
+  },
+  {
+   "in": 760,
+   "out": 808,
+   "lines": [
+    [
+     "So give your lentils",
+     763
+    ],
+    [
+     "a squeeze.",
+     783
+    ]
+   ]
+  },
+  {
+   "in": 814,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     816
+    ],
+    [
+     "with CalMeter",
+     835
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "squeeze": 40,
+  "drops": 50,
+  "whipAB": 104,
+  "cup": 116,
+  "nug": 168,
+  "k65": 190,
+  "jar": 254,
+  "k13": 264,
+  "dive": 306,
+  "cells": 318,
+  "oxy": 401,
+  "whipCD": 462,
+  "wall": 469,
+  "hard": 514,
+  "boost": 584,
+  "partners": 647,
+  "more": 700,
+  "wipe": 752,
+  "squeeze2": 763,
+  "cta": 808,
+  "ctaWord": 846,
+  "sSqueeze": 40,
+  "sDrip": 52,
+  "sPatter": 118,
+  "sClack": 170,
+  "sTick65": 244,
+  "sTicks": 256,
+  "sTick13": 304,
+  "sChime": 430,
+  "sSlide": 516,
+  "sBoing": 600,
+  "sBoing2": 650,
+  "sPop": 704,
+  "sPour": 764,
+  "sBoing3": 866
+ },
+ "sfx": [
+  {
+   "ev": "sSqueeze",
+   "type": "juice",
+   "gain": -29
+  },
+  {
+   "ev": "sDrip",
+   "type": "juice",
+   "gain": -31
+  },
+  {
+   "ev": "whipAB",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sPatter",
+   "type": "patter",
+   "dur": 0.7,
+   "gain": -33
+  },
+  {
+   "ev": "sClack",
+   "type": "clack",
+   "dur": 0.6,
+   "gain": -34
+  },
+  {
+   "ev": "sTick65",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "sTicks",
+   "type": "ticks",
+   "dur": 0.5,
+   "gain": -34
+  },
+  {
+   "ev": "sTick13",
+   "type": "tick",
+   "gain": -28
+  },
+  {
+   "ev": "dive",
+   "type": "whoosh",
+   "dur": 0.6,
+   "gain": -28
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -32
+  },
+  {
+   "ev": "whipCD",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sSlide",
+   "type": "swish",
+   "dur": 0.5,
+   "gain": -33
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -31
+  },
+  {
+   "ev": "sBoing2",
+   "type": "boing",
+   "gain": -32
+  },
+  {
+   "ev": "sPop",
+   "type": "pop",
+   "gain": -30
+  },
+  {
+   "ev": "wipe",
+   "type": "swish",
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "ev": "sPour",
+   "type": "juice",
+   "gain": -30
+  },
+  {
+   "ev": "cta",
+   "type": "swish",
+   "dur": 0.7,
+   "gain": -26
+  },
+  {
+   "ev": "sBoing3",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "no foley lands on a spoken number: the nugget clacks come before 'six and a half', the ticks after 'iron.' and after 'a day's iron.'"
+}

@@ -1,0 +1,21 @@
+T0.wav Lentils are full of iron, so why add a squeeze of lemon?
+    [('Lentils', 0.0, 0.38), ('are', 0.38, 0.58), ('full', 0.58, 0.78), ('of', 0.78, 0.92), ('iron,', 0.92, 1.28), ('so', 1.64, 1.82), ('why', 1.82, 2.0), ('add', 2.0, 2.22), ('a', 2.22, 2.28), ('squeeze', 2.28, 2.5), ('of', 2.5, 2.74), ('lemon?', 2.74, 2.96)]
+T1.wav One cup of cooked lentils has about six and a half milligrams of iron.
+    [('One', 0.0, 0.14), ('cup', 0.14, 0.38), ('of', 0.38, 0.54), ('cooked', 0.54, 0.72), ('lentils', 0.72, 1.36), ('has', 1.36, 1.78), ('about', 1.78, 1.96), ('six', 1.96, 2.32), ('and', 2.32, 2.54), ('a', 2.54, 2.58), ('half', 2.58, 2.8), ('milligrams', 2.8, 3.36), ('of', 3.36, 3.5), ('iron.', 3.5, 3.86)]
+T2.wav That's over a third of a day's iron.
+    [("That's", 0.0, 0.22), ('over', 0.22, 0.34), ('a', 0.34, 0.44), ('third', 0.44, 0.64), ('of', 0.64, 0.8), ('a', 0.8, 0.86), ("day's", 0.86, 1.14), ('iron.', 1.14, 1.38)]
+T3.wav But iron from plants is harder for your body to absorb.
+    [('But', 0.0, 0.08), ('iron', 0.08, 0.32), ('from', 0.32, 0.62), ('plants', 0.62, 1.0), ('is', 1.0, 1.58), ('harder', 1.58, 1.86), ('for', 1.86, 2.12), ('your', 2.12, 2.22), ('body', 2.22, 2.46), ('to', 2.46, 2.74), ('absorb.', 2.74, 2.94)]
+T4.wav Foods rich in vitamin C, like lemon or tomatoes, increase iron absorption.
+    [('Foods', 0.0, 0.24), ('rich', 0.24, 0.56), ('in', 0.56, 0.84), ('vitamin', 0.84, 1.1), ('C,', 1.1, 1.64), ('like', 2.16, 2.2), ('lemon', 2.2, 2.52), ('or', 2.52, 2.82), ('tomatoes,', 2.82, 3.18), ('increase', 3.74, 4.04), ('iron', 4.04, 4.62), ('absorption.', 4.62, 5.02)]
+T5.wav Your body uses iron to make hemoglobin, which carries oxygen in your blood.
+    [('Your', 0.0, 0.12), ('body', 0.12, 0.38), ('uses', 0.38, 0.68), ('iron', 0.68, 1.1), ('to', 1.1, 1.4), ('make', 1.4, 1.52), ('hemoglobin,', 1.52, 2.22), ('which', 2.76, 2.86), ('carries', 2.86, 3.12), ('oxygen', 3.12, 3.54), ('in', 3.54, 4.0), ('your', 4.0, 4.1), ('blood.', 4.1, 4.32)]
+T6.wav So give your lentils a squeeze.
+    [('So', 0.0, 0.12), ('give', 0.12, 0.24), ('your', 0.24, 0.34), ('lentils', 0.34, 0.7), ('a', 0.7, 0.8), ('squeeze.', 0.8, 1.04)]
+T0.wav Lentils are full of iron, so why add a squeeze of lemon?
+T1.wav One cup of cooked lentils has about six and a half milligrams of iron.
+T2.wav That's over a third of a day's iron.
+T3.wav But iron from plants is harder for your body to absorb.
+T4.wav Foods rich in vitamin C, like lemon or tomatoes, increase iron absorption.
+T5.wav Your body uses iron to make hemoglobin, which carries oxygen in your blood.
+T6.wav So give your lentils a squeeze.

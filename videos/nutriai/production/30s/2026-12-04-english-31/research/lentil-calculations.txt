@@ -1,0 +1,10 @@
+Lentils and iron: calculations (2026-12-04). Inputs: USDA SR Legacy FDC 172421 / NDB 16070 "Lentils, mature seeds, cooked, boiled, without salt" (research/fdc-172421-lentils-key-values.json, research/sr28-lentil-rows.txt); US Daily Value for iron 18 mg (21 CFR 101.9(c)(8)(iv), research/ecfr-21cfr101.9-iron-daily-value-2026-11-30.txt).
+
+Iron, cooked lentils           3.33 mg / 100 g (n 20, std error 0.239)
+One cup, cooked                198 g (SR28 WEIGHT, FDC portion "cup")
+Iron in one cup                3.33 x 1.98 = 6.59 mg -> spoken "about six and a half milligrams", caption "about 6.5 mg" (rounded down; 1.4 % under the computed value)
+Share of the Daily Value       6.59 / 18 = 36.6 % -> "over a third of a day's iron" (a third = 33.3 %); with the rounded 6.5 mg: 36.1 %
+Drawn to scale                 1 nugget = 1 mg: 6.5 nuggets fly from the cup into a day card of 18 sockets (6.5 / 18 = 36 %); the first 6 sockets (two columns of three, exactly 1/3) are outlined for "over a third"
+Cross-checks (not spoken)      raw lentils FDC 172420: 6.51 mg iron / 100 g (n 38); lemon juice, raw FDC 167747: 38.7 mg vitamin C / 100 g (n 8)
+Not quantified                 the absorption scene (nuggets sliding back at the wall, more crossing once the lemon and tomato arrive) is an illustration; MedlinePlus states the direction ("harder to absorb", "increase iron absorption") and the video gives no percentage.
+Caveats                        USDA averages; a day's iron is the label Daily Value (18 mg), not an individual requirement.
