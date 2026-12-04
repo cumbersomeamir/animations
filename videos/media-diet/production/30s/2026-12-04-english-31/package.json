@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english31-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: how UC Berkeley makes cement clinker in about 20 seconds — microwaves drive charge to the tips of carbon fibres, the sparks merge into ~2,400 °C plasma that melts the raw meal (Nature, 3 Dec 2026 issue)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}

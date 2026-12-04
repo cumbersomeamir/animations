@@ -612,3 +612,11 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english30-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
 - Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored) and are symlinked;
   a disk wipe would need the install steps in that README. Earlier outputs untouched.
+
+## Checkpoint 2026-12-04 — english-31 / batch 31 (authorised 4 Dec; topic + sources recorded; rendering on disk)
+- Start state: container restarted, disk intact (checkout at remote tip 0b22de6; batch 30 complete; dependencies present); nothing
+  rendering. Dependencies symlinked from episode 29.
+- Candidates: UC Berkeley microwave carbon-plasma cement (Nature issue 3 Dec 2026; release 30 Nov) → chosen; NbP nanoribbons (online 25 Nov;
+  chip-adjacent) and out-of-scope items rejected. Record context/46; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: A (fibre-tip plasma macro) vs B (lab microwave), hook "CEMENT IN / 20 SECONDS?", 160-px grid → A.
+- Script 69 words / 26.9 s (Whisper-exact). Next: render, spike scan, build, QA, push.

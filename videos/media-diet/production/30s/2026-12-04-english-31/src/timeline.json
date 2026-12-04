@@ -1,0 +1,193 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "Cement in twenty seconds?",
+   "cues": [
+    [
+     "CEMENT IN",
+     "20 SECONDS?"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 1.85,
+   "say": "Berkeley engineers did it, in a lab microwave.",
+   "cues": [
+    [
+     "Berkeley engineers did it,",
+     "in a lab microwave."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 4.96,
+   "say": "Kilns take an hour at 1,450 degrees.",
+   "cues": [
+    [
+     "Kilns take an hour",
+     "at 1,450 degrees."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 8.7,
+   "say": "The trick: hair-thin carbon fibers in the powder.",
+   "cues": [
+    [
+     "The trick: hair-thin",
+     "carbon fibers in the powder."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 11.57,
+   "say": "Microwaves drive charge to the fiber tips. Sparks merge into plasma.",
+   "cues": [
+    [
+     "Microwaves drive charge",
+     "to the fiber tips."
+    ],
+    [
+     "Sparks merge into plasma."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 16.46,
+   "say": "At 2,400 degrees it melts, and is clinker in 20 seconds.",
+   "cues": [
+    [
+     "At 2,400 degrees it melts,",
+     "and is clinker in 20 seconds."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 21.29,
+   "say": "With recycled concrete and clean power, emissions fall about 90 percent.",
+   "cues": [
+    [
+     "With recycled concrete and clean power,",
+     "emissions fall about 90 percent."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 26.24,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 1.77,
+   "beat": "frame 0 / thumbnail (winning candidate)"
+  },
+  {
+   "id": "S2",
+   "in": 1.77,
+   "out": 4.88,
+   "beat": "generic lab microwave; the crucible inside glows at \"microwave\"; \"clinker in a lab microwave\" + Nature / UC Berkeley chip"
+  },
+  {
+   "id": "S3",
+   "in": 4.88,
+   "out": 8.62,
+   "beat": "rotary kiln turning, flame at the low end; \"kiln: ~1 hour at 1,450 °C\" + \"< 30% melts\" chip"
+  },
+  {
+   "id": "S4",
+   "in": 8.62,
+   "out": 11.49,
+   "beat": "macro powder bed with hair-thin carbon fibres, tips glinting; \"carbon fibers ≈ 1/10 of a hair\" + 7.5 µm chip"
+  },
+  {
+   "id": "S5",
+   "in": 11.49,
+   "out": 14.35,
+   "beat": "one fibre: microwave wavefronts sweep past, charges slide to the tip and pile up; the tip starts to glow; \"charge piles up at the tips\""
+  },
+  {
+   "id": "S6",
+   "in": 14.35,
+   "out": 16.38,
+   "beat": "tips across the bed spark; sparks merge into one violet-white plasma; \"sparks → plasma\""
+  },
+  {
+   "id": "S7",
+   "in": 16.38,
+   "out": 21.21,
+   "beat": "proof: thermometer rises past the kiln's 1,450 °C to 2,400 °C; grains melt into glowing droplets; a timer runs to 20 s as droplets cool to grey clinker; \"≈ 2,400 °C · clinker within 20 s\""
+  },
+  {
+   "id": "S8",
+   "in": 21.21,
+   "out": 26.16,
+   "beat": "payoff: CO2 bars — kiln cement 100 vs plasma route ≈ 10 with recycled concrete + wind; \"≈ 90% less CO₂\" + condition chip"
+  },
+  {
+   "id": "S9",
+   "in": 26.16,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "lab": 3.63,
+  "microwave": 3.95,
+  "hour": 5.94,
+  "t1450": 6.46,
+  "hair": 9.5,
+  "fibers": 10.22,
+  "charge": 12.75,
+  "tips": 13.79,
+  "sparks": 14.67,
+  "plasma": 15.63,
+  "t2400": 16.74,
+  "melts": 18.62,
+  "clinker": 19.68,
+  "s20": 20.24,
+  "recycled": 21.51,
+  "clean": 22.93,
+  "emissions": 24.03,
+  "ninety": 25.09,
+  "sign": 26.4
+ }
+}
