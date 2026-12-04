@@ -1,0 +1,487 @@
+{
+ "l1": {
+  "script": "Must you say why you want it?",
+  "heard": "Must you say why you want it?",
+  "wer": 0.0,
+  "words": [
+   [
+    "Must",
+    0.0,
+    0.24
+   ],
+   [
+    "you",
+    0.24,
+    0.4
+   ],
+   [
+    "say",
+    0.4,
+    0.58
+   ],
+   [
+    "why",
+    0.58,
+    0.76
+   ],
+   [
+    "you",
+    0.76,
+    1.0
+   ],
+   [
+    "want",
+    1.0,
+    1.12
+   ],
+   [
+    "it?",
+    1.12,
+    1.28
+   ]
+  ]
+ },
+ "l2": {
+  "script": "You file an R.T.I. request, and the office asks why.",
+  "heard": "You file an RTI request and the office asks why.",
+  "wer": 0.0,
+  "words": [
+   [
+    "You",
+    0.0,
+    0.24
+   ],
+   [
+    "file",
+    0.24,
+    0.44
+   ],
+   [
+    "an",
+    0.44,
+    0.62
+   ],
+   [
+    "RTI",
+    0.62,
+    1.3
+   ],
+   [
+    "request",
+    1.3,
+    2.02
+   ],
+   [
+    "and",
+    2.02,
+    2.3
+   ],
+   [
+    "the",
+    2.3,
+    2.48
+   ],
+   [
+    "office",
+    2.48,
+    2.68
+   ],
+   [
+    "asks",
+    2.68,
+    3.02
+   ],
+   [
+    "why.",
+    3.02,
+    3.36
+   ]
+  ]
+ },
+ "l3": {
+  "script": "The Right to Information Act says:",
+  "heard": "The Right to Information Act says.",
+  "wer": 0.0,
+  "words": [
+   [
+    "The",
+    0.0,
+    0.22
+   ],
+   [
+    "Right",
+    0.22,
+    0.38
+   ],
+   [
+    "to",
+    0.38,
+    0.58
+   ],
+   [
+    "Information",
+    0.58,
+    1.0
+   ],
+   [
+    "Act",
+    1.0,
+    1.26
+   ],
+   [
+    "says.",
+    1.26,
+    1.52
+   ]
+  ]
+ },
+ "l4": {
+  "script": "you don't have to give any reason,",
+  "heard": "You don't have to give any reason.",
+  "wer": 0.0,
+  "words": [
+   [
+    "You",
+    0.0,
+    0.14
+   ],
+   [
+    "don't",
+    0.14,
+    0.36
+   ],
+   [
+    "have",
+    0.36,
+    0.56
+   ],
+   [
+    "to",
+    0.56,
+    0.72
+   ],
+   [
+    "give",
+    0.72,
+    0.84
+   ],
+   [
+    "any",
+    0.84,
+    1.04
+   ],
+   [
+    "reason.",
+    1.04,
+    1.36
+   ]
+  ]
+ },
+ "l5": {
+  "script": "or personal details, other than how to contact you.",
+  "heard": "or personal details other than how to contact you.",
+  "wer": 0.0,
+  "words": [
+   [
+    "or",
+    0.0,
+    0.32
+   ],
+   [
+    "personal",
+    0.32,
+    0.66
+   ],
+   [
+    "details",
+    0.66,
+    1.3
+   ],
+   [
+    "other",
+    1.3,
+    1.78
+   ],
+   [
+    "than",
+    1.78,
+    1.9
+   ],
+   [
+    "how",
+    1.9,
+    2.08
+   ],
+   [
+    "to",
+    2.08,
+    2.34
+   ],
+   [
+    "contact",
+    2.34,
+    2.68
+   ],
+   [
+    "you.",
+    2.68,
+    2.9
+   ]
+  ]
+ },
+ "l6": {
+  "script": "They must decide within thirty days,",
+  "heard": "They must decide within 30 days.",
+  "wer": 0.0,
+  "words": [
+   [
+    "They",
+    0.0,
+    0.16
+   ],
+   [
+    "must",
+    0.16,
+    0.4
+   ],
+   [
+    "decide",
+    0.4,
+    0.78
+   ],
+   [
+    "within",
+    0.78,
+    1.04
+   ],
+   [
+    "30",
+    1.04,
+    1.34
+   ],
+   [
+    "days.",
+    1.34,
+    1.68
+   ]
+  ]
+ },
+ "l7": {
+  "script": "or forty-eight hours, if a life or liberty is at stake.",
+  "heard": "or 48 hours if a life or liberty is at stake.",
+  "wer": 0.0,
+  "words": [
+   [
+    "or",
+    0.0,
+    0.32
+   ],
+   [
+    "48",
+    0.32,
+    0.66
+   ],
+   [
+    "hours",
+    0.66,
+    1.18
+   ],
+   [
+    "if",
+    1.18,
+    1.58
+   ],
+   [
+    "a",
+    1.58,
+    1.76
+   ],
+   [
+    "life",
+    1.76,
+    1.96
+   ],
+   [
+    "or",
+    1.96,
+    2.2
+   ],
+   [
+    "liberty",
+    2.2,
+    2.44
+   ],
+   [
+    "is",
+    2.44,
+    2.7
+   ],
+   [
+    "at",
+    2.7,
+    2.9
+   ],
+   [
+    "stake.",
+    2.9,
+    3.14
+   ]
+  ]
+ },
+ "l8": {
+  "script": "No answer in time is a refusal. Appeal within thirty days.",
+  "heard": "No answer in time is a refusal. Appeal within 30 days.",
+  "wer": 0.0,
+  "words": [
+   [
+    "No",
+    0.0,
+    0.34
+   ],
+   [
+    "answer",
+    0.34,
+    0.64
+   ],
+   [
+    "in",
+    0.64,
+    0.9
+   ],
+   [
+    "time",
+    0.9,
+    1.12
+   ],
+   [
+    "is",
+    1.12,
+    1.32
+   ],
+   [
+    "a",
+    1.32,
+    1.52
+   ],
+   [
+    "refusal.",
+    1.52,
+    1.9
+   ],
+   [
+    "Appeal",
+    2.4,
+    2.8
+   ],
+   [
+    "within",
+    2.8,
+    3.06
+   ],
+   [
+    "30",
+    3.06,
+    3.36
+   ],
+   [
+    "days.",
+    3.36,
+    3.72
+   ]
+  ]
+ },
+ "l9": {
+  "script": "Asked why? Skip it, and keep your filing receipt.",
+  "heard": "Asked why, skip it and keep your filing receipt.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Asked",
+    0.0,
+    0.48
+   ],
+   [
+    "why,",
+    0.48,
+    0.7
+   ],
+   [
+    "skip",
+    1.0,
+    1.12
+   ],
+   [
+    "it",
+    1.12,
+    1.36
+   ],
+   [
+    "and",
+    1.36,
+    1.52
+   ],
+   [
+    "keep",
+    1.52,
+    1.68
+   ],
+   [
+    "your",
+    1.68,
+    1.92
+   ],
+   [
+    "filing",
+    1.92,
+    2.2
+   ],
+   [
+    "receipt.",
+    2.2,
+    2.58
+   ]
+  ]
+ },
+ "l10": {
+  "script": "Follow Courtlens for everyday Indian law explained.",
+  "heard": "Follow Courtlands for everyday Indian law explained.",
+  "wer": 0.143,
+  "words": [
+   [
+    "Follow",
+    0.0,
+    0.44
+   ],
+   [
+    "Courtlands",
+    0.44,
+    0.92
+   ],
+   [
+    "for",
+    0.92,
+    1.24
+   ],
+   [
+    "everyday",
+    1.24,
+    1.68
+   ],
+   [
+    "Indian",
+    1.68,
+    2.04
+   ],
+   [
+    "law",
+    2.04,
+    2.32
+   ],
+   [
+    "explained.",
+    2.32,
+    2.92
+   ]
+  ]
+ }
+}

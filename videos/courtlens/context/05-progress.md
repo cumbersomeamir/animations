@@ -4,6 +4,62 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-04 (english-31, batch 31): "Must you say why?": RTI without a reason
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at 7be34ee
+  - **no batch-31 folder or file locally or remotely**; no render active; disk 25 GB free
+- **Topic:** the proposed landlord water cut-off **repeats episode 11** (TN Act s.20 essential supplies, water listed).
+  Replaced by the RTI Act (s.6(2) no reason; s.7 time limits; s.19 appeal). Record:
+  `context/episodes/2026-12-04-english31-rti-no-reason.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail are committed.
+
+### Verified facts (details: `production/30s/2026-12-04-english-31/notes/LEGAL-SOURCES.md`)
+- **RTI Act 2005** (Gazette text via PRS; GoI consolidated copy, Ministry of Heavy Industries, 17 May 2021):
+  - s.6(2) no reason or personal details beyond contact
+  - s.7(1) 30 days; 48 h for life or liberty
+  - s.7(2) deemed refusal
+  - s.19(1) first appeal within 30 days
+  - s.7(5) BPL fee exemption (notes)
+- The 2019 amendment (ss.13, 16, 27) and the DPDP Act s.44(3) (s.8(1)(j)) don't touch these sections.
+- The RTI portal reset the connection; the fee rules were not read.
+
+### Creative decisions
+- **Thumbnail A/B:**
+  - **B won:** a navy counter window with a white "WHY?" bubble and an RTI slip (subject RMS contrast 0.444 vs
+    0.256; dark silhouette 1942 vs 1271).
+  - A (the form with a WHY? stamp) had a weak figure–ground, and its stamp hid the REASON label.
+  - Only B is exported. The grid is in scratch at
+    `/tmp/claude-0/-home-user-animations/26c71293-3026-5150-a819-735137bad454/scratchpad/cand31/grid160_x3.png`.
+- **Opening payoff:** the slip slides under the glass, then the bubble punches "WHY?" on "asks why".
+- **Beats:**
+  - INDIA · RTI ACT 2005 / RIGHT TO INFORMATION stamp
+  - form: REASON / AGE / JOB struck, ADDRESS kept (NO REASON NEEDED)
+  - 30-day ring → red 48h life-or-liberty ring (30 DAYS → 48 HOURS)
+  - hourglass → REFUSED → appeal climbs to SENIOR OFFICER (APPEAL IN 30 DAYS)
+  - form "— not required —" plus a FILED receipt (KEEP THE RECEIPT)
+  - unchanged CTA
+- **Narration:** trimmed from 28.1 s to 25.3 s of speech. Mix gain 6.7 dB (the pre-render mix measured −16.8 LUFS at
+  5.9 dB).
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-04-english-31/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand31 candA.png; VARIANT=B node render.cjs thumb $S/cand31 candB.png
+node render.cjs thumb .. courtlens-30s-english31-01-thumbnail.png      # = B (default)
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build31 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english31-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english31-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english31-01.mp4 ../courtlens-30s-english31-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Next
+- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+
 ## Round 2026-12-03 (english-30, batch 30): "Stolen? Your loss?": online-fraud liability (RBI)
 
 ### Status

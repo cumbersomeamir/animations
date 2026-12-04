@@ -1,0 +1,178 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l1",
+   "start": 0.05
+  },
+  {
+   "id": "l2",
+   "start": 1.65
+  },
+  {
+   "id": "l3",
+   "start": 5.4
+  },
+  {
+   "id": "l4",
+   "start": 7.25
+  },
+  {
+   "id": "l5",
+   "start": 8.95
+  },
+  {
+   "id": "l6",
+   "start": 12.15
+  },
+  {
+   "id": "l7",
+   "start": 14.15
+  },
+  {
+   "id": "l8",
+   "start": 17.6
+  },
+  {
+   "id": "l9",
+   "start": 22.0
+  },
+  {
+   "id": "l10",
+   "start": 26.95
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 1.6,
+   "text": "MUST YOU SAY WHY?",
+   "hl": [
+    "WHY?"
+   ],
+   "hook": true,
+   "big": true
+  },
+  {
+   "start": 1.6,
+   "end": 5.25,
+   "text": "You file an RTI request, and the office asks why.",
+   "hl": [
+    "asks",
+    "why."
+   ]
+  },
+  {
+   "start": 5.25,
+   "end": 7.1,
+   "text": "The Right to Information Act says:",
+   "hl": [
+    "Right",
+    "to",
+    "Information"
+   ]
+  },
+  {
+   "start": 7.1,
+   "end": 8.85,
+   "text": "you don't have to give any reason,",
+   "hl": [
+    "any",
+    "reason,"
+   ]
+  },
+  {
+   "start": 8.85,
+   "end": 12.0,
+   "text": "or personal details, other than how to contact you.",
+   "hl": [
+    "personal",
+    "details,"
+   ]
+  },
+  {
+   "start": 12.0,
+   "end": 14.05,
+   "text": "They must decide within 30 days,",
+   "hl": [
+    "30",
+    "days,"
+   ]
+  },
+  {
+   "start": 14.05,
+   "end": 17.45,
+   "text": "or 48 hours, if a life or liberty is at stake.",
+   "hl": [
+    "48",
+    "hours,"
+   ]
+  },
+  {
+   "start": 17.45,
+   "end": 19.85,
+   "text": "No answer in time is a refusal.",
+   "hl": [
+    "refusal."
+   ]
+  },
+  {
+   "start": 19.85,
+   "end": 21.85,
+   "text": "Appeal within 30 days.",
+   "hl": [
+    "Appeal"
+   ]
+  },
+  {
+   "start": 21.85,
+   "end": 26.75,
+   "text": "Asked why? Skip it, and keep your filing receipt.",
+   "hl": [
+    "filing",
+    "receipt."
+   ]
+  },
+  {
+   "start": 26.75,
+   "end": 30.0,
+   "text": "Follow Courtlens for everyday Indian law, explained.",
+   "hl": [
+    "Courtlens"
+   ]
+  }
+ ],
+ "events": {
+  "v2c": 1.6,
+  "pen": 2.3,
+  "whyHit": 4.6,
+  "v3": 5.25,
+  "stamp": 5.5,
+  "v4": 7.1,
+  "strikeReason": 8.3,
+  "strikeAge": 9.6,
+  "strikeJob": 10.0,
+  "keepAddr": 11.3,
+  "reasonLab": 8.6,
+  "v5": 12.0,
+  "ring30": 12.3,
+  "lab30": 13.4,
+  "fast": 14.3,
+  "lab48": 15.9,
+  "v6": 17.45,
+  "sand": 17.6,
+  "refused": 19.1,
+  "climb": 20.0,
+  "appealLab": 20.5,
+  "v7": 21.85,
+  "blank": 22.9,
+  "receipt": 23.6,
+  "rcptOk": 24.4,
+  "rcptLab": 24.6,
+  "v9": 26.75
+ }
+}
