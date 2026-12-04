@@ -1,0 +1,49 @@
+{
+ "sfx_cues": [
+  [
+   0.78,
+   "wallet snap shuts (short and low: it lands on \"tube\"; checked with ASR on the export)"
+  ],
+  [
+   2.1,
+   "to the bike shop (after \"wallet\", before \"A Seattle\")"
+  ],
+  [
+   5.47,
+   "to the hole check (between lines)"
+  ],
+  [
+   9.12,
+   "tube lands on the bench (between lines)"
+  ],
+  [
+   12.45,
+   "strips slide together (between lines)"
+  ],
+  [
+   16.15,
+   "shop scene lands (between lines)"
+  ],
+  [
+   20.82,
+   "wallet grid appears (between lines)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.26",
+  "input_tp": "-3.10",
+  "input_lra": "4.20",
+  "input_thresh": "-27.74",
+  "output_i": "-15.38",
+  "output_tp": "-1.50",
+  "output_lra": "4.00",
+  "output_thresh": "-25.82",
+  "normalization_type": "dynamic",
+  "target_offset": "0.38"
+ }
+}

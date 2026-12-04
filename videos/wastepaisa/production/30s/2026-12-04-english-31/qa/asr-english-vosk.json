@@ -1,0 +1,119 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english31-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.925,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Can an old bike tube become a wallet?",
+   "heard": "can an old bike to become a wallet",
+   "word_acc": 0.875,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 2.02,
+   "heard_off": 2.01,
+   "missed": [
+    [
+     "tube"
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "ref": "A Seattle maker collects used tubes from bike shops.",
+   "heard": "a seattle maker collects use tubes from bike shops",
+   "word_acc": 0.889,
+   "plan_on": 2.34,
+   "heard_on": 2.37,
+   "plan_off": 5.388,
+   "heard_off": 5.37,
+   "missed": [
+    [
+     "used"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "Each is checked for holes; punctures and glue are removed.",
+   "heard": "each is checked for holes punctures and glue are removed",
+   "word_acc": 1.0,
+   "plan_on": 5.72,
+   "heard_on": 5.72,
+   "plan_off": 9.027,
+   "heard_off": 9.02,
+   "missed": []
+  },
+  {
+   "id": "L4",
+   "ref": "Then tubes are split open, washed and cut to size.",
+   "heard": "then tubes are split open washed and cut to size",
+   "word_acc": 1.0,
+   "plan_on": 9.35,
+   "heard_on": 9.32,
+   "plan_off": 12.373,
+   "heard_off": 12.38,
+   "missed": []
+  },
+  {
+   "id": "L5",
+   "ref": "They're stitched into slim wallets that list at twenty-five dollars.",
+   "heard": "they are stitched into slim wallet that list at twenty five dollars",
+   "word_acc": 0.818,
+   "plan_on": 12.69,
+   "heard_on": 12.66,
+   "plan_off": 16.071,
+   "heard_off": 16.08,
+   "missed": [
+    [
+     "they're"
+    ],
+    [
+     "wallets"
+    ]
+   ]
+  },
+  {
+   "id": "L6",
+   "ref": "Say a shop pays three hundred fifty rupees each to resell at six hundred.",
+   "heard": "say a sharp pays three hundred and fifty rupees each to resell at six hundred",
+   "word_acc": 0.929,
+   "plan_on": 16.4,
+   "heard_on": 16.4,
+   "plan_off": 20.738,
+   "heard_off": 20.75,
+   "missed": [
+    [
+     "shop"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "Twenty make seven thousand rupees; after costs and labor, about twenty-five hundred is left.",
+   "heard": "twenty make seven thousand rupees after costs and labor about twenty five hundred is left",
+   "word_acc": 1.0,
+   "plan_on": 21.06,
+   "heard_on": 21.06,
+   "plan_off": 26.851,
+   "heard_off": 26.82,
+   "missed": []
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+English intelligibility and timing evidence: wastepaisa-30s-english31-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 0.88 | onset plan 0.10 heard 0.09 | offset plan 2.02 heard 2.01 | heard: can an old bike to become a wallet
+   L2 word acc 0.89 | onset plan 2.34 heard 2.37 | offset plan 5.39 heard 5.37 | heard: a seattle maker collects use tubes from bike shops
+   L3 word acc 1.00 | onset plan 5.72 heard 5.72 | offset plan 9.03 heard 9.02 | heard: each is checked for holes punctures and glue are removed
+   L4 word acc 1.00 | onset plan 9.35 heard 9.32 | offset plan 12.37 heard 12.38 | heard: then tubes are split open washed and cut to size
+   L5 word acc 0.82 | onset plan 12.69 heard 12.66 | offset plan 16.07 heard 16.08 | heard: they are stitched into slim wallet that list at twenty five dollars
+   L6 word acc 0.93 | onset plan 16.40 heard 16.40 | offset plan 20.74 heard 20.75 | heard: say a sharp pays three hundred and fifty rupees each to resell at six hundred
+   L7 word acc 1.00 | onset plan 21.06 heard 21.06 | offset plan 26.85 heard 26.82 | heard: twenty make seven thousand rupees after costs and labor about twenty five hundred is left
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.925; every onset and offset within 0.03 s of plan. Full record in qa/asr-english-vosk.json.
+   Misses: "tube" -> "to", "used" -> "use" (the -d runs into "tubes"), "shop" -> "sharp", "wallets" -> "wallet"; "they're" is heard as
+   "they are" (same words, scored as a miss); the brand is out of vocabulary. The same four misses already appear when Vosk reads the
+   clean narration WAVs with no music or SFX, so they come from the lgraph model, not the mix. Whisper hears all of them correctly.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   Can an old bike tube become a wallet? A Seattle maker collects used tubes from bike shops. Each is checked for holes, punctures and glue are removed. Then tubes are split open, washed and cut to size. They're stitched into slim wallets that list at $25. Say a shop pays 350 rupees each to resell at 600. 20 makes 7,000 rupees. After costs and labor, about 2,500 is left. Join Waste Pisa and put your scrap to use.
+   Differences: "Twenty make" -> "20 makes", and the brand spelling. Every other word matches the script.
+
+3) Draft-stage fixes found by ASR on the narration WAVs:
+   "slit open" was heard as "slid open" (Vosk) -> reworded "split open" (also matches the cover's "split tube");
+   the money lines were tightened to fit before 26.85 s: "Say a shop buys 20 at ₹350 to resell at ₹600" -> "Say a shop pays ₹350 each to
+   resell at ₹600"; "That's ₹7,000. After tubes, thread and labour …" -> "Twenty make ₹7,000; after costs and labour, about ₹2,500 is left"
+   (spoken "twenty-five hundred"); "Each tube is checked" -> "Each is checked".
+
+4) Levels (qa/loudness.txt, qa/clipping.txt): -15.0 LUFS integrated, true peak -1.5 dBFS, LRA 3.8 LU, sample peak -1.50 dBFS,
+   flat factor 0 (no clipped runs). The wallet snap (0.78 s) is a short, low cap click on "tube"; the other cues (whooshes, bench tap,
+   shop thud, pops) sit between lines (audio/cues.json). The 14.0 s wallet snap in the stitching scene is visual only (it falls on speech).

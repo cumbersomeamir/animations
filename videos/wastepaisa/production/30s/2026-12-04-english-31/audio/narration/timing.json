@@ -1,0 +1,77 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 27.293,
+  "words": 75,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Can an old bike tube become a wallet?",
+      "start": 0.1,
+      "phonemes": "kæn ɐn ˈoʊld bˈaɪk tˈuːb bɪkˌʌm ɐ wˈɔlɪt?",
+      "duration": 1.92,
+      "end": 2.02
+    },
+    {
+      "id": "L2",
+      "text": "A Seattle maker collects used tubes from bike shops.",
+      "start": 2.34,
+      "phonemes": "ɐ siːˈæɾəl mˈeɪkɚ kəlˈɛkts jˈuːzd tˈuːbz fɹʌm bˈaɪk ʃˈɑːps.",
+      "duration": 3.048,
+      "end": 5.388
+    },
+    {
+      "id": "L3",
+      "text": "Each is checked for holes; punctures and glue are removed.",
+      "start": 5.72,
+      "phonemes": "ˈiːtʃ ɪz tʃˈɛkt fɔːɹ hˈoʊlz; pˈʌŋktʃɚz ænd ɡlˈuː ɑːɹ ɹᵻmˈuːvd.",
+      "duration": 3.307,
+      "end": 9.027
+    },
+    {
+      "id": "L4",
+      "text": "Then tubes are split open, washed and cut to size.",
+      "start": 9.35,
+      "phonemes": "ðˈɛn tˈuːbz ɑːɹ splˈɪt ˈoʊpən, wˈɑːʃt ænd kˈʌt tə sˈaɪz.",
+      "duration": 3.023,
+      "end": 12.373
+    },
+    {
+      "id": "L5",
+      "text": "They're stitched into slim wallets that list at $25.",
+      "tts": "They're stitched into slim wallets that list at twenty-five dollars.",
+      "start": 12.69,
+      "phonemes": "ðeɪɚ stˈɪtʃt ˌɪntʊ slˈɪm wˈɔlɪts ðæt lˈɪst æt twˈɛntifˈaɪv dˈɑːlɚz.",
+      "duration": 3.381,
+      "end": 16.071
+    },
+    {
+      "id": "L6",
+      "text": "Say a shop pays ₹350 each to resell at ₹600.",
+      "tts": "Say a shop pays three hundred fifty rupees each to resell at six hundred.",
+      "start": 16.4,
+      "phonemes": "sˈeɪ ɐ ʃˈɑːp pˈeɪz θɹˈiː hˈʌndɹɪd fˈɪfti ɹˈuːpiːz ˈiːtʃ tə ɹiːsˈɛl æt sˈɪks hˈʌndɹɪd.",
+      "duration": 4.338,
+      "end": 20.738
+    },
+    {
+      "id": "L7",
+      "text": "Twenty make ₹7,000; after costs and labour, about ₹2,500 is left.",
+      "tts": "Twenty make seven thousand rupees; after costs and labor, about twenty-five hundred is left.",
+      "start": 21.06,
+      "phonemes": "twˈɛnti mˌeɪk sˈɛvən θˈaʊzənd ɹˈuːpiːz; ˈæftɚ kˈɔsts ænd lˈeɪbɚ, ɐbˌaʊt twˈɛntifˈaɪv hˈʌndɹɪd ɪz lˈɛft.",
+      "duration": 5.791,
+      "end": 26.851
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

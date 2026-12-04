@@ -1,0 +1,417 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-800-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+html,body{margin:0;background:#000} canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// WastePaisa english-31 episode 01 "Can an old bike tube become a wallet?" (used bicycle inner tubes collected from bike shops -> checked for holes, punctures and glue removed -> split open, washed, cut to size -> stitched into slim wallets -> shop resale economics; English).
+// Accepted 'Scrap Shop X-ray' renderer copied from 2026-12-03-english-30/src/scene.html (round-02 lineage, with the english-27 caption auto-shrink),
+// kept as-is (point-cloud shop, camera grammar, mascot, caption panel and CTA layout). Captions centred at x 500 in y ~290-460.
+// New: two frame-zero candidates (A dark stage: tube ring whose split end runs into a wallet that snaps shut; B orange-disc macro of the wallet with its valve tail; the winner is HERO_PICK),
+// round inner tube lit from the upper left, valve stem, split flat strip, panel of stitched tube strips, folding bifold wallet, bike-shop front, crate, magnifier, hook knife, wash tub, cutting mat, sewing needle, cost bar.
+// Every frame is a pure function of t.
+const W = 1080, H = 1920, BASE = '/production/30s/2026-12-04-english-31';
+const cv = document.getElementById('c'); const g = cv.getContext('2d');
+const C = { bg: '#07090b', dot: '233,241,242', cyan: '143,211,224', warm: '#f46d12', warmRGB: '244,109,18', cream: '#fef7ee', green: '#1a6535', ink: '#1d130e',
+  tin: '#c4c9cf', tinLight: '#dde1e5', tinDark: '#959ca4', copper: '#d9822b', copperDark: '#a85a1c', alu: '#cfd4da', aluDark: '#8f969e', glove: '#ee7a1e',
+  sheath: '#3a4048', panel: 'rgba(8,10,12,0.74)' };
+const timing = await (await fetch(`${BASE}/audio/narration/timing.json`)).json();
+const icon = new Image(); icon.src = '/assets/icon.png'; await icon.decode();
+await document.fonts.load('800 58px "Baloo 2"'); await document.fonts.load('700 30px "Baloo 2"');
+await document.fonts.load('800 62px "Baloo 2"', 'कबाड़ ₹'); await document.fonts.load('700 40px "Baloo 2"', 'कबाड़ ₹');
+if (!document.fonts.check('800 62px "Baloo 2"', 'कबाड़') || !document.fonts.check('700 40px "Baloo 2"', 'कबाड़')) throw new Error('Devanagari Baloo 2 face not loaded');
+
+// ---------- helpers ----------
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let r = Math.imul(a ^ (a >>> 15), 1 | a); r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r; return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; }
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const ease = (k) => k * k * (3 - 2 * k);
+const easeOut = (k) => 1 - Math.pow(1 - k, 3);
+const back = (k) => { const s = 1.6; return 1 + (s + 1) * Math.pow(k - 1, 3) + s * Math.pow(k - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function textC(s, x, y, size, col, weight = 800) { g.font = `${weight} ${size}px "Baloo 2"`; g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y); }
+function label(s, x, y, a, o = {}) { // short readable label on a dark chip, optional leader line to a point
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.font = `700 ${o.size || 32}px "Baloo 2"`; const w = g.measureText(s).width + 36, h = (o.size || 32) + 20;
+  if (o.to) { g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y); g.lineTo(o.to[0], o.to[1]); g.stroke(); g.beginPath(); g.arc(o.to[0], o.to[1], 7, 0, 7); g.fillStyle = o.warm ? C.warm : C.cream; g.fill(); }
+  rr(x - w / 2, y - h / 2, w, h, h / 2); g.fillStyle = o.warm ? C.warm : 'rgba(18,22,26,0.92)'; g.fill(); g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.35)'; g.lineWidth = 2; g.stroke();
+  g.fillStyle = o.warm ? '#1d130e' : C.cream; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y + 2); g.restore();
+}
+
+// ---------- point-cloud scrap shop (world space, seeded once, never re-randomised) ----------
+const PTS = [];
+function line3(a, b, step, warm = false, cyan = false) { const d = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]); const n = Math.max(2, Math.round(d / step));
+  for (let i = 0; i <= n; i++) { const u = i / n; PTS.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, warm ? 2 : cyan ? 1 : 0]); } }
+function box3(x0, y0, z0, x1, y1, z1, step, warm, cyan) { const P = [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]];
+  [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(([i, j]) => line3(P[i], P[j], step, warm, cyan)); }
+function coil3(cx, cy, z, r, step) { const n = Math.round(2 * Math.PI * r / step); for (let k = 0; k < 2; k++) for (let i = 0; i < n; i++) { const a = i / n * 6.283; PTS.push([cx + Math.cos(a) * (r - k * 0.05), cy + Math.sin(a) * (r - k * 0.05), z, 1]); } }
+(() => {
+  const S = 0.075;
+  for (let x = -4.5; x <= 4.5; x += 1.0) line3([x, 0, -1.5], [x, 0, -9], S * 1.4); // floor plan grid
+  for (let z = -1.5; z >= -9; z -= 1.0) line3([-4.5, 0, z], [4.5, 0, z], S * 1.4);
+  box3(-4.5, 0, -9, 4.5, 3.4, -9, S); // back wall outline
+  for (const side of [-1, 1]) { const xa = side * 1.7, xb = side * 4.2; // shelving units with scrap on them
+    for (const y of [0.05, 0.75, 1.45, 2.15, 2.85]) line3([Math.min(xa, xb), y, -7.6], [Math.max(xa, xb), y, -7.6], S), line3([Math.min(xa, xb), y, -6.9], [Math.max(xa, xb), y, -6.9], S);
+    for (const x of [xa, (xa + xb) / 2, xb]) line3([x, 0, -7.6], [x, 2.85, -7.6], S), line3([x, 0, -6.9], [x, 2.85, -6.9], S);
+    const r = rng(side > 0 ? 7 : 9);
+    for (const y of [0.05, 0.75, 1.45, 2.15]) for (let i = 0; i < 3; i++) { const x = Math.min(xa, xb) + 0.4 + i * 0.8 + r() * 0.2;
+      if (r() < 0.5) coil3(x, y + 0.28, -7.25, 0.24, S * 0.8); else box3(x - 0.25, y, -7.5, x + 0.25, y + 0.45, -7.0, S); } }
+  box3(-2.3, 0, -3.6, 2.3, 1.0, -2.6, S * 0.9); // the X-ray counter (warm top edge = the small accent)
+  line3([-2.3, 1.0, -2.6], [2.3, 1.0, -2.6], S * 0.5, true); line3([-2.3, 1.0, -3.6], [2.3, 1.0, -3.6], S * 0.5, true);
+  box3(-0.4, 3.0, -4.6, 0.4, 3.1, -4.2, S * 0.6, true); // hanging scan lamp
+})();
+const CAM = [[0, [0, 1.95, 3.6]], [2.2, [0, 1.6, 2.4]], [5.56, [0.2, 1.7, 2.6]], [9.19, [-0.25, 1.5, 2.0]], [12.53, [0.2, 1.85, 3.1]], [16.24, [0, 2.35, 3.7]], [20.9, [0.15, 2.0, 3.2]], [27.0, [0, 2.05, 5.0]], [30, [0, 2.05, 5.5]]]; // same moves, re-timed to this episode
+function camAt(t) { for (let i = 1; i < CAM.length; i++) if (t <= CAM[i][0]) { const [ta, a] = CAM[i - 1], [tb, b] = CAM[i]; const k = ease(clamp((t - ta) / (tb - ta))); return a.map((v, j) => lerp(v, b[j], k)); } return CAM[CAM.length - 1][1]; }
+function pointCloud(t, dim) {
+  const [cx, cy, cz] = camAt(t), f = 1050;
+  g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const vg = g.createRadialGradient(W / 2, H * 0.55, 100, W / 2, H * 0.55, 1200); vg.addColorStop(0, 'rgba(30,40,46,0.55)'); vg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  for (const [x, y, z, k] of PTS) {
+    const d = cz - z; if (d < 0.4) continue;
+    const sx = W / 2 + f * (x - cx) / d, sy = H * 0.56 - f * (y - cy) / d;
+    if (sx < -10 || sx > W + 10 || sy < -10 || sy > H + 10) continue;
+    const a = clamp(3.4 / d, 0.24, 0.85) * dim, r = clamp(4.2 / d + 0.9, 1.2, 2.7);
+    g.fillStyle = k === 2 ? `rgba(${C.warmRGB},${Math.min(1, a * 1.6)})` : k === 1 ? `rgba(${C.cyan},${a})` : `rgba(${C.dot},${a * 0.8})`;
+    g.beginPath(); g.arc(sx, sy, r, 0, 6.283); g.fill();
+  }
+}
+
+// ---------- the accepted simplified open-lid can mascot (cylinder, lid, two eyes, two arms) ----------
+function mascot(x, base, s, p) {
+  const bw = 170 * s, bh = 215 * s, X = x, Y = base - (p.hop || 0), top = Y - bh;
+  const shoulder = (side) => [X + side * bw / 2, top + bh * 0.56];
+  const hand = (side, a) => { const [sx, sy] = shoulder(side); return [sx + Math.cos(a[0]) * a[1] * s * side, sy + Math.sin(a[0]) * a[1] * s]; };
+  const arm = (side, a, white) => { const [sx, sy] = shoulder(side), [hx, hy] = hand(side, a); g.beginPath(); g.moveTo(sx, sy);
+    g.quadraticCurveTo(sx + side * 40 * s, (sy + hy) / 2 + 30 * s, hx, hy); g.strokeStyle = white ? '#fff6e8' : '#c47a42'; g.lineWidth = (white ? 24 : 11) * s; g.lineCap = 'round'; g.stroke();
+    g.beginPath(); g.arc(hx, hy, (white ? 25 : 17) * s, 0, 7); g.fillStyle = white ? '#fff6e8' : C.glove; g.fill(); };
+  const lidA = p.lid ?? -0.5;
+  const drawLid = (white) => { g.save(); g.translate(X - bw * 0.06, top - 4 * s); g.rotate(lidA); g.beginPath(); g.ellipse(0, -bw * 0.42, bw * 0.47 + (white ? 10 : 0), bw * 0.47 + (white ? 10 : 0), 0, 0, 7); g.fillStyle = white ? '#fff6e8' : C.tinLight; g.fill();
+    if (!white) { g.strokeStyle = C.tinDark; g.lineWidth = 6 * s; g.stroke(); } g.restore(); };
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 14 * s; g.shadowBlur = 24 * s;
+  drawLid(true); arm(-1, p.armR, true); arm(1, p.armL, true); rr(X - bw / 2 - 10 * s, top - 14 * s, bw + 20 * s, bh + 24 * s, 26 * s); g.fillStyle = '#fff6e8'; g.fill();
+  g.shadowColor = 'transparent'; drawLid(false);
+  rr(X - bw / 2, top, bw, bh, 18 * s); g.fillStyle = C.tin; g.fill();
+  g.fillStyle = C.tinLight; g.fillRect(X - bw / 2 + 12 * s, top + 6 * s, 22 * s, bh - 12 * s); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(X + bw / 2 - 30 * s, top + 6 * s, 22 * s, bh - 12 * s);
+  g.beginPath(); g.ellipse(X, top + 3 * s, bw / 2 - 4 * s, 13 * s, 0, 0, 7); g.fillStyle = C.tinDark; g.fill(); g.beginPath(); g.ellipse(X, top + 5 * s, bw / 2 - 16 * s, 8 * s, 0, 0, 7); g.fillStyle = '#5c6168'; g.fill();
+  const ly = top + bh * 0.52; g.fillStyle = C.cream; g.fillRect(X - bw / 2, ly, bw, bh * 0.34); g.fillStyle = C.warm; g.fillRect(X - bw / 2, ly, bw, 10 * s); g.fillStyle = C.green; g.fillRect(X - bw / 2, ly + bh * 0.34 - 7 * s, bw, 7 * s);
+  for (const side of [-1, 1]) { const ex = X + side * bw * 0.22, ey = top + bh * 0.3; g.beginPath(); g.ellipse(ex, ey, 27 * s, 30 * s, 0, 0, 7); g.fillStyle = '#fffaf0'; g.fill();
+    const [lx, lyy] = p.look || [0, 0]; g.beginPath(); g.arc(ex + lx * 9 * s, ey + lyy * 9 * s, 12 * s, 0, 7); g.fillStyle = C.ink; g.fill(); g.beginPath(); g.arc(ex + lx * 9 * s + 4 * s, ey + lyy * 9 * s - 5 * s, 3.5 * s, 0, 7); g.fillStyle = '#fff'; g.fill();
+    if (p.blink) { g.fillStyle = C.tin; g.fillRect(ex - 30 * s, ey - 32 * s, 60 * s, 62 * s * p.blink); }
+    if (p.stern) { g.strokeStyle = C.ink; g.lineWidth = 6 * s; g.beginPath(); g.moveTo(ex - 22 * s, ey - 38 * s - side * 6 * s); g.lineTo(ex + 22 * s, ey - 38 * s + side * 6 * s); g.stroke(); } }
+  arm(-1, p.armR, false); arm(1, p.armL, false);
+  g.restore();
+  return { hand: (side) => hand(side, side > 0 ? p.armL : p.armR) };
+}
+
+// ---------- shared props ----------
+function xrayClip(x0, y0, x1, y1, reveal, draw) { // draw() inside the part of the box the scan has passed, plus scan bar
+  if (reveal <= 0) return; const rx = x0 + (x1 - x0) * reveal; g.save(); g.beginPath(); g.rect(x0, y0, rx - x0, y1 - y0); g.clip(); draw(); g.restore();
+  if (reveal < 1) { g.fillStyle = 'rgba(143,211,224,0.35)'; g.fillRect(rx - 10, y0, 20, y1 - y0); g.fillStyle = 'rgba(200,240,250,0.95)'; g.fillRect(rx - 2, y0, 4, y1 - y0); }
+}
+function ticket(x, y, rot, title, value, a, w = 320) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(rot); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  rr(-w / 2, -96, w, 192, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -72, 9, 0, 7); g.fillStyle = '#07090b'; g.fill();
+  textC(title, 0, -26, 38, C.ink, 800); textC(value, 0, 40, 62, C.warm, 800); g.restore(); }
+function priceTag(x, y, line1, line2, a, sway = 0) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(sway); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; rr(-120, -60, 240, 120, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; textC(line1, 0, -20, 32, C.ink, 800); textC(line2, 0, 28, 50, C.warm, 800); g.restore(); }
+function stamp(x, y, text, k, rot = -0.12, size = 48) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 44;
+  rr(-w / 2, -size * 0.75, w, size * 1.5, 14); g.fillStyle = 'rgba(18,22,26,0.85)'; g.fill(); g.strokeStyle = C.warm; g.lineWidth = 5; g.stroke(); textC(text, 0, 4, size, C.warm, 800); g.restore(); }
+const fly = (x0, y0, x1, y1, k, arc = 120) => [lerp(x0, x1, k), lerp(y0, y1, k) - Math.sin(Math.PI * k) * arc];
+// ---------- inner-tube props (solid foreground objects): round rubber inner tube (ring or run) lit from the upper left, valve stem, split-open flat strip, wallet panel built from tube strips stitched edge to edge, bifold wallet that folds and snaps shut, bike-shop front, crate, magnifier, hook knife, wash tub, cutting mat, sewing needle, cost bar ----------
+const TB = { body: '#141619', rub: '#1f2226', rubMid: '#2c3036', strip: ['#25282d', '#1d2024', '#2a2e33'], chrome: '#d9dee3', chromeLo: '#737b84', chromeHi: '#f7f9fb', brass: '#c9a24a', patch: '#e2562b', thread: '#f46d12', note: '#dfe6cf', card: '#f46d12', wood: '#7a5129', woodHi: '#9a6a3a' };
+function spot(x, y, r, a = 1) { // soft key light pooling behind the subject (depth + lighting)
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; const gr = g.createRadialGradient(x, y, 10, x, y, r); gr.addColorStop(0, 'rgba(255,236,214,0.16)'); gr.addColorStop(0.55, 'rgba(255,236,214,0.06)'); gr.addColorStop(1, 'rgba(255,236,214,0)');
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function shade(c, k) { const p = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return `rgb(${p.map((v) => Math.round(Math.min(255, v * k))).join(',')})`; }
+function mixc(a, b, k) { const p = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), q = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16)); return '#' + p.map((v, i) => Math.round(lerp(v, q[i], k)).toString(16).padStart(2, '0')).join(''); }
+function bez3(p0, p1, p2, p3, n = 48) { const P = []; for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u; P.push([v * v * v * p0[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * p3[0], v * v * v * p0[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * p3[1]]); } return P; }
+function dense(P, s = 4) { const O = [P[0]]; for (let i = 1; i < P.length; i++) { const [ax, ay] = P[i - 1], [bx, by] = P[i], d = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.round(d / s)); for (let j = 1; j <= n; j++) O.push([ax + (bx - ax) * j / n, ay + (by - ay) * j / n]); } return O; }
+function pathOf(P, close) { g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); if (close) g.closePath(); }
+function ringPts(cx, cy, R, a0, a1, ry = R, n = 120) { const P = []; for (let i = 0; i <= n; i++) { const an = a0 + (a1 - a0) * i / n; P.push([cx + Math.cos(an) * R, cy + Math.sin(an) * ry]); } return P; }
+function ringArcs(gaps) { // the arcs of a ring left after removing [a0, a1] gaps (radians)
+  if (!gaps.length) return [[0, 2 * Math.PI]]; const G = gaps.map(([a, b]) => [((a % 6.2832) + 6.2832) % 6.2832, 0]).map((v, i) => [v[0], v[0] + (gaps[i][1] - gaps[i][0])]).sort((p, q) => p[0] - q[0]);
+  return G.map((gp, i) => [gp[1], i + 1 < G.length ? G[i + 1][0] : G[0][0] + 2 * Math.PI]); }
+function tube(P, w, o = {}) { /* round rubber inner tube along a polyline, lit from the upper left: dark body, soft core sheen, specular line (offset paths stay inside the body) */
+  if (P.length < 2) return; g.save(); g.globalAlpha *= o.a ?? 1; g.lineCap = 'round'; g.lineJoin = 'round';
+  if (o.shadow !== false) { g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = w * 0.3; g.shadowBlur = w * 0.5; }
+  pathOf(P, o.close); g.strokeStyle = TB.body; g.lineWidth = w; g.stroke(); g.shadowColor = 'transparent';
+  for (const [off, lw, col] of [[0.07, 0.76, TB.rub], [0.15, 0.44, TB.rubMid], [0.22, 0.12, 'rgba(210,220,230,0.30)']]) { g.save(); g.translate(-w * off, -w * off * 1.2); pathOf(P, o.close); g.strokeStyle = col; g.lineWidth = Math.max(1.5, w * lw); g.stroke(); g.restore(); }
+  g.restore(); }
+function valve(x, y, ang, s = 1, a = 1) { /* valve stem along local +x: rubber base, threaded steel stem, lock nut, dust cap */
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(ang); g.scale(s, s);
+  g.fillStyle = TB.body; g.beginPath(); g.moveTo(-6, -22); g.lineTo(16, -12); g.lineTo(16, 12); g.lineTo(-6, 22); g.closePath(); g.fill();
+  const gr = g.createLinearGradient(0, -9, 0, 9); gr.addColorStop(0, TB.chromeLo); gr.addColorStop(0.35, TB.chromeHi); gr.addColorStop(1, TB.chromeLo); g.fillStyle = gr; g.fillRect(14, -8, 52, 16);
+  g.strokeStyle = 'rgba(0,0,0,0.25)'; g.lineWidth = 1.5; for (let i = 0; i < 6; i++) { g.beginPath(); g.moveTo(38 + i * 4, -8); g.lineTo(40 + i * 4, 8); g.stroke(); }
+  g.fillStyle = gr; g.fillRect(24, -14, 10, 28); rr(64, -11, 22, 22, 5); g.fillStyle = '#2d3136'; g.fill(); g.restore(); }
+function strip(P0, w, o = {}) { /* split-open inner tube laid flat along a polyline: matte black rubber, centre mould line, lit upper edge */
+  const P = dense(P0, 4); if (P.length < 2) return; const L = [], R = [];
+  for (let i = 0; i < P.length; i++) { const a = P[Math.max(0, i - 1)], b = P[Math.min(P.length - 1, i + 1)]; let tx = b[0] - a[0], ty = b[1] - a[1]; const d = Math.hypot(tx, ty) || 1; tx /= d; ty /= d; L.push([P[i][0] - ty * w / 2, P[i][1] + tx * w / 2]); R.push([P[i][0] + ty * w / 2, P[i][1] - tx * w / 2]); }
+  g.save(); g.globalAlpha *= o.a ?? 1; if (o.shadow !== false) { g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 16; }
+  g.beginPath(); g.moveTo(L[0][0], L[0][1]); for (const p of L) g.lineTo(p[0], p[1]); for (let i = R.length - 1; i >= 0; i--) g.lineTo(R[i][0], R[i][1]); g.closePath(); g.fillStyle = o.col || TB.strip[0]; g.fill(); g.shadowColor = 'transparent';
+  g.save(); g.clip(); const gw = Math.max(2, w * 0.18); pathOf(R); g.strokeStyle = 'rgba(255,255,255,0.10)'; g.lineWidth = gw * 2; g.stroke(); pathOf(L); g.strokeStyle = 'rgba(0,0,0,0.35)'; g.lineWidth = gw * 2; g.stroke(); g.restore();
+  g.lineCap = 'round'; pathOf(R); g.strokeStyle = 'rgba(255,255,255,0.26)'; g.lineWidth = Math.max(2, w * 0.035); g.stroke();
+  pathOf(P); g.strokeStyle = 'rgba(255,255,255,0.10)'; g.lineWidth = Math.max(1.5, w * 0.03); g.stroke();
+  g.restore(); }
+function dashLine(x0, y0, x1, y1, lw = 3) { g.save(); g.setLineDash([lw * 3, lw * 2.3]); g.strokeStyle = TB.thread; g.lineWidth = lw; g.lineCap = 'round'; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.restore(); }
+function dashRect(x, y, w, h, k, lw = 3) { const P = [[x, y], [x + w, y], [x + w, y + h], [x, y + h], [x, y]], tot = 2 * (w + h); let left = tot * clamp(k); g.save(); g.setLineDash([lw * 3, lw * 2.3]); g.strokeStyle = TB.thread; g.lineWidth = lw; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y);
+  for (let i = 1; i < P.length && left > 0; i++) { const d = Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]), u = Math.min(1, left / d); g.lineTo(P[i - 1][0] + (P[i][0] - P[i - 1][0]) * u, P[i - 1][1] + (P[i][1] - P[i - 1][1]) * u); left -= d; } g.stroke(); g.restore(); }
+function panel(x0, y0, w, h, o = {}) { /* flat wallet panel built from n split-tube strips stitched edge to edge; o.seam / o.edge 0..1 draw the stitching, o.patch [u, v, r] = a puncture patch left in */
+  const n = o.n || 3, r = Math.min(18, h * 0.08), lw = o.lw || 3; g.save(); g.globalAlpha *= o.a ?? 1;
+  if (o.shadow !== false) { g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 22; }
+  rr(x0, y0, w, h, r); g.fillStyle = TB.strip[0]; g.fill(); g.shadowColor = 'transparent';
+  g.save(); rr(x0, y0, w, h, r); g.clip(); const sh = h / n;
+  for (let i = 0; i < n; i++) { const y = y0 + i * sh, base = TB.strip[i % 3], gr = g.createLinearGradient(0, y, 0, y + sh); gr.addColorStop(0, mixc(base, '#ffffff', 0.09)); gr.addColorStop(0.45, base); gr.addColorStop(1, shade(base, 0.7)); g.fillStyle = gr; g.fillRect(x0, y, w, sh);
+    g.strokeStyle = 'rgba(255,255,255,0.07)'; g.lineWidth = Math.max(1.5, lw * 0.6); g.beginPath(); g.moveTo(x0, y + sh * 0.5); g.lineTo(x0 + w, y + sh * 0.5); g.stroke(); }
+  for (let i = 1; i < n; i++) { const y = y0 + i * sh; g.strokeStyle = 'rgba(0,0,0,0.6)'; g.lineWidth = lw; g.beginPath(); g.moveTo(x0, y); g.lineTo(x0 + w, y); g.stroke(); }
+  if (o.patch) { const [u, v, pr] = o.patch, px = x0 + u * w, py = y0 + v * h; g.beginPath(); g.arc(px, py, pr, 0, 7); g.fillStyle = TB.patch; g.fill(); g.beginPath(); g.arc(px, py, pr * 0.62, 0, 7); g.fillStyle = '#131518'; g.fill(); }
+  g.restore();
+  const sk = o.seam ?? 1; if (sk > 0) for (let i = 1; i < n; i++) dashLine(x0 + lw * 3, y0 + i * sh + lw * 2.4, x0 + lw * 3 + (w - lw * 6) * sk, y0 + i * sh + lw * 2.4, lw);
+  const ek = o.edge ?? 1; if (ek > 0) dashRect(x0 + lw * 3.2, y0 + lw * 3.2, w - lw * 6.4, h - lw * 6.4, ek, lw);
+  g.restore(); }
+function wallet(x, y, s, fold, o = {}) { /* bifold wallet made of tube strips, hinge at x, centre y; fold 0 = open flat, 1 = shut; the right half swings over the left (orthographic) */
+  const PW = 300 * s, PH = 250 * s, top = y - PH / 2, c = Math.cos(clamp(fold) * Math.PI), lw = Math.max(1.5, 3.2 * s), nk = o.note ?? 1;
+  g.save(); g.globalAlpha *= o.a ?? 1;
+  if (nk > 0) { const nx = x - PW + 30 * s, nw = PW - 70 * s; g.save(); g.globalAlpha *= clamp(nk); g.shadowColor = 'rgba(0,0,0,0.4)'; g.shadowOffsetY = 4 * s; g.shadowBlur = 8 * s; rr(nx, top - 48 * s, nw, 120 * s, 6 * s); g.fillStyle = TB.note; g.fill(); g.shadowColor = 'transparent';
+    g.strokeStyle = 'rgba(26,101,53,0.5)'; g.lineWidth = 2.5 * s; rr(nx + 8 * s, top - 40 * s, nw - 16 * s, 104 * s, 4 * s); g.stroke(); textC('₹', nx + nw / 2, top - 14 * s, 36 * s, 'rgba(26,101,53,0.9)', 800); g.restore(); }
+  panel(x - PW, top, PW, PH, { lw, edge: o.edge ?? 1, seam: o.seam ?? 1 });
+  g.save(); rr(x - PW + 16 * s, top + PH * 0.46, PW - 32 * s, PH * 0.44, 10 * s); g.fillStyle = 'rgba(255,255,255,0.045)'; g.fill(); g.strokeStyle = 'rgba(255,255,255,0.24)'; g.lineWidth = 2.5 * s; g.beginPath(); g.moveTo(x - PW + 18 * s, top + PH * 0.46); g.lineTo(x - 18 * s, top + PH * 0.46); g.stroke(); g.restore();
+  const cs = Math.abs(c) < 0.004 ? 0.004 : c; g.save(); g.translate(x, 0); g.scale(cs, 1); g.translate(-x, 0);
+  if (c >= 0) { panel(x, top, PW, PH, { lw, edge: o.edge ?? 1, seam: o.seam ?? 1, shadow: false });
+    g.save(); g.shadowColor = 'rgba(0,0,0,0.35)'; g.shadowOffsetY = 3 * s; g.shadowBlur = 6 * s; rr(x + 30 * s, top + PH * 0.13, PW - 70 * s, PH * 0.4, 10 * s); g.fillStyle = TB.card; g.fill(); g.restore();
+    g.fillStyle = 'rgba(255,240,225,0.8)'; g.fillRect(x + 50 * s, top + PH * 0.19, 64 * s, 10 * s);
+    for (const v of [0.32, 0.58]) { rr(x + 16 * s, top + PH * v, PW - 32 * s, PH * (0.9 - v), 10 * s); g.fillStyle = 'rgba(31,34,39,0.97)'; g.fill(); g.strokeStyle = 'rgba(255,255,255,0.24)'; g.lineWidth = 2.5 * s; g.beginPath(); g.moveTo(x + 18 * s, top + PH * v); g.lineTo(x + PW - 18 * s, top + PH * v); g.stroke(); }
+  } else { panel(x, top, PW, PH, { lw, edge: o.edge ?? 1, seam: o.seam ?? 1, patch: [0.4, 0.64, 26 * s] });
+    const sx = x + PW - 38 * s, sg = g.createRadialGradient(sx - 5 * s, y - 5 * s, 1, sx, y, 18 * s); sg.addColorStop(0, TB.chromeHi); sg.addColorStop(1, TB.chromeLo); g.beginPath(); g.arc(sx, y, 18 * s, 0, 7); g.fillStyle = sg; g.fill(); }
+  const dk = 1 - Math.abs(c); if (dk > 0.02) { rr(x, top, PW, PH, Math.min(18, PH * 0.08)); g.fillStyle = `rgba(0,0,0,${0.5 * dk})`; g.fill(); }
+  g.restore(); g.restore(); }
+function hingeFor(cx, PW, fold) { return cx - PW * (Math.max(Math.cos(clamp(fold) * Math.PI), 0) - 1) / 2; } // keeps the visible wallet centred on cx while it folds
+function burst(x, y, k, r0 = 50) { if (k <= 0 || k >= 1) return; g.save(); g.globalAlpha *= 1 - k; g.strokeStyle = C.warm; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, r0 + k * 130, 0, 7); g.stroke();
+  for (let i = 0; i < 8; i++) { const an = i / 8 * 6.283 + 0.2, a0 = r0 + 30 + k * 70, a1 = a0 + 44; g.beginPath(); g.moveTo(x + Math.cos(an) * a0, y + Math.sin(an) * a0); g.lineTo(x + Math.cos(an) * a1, y + Math.sin(an) * a1); g.stroke(); } g.restore(); }
+function shopFront(x, base, s, o = {}) { /* small shop front: wall, sign, striped awning, window, door */
+  g.save(); g.globalAlpha *= o.a ?? 1; g.translate(x, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; rr(-170, -300, 340, 300, 10); g.fillStyle = o.col || '#34475a'; g.fill(); g.restore();
+  rr(-170, -300, 340, 46, 8); g.fillStyle = '#1f2b36'; g.fill(); if (o.sign) textC(o.sign, 0, -275, 30, C.cream, 800);
+  for (let i = 0; i < 7; i++) { const x0 = -185 + i * 52.86; g.beginPath(); g.moveTo(x0, -254); g.lineTo(x0 + 52.86, -254); g.lineTo(x0 + 52.86, -200); g.quadraticCurveTo(x0 + 26.4, -184, x0, -200); g.closePath(); g.fillStyle = i % 2 ? C.cream : C.warm; g.fill(); }
+  rr(-148, -172, 176, 132, 8); g.fillStyle = 'rgba(143,211,224,0.22)'; g.fill(); g.strokeStyle = 'rgba(254,247,238,0.5)'; g.lineWidth = 3; g.stroke();
+  if (o.bike) { g.strokeStyle = C.cream; g.lineWidth = 5; g.lineCap = 'round'; for (const cx of [-110, -22]) { g.beginPath(); g.arc(cx, -78, 25, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-110, -78); g.lineTo(-78, -118); g.lineTo(-36, -118); g.lineTo(-22, -78); g.moveTo(-78, -118); g.lineTo(-64, -78); g.lineTo(-36, -118); g.stroke(); }
+  rr(52, -172, 92, 172, 6); g.fillStyle = '#1a222b'; g.fill(); g.beginPath(); g.arc(126, -86, 5, 0, 7); g.fillStyle = TB.brass; g.fill();
+  g.restore(); }
+function crate(x, base, w, h) { g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(x - w / 2, base - h, w, h, 8); g.fillStyle = TB.wood; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(0,0,0,0.35)'; g.lineWidth = 4; for (let i = 1; i < 3; i++) { g.beginPath(); g.moveTo(x - w / 2, base - h + i * h / 3); g.lineTo(x + w / 2, base - h + i * h / 3); g.stroke(); } g.fillStyle = TB.woodHi; g.fillRect(x - w / 2, base - h, w, 10); }
+function miniRing(x, y, R, w, rot, o = {}) { const ry = R * (0.28 + 0.72 * Math.abs(Math.cos(rot))); tube(ringPts(x, y, R, 0, 6.2832, ry, 48), w, { close: true, shadow: o.shadow, a: o.a }); }
+function magnifier(x, y, r, inner) { /* lens with a chrome rim and warm handle; inner() is redrawn 1.7x inside the glass */
+  g.save(); g.beginPath(); g.arc(x, y, r, 0, 7); g.clip(); g.fillStyle = '#0d1114'; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.translate(x, y); g.scale(1.7, 1.7); g.translate(-x, -y); inner(); g.restore();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; g.strokeStyle = C.warm; g.lineWidth = 20; g.lineCap = 'round'; g.beginPath(); g.moveTo(x + r * 0.74, y + r * 0.74); g.lineTo(x + r * 1.55, y + r * 1.55); g.stroke(); g.shadowColor = 'transparent';
+  g.beginPath(); g.arc(x, y, r, 0, 7); g.fillStyle = 'rgba(200,240,250,0.10)'; g.fill(); g.strokeStyle = TB.chrome; g.lineWidth = 10; g.stroke(); g.strokeStyle = 'rgba(255,255,255,0.5)'; g.lineWidth = 4; g.beginPath(); g.arc(x, y, r * 0.74, 3.5, 4.4); g.stroke(); g.restore(); }
+function scissors(x, y, s, open, ang) { /* blades point to local -x from the pivot; warm loop handles to +x */
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 6; g.shadowBlur = 10;
+  for (const sd of [-1, 1]) { g.save(); g.rotate(sd * open * 0.42); g.fillStyle = sd > 0 ? TB.chrome : TB.chromeHi; g.beginPath(); g.moveTo(8, -7); g.lineTo(-120, -1); g.lineTo(-120, 3); g.lineTo(8, 9); g.closePath(); g.fill(); g.strokeStyle = C.warm; g.lineWidth = 11; g.beginPath(); g.ellipse(44, sd * 20, 26, 15, 0, 0, 7); g.stroke(); g.restore(); }
+  g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, 0, 7, 0, 7); g.fillStyle = TB.chromeLo; g.fill(); g.restore(); }
+function knife(x, y, s = 1) { /* hook knife riding the tube: warm handle, chrome hooked blade dipping into the rubber at (x, y) */
+  g.save(); g.translate(x, y); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 6; g.shadowBlur = 10; rr(-60, -120, 36, 92, 12); g.fillStyle = C.warm; g.fill();
+  g.fillStyle = TB.chrome; g.beginPath(); g.moveTo(-50, -32); g.lineTo(-30, -32); g.quadraticCurveTo(10, -26, 6, 4); g.lineTo(-4, 0); g.quadraticCurveTo(-6, -18, -40, -18); g.closePath(); g.fill(); g.restore(); }
+function washTub(TX, TY, k, t, inside) { if (k <= 0) return; g.save(); g.globalAlpha *= k;
+  g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, 7); g.fillStyle = '#2b3d4a'; g.fill();
+  if (inside) { g.save(); g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.clip(); inside(); g.restore(); }
+  g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.fillStyle = 'rgba(143,211,224,0.42)'; g.fill();
+  const R = rng(21), nb = inside ? 26 : 8; for (let i = 0; i < nb; i++) { const bx = TX + (R() - 0.5) * 320, by = TY - 6 - R() * 40 - ((t * 30 + R() * 40) % 30), br = 7 + R() * 12; g.beginPath(); g.arc(bx, by, br, 0, 7); g.fillStyle = 'rgba(250,252,255,0.75)'; g.fill(); g.strokeStyle = 'rgba(143,211,224,0.9)'; g.lineWidth = 2; g.stroke(); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 18; g.beginPath(); g.moveTo(TX - 190, TY); g.lineTo(TX + 190, TY); g.lineTo(TX + 148, TY + 175); g.lineTo(TX - 148, TY + 175); g.closePath();
+  const gr = g.createLinearGradient(TX - 190, 0, TX + 190, 0); gr.addColorStop(0, '#34495a'); gr.addColorStop(0.4, '#6b8ea8'); gr.addColorStop(1, '#2e4252'); g.fillStyle = gr; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 4; g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, Math.PI); g.stroke(); g.restore(); }
+function assumedTag(t, t0) { const k = back(prog(t, t0, t0 + 0.3)); if (k <= 0) return; g.save(); g.translate(260, 640); g.scale(k, k); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+function pill(text, x, y, k, size = 46, col = C.warm, ink = '#1d130e') { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 64; rr(-w / 2, -size, w, size * 2, size); g.fillStyle = col; g.fill(); textC(text, 0, 4, size, ink, 800); g.restore(); }
+
+// ---------- frame-zero worlds: a split tube that snaps shut into a wallet (two visually distinct candidates; the winner is HERO_PICK) ----------
+const HZ = { f0: 0.2, snap: 0.78 }; // wallet fold at frame zero, the click
+const heroFold = (t) => lerp(HZ.f0, 1, Math.pow(prog(t, 0.04, HZ.snap), 1.7));
+function snapWallet(cx, cy, s0, t, o = {}) { const s = s0 * (1 + 0.14 * easeOut(prog(t, HZ.snap + 0.02, HZ.snap + 0.4))), f = heroFold(t), PW = 300 * s, hx = hingeFor(cx, PW, f), dt = t - HZ.snap, hop = dt > 0 ? 18 * Math.sin(Math.min(Math.PI, dt * 9)) * Math.exp(-dt * 3) : 0;
+  wallet(hx, cy - hop, s, f, o); return [hx - PW + 38 * s, cy - hop]; }
+function vignette(x, y) { g.save(); const vg = g.createRadialGradient(x, y, 220, x, y, 1150); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); g.restore(); }
+function halo(x, y, r, a = 0.32) { g.save(); const h = g.createRadialGradient(x, y, 40, x, y, r); h.addColorStop(0, `rgba(255,190,140,${a})`); h.addColorStop(0.6, `rgba(255,190,140,${a * 0.3})`); h.addColorStop(1, 'rgba(255,190,140,0)'); g.fillStyle = h; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function heroTag(t, x, y) { const tg = back(prog(t, 1.05, 1.4)); if (tg <= 0) return; const sw = Math.sin((t - 1.05) * 7) * 0.08 * Math.exp(-(t - 1.05) * 2); g.save(); g.translate(x, y - 60); g.rotate(sw); g.scale(clamp(tg), clamp(tg)); priceTag(0, 60, 'LISTS AT', '$25', 1); g.restore(); }
+function cutEnd(x, y, ang, w) { g.save(); g.translate(x, y); g.rotate(ang); g.beginPath(); g.ellipse(0, 0, w * 0.2, w * 0.5, 0, 0, 7); g.fillStyle = '#060708'; g.fill(); g.strokeStyle = 'rgba(230,236,240,0.45)'; g.lineWidth = Math.max(2, w * 0.06); g.stroke(); g.restore(); }
+function heroA(t) { // CANDIDATE A (dark stage, ring frame): a big black inner-tube ring, split open at the top, frames an open wallet made of tube strips under a warm key light; the wallet folds and snaps shut; a price tag swings in
+  const k = 1.0 + 0.03 * prog(t, 0, 2); g.save(); g.translate(540, 1150); g.scale(k, k); g.translate(-540, -1150);
+  vignette(540, 1150); halo(540, 1160, 760, 0.42);
+  const RC = [540, 1150], R = 335, TW = 74, g0 = -1.86, g1 = -1.28;
+  tube(ringPts(RC[0], RC[1], R, g1, g0 + 2 * Math.PI), TW); cutEnd(RC[0] + Math.cos(g1) * R, RC[1] + Math.sin(g1) * R, g1, TW); cutEnd(RC[0] + Math.cos(g0) * R, RC[1] + Math.sin(g0) * R, g0, TW);
+  valve(RC[0], RC[1] + R - TW * 0.42, -Math.PI / 2, 1.0);
+  const sp = snapWallet(540, 1180, 1.15, t); burst(sp[0], sp[1], prog(t, HZ.snap, HZ.snap + 0.45));
+  heroTag(t, 820, 1620); g.restore(); }
+function heroB(t) { // CANDIDATE B (bold graphic macro): a vivid orange disc behind a large open tube-strip wallet, its split tube tail with the valve still on curling off the top; it snaps shut and the camera eases back
+  const k = lerp(1.0, 0.88, ease(prog(t, 0.9, 1.7))); g.save(); g.translate(540, 1200); g.scale(k, k); g.translate(-540, -1200);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 70; const dg = g.createRadialGradient(470, 1100, 60, 540, 1200, 480); dg.addColorStop(0, '#ff9a4d'); dg.addColorStop(0.7, '#f46d12'); dg.addColorStop(1, '#d8550a'); g.beginPath(); g.arc(540, 1200, 480, 0, 7); g.fillStyle = dg; g.fill(); g.restore();
+  strip(bez3([360, 1080], [350, 880], [250, 850], [215, 760]), 112); tube([[215, 760], [190, 700], [182, 650]], 72); valve(182, 640, -Math.PI / 2 - 0.12, 1.0);
+  const sp = snapWallet(540, 1250, 1.4, t); burst(sp[0], sp[1], prog(t, HZ.snap, HZ.snap + 0.45), 70);
+  heroTag(t, 800, 850); g.restore(); }
+const HEROES = { A: heroA, B: heroB }; let HERO_PICK = 'B';
+function hero(t) { (HEROES[window.__heroPick || HERO_PICK])(t); }
+
+// ---------- scenes ----------
+function sHook(t, a) { g.save(); g.globalAlpha = a; hero(t); g.restore(); } // 0 - 2.2: thumbnail promise paid off: the split tube's wallet folds and snaps shut (0.78 s), a 'LISTS AT $25' tag swings in
+function sOperator(t, a) { // 2.2 - 5.56: a Seattle maker (Alchemy Goods) collects used tubes from bike shops (alchemygoods.com/pages/materials: 'Seattle bike shops are cool enough to hook us up with used inner tubes'; /pages/about-us: tubes reclaimed from cyclists and bike shops across the country)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const ck = back(prog(t, 2.4, 2.75)); if (ck > 0) { g.save(); g.translate(540, 690); g.scale(ck, ck); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-300, -82, 600, 164, 26); g.fillStyle = C.cream; g.fill(); g.restore();
+    textC('ALCHEMY GOODS', 0, -24, 58, C.ink, 800); textC('SEATTLE · INNER-TUBE GOODS', 0, 36, 30, C.green, 800); g.restore(); }
+  const sk = easeOut(prog(t, 2.6, 3.0)); if (sk > 0) { g.save(); g.globalAlpha *= sk; shopFront(290, 1540 + 40 * (1 - sk), 1.25, { sign: 'BIKE SHOP', bike: true }); g.restore(); }
+  const CX = 755, CB = 1545, kk = easeOut(prog(t, 2.9, 3.3)), TS = [3.3, 3.52, 3.74, 3.96, 4.18], landed = TS.filter((ts) => t >= ts + 0.5).length;
+  if (kk > 0) { g.save(); g.globalAlpha *= kk; for (let j = 0; j < landed; j++) { const R = rng(40 + j); miniRing(CX - 60 + R() * 120, CB - 192 - j * 10, 80, 19, 1.25 + R() * 0.2, { shadow: false }); } crate(CX, CB, 320, 190); g.restore(); }
+  TS.forEach((ts, i) => { const k = prog(t, ts, ts + 0.5); if (k <= 0 || k >= 1) return; const [x, y] = fly(430, 1420, CX - 30 + i * 14, CB - 195, easeOut(k), 250); miniRing(x, y, 64, 18, k * 4.2 + i); });
+  label('USED TUBES', CX, 1615, prog(t, 3.84, 4.04), { size: 34, warm: t > 3.84 && t < 4.59 });
+  label('BIKE SHOPS', 290, 1615, prog(t, 4.55, 4.75), { size: 34, warm: t > 4.55 });
+  g.restore(); }
+function sCheck(t, a) { // 5.56 - 9.19: each tube is checked for holes; punctures and glue are removed (alchemygoods.com/pages/materials: 'the inner tubes are checked for holes. Any blemishes that affect quality, such as punctures or glue, are removed.')
+  g.save(); g.globalAlpha = a; spot(480, 1150, 820);
+  const RC = [470, 1150], R = 245, TW = 62, HA = -0.7, GA = 2.8, HW = 0.26, cutH = t >= 7.45, cutG = t >= 8.32, gaps = [];
+  if (cutH) gaps.push([HA - HW, HA + HW]); if (cutG) gaps.push([GA - HW, GA + HW]);
+  const hp = [RC[0] + Math.cos(HA) * R, RC[1] + Math.sin(HA) * R], gp = [RC[0] + Math.cos(GA) * R, RC[1] + Math.sin(GA) * R];
+  const holeOn = t >= 6.45, rk = back(prog(t, 5.6, 5.95));
+  const drawRing = () => { for (const [a0, a1] of ringArcs(gaps)) tube(ringPts(RC[0], RC[1], R, a0, a1), TW, { close: !gaps.length }); valve(RC[0], RC[1] + R - TW * 0.42, -Math.PI / 2, 0.9);
+    if (!cutG) { g.save(); g.translate(gp[0], gp[1]); g.rotate(GA + Math.PI / 2); g.beginPath(); g.ellipse(0, 0, 34, 16, 0, 0, 7); g.fillStyle = 'rgba(214,170,90,0.9)'; g.fill(); g.beginPath(); g.ellipse(-8, -5, 12, 4, 0, 0, 7); g.fillStyle = 'rgba(255,248,225,0.8)'; g.fill(); g.restore(); }
+    if (!cutH && holeOn) { g.save(); g.translate(hp[0], hp[1]); g.beginPath(); g.ellipse(0, 0, 9, 6, HA, 0, 7); g.fillStyle = '#000'; g.fill(); g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 2; g.stroke();
+      for (let i = 0; i < 3; i++) { const ph = (t * 1.8 + i / 3) % 1, d = 18 + ph * 60, an = HA + (i - 1) * 0.35; g.globalAlpha *= 1; g.strokeStyle = `rgba(200,240,250,${0.8 * (1 - ph)})`; g.lineWidth = 4; g.beginPath(); g.arc(Math.cos(an) * d * 0.2, Math.sin(an) * d * 0.2, d, an - 0.3, an + 0.3); g.stroke(); } g.restore(); } };
+  g.save(); g.translate(RC[0], RC[1]); g.scale(clamp(rk, 0, 1.2), clamp(rk, 0, 1.2)); g.translate(-RC[0], -RC[1]); drawRing(); g.restore();
+  label('SORTING', RC[0], 790, prog(t, 5.8, 6.0), { size: 34 });
+  // magnifier sweeps the ring, stops on the hole, then on the glue
+  const mIn = prog(t, 5.85, 6.05), mOut = prog(t, 8.45, 8.7); if (mIn > 0 && mOut < 1) { let an; if (t < 6.5) an = lerp(3.7, HA + 2 * Math.PI, ease(prog(t, 5.9, 6.5))); else if (t < 7.55) an = HA + 2 * Math.PI; else an = lerp(HA + 2 * Math.PI, GA + 2 * Math.PI, ease(prog(t, 7.55, 7.9)));
+    const mx = RC[0] + Math.cos(an) * R, my = RC[1] + Math.sin(an) * R; g.save(); g.globalAlpha *= mIn * (1 - mOut); magnifier(mx, my, 78, drawRing); g.restore(); }
+  label('HOLE', 830, 830, prog(t, 6.5, 6.7) * (1 - prog(t, 7.5, 7.7)), { size: 38, warm: true, to: [hp[0] + 18, hp[1] - 14] });
+  label('GLUE', 200, 1520, prog(t, 7.95, 8.15) * (1 - prog(t, 8.5, 8.7)), { size: 38, warm: true, to: [gp[0] - 6, gp[1] + 20] });
+  const sn = (t0, x, y, ang) => { const k = prog(t, t0, t0 + 0.32); if (k <= 0 || k >= 1) return; scissors(x, y, 0.9, Math.abs(Math.sin(k * Math.PI * 2)), ang); };
+  sn(7.15, hp[0] + 120, hp[1] - 60, 0.45); sn(8.02, gp[0] - 120, gp[1] + 40, Math.PI + 0.3);
+  const fh = prog(t, 7.45, 8.05); if (fh > 0 && fh < 1) { const [x, y] = fly(hp[0], hp[1], 930, 700, easeOut(fh), 80); g.save(); g.globalAlpha *= 1 - fh; g.translate(x - hp[0], y - hp[1]); tube(ringPts(RC[0], RC[1], R, HA - HW + 0.04, HA + HW - 0.04, R, 20), TW, { cap: 'butt' }); g.restore(); }
+  const fg = prog(t, 8.32, 8.95); if (fg > 0 && fg < 1) { const [x, y] = fly(gp[0], gp[1], 110, 1700, easeOut(fg), 60); g.save(); g.globalAlpha *= 1 - fg; g.translate(x - gp[0], y - gp[1]); tube(ringPts(RC[0], RC[1], R, GA - HW + 0.04, GA + HW - 0.04, R, 20), TW); g.restore(); }
+  pill('REMOVED', RC[0], 1590, prog(t, 8.39, 8.7), 44);
+  const up = t > 6.53 && t < 7.4, cheer = t > 8.39; mascot(860, 1700, 0.6, { armL: up ? [-1.6, 95] : cheer ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.9, 60], armR: cheer ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [0.9, 60], look: [-0.8, -0.6], lid: cheer ? -0.9 : -0.5, hop: cheer ? Math.max(0, Math.sin((t - 8.39) * 9)) * 10 : 0 });
+  g.restore(); }
+function sCut(t, a) { // 9.19 - 12.53: then tubes are split open, washed and cut to size (alchemygoods.com/pages/materials: 'The tubes are then cut open, washed and stitched together')
+  g.save(); g.globalAlpha = a; spot(540, 1150, 820);
+  const X0 = 170, X1 = 880, Y = 960, TX = 540, TY = 1450, SW = 96, ap = easeOut(prog(t, 9.22, 9.55)), bx = lerp(X0 - 30, X1 + 30, ease(prog(t, 9.9, 10.45)));
+  const dive = ease(prog(t, 10.5, 10.85)), lift = ease(prog(t, 11.3, 11.6)), tubK = easeOut(prog(t, 10.2, 10.5)) * (1 - prog(t, 11.75, 12.05)), matK = easeOut(prog(t, 11.05, 11.35)), MY = 1000;
+  if (matK > 0) { g.save(); g.globalAlpha *= matK; g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(150, MY - 150, 780, 300, 16); g.fillStyle = '#1f5a3c'; g.fill(); g.restore();
+    g.strokeStyle = 'rgba(254,247,238,0.18)'; g.lineWidth = 2; for (let x = 190; x < 930; x += 40) { g.beginPath(); g.moveTo(x, MY - 140); g.lineTo(x, MY + 140); g.stroke(); } for (let y = MY - 120; y < MY + 150; y += 40) { g.beginPath(); g.moveTo(160, y); g.lineTo(920, y); g.stroke(); } g.restore(); }
+  if (t < 10.5) { if (bx > X0) strip([[X0, Y], [Math.min(bx, X1), Y]], SW + 44, { a: ap }); if (bx < X1) tube([[Math.max(bx, X0), Y], [X1, Y]], 82, { a: ap });
+    if (t > 9.8 && t < 10.55) { g.save(); g.globalAlpha *= prog(t, 9.8, 9.9) * (1 - prog(t, 10.45, 10.55)); knife(clamp(bx, X0, X1), Y - 28, 1.15); g.restore(); } }
+  else if (t < 10.85) { const [cx, cy] = fly(525, Y, TX, TY - 6, dive, 120), half = lerp(355, 150, dive); strip([[cx - half, cy], [cx + half, cy]], SW + 30); }
+  washTub(TX, TY, tubK, t, t >= 10.85 && t < 11.3 ? () => { const wob = Math.sin(t * 10) * 7; strip([[TX - 150, TY + wob * 0.3], [TX + 150, TY - wob * 0.3]], SW + 30, { shadow: false }); } : null);
+  const trimmed = t >= 11.72, sep = ease(prog(t, 11.72, 12.1)), cuts = prog(t, 11.45, 11.72);
+  if (t >= 11.3) { const [cx, cy] = fly(TX, TY - 6, 540, MY, lift, 150), half = lerp(150, 340, lift), x0 = cx - half, x1 = cx + half;
+    if (!trimmed) strip([[x0, cy], [x1, cy]], SW);
+    else { strip([[240, MY], [840, MY]], SW); for (const [ea, eb, dir] of [[200, 240, -1], [840, 880, 1]]) { g.save(); g.globalAlpha *= 1 - sep; g.translate(dir * 40 * sep, 260 * sep * sep); strip([[ea, MY], [eb, MY]], SW, { shadow: false }); g.restore(); } }
+    if (lift < 1 && lift > 0) for (let i = 0; i < 6; i++) { const ph = (t * 2.2 + i / 6) % 1, dx = x0 + 40 + i * (x1 - x0 - 80) / 5; g.beginPath(); g.ellipse(dx, cy + SW / 2 + 10 + ph * 90, 5, 9, 0, 0, 7); g.fillStyle = `rgba(143,211,224,${0.85 * (1 - ph)})`; g.fill(); }
+    if (cuts > 0 && cuts < 1 || (t >= 11.72 && t < 11.9)) for (const cx2 of [240, 840]) { g.save(); g.setLineDash([12, 9]); g.strokeStyle = C.warm; g.lineWidth = 5; g.beginPath(); g.moveTo(cx2, MY - 70); g.lineTo(cx2, MY - 70 + 140 * clamp(cuts)); g.stroke(); g.restore(); } }
+  for (const [dy, t0] of [[-112, 11.95], [112, 12.08]]) { const k = easeOut(prog(t, t0, t0 + 0.32)); if (k > 0) strip([[240 - 700 * (1 - k), MY + dy], [840 - 700 * (1 - k), MY + dy]], SW, { a: k }); }
+  label('SPLIT OPEN', 540, 1140, prog(t, 10.2, 10.4) * (1 - prog(t, 10.75, 10.9)), { size: 34, warm: true });
+  label('WASHED', TX, 1680, prog(t, 10.82, 11.0) * (1 - prog(t, 11.7, 11.9)), { size: 34, warm: true });
+  label('CUT TO SIZE', 540, 1280, prog(t, 11.78, 11.98), { size: 34, warm: true });
+  g.restore(); }
+function sStitch(t, a) { // 12.53 - 16.24: they're stitched into slim wallets that list at $25 (materials: cut open, washed and stitched together, each assembled by hand in the Seattle-area workshop; Belltown Minimalist Wallet: regular price $25.00 USD, made in Washington)
+  g.save(); g.globalAlpha = a; spot(540, 1080, 820);
+  const CY = 1010, join = ease(prog(t, 12.58, 12.85)), seam = prog(t, 12.88, 13.38), edge = prog(t, 12.98, 13.45), fd = Math.pow(prog(t, 13.5, 14.0), 1.6), sc = 1 + 0.5 * easeOut(prog(t, 14.05, 14.5));
+  if (t < 13.6) { if (join < 1) for (let i = 0; i < 3; i++) { const y = lerp(CY - 112 + i * 112, CY - 83.3 + i * 83.3, join); strip([[240, y], [840, y]], 92); }
+    else { if (t >= 13.4) wallet(540, CY, 1, 0, { note: 0 }); g.save(); g.globalAlpha *= 1 - prog(t, 13.4, 13.6); panel(240, CY - 125, 600, 250, { seam, edge, lw: 3.2 }); g.restore(); }
+    if (t > 12.85 && t < 13.5) { const nx = 248 + 584 * Math.max(seam, 0), ny = CY - 125 + 83.3 + 8, bob = Math.abs(Math.sin(t * 38)) * 16; g.save(); g.globalAlpha *= prog(t, 12.85, 12.95) * (1 - prog(t, 13.4, 13.5));
+      g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(nx - 70, CY - 420, 290, 110, 26); g.fillStyle = '#d9dee3'; g.fill(); g.restore(); rr(nx - 70, CY - 420, 290, 26, 13); g.fillStyle = C.warm; g.fill(); g.beginPath(); g.arc(nx + 238, CY - 365, 46, 0, 7); g.fillStyle = '#9aa2ab'; g.fill(); g.strokeStyle = '#5b6470'; g.lineWidth = 8; g.stroke(); g.save(); g.translate(nx + 238, CY - 365); g.rotate(t * 9); g.fillStyle = '#5b6470'; g.fillRect(-4, -40, 8, 80); g.restore();
+      g.fillStyle = '#9aa2ab'; g.fillRect(nx - 9, CY - 312, 18, ny - (CY - 312) - 40 - bob); g.fillStyle = TB.chromeHi; g.fillRect(nx - 3, ny - 44 - bob, 6, 40); g.fillStyle = '#5b6470'; rr(nx - 34, ny - 14, 68, 12, 5); g.fill(); g.restore(); } }
+  else { const PW = 300 * sc, hx = hingeFor(540, PW, fd); wallet(hx, CY, sc, fd, { note: prog(t, 13.55, 13.85) }); burst(hx - PW + 38 * sc, CY, prog(t, 14.0, 14.45)); }
+  label('STITCHED', 540, 1265, prog(t, 12.88, 13.08) * (1 - prog(t, 13.55, 13.7)), { size: 34, warm: true });
+  label('SLIM WALLET', 540, 1265, prog(t, 13.75, 13.95), { size: 34, warm: t < 14.8 });
+  const pk = back(prog(t, 14.8, 15.1)); if (pk > 0) { const sw = Math.sin((t - 14.8) * 6) * 0.07 * Math.exp(-(t - 14.8) * 1.6); g.save(); g.translate(815, 640); g.rotate(sw); g.scale(pk, pk); priceTag(0, 60, 'LISTS AT', '$25', 1); g.restore(); }
+  textC('Belltown wallet · alchemygoods.com', 540, 1335, 28, `rgba(254,247,238,${0.75 * prog(t, 15.1, 15.35)})`, 700);
+  g.restore(); }
+function sShop(t, a) { // 16.24 - 20.9: assumed buyer economics: a shop pays ₹350 per wallet to resell at ₹600, keeping ₹250 before its own costs
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820); assumedTag(t, 16.46);
+  const mk = easeOut(prog(t, 16.3, 16.6)), SX = 725, SB = 1500, shk = back(prog(t, 16.7, 17.0)), sent = [17.1, 17.3, 17.5].filter((ts) => t >= ts + 0.5).length;
+  if (mk > 0) { g.save(); g.globalAlpha *= mk; for (let j = 0; j < 4 - sent; j++) wallet(255 + 150 * 0.58, 1340 - j * 32, 0.58, 1, { note: 0 }); g.restore(); }
+  label('MAKER', 255, 1490, prog(t, 16.4, 16.6), { size: 32 });
+  if (shk > 0) { g.save(); g.translate(SX, SB); g.scale(clamp(shk, 0, 1.15), clamp(shk, 0, 1.15)); g.translate(-SX, -SB); shopFront(SX, SB, 1.15, { sign: 'SHOP', col: '#3d4f3a' });
+    for (let j = 0; j < Math.min(3, sent); j++) wallet(SX - 136 + j * 60 + 26, SB - 118 + (j % 2) * 7, 0.19, 1, { note: 0 }); g.restore(); }
+  [17.1, 17.3, 17.5].forEach((ts, i) => { const k = prog(t, ts, ts + 0.5); if (k <= 0 || k >= 1) return; const [x, y] = fly(343, 1300, SX - 60 + i * 30, SB - 140, easeOut(k), 200); wallet(x + 40, y, 0.4, 1, { note: 0 }); });
+  const ck = prog(t, 17.6, 18.15); if (ck > 0 && ck < 1) { const [x, y] = fly(SX - 80, SB - 160, 290, 1260, ease(ck), 160); textC('₹', x, y, 64, C.warm, 800); }
+  const pk = back(prog(t, 17.42, 17.72)); if (pk > 0) { g.save(); g.translate(290, 960); g.rotate(-0.05); g.scale(pk, pk); priceTag(0, 0, 'SHOP PAYS', '₹350', 1); g.restore(); }
+  label('EACH', 290, 1068, prog(t, 18.95, 19.15), { size: 32 });
+  const rk = back(prog(t, 19.95, 20.25)); if (rk > 0) { g.save(); g.translate(SX, 960); g.rotate(0.05); g.scale(rk, rk); priceTag(0, 0, 'RESELLS AT', '₹600', 1); g.restore(); }
+  pill('SHOP KEEPS ₹250', 540, 1640, prog(t, 20.3, 20.6), 44);
+  g.restore(); }
+function sProfit(t, a) { // 20.9 - 27.0: assumed batch of 20 wallets at ₹350 = ₹7,000; costs: tubes + wash ₹300, thread + snaps ₹600, labour ₹3,000 (30 artisan-hours x ₹100), tools + delivery ₹600 = ₹4,500; about ₹2,500 left
+  g.save(); g.globalAlpha = a; spot(560, 1120, 680); assumedTag(t, 21.05);
+  const gridOut = prog(t, 23.2, 23.5); for (let i = 0; i < 20; i++) { const k = back(prog(t, 21.08 + i * 0.025, 21.38 + i * 0.025)); if (k <= 0 || gridOut >= 1) continue; const col = i % 4, row = Math.floor(i / 4), x = 175 + col * 100, y = 900 + row * 92;
+    g.save(); g.globalAlpha *= 1 - gridOut; g.translate(x, y); g.scale(clamp(k, 0, 1.2), clamp(k, 0, 1.2)); g.translate(-x, -y); wallet(x + 39, y, 0.26, 1, { note: 0 }); g.restore(); }
+  textC('20 × ₹350', 325, 1420, 44, `rgba(254,247,238,${prog(t, 22.1, 22.35) * (1 - gridOut)})`, 800);
+  const x0 = 640, w = 180, bot = 1540, tot = 7000, px = 750 / tot, top = bot - tot * px, rise = easeOut(prog(t, 21.6, 21.95));
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(x0, bot - tot * px * rise, w, tot * px * rise, 10); g.fillStyle = C.cream; g.fill(); g.restore();
+  const vk = back(prog(t, 21.72, 22.05)); if (vk > 0) { g.save(); g.translate(x0 + w / 2, top - 52); g.scale(vk, vk); textC('₹7,000', 0, 0, 56, C.cream, 800); g.restore(); }
+  const parts = [['TUBES + WASH ₹300', 300, '#5b6470', 23.55], ['THREAD + SNAPS ₹600', 600, '#7a5129', 23.85], ['LABOUR ₹3,000', 3000, '#3e6d8f', 24.42], ['TOOLS + DELIVERY ₹600', 600, '#c49a62', 24.7]];
+  let y = bot; const LY = [1600, 1490, 1300, 1150];
+  parts.forEach(([name, v, col, ts], i) => { const h = v * px, k = prog(t, ts, ts + 0.28); if (k > 0) { g.save(); rr(x0, top, w, tot * px, 10); g.clip(); g.fillStyle = col; g.fillRect(x0, y - h * k, w, h * k); g.restore(); }
+    label(name, 330, LY[i], prog(t, ts, ts + 0.22), { size: 32, warm: t > ts && t < (parts[i + 1] ? parts[i + 1][3] : 24.96), to: [x0 + 4, y - h / 2] }); y -= h; });
+  const lk = prog(t, 24.96, 25.26); if (lk > 0) { g.save(); rr(x0, top, w, tot * px, 10); g.clip(); g.fillStyle = C.warm; g.fillRect(x0, top, w, (y - top) * lk + 1); g.restore();
+    const k = back(prog(t, 25.26, 25.6)); g.save(); g.translate(330, 900); g.scale(k, k); rr(-195, -46, 390, 92, 46); g.fillStyle = C.warm; g.fill(); textC('LEFT ≈ ₹2,500', 0, 4, 46, '#1d130e', 800); g.restore();
+    g.save(); g.globalAlpha *= clamp(k); g.strokeStyle = C.warm; g.lineWidth = 3; g.beginPath(); g.moveTo(525, 900); g.lineTo(x0 + 4, top + (y - top) / 2); g.stroke(); g.restore(); }
+  g.restore(); }
+function tick(x, y, s, k, col = C.warm) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = col; g.lineWidth = 14; g.lineCap = 'round'; g.lineJoin = 'round';
+  g.beginPath(); g.moveTo(-34, 0); const k1 = clamp(k * 2), k2 = clamp(k * 2 - 1); g.lineTo(-34 + 24 * k1, 26 * k1); if (k2 > 0) g.lineTo(-10 + 54 * k2, 26 - 66 * k2); g.stroke(); g.restore(); }
+// ---------- thumbnail (separate vertical image = the frame-zero composition + a 3-word hook sized for a 160 px-wide feed tile) ----------
+function fitC(s, x, y, size, col, maxW = 990) { g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(s).width; textC(s, x, y, w > maxW ? Math.floor(size * maxW / w) : size, col, 800); }
+window.__thumbFor = (v) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent'; g.filter = 'none'; pointCloud(0, 1); HEROES[v](0);
+  g.save(); const tg = g.createLinearGradient(0, 140, 0, 660); tg.addColorStop(0, 'rgba(7,9,11,0.88)'); tg.addColorStop(1, 'rgba(7,9,11,0)'); g.fillStyle = tg; g.fillRect(0, 140, W, 520); g.restore();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.75)'; g.shadowBlur = 26; g.shadowOffsetY = 6; fitC('RUBBER INTO', 540, 300, 168, C.cream); fitC('WALLETS?', 540, 486, 210, C.warm); g.restore();
+};
+window.renderThumb = () => window.__thumbFor(HERO_PICK);
+function sCTA(t, a) { // 27.0 - 30: accepted English CTA card
+  g.save(); g.globalAlpha = a;
+  const k = back(prog(t, 27.05, 27.5));
+  g.save(); g.translate(540, 900); g.scale(k, k); g.shadowColor = 'rgba(244,109,18,0.45)'; g.shadowBlur = 60; rr(-130, -130, 260, 260, 56); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent';
+  g.save(); rr(-120, -120, 240, 240, 50); g.clip(); g.drawImage(icon, -120, -120, 240, 240); g.restore(); g.restore();
+  textC('WastePaisa', 540, 1110, 80, C.cream, 800);
+  textC('Put your scrap to use', 540, 1190, 46, C.warm, 700);
+  mascot(895, 1465, 0.85, { armL: [-1.15 + Math.sin(t * 6) * 0.22, 95], armR: [1.2, 65], look: [-0.5, -0.3], lid: -0.5, hop: Math.max(0, Math.sin((t - 27) * 5)) * 8 * (t > 27 && t < 28.3 ? 1 : 0) });
+  g.restore();
+}
+const SCENES = [[sHook, 0, 2.2], [sOperator, 2.2, 5.56], [sCheck, 5.56, 9.19], [sCut, 9.19, 12.53], [sStitch, 12.53, 16.24], [sShop, 16.24, 20.9], [sProfit, 20.9, 27.0], [sCTA, 27.0, 30.1]];
+const XF = 0.35; // dissolve plus a depth push between scenes (incoming grows from 94 %, outgoing grows past 100 %), camera travel carries the move
+
+// ---------- captions (English): centred at x 500 so ink stays inside x 100-900 (clear of the right-side action rail), y ~350-520, max 2 lines ----------
+// A group is 'text' (onset by character share) or ['text', onset-in-seconds-from-line-start] taken from English ASR word times.
+const GROUPS = {
+  L1: ['Can an old [bike tube]|become a [wallet?]'],
+  L2: ['A [Seattle maker]', ['collects used tubes|from [bike shops.]', 1.08]],
+  L3: ['Each is checked|for [holes;]', ['[punctures and glue]|are removed.', 1.50]],
+  L4: ['Then tubes are|[split open,]', ['[washed] and|[cut to size.]', 1.47]],
+  L5: ["They're [stitched]|into slim wallets", ['that list at [$25.]', 1.77]],
+  L6: ['Say a shop pays|[₹350 each]', ['to resell at [₹600.]', 2.88]],
+  L7: ['Twenty make [₹7,000;]', ['after costs and labour,', 2.49], ['about [₹2,500 is left.]', 3.90]],
+  L8: ['Join [WastePaisa]|and put your scrap to use.'],
+};
+const plain = (s) => s.replace(/[\[\]|]/g, ' ').replace(/\s+/g, ' ').trim();
+const CAPS = [];
+timing.lines.forEach((L) => { const gs = GROUPS[L.id].map((e) => (Array.isArray(e) ? e : [e, null])), tot = gs.reduce((a, [s]) => a + plain(s).length, 0); let acc = 0;
+  gs.forEach(([s, at], gi) => { const a = gi === 0 ? L.start - 0.1 : at != null ? L.start + at - 0.06 : L.start + L.duration * (acc / tot) - 0.06; acc += plain(s).length; CAPS.push({ id: `${L.id}.${gi}`, text: s, a, L }); }); });
+CAPS.forEach((c, i) => { const n = CAPS[i + 1]; c.b = n ? (n.L.id === c.L.id ? n.a : Math.min(n.a - 0.08, c.L.end + 0.9)) : 29.85; });
+CAPS[0].a = -0.2; // english-15..18: the hook words are fully visible at frame 0
+function caption(c, t) {
+  const big = c.L.id === 'L1', CX = 500, lines = c.text.split('|'); let fs = big ? 86 : 62; g.font = `800 ${fs}px "Baloo 2"`; const w0 = Math.max(...lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')).width)); if (w0 > 790) { fs = Math.floor(fs * 790 / w0); g.font = `800 ${fs}px "Baloo 2"`; } /* english-27: auto-shrink keeps ink inside x 100-900 */
+  const lh = Math.round((big ? 94 : 70) * fs / (big ? 86 : 62)), ms = lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')));
+  const asc = Math.max(...ms.map((m) => m.actualBoundingBoxAscent)), desc = Math.max(...ms.map((m) => m.actualBoundingBoxDescent));
+  const inkH = asc + desc + (lines.length - 1) * lh, top = 375 - inkH / 2, wMax = Math.max(...ms.map((m) => m.width));
+  const a = Math.min(clamp((t - c.a) / 0.12), clamp((c.b - t) / 0.1));
+  g.save(); g.globalAlpha = a; rr(CX - wMax / 2 - 30, top - 20, wMax + 60, inkH + 40, 26); g.fillStyle = C.panel; g.fill();
+  lines.forEach((l, i) => { const parts = l.split(/(\[[^\]]+\])/).filter(Boolean); let x = CX - ms[i].width / 2; const y = top + asc + i * lh; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    for (const p of parts) { const hl = p.startsWith('['); const s = p.replace(/[\[\]]/g, ''); g.fillStyle = hl ? C.warm : C.cream; g.fillText(s, x, y); x += g.measureText(s).width; } });
+  g.restore();
+  return { id: c.id, inkTop: +top.toFixed(1), inkBottom: +(top + inkH).toFixed(1), x0: +(CX - wMax / 2).toFixed(1), x1: +(CX + wMax / 2).toFixed(1), lines: lines.length };
+}
+
+window.renderAt = (t) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent';
+  const dim = t < 26.9 ? 1 : lerp(1, 0.5, prog(t, 26.9, 27.6));
+  pointCloud(t, dim);
+  const active = [];
+  for (const [f, a, b] of SCENES) { const fadeIn = a === 0 ? 1 : clamp((t - a) / XF), fadeOut = clamp((b + XF - t) / XF); const al = Math.min(fadeIn, fadeOut); if (t >= a - 0.001 && t < b + XF && al > 0) { const sc = fadeIn < 1 ? lerp(0.94, 1, ease(fadeIn)) : fadeOut < 1 ? lerp(1.06, 1, ease(fadeOut)) : 1; g.save(); g.translate(540, 1100); g.scale(sc, sc); g.translate(-540, -1100); f(t, al); g.restore(); active.push(f.name); } }
+  let cap = null; for (const c of CAPS) if (t >= c.a && t < c.b) cap = caption(c, t);
+  return { cap, scenes: active };
+};
+window.__ready = true;
+</script></body></html>

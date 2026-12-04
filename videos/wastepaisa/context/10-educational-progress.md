@@ -870,6 +870,36 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   - 49 CFR 571.209 (≥46 mm, ≥17,793 N).
   - Episode record: `context/43-english-30-01.md`. No automation.
 
+## english-31 (2026-12-04-english-31) episode 01: COMPLETE (English)
+- **Topic kept (fresh):** used bicycle inner tubes stitched into slim wallets. No earlier inner-tube or wallet episode; english-21 was
+  scrap-bicycle repair and parts, english-16/23 used tyre rubber for other products.
+  - Spine: can an old bike tube become a wallet? A Seattle maker (Alchemy Goods) collects used tubes from bike shops. Each is checked for
+    holes; punctures and glue are removed. Tubes are split open, washed and cut to size, then stitched into slim wallets that list at $25.
+  - Assumed buyer: a shop pays ₹350 each and resells at ₹600 (keeps ₹250). Assumed batch: 20 × ₹350 = ₹7,000 (revenue). Tubes + wash
+    ₹300 + thread + snaps ₹600 + labour ₹3,000 (30 artisan-hours) + tools + delivery ₹600 = ₹4,500, leaving about ₹2,500.
+- **Start state:** english-30 pushed (e2c22a0); no active render; disk checked first (57 GB free); scratchpad toolchain still present.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates: A, a split tube ring framing an open tube-strip wallet on the dark stage; B, a large open wallet on a vivid
+    orange disc with its split tube tail and valve curling off the top. A first A read as a "9" and was redesigned before the comparison.
+  - Both were compared at 160 px in a phone grid with e27–e30. B won: one big black silhouette on orange, the strongest contrast; A's
+    ring sank into the dark stage.
+  - Only B was exported. The opening shot pays it off: the wallet snaps shut at 0.78 s and a "LISTS AT $25" tag swings in.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-04-english-31/wastepaisa-30s-english31-01.mp4`,
+  SHA-256 `e6fbca4627fdb414553705af2afcd67cd2e0f25e592025efc7e109a1a2b611f4`; thumbnail `wastepaisa-30s-english31-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.5 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 106.4–893.6, y 296–454; hook caption at frame 0.
+  - Vosk mean 0.925 (its misses also occur on the clean WAVs); Whisper differs only by "20 makes" and the brand spelling.
+  - 48 decoded frames across every cut.
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - alchemygoods.com materials, about-us and the-ag-story pages (Seattle bike shops supply tubes; checked for holes, punctures and glue
+    removed; cut open, washed, stitched; made in Seattle, WA).
+  - Belltown Minimalist Wallet page (inner tubes, made in Washington, regular $25); wholesale-direct page (stores carry it; no terms
+    published). Shop and batch prices are assumptions; no Indian price was verified (Faire 403, greenfrogindia.com 503).
+  - Episode record: `context/44-english-31-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts
