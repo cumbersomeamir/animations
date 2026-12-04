@@ -4,8 +4,8 @@
 // are written from an explicit composite of the 3D and overlay canvases (english-09 renderer note).
 import * as THREE from 'three';
 import { buildCafe, buildPerson, flat, buildArrow } from './lowpoly.js';
-import { buildGiantWrench, buildSmallWrench, TW } from './wrench.js';
-import { makeChoreo, WR, ROOT, BOLT } from './choreo.js';
+import { buildGiantRetractor, buildSmallRetractor, RT } from './retractor.js';
+import { makeChoreo, RX, ROOT } from './choreo.js';
 import { drawOverlay, drawThumbnail } from './overlay.js';
 
 const S = {};
@@ -40,7 +40,7 @@ window.__setup = async (d) => {
       const sh = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.075, 0.22), shoe); sh.position.set(sx * 0.09, 0.04, 0.035); sh.castShadow = true; L.add(sh);
     } }
   S.cafe.coffee.visible = true;
-  S.Gw = buildGiantWrench(scene, WR); S.sw = buildSmallWrench(scene); S.sw.userData.place(BOLT);
+  S.Gr = buildGiantRetractor(scene, RX); S.sr = buildSmallRetractor(scene);
   S.back = new THREE.DirectionalLight('#FFE8C0', 0); scene.add(S.back, S.back.target);   // rim light behind the clutch (tonal separation)
   S.arrows = { a: buildArrow(scene, '#C7F36B', 0.05), b: buildArrow(scene, '#9FD8F0', 0.05) };
   for (const a of Object.values(S.arrows)) a.visible = false;
@@ -52,47 +52,27 @@ window.__setup = async (d) => {
 };
 
 const project = v => { const p = v.clone().project(S.cam); return { x: (p.x * 0.5 + 0.5) * 1080, y: (-p.y * 0.5 + 0.5) * 1920 }; };
-const GIANT_SHOTS = ['hook_giant', 'giant_spring', 'giant_block', 'giant_straight', 'giant_break', 'giant_adjust', 'giant_reset'];
-
+const GIANT_SHOTS = ['candA', 'candB'];
 function applyFrame(f, forceT) {
   const t = forceT != null ? forceT : f / 30, ch = S.choreo, shot = ch.shotAt(t), id = shot.id;
-  const set = GIANT_SHOTS.includes(id) ? 'giant' : 'cafe', P = {}, G = V(...WR);
-  // ---------------- café: performer + small wrench on the bolt (react shot only)
-  const sm = ch.small(t), react = id === 'cafe_react';
-  S.sw.userData.set(sm.yaw, sm.spark); S.sw.updateMatrixWorld(true);
-  const gripW = S.sw.localToWorld(S.sw.userData.gripLocal());
-  const q = ch.person(t, id, gripW); S.person.apply(q);
-  S.cafe.group.visible = S.person.root.visible = set === 'cafe';
-  S.sw.visible = react; for (const p of S.sw.userData.parts) p.visible = react;
-  // ---------------- giant wrench
-  S.Gw.group.visible = set === 'giant';
-  const ws = ch.wrench(t, id); if (set === 'giant') S.Gw.set(ws);
-  // ---------------- camera + lights
+  const set = GIANT_SHOTS.includes(id) ? 'giant' : 'cafe', P = {}, G = V(...RX);
+  const q = ch.person(t); S.person.apply(q);
+  S.cafe.group.visible = S.person.root.visible = S.sr.visible = set === 'cafe';
+  S.Gr.group.visible = set === 'giant'; if (set === 'giant') S.Gr.set(ch.retr(t));
   const cam = ch.camera(t);
   S.cam.up.copy(cam.up || V(0, 1, 0)); S.cam.position.copy(cam.pos); S.cam.lookAt(cam.target); S.cam.fov = cam.fov; S.cam.aspect = S.W / S.H; S.cam.updateProjectionMatrix(); S.cam.updateMatrixWorld(true);
-  const focus = set === 'cafe' ? V(0, 1.0, -0.3) : V(G.x - 2, 0, G.z);
+  const focus = set === 'cafe' ? V(0, 1.0, -0.3) : G.clone();
   S.key.target.position.copy(focus); S.key.position.copy(focus.clone().add(set === 'giant' ? V(4.0, 6.5, 6.5) : V(-2.6, 3.4, -1.4)));
   S.key.intensity = set === 'giant' ? 2.2 : 3.2;
-  const ext = set === 'giant' ? 10 : 2.2;
+  const ext = set === 'giant' ? 8 : 2.2;
   if (S.key.shadow.camera.right !== ext) { Object.assign(S.key.shadow.camera, { left: -ext, right: ext, top: ext, bottom: -ext, far: set === 'giant' ? 40 : 14 }); S.key.shadow.camera.updateProjectionMatrix(); }
   S.scene.fog.near = set === 'giant' ? 30 : 3.2; S.scene.fog.far = set === 'giant' ? 90 : 9;
   S.scene.background = col(set === 'cafe' ? '#2A1E15' : '#141A1F');
   S.hemi.intensity = set === 'giant' ? 0.6 : 0.75;
-  S.giantLight.intensity = set === 'giant' ? 1.4 : 0; S.giantLight.position.copy(G.clone().add(V(0, 2.5, 4)));
-  S.faceLight.intensity = set === 'giant' ? 0 : 0.9; S.faceLight.position.set(0.3, 1.75, 0.0);
-  S.back.intensity = set === 'giant' ? 2.2 : 0; S.back.target.position.copy(G); S.back.position.copy(G.clone().add(V(-6, 4, -6)));
-  // ---------------- overlay anchors
-  const pin = (k, pt, tg) => { P[k] = project(pt); P[k + 'T'] = project(tg); };
-  const Wp = p => S.Gw.local.localToWorld(p.clone());   // follows the wrench's turn
-  const Gp = S.Gw.P;
-  if (id === 'giant_spring') { pin('spring', Wp(Gp.springMid).add(V(0, 0.55, 0)), Wp(Gp.springMid).add(V(-1.3, 2.4, 0))); pin('plunger', Wp(Gp.plunger), Wp(Gp.plunger).add(V(1.4, 1.6, 0))); }
-  if (id === 'giant_block') { pin('block', Wp(Gp.toggle).add(V(0, 0.32, 0)), Wp(Gp.toggle).add(V(-0.9, 1.5, 0))); pin('arm', Wp(V(TW.leverX1 + 0.9, 0.21, 0.3)), Wp(V(TW.leverX1 + 2.0, 1.4, 0.3))); }
-  if (id === 'giant_straight') { P.axA = project(Wp(Gp.axA)); P.axB = project(Wp(Gp.axB)); }
-  if (id === 'giant_break') pin('click', Wp(V(Gp.tip.x + 0.16, TW.tubeIn, 0.3)), Wp(V(Gp.tip.x + 1.1, TW.tubeIn + 1.5, 0.3)));
-  if (id === 'giant_adjust') { pin('handle', Wp(Gp.collar).add(V(-0.6, 0.15, 0)), Wp(Gp.collar).add(V(-1.4, 1.6, 0))); pin('more', Wp(Gp.springMid).add(V(0, 0.55, 0)), Wp(Gp.springMid).add(V(0.9, 2.0, 0))); }
-  const safe = { shot: id };
-  if (id === 'cafe_cta') safe.head = project(S.person.head.localToWorld(V(0, 0.11, 0.02))).y;
-  return { t, shot, P, safe };
+  S.giantLight.intensity = set === 'giant' ? 1.4 : 0; S.giantLight.position.copy(G.clone().add(V(2, 1.5, 5)));
+  S.faceLight.intensity = set === 'giant' ? 0 : 0.9;
+  S.back.intensity = set === 'giant' ? 2.0 : 0; S.back.target.position.copy(G); S.back.position.copy(G.clone().add(V(-5, 4, -6)));
+  return { t, shot, P, safe: { shot: id } };
 }
 
 window.__renderFrame = async (f) => {
