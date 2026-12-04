@@ -1,0 +1,77 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "How does a train underground get radio? The cable is the antenna.",
+   "file": "l1.wav",
+   "sr": 24000,
+   "duration": 3.828,
+   "end": 4.078
+  },
+  {
+   "id": "l2",
+   "start": 4.665,
+   "text": "Radio fades fast in tunnels, and bends make it worse.",
+   "file": "l2.wav",
+   "sr": 24000,
+   "duration": 3.387,
+   "end": 8.052
+  },
+  {
+   "id": "l3",
+   "start": 8.639,
+   "text": "So tunnels run a cable with slots in its metal shield.",
+   "file": "l3.wav",
+   "sr": 24000,
+   "duration": 2.922,
+   "end": 11.561
+  },
+  {
+   "id": "l4",
+   "start": 12.148,
+   "text": "Signal leaks out all along it, and replies leak back in.",
+   "file": "l4.wav",
+   "sr": 24000,
+   "duration": 3.357,
+   "end": 15.505
+  },
+  {
+   "id": "l5",
+   "start": 16.092,
+   "text": "In US mines, leaky cables kept underground trains talking to dispatchers.",
+   "file": "l5.wav",
+   "sr": 24000,
+   "duration": 4.843,
+   "end": 20.935
+  },
+  {
+   "id": "l6",
+   "start": 21.522,
+   "text": "One long cable becomes an antenna that follows the train.",
+   "file": "l6.wav",
+   "sr": 24000,
+   "duration": 3.486,
+   "end": 25.008
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline.",
+   "file": "l7.wav",
+   "sr": 24000,
+   "duration": 3.936,
+   "end": 29.55
+  }
+ ]
+}

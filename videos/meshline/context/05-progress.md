@@ -115,3 +115,6 @@
 
 ## Production 2026-12-03-english-30 (English, receiver noise bandwidth: a narrower slice lets in less noise; LTE 5 vs 20 MHz; kept, never a core topic)
 - Done. Output `production/30s/2026-12-03-english-30/meshline-30s-english30-01.mp4`, sha256 `989b80c0…40ea`, plus a thumbnail equal to frame zero (candidate A "CUT THE NOISE", chosen at 160 px over B, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `43-production-30s-english30-01.md`.
+
+## Production 2026-12-04-english-31 (English, leaky feeder: a slotted cable as a tunnel-long antenna; US mine railway, 1980; kept, never covered)
+- Done. Output `production/30s/2026-12-04-english-31/meshline-30s-english31-01.mp4`, sha256 `754e09c5…bf07`, plus a thumbnail equal to frame zero (candidate A "THE CABLE IS AN ANTENNA", chosen at 160 px over B, `qa/frame0-candidates-phone-grid.png`). CTA format kept. The London Underground example was dropped (no readable primary source). Details are in `44-production-30s-english31-01.md`.

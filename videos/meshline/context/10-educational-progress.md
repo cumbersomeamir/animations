@@ -152,3 +152,6 @@
 
 ## Production 2026-12-03-english-30 (English, why listening to a narrower slice hears a weaker signal): complete
 - See `43-production-30s-english30-01.md`; output sha256 `989b80c0e4ecfa5f93f0407c062e0c33b2456017efe6a34c5c143a965cb940ea`; thumbnail = frame-zero composition (candidate A of two).
+
+## Production 2026-12-04-english-31 (English, how a train underground gets radio from a leaky cable): complete
+- See `44-production-30s-english31-01.md`; output sha256 `754e09c5f56bf1d4c55e6bd259cf2e7792c468e9a3557d4f77f92928dc80bf07`; thumbnail = frame-zero composition (candidate A of two).
