@@ -620,3 +620,15 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   chip-adjacent) and out-of-scope items rejected. Record context/46; SOURCES.md; log row in context/11 (in progress).
 - Frame zero: A (fibre-tip plasma macro) vs B (lab microwave), hook "CEMENT IN / 20 SECONDS?", 160-px grid → A.
 - Script 69 words / 26.9 s (Whisper-exact). Next: render, spike scan, build, QA, push.
+
+## Checkpoint 2026-12-04 — english-31 / batch 31 delivered (produced on disk)
+- production/30s/2026-12-04-english-31/media-diet-30s-english31-01.mp4 (SHA-256 1b43522e7d1f3895fc9d430dc70584144797ae9a400227effa23dac87eb33185,
+  15.9 MB, CRF 20) + thumbnail-english31-01.jpg (= frame 0 = frame-zero candidate A; B not exported); record context/46; context/11 log
+  row → delivered; QA.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.1 LUFS /
+  −1.9 dBTP; captions y 371–569, x 187–893; labels y 1342–1478; 0 violations; caption↔speech 9/9; Whisper 1.0 full + per line; 14 chunk
+  starts continuous; full-frame spike scan clean; contact sheets inspected (JPEG previews).
+- Commands (in production/30s/2026-12-04-english-31): `TMPDIR=<scratch>/tmp bash build/render_chunks.sh …` (3 workers) →
+  `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english31-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
+- Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
+  Earlier outputs untouched.

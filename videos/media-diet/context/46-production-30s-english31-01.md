@@ -38,7 +38,7 @@ Feedback applied: an everyday material with a striking, almost unbelievable numb
   microwave whose crucible flares at "microwave"; the mechanism follows at 8.6–16.4 s and the numbers at 16.4–21.2 s.
 
 ## Story and pacing (9 shots, cuts on caption boundaries)
-0–1.77 hook (A) → 1.77–4.88 generic lab microwave; the crucible glows at "microwave" ("clinker in a lab microwave" + "UC Berkeley ·
+0–1.75 hook (A) → 1.75–4.88 generic lab microwave; the crucible glows at "microwave" ("clinker in a lab microwave" + "UC Berkeley ·
 Nature issue of 3 Dec 2026") → 4.88–8.62 rotary kiln turning with a flame at the open end ("kiln: ~1 hour at 1,450 °C" + "in a kiln,
 under 30% of the mix melts") → 8.62–11.49 macro powder bed with black fibres, tips glinting ("carbon fibers ≈ 1/10 of a hair" + "fibre
 diameter ≈ 7.5 µm (Nature)") → 11.49–14.35 one fibre: a microwave drawn as a travelling bead sine; charges slide along the fibre and pile
@@ -64,5 +64,13 @@ Every take transcribed exactly by Whisper medium. ASR map: "twenty" → 20 (V1 w
 ## Operational
 Dependencies symlinked from episode 29; frames and encode on disk; scratch in the session scratchpad.
 
-## QA / limits
-(filled in at delivery; details in the output folder's QA.md)
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 1b43522e7d1f3895fc9d430dc70584144797ae9a400227effa23dac87eb33185 (15.9 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.1 LUFS / −1.9 dBTP; captions ink y 371–569,
+x 187–893; labels x 202–878, y 1342–1478; 0 violations; caption↔speech 9/9; Whisper 1.0 full pass and per line; 14 chunk starts
+continuous; full 900-frame spike scan clean. Thumbnail = frame 0 = candidate A as JPEG (SHA-256 82a6403a…52cf), mean abs diff vs encoded
+frame 0 = 1.77/255. Cuts 1.75 · 4.88 · 8.62 · 11.49 · 14.35 · 16.38 · 21.21 · 26.16 s.
+Fixes: candidate art (sparks, glow, oven interior), chip widths, script length, framing (kiln, wave, proof, bars), first cut 1.77 → 1.75 s
+(frames 0–59 re-rendered).
+Limits: lab-scale figures from UC Berkeley/Nature; the 90 % condition stated on screen; online date 25 Nov vs issue 3 Dec; illustrations;
+not yet watched or listened to by a human.
