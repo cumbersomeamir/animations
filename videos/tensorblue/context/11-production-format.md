@@ -303,6 +303,25 @@ Practical system design · useful new GitHub tools · research explained through
     - **ASR plurals at word junctions** ("trigram‿search" → "trigrams search") are expected and are not phantom words. Confirm on `voice.wav` alone and record them; don't rewrite for them.
   - Notes: `44-production-30s-english30-01.md`.
 
+- **2026-12-04 brief (batch31) — english-31:**
+  - **Topic kept** after the history check: BlurHash placeholders, "how a photo app shows a blurry preview before the photo". The nearest episodes differ:
+    - english-19: adaptive video quality, "BLURRY, NOT FROZEN.";
+    - round-02: zoom blur, raster vs vector;
+    - english-11: lossy re-compression.
+    - No episode covered image placeholders. english-19's phone/buffer-tower visuals and "the app chose blurry" framing were avoided.
+  - **Test:** the official npm `blurhash` 2.0.5 (woltapp/blurhash, MIT) on our own procedural photos.
+    - Lake photo: JPEG q85 = 218,484 bytes; its 4 × 3 BlurHash `L6EKHM5T0f^g}dbJspad01-U^QNL` = 28 bytes.
+    - Our per-component decoder matches the official decoder pixel for pixel, so the on-screen waves and partial blurs are the real components.
+    - Mastodon's documented MediaAttachment example hash was decoded with the official decoder.
+    - Payoff: "send the blur with the post; the photo comes later".
+  - **Frame zero:** **BLUR / FIRST?** over one half-sharp 3D photo tile (left half the real decoded blur). Candidate A (one tile) beat B (a feed of three small posts, mush at 160 px). The opening rewinds the tile to all blur, then the photo sweeps in on "before the photo".
+  - **Practices added:**
+    - **Prove your own visualisation against the official library.** When showing an algorithm's internals (components, partial sums), write the per-part decoder yourself, but assert it equals the official decoder exactly before showing it.
+    - **Right-side controls are a per-shot check, not a final one.** Measure every shot's extents after layout passes; centre each composition near x 500 by moving the camera, not each prop. Here five shots ended at x 930–961 until their cameras moved.
+    - **Base.en phantom repeats can be decoding-context artefacts.** If the extra word sits *inside* the real word's span, the voice is silent afterwards, and the same audio decoded in a short window (or by small.en) gives one word, record it rather than rewrite. The english-29 open-vowel rule still applies when a detached burst follows the word.
+    - **A spoken name ASR mishears ("Wolt's" → "Walt's") can move to an on-screen tag.**
+  - Notes: `45-production-30s-english31-01.md`.
+
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/
 - https://www.instagram.com/p/DfKmIL6C5vq/

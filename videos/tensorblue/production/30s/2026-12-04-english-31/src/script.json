@@ -1,0 +1,82 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "at": 0.1,
+   "text": "The blur showed up before the photo. How?",
+   "after": 0.3
+  },
+  {
+   "id": "L2",
+   "at": 0.0,
+   "text": "The post came with a tiny code, called a BlurHash.",
+   "after": 0.25
+  },
+  {
+   "id": "L3",
+   "at": 0.0,
+   "text": "It shrinks the photo to a few colour waves.",
+   "after": 0.25
+  },
+  {
+   "id": "L4",
+   "at": 0.0,
+   "text": "Just twenty-eight characters of text.",
+   "after": 0.25
+  },
+  {
+   "id": "L5",
+   "at": 0.0,
+   "text": "The app paints the blur first, then fades the photo in.",
+   "after": 0.3
+  },
+  {
+   "id": "L6",
+   "at": 0.0,
+   "text": "Our test: the photo, over two hundred kilobytes. Its blur, twenty-eight bytes.",
+   "after": 0.3
+  },
+  {
+   "id": "L7",
+   "at": 0.0,
+   "text": "Mastodon's API includes one for images.",
+   "after": 0.3
+  },
+  {
+   "id": "L8",
+   "at": 0.0,
+   "text": "Building a feed?",
+   "after": 0.4
+  },
+  {
+   "id": "L8B",
+   "at": 0.0,
+   "text": "Send the blur with the post. The photo comes later.",
+   "after": 0.3
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.",
+   "after": 0.3
+  }
+ ]
+}

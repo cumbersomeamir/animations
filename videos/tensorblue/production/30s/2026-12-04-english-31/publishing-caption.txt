@@ -1,0 +1,19 @@
+BLUR FIRST? How a photo app shows a blurry preview before the photo arrives.
+
+The blur showed up before the photo. How? The post came with a tiny code, called a BlurHash. It shrinks the photo to a few colour waves. Just twenty-eight characters of text. The app paints the blur first, then fades the photo in.
+
+Our test: the photo, over two hundred kilobytes. Its blur, twenty-eight bytes. Mastodon's API includes one for images. Building a feed? Send the blur with the post. The photo comes later.
+
+Our test (the official blurhash npm package 2.0.5, on our own drawn photo): the photo saved as a JPEG (quality 85) is 218,484 bytes. Its BlurHash with the usual 4 x 3 components is the 28-character string L6EKHM5T0f^g}dbJspad01-U^QNL: 1 size digit, 1 scale digit, 4 digits for the average colour and 2 for each of the 11 other components. Decoding it gives the blur you see in the video.
+
+Note: the post cards, printer, receipt and feed are our own illustration. The Mastodon slip shows fields from Mastodon's documented example, and the blur under it is that example hash decoded, not the real photo. The cross-fade is our animation choice.
+
+Sources:
+- BlurHash README by Wolt (a short 20-30 character string stored with the image and sent with its URL; the client shows the decoded blur while the real image loads; 4 by 3 components; used by Wolt, Mastodon and Signal as placeholders): https://github.com/woltapp/blurhash
+- BlurHash algorithm description (DCT components, average colour, base 83 encoding, string structure): https://github.com/woltapp/blurhash/blob/master/Algorithm.md
+- Mastodon documentation, MediaAttachment entity (blurhash attribute "for generating colorful preview thumbnails when media has not been downloaded yet", added in 2.8.1): https://docs.joinmastodon.org/entities/MediaAttachment/
+- blurhash on npm (official TypeScript implementation, MIT): https://www.npmjs.com/package/blurhash
+
+Follow Tensorblue for software explained simply.
+
+#AppDevelopment #SystemDesign #SoftwareExplained

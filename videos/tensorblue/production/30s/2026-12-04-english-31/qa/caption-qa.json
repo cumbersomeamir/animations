@@ -1,0 +1,245 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "The blur showed up",
+    "before the photo."
+   ],
+   "t0": 0.04,
+   "tEnd": 1.83,
+   "frame": 19,
+   "box": {
+    "x0": 244,
+    "x1": 755,
+    "y0": 315,
+    "y1": 428,
+    "n": 15722
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "How?"
+   ],
+   "t0": 1.83,
+   "tEnd": 2.54,
+   "frame": 72,
+   "box": {
+    "x0": 430,
+    "x1": 570,
+    "y0": 351,
+    "y1": 389,
+    "n": 2467
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The post came with",
+    "a tiny code,"
+   ],
+   "t0": 2.54,
+   "tEnd": 4.27,
+   "frame": 94,
+   "box": {
+    "x0": 246,
+    "x1": 752,
+    "y0": 312,
+    "y1": 428,
+    "n": 12847
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "called a BlurHash."
+   ],
+   "t0": 4.27,
+   "tEnd": 5.53,
+   "frame": 146,
+   "box": {
+    "x0": 266,
+    "x1": 731,
+    "y0": 351,
+    "y1": 389,
+    "n": 7859
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "It shrinks the photo",
+    "to a few colour waves."
+   ],
+   "t0": 5.53,
+   "tEnd": 7.94,
+   "frame": 184,
+   "box": {
+    "x0": 208,
+    "x1": 787,
+    "y0": 312,
+    "y1": 417,
+    "n": 17146
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Just twenty-eight",
+    "characters of text."
+   ],
+   "t0": 7.94,
+   "tEnd": 9.95,
+   "frame": 256,
+   "box": {
+    "x0": 262,
+    "x1": 735,
+    "y0": 311,
+    "y1": 416,
+    "n": 15296
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The app paints",
+    "the blur first,"
+   ],
+   "t0": 9.95,
+   "tEnd": 11.59,
+   "frame": 316,
+   "box": {
+    "x0": 308,
+    "x1": 691,
+    "y0": 312,
+    "y1": 427,
+    "n": 11930
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "then fades the photo in."
+   ],
+   "t0": 11.59,
+   "tEnd": 13.33,
+   "frame": 366,
+   "box": {
+    "x0": 191,
+    "x1": 804,
+    "y0": 344,
+    "y1": 396,
+    "n": 9859
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test: the photo,",
+    "over two hundred kilobytes."
+   ],
+   "t0": 13.33,
+   "tEnd": 16.38,
+   "frame": 418,
+   "box": {
+    "x0": 138,
+    "x1": 859,
+    "y0": 315,
+    "y1": 428,
+    "n": 19990
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Its blur,",
+    "twenty-eight bytes."
+   ],
+   "t0": 16.38,
+   "tEnd": 18.39,
+   "frame": 509,
+   "box": {
+    "x0": 244,
+    "x1": 752,
+    "y0": 314,
+    "y1": 428,
+    "n": 11762
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Mastodon’s API includes",
+    "one for images."
+   ],
+   "t0": 18.39,
+   "tEnd": 21.47,
+   "frame": 570,
+   "box": {
+    "x0": 184,
+    "x1": 817,
+    "y0": 311,
+    "y1": 428,
+    "n": 17586
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building a feed?"
+   ],
+   "t0": 21.47,
+   "tEnd": 22.72,
+   "frame": 662,
+   "box": {
+    "x0": 295,
+    "x1": 705,
+    "y0": 343,
+    "y1": 396,
+    "n": 7335
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Send the blur with the post.",
+    "The photo comes later."
+   ],
+   "t0": 22.72,
+   "tEnd": 26.95,
+   "frame": 700,
+   "box": {
+    "x0": 144,
+    "x1": 854,
+    "y0": 312,
+    "y1": 428,
+    "n": 21051
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}
