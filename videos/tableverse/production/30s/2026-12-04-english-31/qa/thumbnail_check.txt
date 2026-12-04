@@ -1,0 +1,10 @@
+Thumbnail check — tableverse-30s-english31-01-thumbnail.png (sha256 851b8d41de20a1327bd5137dcd330409cf6c63df3064811d5c437e3736b3b932)
+= frame 0 of the film rendered losslessly (node src/render.mjs --thumb …); identical bytes to the THUMB_CAND=A still.
+thumbnail vs decoded MP4 frame 0: mean abs difference R/G/B 3.3 / 2.8 / 3.5, PSNR 34.0 dB
+
+Cover subject vs its surround (subject mask = pixels that change by > 18/255 when the subject is hidden with HIDE_SUBJECT=1; surround = 24 px ring around the mask; Rec.709 luma):
+A: subject 3.6% of frame, bbox x320-723 y1215-1533; luma subject 117 vs surround 82 -> delta 35/255; mean RGB subject [176. 100. 107.] surround [ 65.  80. 149.]
+B: subject 0.9% of frame, bbox x119-351 y632-748; luma subject 111 vs surround 144 -> delta 34/255; mean RGB subject [168.  95.  98.] surround [148. 142. 161.]
+
+Hook type: A 'SAVE THE / CASTLE!' 156 px Fredoka 700 (cap height 110 px = 16.3 px when the frame is 160 px wide); B 'BIG WAVE, / TINY CRAB!' 140 px (14.7 px).
+Phone grid: both candidates and the four previous covers (english-27…30) scaled to 160 x 284 (Lanczos) in a 3 x 2 grid — kept in the session scratchpad; only the winner (A) is exported.

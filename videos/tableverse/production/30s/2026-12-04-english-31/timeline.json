@@ -1,0 +1,484 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1-hook",
+      "from": 0,
+      "to": 72,
+      "name": "Close: the captain crab, claws up, in front of the looming wave — \"SAVE THE CASTLE!\""
+    },
+    {
+      "id": "S2-crew",
+      "from": 72,
+      "to": 162,
+      "name": "Wide: the beach, the castle and the wave; six more crabs pop out of the sand (seven in all) and scurry about"
+    },
+    {
+      "id": "S3-twos",
+      "from": 162,
+      "to": 252,
+      "name": "Medium: two in each row — 2, 2, 2 and one crab left over"
+    },
+    {
+      "id": "S4-threes",
+      "from": 252,
+      "to": 324,
+      "name": "Medium: three in each row — 3, 3 and one left over again (a rain cloud of gloom)"
+    },
+    {
+      "id": "S5-nope",
+      "from": 324,
+      "to": 432,
+      "name": "Three quick cuts: four, five, six in each row — a gap every time: nope, nope, nope"
+    },
+    {
+      "id": "S6-row",
+      "from": 432,
+      "to": 522,
+      "name": "Wide: one long row of seven works"
+    },
+    {
+      "id": "S7-prime",
+      "from": 522,
+      "to": 612,
+      "name": "The sign 7 = 1 × 7 and a PRIME! stamp"
+    },
+    {
+      "id": "S8-wall",
+      "from": 612,
+      "to": 666,
+      "name": "Wide: the wave towers over the row; the crabs lock claws — a crab wall"
+    },
+    {
+      "id": "S9-crash",
+      "from": 666,
+      "to": 720,
+      "name": "The wave crashes on the crab wall; the foam stops at their feet"
+    },
+    {
+      "id": "S10-saved",
+      "from": 720,
+      "to": 810,
+      "name": "Castle saved! A fish lands on the captain's head — nice hat, Captain"
+    },
+    {
+      "id": "S11-cta",
+      "from": 810,
+      "to": 900,
+      "name": "Page turns to the TableVerse card"
+    }
+  ],
+  "vo": {
+    "v01": 2,
+    "v02": 76,
+    "v03": 166,
+    "v04": 256,
+    "v05a": 326,
+    "v05b": 362,
+    "v05c": 398,
+    "v06": 436,
+    "v07": 524,
+    "v08": 620,
+    "v09": 724,
+    "v10": 838
+  },
+  "vo_clip": {},
+  "captions": [
+    [
+      [
+        "A big wave is coming!"
+      ],
+      44,
+      72
+    ],
+    [
+      [
+        "Quick! 7 crabs,",
+        "make equal rows!"
+      ],
+      76,
+      160
+    ],
+    [
+      [
+        "Two in each row?",
+        "One crab is left over!"
+      ],
+      166,
+      250
+    ],
+    [
+      [
+        "Three in each row?",
+        "Left over again!"
+      ],
+      256,
+      322
+    ],
+    [
+      [
+        "Four? Nope!"
+      ],
+      326,
+      358
+    ],
+    [
+      [
+        "Five? Nope!"
+      ],
+      362,
+      394
+    ],
+    [
+      [
+        "Six? Nope!"
+      ],
+      398,
+      430
+    ],
+    [
+      [
+        "Only one long row",
+        "of 7 works!"
+      ],
+      436,
+      518
+    ],
+    [
+      [
+        "7 is a prime number:",
+        "just 1 × 7!"
+      ],
+      524,
+      616
+    ],
+    [
+      [
+        "Crab wall!",
+        "Hold on tight!"
+      ],
+      620,
+      664
+    ],
+    [
+      [
+        "Castle saved!"
+      ],
+      724,
+      756
+    ],
+    [
+      [
+        "Nice hat, Captain!"
+      ],
+      756,
+      806
+    ],
+    [
+      [
+        "Play and learn tables",
+        "with TableVerse."
+      ],
+      838,
+      900
+    ]
+  ],
+  "sfx": [
+    [
+      "surf",
+      0,
+      {
+        "dur": 666
+      }
+    ],
+    [
+      "snap",
+      4,
+      {}
+    ],
+    [
+      "snap",
+      12,
+      {}
+    ],
+    [
+      "whoosh",
+      36,
+      {
+        "dur": 14
+      }
+    ],
+    [
+      "flap",
+      30,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "whistle",
+      70,
+      {}
+    ],
+    [
+      "pop",
+      86,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "pop",
+      89,
+      {
+        "pitch": 1.1600000000000001
+      }
+    ],
+    [
+      "pop",
+      92,
+      {
+        "pitch": 1.2200000000000002
+      }
+    ],
+    [
+      "pop",
+      95,
+      {
+        "pitch": 1.28
+      }
+    ],
+    [
+      "pop",
+      98,
+      {
+        "pitch": 1.34
+      }
+    ],
+    [
+      "pop",
+      101,
+      {
+        "pitch": 1.4000000000000001
+      }
+    ],
+    [
+      "scuttle",
+      112,
+      {
+        "dur": 38,
+        "soft": true
+      }
+    ],
+    [
+      "scuttle",
+      168,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "scuttle",
+      258,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "scuttle",
+      324,
+      {
+        "dur": 14
+      }
+    ],
+    [
+      "scuttle",
+      360,
+      {
+        "dur": 14
+      }
+    ],
+    [
+      "scuttle",
+      396,
+      {
+        "dur": 14
+      }
+    ],
+    [
+      "scuttle",
+      440,
+      {
+        "dur": 30
+      }
+    ],
+    [
+      "buzz",
+      214,
+      {}
+    ],
+    [
+      "buzz",
+      291,
+      {}
+    ],
+    [
+      "plop",
+      294,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "thud",
+      340,
+      {}
+    ],
+    [
+      "buzz",
+      342,
+      {
+        "short": true
+      }
+    ],
+    [
+      "thud",
+      376,
+      {}
+    ],
+    [
+      "buzz",
+      378,
+      {
+        "short": true
+      }
+    ],
+    [
+      "thud",
+      410,
+      {}
+    ],
+    [
+      "buzz",
+      412,
+      {
+        "short": true
+      }
+    ],
+    [
+      "ding",
+      477,
+      {
+        "pitch": 1.5
+      }
+    ],
+    [
+      "sparkle",
+      481,
+      {}
+    ],
+    [
+      "flap",
+      526,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "thud",
+      541,
+      {}
+    ],
+    [
+      "chime",
+      547,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "snap",
+      635,
+      {}
+    ],
+    [
+      "snap",
+      638,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "drumroll",
+      635,
+      {
+        "dur": 27
+      }
+    ],
+    [
+      "crash",
+      666,
+      {}
+    ],
+    [
+      "splash",
+      670,
+      {}
+    ],
+    [
+      "confetti",
+      725,
+      {}
+    ],
+    [
+      "whoosh",
+      730,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "boing",
+      752,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "flop",
+      764,
+      {}
+    ],
+    [
+      "flop",
+      782,
+      {}
+    ],
+    [
+      "page",
+      810,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      822,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "sparkle",
+      826,
+      {}
+    ]
+  ],
+  "pause": [
+    0,
+    0
+  ]
+}

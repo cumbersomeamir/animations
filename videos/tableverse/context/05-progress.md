@@ -481,7 +481,40 @@ script, sources: 28-episode-sixty-bells.md.
   ≈ 1700); all 9 cuts hard on the 20-frame grid (20–191×); thumbnail = decoded frame 0 (PSNR 35.2 dB); groups checked
   on contact sheet + 53 frames + stills. Machine-only listening; frame-based viewing; no OCR in this session.
 
+## 2026-12-04 batch english-31 — "Seven Crabs Save the Castle" (delivered)
+Brief (verbatim essentials), active-work/duplicate/disk checks, topic decision, cover comparison, history table,
+script, sources: 29-episode-seven-crabs.md.
+- Session check first: no job active; batch 30 complete on the remote (98ff6e4, MP4 + thumbnail; tree clean); no
+  2026-12-04-english-31 path locally or remotely; disk 26 GB free (frames stream into ffmpeg).
+- Topic decision: proposal "four crabs × three shells, four visible groups = 12" = feedback-01's equal groups 4 × 3 = 12
+  → unrelated verified subject: prime numbers (England NC Y5 statutory "establish whether a number up to 100 is prime
+  and recall prime numbers up to 19"; CCSS 4.OA.B.4 "Determine whether a given whole number in the range 1–100 is prime
+  or composite"): 7 crabs try equal rows of 2, 3 (one left over), 4, 5, 6 (gaps, "Nope!"); only one long row of 7 works,
+  7 = 1 × 7 → that row is the crab wall that stops the wave. Differs from batch 30 in core question, setting (beach
+  before a wave vs giant's bedroom) and mechanism (testing row sizes vs regrouping three factors). Kept: crab crew,
+  sandcastle, looming wave, determined tiny crab, "SAVE THE CASTLE!" cover.
+- Cover: A (close, captain crab claws up under the curling wave, "SAVE THE CASTLE!", 156 px) vs B (wider castle + small
+  crab, "BIG WAVE, TINY CRAB!", 140 px) on a 160 px phone grid with the last four covers + measured (cap 16.3 vs 14.7 px;
+  subject 3.6 % vs 0.9 %; Δ luma 30 → 35 after moving the captain to the water's edge) → A only; grid kept in the
+  scratchpad. Opening shot pays it off: snaps on "Save the castle!", look back at the wave 1.2 s, whistle 2.3 s, pull
+  back to the castle.
+- Creative: new cut-paper crab (split-pin claws, captain's cap, whistle, rain cloud, fish hat; src/crab.mjs), beach,
+  castle, wave with curling foam lip, splash and foam wash (src/beach.mjs); row formations with dashed gaps, X stamps and
+  a spotlight; sign 7 = 1 × 7 + PRIME! stamp; the crab wall, crash (music drops out) and fish hat; A-minor → C-major
+  score at 100 bpm (18-frame beat); surf, scuttle, buzzer, snap and crash foley.
+- ASR-driven rewording (each re-checked alone, on the VO stem and in the mix): "Rows of two" → "Two in each row?";
+  "Four, five, six?" → three "…? Nope!" clips; "line up in equal rows" → "make equal rows"; "one times seven" →
+  "one times… seven!" (the s sounds merged even on the isolated stem); "A crab wall!" → "Crab wall!" + clacks after it.
+- Commands: see production/30s/2026-12-04-english-31/README.md.
+- Paths: production/30s/2026-12-04-english-31/ — tableverse-30s-english31-01.mp4 (sha256 f323369bb013199ba63d9fe9a73c75d87c8075d88b19b50abe2d318ffbbebcd9) +
+  tableverse-30s-english31-01-thumbnail.png (= frame 0, candidate A; sha256 851b8d41…b932); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p, AAC 48 kHz, full decode of the final file 0 errors, −16.5 LUFS,
+  −2.2 dBTP; whole-file ASR matches the script; ten window ASR cuts match; VO stem silent in all 13 gaps; captions
+  x 208–792 / y 294–450; all 13 cuts hard on the 18-frame grid (4.8–79×; the crash cut first 3.6× "soft", fixed);
+  thumbnail = decoded frame 0 (PSNR 34.0 dB); crab counts, gaps (1, 2 / 1, 3, 5) and the sign checked on contact sheet
+  + 67 frames + stills. Machine-only listening; frame-based viewing; no OCR in this session.
+
 ## Unresolved / next
-- Await user review of english20-01 … english30-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–30 each repeated covered maths; replacements are documented in context/18–28. Any next brief must also differ
-  from batch 30's three-number-multiplication/giant's-bedroom subject (core question, setting, mechanism).
+- Await user review of english20-01 … english31-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–31 each repeated covered maths; replacements are documented in context/18–29. Any next brief must also differ
+  from batch 31's prime-numbers/beach-crab-wall subject (core question, setting, mechanism) and from earlier topics.
