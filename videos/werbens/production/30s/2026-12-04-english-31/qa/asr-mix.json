@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        3.56
+      ],
+      "script": "Don't buy this jacket? Patagonia really printed that.",
+      "heard": "Don't buy this jacket. Patagonia really printed that.",
+      "words": "8/8"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        3.7,
+        6.99
+      ],
+      "script": "Black Friday 2011, in The New York Times.",
+      "heard": "Black Friday, 2011, in The New York Times.",
+      "words": "7/7"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7.1,
+        10.82
+      ],
+      "script": "Making it took 135 liters of water.",
+      "heard": "making it took 100 and 35 liters of water.",
+      "words": "6/6"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        10.95,
+        13.51
+      ],
+      "script": "And it left two-thirds its weight in waste.",
+      "heard": "and it left two-thirds its weight in waste.",
+      "words": "9/9"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        13.5,
+        17.56
+      ],
+      "script": "Its pledge: we help you repair your gear; you fix what's broken.",
+      "heard": "It's pledge we help you repair your gear. You fix what's broken.",
+      "words": "11/12"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        17.53,
+        22.24
+      ],
+      "script": "It listed no price, no discount. It asked: buy less, keep it longer.",
+      "heard": "It listed no price, no discount. It asked, \"Buy less, keep it longer.\"",
+      "words": "13/13"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        22.2,
+        25.98
+      ],
+      "script": "If your product lasts, promise the repair, not just the sale.",
+      "heard": "If your product lasts, promise the repair not just the sale.",
+      "words": "11/11"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Don't buy this jacket. Patagonia really printed that. Black Friday, 2011, in the New York Times. Making it took 100 and 35 liters of water. And it left two-thirds its weight and waste. It's pledge we help you repair your gear. You fix what's broken. It listed no price, no discount. It asked, buy less, keep it longer. If your product lasts, promise the the repair not just the sale. Follow Wurbins to decode how brands sell."
+}

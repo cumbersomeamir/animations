@@ -154,3 +154,21 @@
   −15.0 LUFS, DOM every frame 0 issues, ASR L1–L7 exact. Lessons: part files cannot use `FPS` (not imported into the scene module);
   keep the `grep -n "//.*);" src/*.part.js | grep -v ":\s*//"` check before every render.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
+- English-31 (batch31 2026-12-04-english-31) DELIVERED `production/30s/2026-12-04-english-31/werbens-30s-english31-01.mp4`
+  + thumbnail (how Patagonia's "Don't Buy This Jacket" ad (NYT, Black Friday 2011) made a point about repair and product life: the ad's
+  own figures for the jacket (135 liters of water; two-thirds its weight in waste), its Common Threads repair pledge (we help you repair,
+  you fix what's broken), no price or discount listed, "buy less"; "DON'T BUY THIS?"; not covered before — nearest #30 REI and #02;
+  sources: Patagonia's PDF of the ad (primary for every figure and the pledge), Patagonia's story page (patagonia.com.au;
+  www.patagonia.com served maintenance pages — no mirrors), the Sept 2011 release on PR Newswire; frame 0 = B (jacket on a newspaper
+  page) from two candidates at 160 px; new camera grammar "the press"; context/47).
+  Facts vs. decisions: L6 was rewritten before delivery ("The ad made no sales claim" → "It listed no price, no discount": the ad calls
+  the R2 "one of our best sellers"); no sales-effect claim is made anywhere, and the caption says none of the sources reports one.
+  Render 4 is the delivered file (render 3 was stopped for the L6 rewrite); sha256 418d42fb; 0 decode errors, −15.0 LUFS / −1.9 dBTP,
+  DOM every frame 0 issues, ASR L1–L7 match (L3 "100 and 35", L5 "It's"), L8 "Warbins" (known). Frame review: transition, contact and
+  dense cut sheets (`qa/cuts*.png`), no empty frames, nothing behind the caption pill. All 33 earlier MP4s match their committed blobs.
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `node src/render.mjs --thumb --stills 0 --out build/thumb`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english31-01.mp4` (see build.sh).
+  Lessons: synth foley types need their own parameters (tick freq, creak/slice dur, thud size) or the SFX stem goes NaN and loudnorm
+  fails; re-read the source for every "no …" line before rendering.
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
