@@ -256,3 +256,13 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`.
 - **Open:** a human listen.
 - **Read first next time:** 25 (incl. both addenda), then 11 and 44.
+
+## 2026-12-04: english-31 #01 (English; twelfth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 30 was complete and pushed (`d73bbfc`; record 44); no batch-31 folder existed; 58 GB free disk; the environment survived (CTA md5 unchanged).
+- **Topic:** Janaki Ammal (as briefed; not previously delivered). The episode tells her documented 1938 sugarcane × maize hybrid and what its chromosomes explained. Reasoning and claim map in 45.
+- **Thumbnail:** two frame-0 candidates (A glowing cut cane, B flat cross-section with a lens) were compared at phone-grid size beside the last four episodes; A won (mirrored to differ from episode 30) and only A was exported (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`). The hook opens the same glowing face into a cell and counts to 80.
+- `videos/aarambh/production/30s/2026-12-04-english-31/aarambh-30s-english31-01.mp4` (sha256 `8cc7695c0c2ee75d67fb47acbb02282c943043fa7c84575b167d1bb612cf0fe5`) and thumbnail = frame 0 (sha256 `17b53a24780c5cfed897e38cccaff9340efdac10a1738eb05b6ded5a2b6bcf19`).
+  - Story: the glowing face opens, chromosomes counted to 80 → cane × maize? → 1938 / COIMBATORE, maize pollen, 1 seedling → its cell: 40 + 10 + 2 = 52 → cane 80 and maize 20 + 2 each give half: TRUE HYBRID → their 1972 study: UNEVEN DIVISION, "likely", growth "held back" → lesson "count what's inside" → Aarambh CTA.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`.
+- **Open:** a human listen (name pronunciation); the portrait's US status (PD-India only).
+- **Read first next time:** 25 (incl. both addenda), then 11 and 45.

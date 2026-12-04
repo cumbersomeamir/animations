@@ -1,0 +1,57 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {
+  "dʒænˈæki ˈæməl": "dʒˈɑːnəki ˈæməl"
+ },
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Janaki Ammal counted the chromosomes inside sugarcane cells.",
+   "tts": "Janaki Ammal counted the chromosomes inside sugarcane cells."
+  },
+  {
+   "id": "S2",
+   "start": 4.3,
+   "text": "Could sugarcane cross with maize?",
+   "tts": "Could sugarcane cross with maize?"
+  },
+  {
+   "id": "S3",
+   "start": 6.25,
+   "text": "In 1938, she tried. One seedling survived.",
+   "tts": "In 1938, she tried. One seedling survived."
+  },
+  {
+   "id": "S4",
+   "start": 10.35,
+   "text": "It held forty cane chromosomes, ten from maize, and two extras.",
+   "tts": "It held forty cane chromosomes, ten from maize, and two extras."
+  },
+  {
+   "id": "S5",
+   "start": 14.7,
+   "text": "The count matched both parents: a true hybrid.",
+   "tts": "The count matched both parents: a true hybrid."
+  },
+  {
+   "id": "S6",
+   "start": 17.75,
+   "text": "Later, she and colleagues found that uneven cell division likely held back its growth.",
+   "tts": "Later, she and colleagues found that uneven cell division likely held back its growth."
+  },
+  {
+   "id": "S7",
+   "start": 23.0,
+   "text": "Lesson: to explain the outside, count what's inside.",
+   "tts": "Lesson: to explain the outside, count what's inside."
+  },
+  {
+   "id": "S8",
+   "start": 27.1,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

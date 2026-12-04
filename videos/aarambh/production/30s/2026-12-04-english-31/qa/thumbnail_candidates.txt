@@ -1,0 +1,18 @@
+Thumbnail / frame-0 candidates, compared at phone-grid size (160 px wide, qa/thumbnail_phone_grid.png, beside the last four episodes).
+
+Both candidates: hook "THE SECRET / IN CANE" (4 words, Inter 800 up to 168 px on 1080 -> cap height about 18 px at 160 px wide), her 1938 portrait (The Modern Review) as a taped print cropped to face and collar, the deep-green brand palette.
+Candidate A ("CUT CANE"): a giant sugarcane stalk comes at the viewer on a diagonal; its cut face glows gold-white from within, light rays behind it, five glowing gold chromosomes in the pith (dark, dramatic).
+Candidate B ("LENS"): a flat, face-on cane cross-section on a bright cream field; a gold magnifying lens reveals glowing chromosomes inside a cell (bright, graphic).
+
+Round 1 (both revised): A's node rings were thin and its chromosomes too small to read; B's lens showed a green blob of 26 tiny chromosomes. Revisions: bolder node bands and cylinder shading, five larger gold chromosomes and a bigger portrait in A; twelve larger chromosomes in B's lens.
+Round 2: A subject-region luminance mean 151.7 sd 59.7 | B subject-region luminance mean 171.3 sd 44.9.
+A was then mirrored (stalk receding to the upper left, portrait bottom-left) because its lower-left-to-upper-right diagonal repeated episode 30's arm.
+Final: A subject-region luminance mean 151.5 sd 60.1 | B subject-region luminance mean 171.3 sd 44.9
+
+decision: A (cut cane). Reasons:
+- strongest tonal separation at 160 px (a glowing face on deep green) with one dominant subject, a bold silhouette and real depth (the stalk recedes);
+- it is exactly the briefed cover (a glowing sugarcane cross-section beside her portrait) and the glowing chromosomes make "the secret" literal and truthful (her work was counting cane chromosomes);
+- B's bright cream halo repeats the device of episode 29's cover (and of episode 30's rejected candidate); mirrored A also stands apart from episode 30's diagonal;
+- the opening line ("Janaki Ammal counted the chromosomes inside sugarcane cells.") pays it off at once: the face opens into a cell and its chromosomes are counted to 80.
+B is kept only as the comparison render (build/cand, not exported); its lens returns in the lesson scene.
+exported thumbnail = frame 0 of the final render = candidate A (mean abs difference vs the candidate A render 0.43/255).
