@@ -1,0 +1,218 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.64,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.128,
+      "text": "A magnet in the seal.",
+      "words": 5,
+      "words_per_s": 4.64,
+      "voice_over_bed_db": 18.4
+    },
+    {
+      "id": "l02",
+      "start": 2.3,
+      "end": 5.105,
+      "text": "This soft seal holds the door shut. No latch.",
+      "words": 9,
+      "words_per_s": 3.21,
+      "voice_over_bed_db": 16.5
+    },
+    {
+      "id": "l03",
+      "start": 5.3,
+      "end": 8.635,
+      "text": "Inside the hollow rubber runs a flexible magnet strip.",
+      "words": 9,
+      "words_per_s": 2.7,
+      "voice_over_bed_db": 16.7
+    },
+    {
+      "id": "l04",
+      "start": 8.85,
+      "end": 11.964,
+      "text": "Its poles swap in stripes, so it only grips up close.",
+      "words": 11,
+      "words_per_s": 3.53,
+      "voice_over_bed_db": 18.0
+    },
+    {
+      "id": "l05",
+      "start": 12.15,
+      "end": 14.808,
+      "text": "Closing, it reaches out and clamps onto the steel.",
+      "words": 9,
+      "words_per_s": 3.39,
+      "voice_over_bed_db": 17.7
+    },
+    {
+      "id": "l06",
+      "start": 15.0,
+      "end": 17.974,
+      "text": "The bellows flexes over every bump to seal in the cold.",
+      "words": 11,
+      "words_per_s": 3.7,
+      "voice_over_bed_db": 18.1
+    },
+    {
+      "id": "l07",
+      "start": 18.2,
+      "end": 22.801,
+      "text": "So why a magnet? American law says fridges must open from the inside.",
+      "words": 13,
+      "words_per_s": 2.83,
+      "voice_over_bed_db": 16.4
+    },
+    {
+      "id": "l08",
+      "start": 23.0,
+      "end": 25.468,
+      "text": "It seals tight, yet a push pops it open.",
+      "words": 9,
+      "words_per_s": 3.65,
+      "voice_over_bed_db": 16.5
+    },
+    {
+      "id": "l09",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 85,
+  "speech_s": 26.32,
+  "overall_words_per_s": 2.83,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "beat": 0.0,
+      "sfx": "cold air leaking through the gap (frame-0 hook)"
+    },
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 1.25,
+      "beat": 2.5,
+      "sfx": "gasket clamps onto the steel"
+    },
+    {
+      "t": 1.9,
+      "beat": 3.8,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.65,
+      "beat": 5.3,
+      "sfx": "door swings shut"
+    },
+    {
+      "t": 3.53,
+      "beat": 7.06,
+      "sfx": "caf\u00e9 fridge door shuts"
+    },
+    {
+      "t": 4.54,
+      "beat": 9.08,
+      "sfx": "pulled open (no latch)"
+    },
+    {
+      "t": 5.0,
+      "beat": 10.0,
+      "sfx": "cut to the giant gasket"
+    },
+    {
+      "t": 7.73,
+      "beat": 15.46,
+      "sfx": "magnet strip tag"
+    },
+    {
+      "t": 9.75,
+      "beat": 19.5,
+      "sfx": "N"
+    },
+    {
+      "t": 9.9,
+      "beat": 19.8,
+      "sfx": "S"
+    },
+    {
+      "t": 10.63,
+      "beat": 21.26,
+      "sfx": "lifted away: the field fades"
+    },
+    {
+      "t": 11.79,
+      "beat": 23.58,
+      "sfx": "back on"
+    },
+    {
+      "t": 12.1,
+      "beat": 24.2,
+      "sfx": "door closing"
+    },
+    {
+      "t": 13.22,
+      "beat": 26.44,
+      "sfx": "reaches out and clamps"
+    },
+    {
+      "t": 14.32,
+      "beat": 28.64,
+      "sfx": "steel tag"
+    },
+    {
+      "t": 15.13,
+      "beat": 30.26,
+      "sfx": "bellows tag"
+    },
+    {
+      "t": 15.42,
+      "beat": 30.84,
+      "sfx": "bellows flexing"
+    },
+    {
+      "t": 22.06,
+      "beat": 44.12,
+      "sfx": "inside tag"
+    },
+    {
+      "t": 24.2,
+      "beat": 48.4,
+      "sfx": "push from inside"
+    },
+    {
+      "t": 24.48,
+      "beat": 48.96,
+      "sfx": "seal pops open"
+    },
+    {
+      "t": 24.53,
+      "beat": 49.06,
+      "sfx": "cold air out"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.453,
+  "voice_gain": 1.0
+}

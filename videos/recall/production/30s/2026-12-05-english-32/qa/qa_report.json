@@ -1,0 +1,433 @@
+{
+  "file": "production/30s/2026-12-05-english-32/recall-30s-english32-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "1466639"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "192032"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 6254802,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.7,
+    "lra_lu": 2.4,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8419464826583862,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "A magnet in the seal. This soft seal holds the door shut. No latch. Inside the hollow rubber runs a flexible magnet strip. Its poles swap in stripes so it only grips up close. Closing, it reaches out and clamps onto the steel. The bellows flexes over every bump to seal in the cold. So why a magnet? American law says fridges must open from the inside. It seals tight, yet a push pops it open. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "A",
+        "t": 0.0
+      },
+      {
+        "w": "magnet",
+        "t": 0.12
+      },
+      {
+        "w": "in",
+        "t": 0.38
+      },
+      {
+        "w": "the",
+        "t": 0.58
+      },
+      {
+        "w": "seal.",
+        "t": 0.64
+      },
+      {
+        "w": "This",
+        "t": 1.96
+      },
+      {
+        "w": "soft",
+        "t": 2.4
+      },
+      {
+        "w": "seal",
+        "t": 2.64
+      },
+      {
+        "w": "holds",
+        "t": 2.96
+      },
+      {
+        "w": "the",
+        "t": 3.26
+      },
+      {
+        "w": "door",
+        "t": 3.46
+      },
+      {
+        "w": "shut.",
+        "t": 3.58
+      },
+      {
+        "w": "No",
+        "t": 4.48
+      },
+      {
+        "w": "latch.",
+        "t": 4.52
+      },
+      {
+        "w": "Inside",
+        "t": 5.38
+      },
+      {
+        "w": "the",
+        "t": 5.5
+      },
+      {
+        "w": "hollow",
+        "t": 5.88
+      },
+      {
+        "w": "rubber",
+        "t": 6.04
+      },
+      {
+        "w": "runs",
+        "t": 6.46
+      },
+      {
+        "w": "a",
+        "t": 7.06
+      },
+      {
+        "w": "flexible",
+        "t": 7.26
+      },
+      {
+        "w": "magnet",
+        "t": 7.56
+      },
+      {
+        "w": "strip.",
+        "t": 8.02
+      },
+      {
+        "w": "Its",
+        "t": 8.88
+      },
+      {
+        "w": "poles",
+        "t": 8.96
+      },
+      {
+        "w": "swap",
+        "t": 9.22
+      },
+      {
+        "w": "in",
+        "t": 9.56
+      },
+      {
+        "w": "stripes",
+        "t": 9.74
+      },
+      {
+        "w": "so",
+        "t": 9.98
+      },
+      {
+        "w": "it",
+        "t": 10.68
+      },
+      {
+        "w": "only",
+        "t": 10.78
+      },
+      {
+        "w": "grips",
+        "t": 10.88
+      },
+      {
+        "w": "up",
+        "t": 11.18
+      },
+      {
+        "w": "close.",
+        "t": 11.4
+      },
+      {
+        "w": "Closing,",
+        "t": 12.52
+      },
+      {
+        "w": "it",
+        "t": 12.78
+      },
+      {
+        "w": "reaches",
+        "t": 12.9
+      },
+      {
+        "w": "out",
+        "t": 13.14
+      },
+      {
+        "w": "and",
+        "t": 13.44
+      },
+      {
+        "w": "clamps",
+        "t": 13.62
+      },
+      {
+        "w": "onto",
+        "t": 13.98
+      },
+      {
+        "w": "the",
+        "t": 14.12
+      },
+      {
+        "w": "steel.",
+        "t": 14.28
+      },
+      {
+        "w": "The",
+        "t": 15.04
+      },
+      {
+        "w": "bellows",
+        "t": 15.06
+      },
+      {
+        "w": "flexes",
+        "t": 15.4
+      },
+      {
+        "w": "over",
+        "t": 15.96
+      },
+      {
+        "w": "every",
+        "t": 16.18
+      },
+      {
+        "w": "bump",
+        "t": 16.46
+      },
+      {
+        "w": "to",
+        "t": 16.72
+      },
+      {
+        "w": "seal",
+        "t": 16.94
+      },
+      {
+        "w": "in",
+        "t": 17.14
+      },
+      {
+        "w": "the",
+        "t": 17.38
+      },
+      {
+        "w": "cold.",
+        "t": 17.46
+      },
+      {
+        "w": "So",
+        "t": 18.26
+      },
+      {
+        "w": "why",
+        "t": 18.32
+      },
+      {
+        "w": "a",
+        "t": 18.5
+      },
+      {
+        "w": "magnet?",
+        "t": 18.6
+      },
+      {
+        "w": "American",
+        "t": 20.04
+      },
+      {
+        "w": "law",
+        "t": 20.04
+      },
+      {
+        "w": "says",
+        "t": 20.2
+      },
+      {
+        "w": "fridges",
+        "t": 20.5
+      },
+      {
+        "w": "must",
+        "t": 20.88
+      },
+      {
+        "w": "open",
+        "t": 21.24
+      },
+      {
+        "w": "from",
+        "t": 21.56
+      },
+      {
+        "w": "the",
+        "t": 21.94
+      },
+      {
+        "w": "inside.",
+        "t": 22.06
+      },
+      {
+        "w": "It",
+        "t": 23.02
+      },
+      {
+        "w": "seals",
+        "t": 23.08
+      },
+      {
+        "w": "tight,",
+        "t": 23.24
+      },
+      {
+        "w": "yet",
+        "t": 24.04
+      },
+      {
+        "w": "a",
+        "t": 24.2
+      },
+      {
+        "w": "push",
+        "t": 24.28
+      },
+      {
+        "w": "pops",
+        "t": 24.46
+      },
+      {
+        "w": "it",
+        "t": 24.78
+      },
+      {
+        "w": "open.",
+        "t": 25.0
+      },
+      {
+        "w": "Download",
+        "t": 25.16
+      },
+      {
+        "w": "Recall",
+        "t": 26.58
+      },
+      {
+        "w": "to",
+        "t": 27.08
+      },
+      {
+        "w": "turn",
+        "t": 27.7
+      },
+      {
+        "w": "your",
+        "t": 27.92
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.72
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 209.57415771484375,
+    "right": 870.4258422851562,
+    "top": 341.5,
+    "bottom": 579.76
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 1.853,
+    "min_frame_diff": 0.0174,
+    "longest_static_run_frames": 8,
+    "max_frame_diff": 73.03,
+    "max_diff_at_s": 12.067
+  },
+  "luma_min_mean_max": [
+    61.3,
+    94.1,
+    142.1
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}
