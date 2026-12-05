@@ -1,0 +1,13 @@
+Thumbnail check — tableverse-30s-english32-01-thumbnail.png (sha256 bf7002e3a67731280d10134a981331bfc1cef29db2db48ae3bafe73b9cb7c411)
+= frame 0 of the film rendered losslessly (node src/render.mjs --thumb …); identical bytes to the THUMB_CAND=A still.
+thumbnail vs decoded MP4 frame 0: mean abs difference R/G/B 1.9 / 1.7 / 2.2, PSNR 37.4 dB
+(first render: 6.2 / 7.6 / 2.9, PSNR 30.8 dB with a systematic shift — ffmpeg had converted RGB->YUV with BT.601
+coefficients while tagging the stream bt709; src/render.mjs now converts with scale=out_color_matrix=bt709:out_range=tv
+and the film was re-encoded; decoding that first file as BT.601 gave 37.8 dB, confirming the cause)
+
+Cover subject vs its surround (subject mask = pixels that change by > 18/255 when the subject is hidden with HIDE_SUBJECT=1; surround = 24 px ring around the mask; Rec.709 luma; CIELAB dE76 of the mean colours):
+A: subject 9.4% of frame, bbox x0-961 y738-1271; luma subject 137 vs surround 159 -> delta 22/255; mean RGB subject [151. 129. 181.] surround [ 87. 177. 188.]; dE76 44.9 (purple croc on teal water)
+B: subject 0.9% of frame, bbox x0-552 y831-1124; luma subject 170 vs surround 175 -> delta 5/255; mean RGB subject [154. 174. 170.] surround [125. 188. 183.]; dE76 14.2
+
+Hook type: A 'ESCAPE / THE CROC!' 156 px Fredoka 700 (cap height 110 px = 16.3 px when the frame is 160 px wide); B 'CROC / ALERT!' 140 px (14.7 px).
+Phone grid: both candidates and the four previous covers (english-28…31) scaled to 160 x 284 (Lanczos) in a 3 x 2 grid — kept in the session scratchpad; only the winner (A) is exported.

@@ -1,0 +1,18 @@
+VO stem (build/stems/vo.wav): peak level inside every narration-free gap (2 ms excluded at each clip edge)
+  gap   0.00-  0.07 s (  2.0 frames): gap peak 0.000000
+  gap   0.98-  1.33 s ( 10.6 frames): gap peak 0.000000
+  gap   3.14-  3.47 s (  9.8 frames): gap peak 0.000000
+  gap   5.44-  5.97 s ( 15.8 frames): gap peak 0.000000
+  gap   6.38-  6.57 s (  5.7 frames): gap peak 0.000000
+  gap   7.03-  7.17 s (  4.0 frames): gap peak 0.000000
+  gap   7.67-  7.77 s (  2.9 frames): gap peak 0.000000
+  gap   8.26-  8.37 s (  3.2 frames): gap peak 0.000000
+  gap   8.87-  9.67 s ( 24.0 frames): gap peak 0.000000
+  gap  11.46- 11.60 s (  4.0 frames): gap peak 0.000000
+  gap  14.65- 16.87 s ( 66.5 frames): gap peak 0.000000
+  gap  19.75- 19.93 s (  5.3 frames): gap peak 0.000000
+  gap  21.54- 22.37 s ( 25.0 frames): gap peak 0.000000
+  gap  23.60- 24.13 s ( 16.0 frames): gap peak 0.000000
+  gap  25.60- 27.93 s ( 69.9 frames): gap peak 0.000000
+  gap  29.93- 30.00 s (  2.0 frames): gap peak 0.000000
+clips never overlap: True

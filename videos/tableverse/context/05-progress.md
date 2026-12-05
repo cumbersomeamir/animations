@@ -514,7 +514,43 @@ script, sources: 29-episode-seven-crabs.md.
   thumbnail = decoded frame 0 (PSNR 34.0 dB); crab counts, gaps (1, 2 / 1, 3, 5) and the sign checked on contact sheet
   + 67 frames + stills. Machine-only listening; frame-based viewing; no OCR in this session.
 
+## 2026-12-05 batch english-32 — "Escape the Croc!" (delivered)
+Brief (verbatim), start checks, topic decision, cover comparison, history table, script, sources:
+30-episode-escape-the-croc.md.
+- Session check first: no job active; batch 31 complete on the remote (0fa713d = local HEAD; tree clean); no
+  2026-12-05-english-32 path locally or remotely; disk 25 GB free.
+- Topic decision: proposal "three frogs × five stepping stones, 3 × 5 = 15" = batch 23's 3 × 5 = 15 + the stepping-stone
+  brief batch 29 replaced + feedback-01's equal groups (frogs at a pond = batch 25's setting) → materially different
+  verified angle: fractions of a set by fair sharing (England NC Y2 statutory "recognise, find, name and write fractions
+  1/3 … of a … set of objects", notes "connect unit fractions to equal sharing"; Y3 "fractions of a discrete set of
+  objects"; CCSS 3.OA.A.2 "the number of objects in each share"): 15 stones in one heap dealt one at a time to 3 frogs
+  (5 rounds) → 3 equal shares of 5 → ⅓ of 15 = 5 → each share thrown in as one row → 3 rows of 5 = 3 × 5 = 15 → hop home;
+  the croc bites a stone. New setting: jungle river with a goofy purple croc. Differs from batch 31 in core question,
+  setting and mechanism.
+- Cover: A (close, scared frog with a stone + croc's open jaws, "ESCAPE THE CROC!", 156 px) vs B (wide island, croc eyes
+  only, "CROC ALERT!", 140 px) on a 160 px grid with english-28…31 + measured (cap 16.3 vs 14.7 px; subject 9.4 % vs
+  0.9 %; Δ luma 22 vs 5, ΔE76 44.9 vs 14.2) → A only. Opening shot pays it off: snap on "croc", leap, pull back.
+- Creative: new cut-paper croc (src/croc.mjs), river props + tags (src/river.mjs), english-25 frog adapted
+  (src/frog.mjs), jungle-river page, island, dealing/rings/⅓ tags, sign ⅓ of 15 = 5 → 3 × 5 = 15, throws into rows,
+  crossing, lunge, crunch burst, dizzy croc; E-minor → G-major score at 100 bpm (counting figure climbs per round;
+  music drops out for the crunch); river, chomp, clack, patter, crunch, bubbles foley (audio/build_audio.py).
+- ASR-driven rewording: "Hop, hop, hop!" → "Jump! Jump! Jump! Home!"; "Crunch! Ouch!" → "Crunch! Ouch, my teeth!".
+- Pipeline finding + fix: src/render.mjs encoded BT.601 pixels into a bt709-tagged stream (players show a slight
+  colour shift vs the thumbnail; english-31 confirmed the same: 34.0 dB as tagged vs 37.2 dB as BT.601). This episode's
+  render.mjs adds `-vf scale=out_color_matrix=bt709:out_range=tv` → thumbnail vs frame 0 30.8 → 37.4 dB. Copy this
+  render.mjs into future episodes. Earlier deliveries were not re-encoded.
+- Commands: see production/30s/2026-12-05-english-32/README.md.
+- Paths: production/30s/2026-12-05-english-32/ — tableverse-30s-english32-01.mp4 (sha256 e63e3d24182b145ac7ca493ffbf75b62d8a9a8c7cb303e382cb699134749369b) +
+  tableverse-30s-english32-01-thumbnail.png (= frame 0, candidate A; sha256 bf7002e3…c411); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p (bt709), AAC 48 kHz, full decode of the final file 0 errors,
+  −16.9 LUFS, −2.2 dBTP; whole-file ASR matches the script word for word; all 15 clips + VO stem match; VO stem silent
+  in all 16 gaps; captions x 208–792 / y 294–450; all 11 cuts hard on the 18-frame grid (7.3–77.5×); thumbnail =
+  decoded frame 0 (PSNR 37.4 dB); stone counts (heap 15, 5 rounds × 3, piles 5/5/5, 3 rows × 5) and both signs checked
+  on contact sheet + 60 frames + stills. Machine-only listening; frame-based viewing; no OCR in this session.
+
 ## Unresolved / next
-- Await user review of english20-01 … english31-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–31 each repeated covered maths; replacements are documented in context/18–29. Any next brief must also differ
-  from batch 31's prime-numbers/beach-crab-wall subject (core question, setting, mechanism) and from earlier topics.
+- Await user review of english20-01 … english32-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–32 each repeated covered maths; replacements are documented in context/18–30. Any next brief must also differ
+  from batch 32's fair-sharing / fractions-of-a-set jungle-river croc subject and batch 31's primes (core question,
+  setting, mechanism) and from earlier topics.
+- Start the next episode from english-32's src/render.mjs (BT.709 colour-matrix fix).
