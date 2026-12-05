@@ -446,3 +446,15 @@ icon should be taken from play store or app store"
 - Caption tool: when ASR splits the first spoken word into two tokens, the drop-one alignment can start the first card late; the first card is now
   clamped to the voice start (min 0.07 s).
 - Keep long source lines short and two-line, above the floor strip.
+
+## Update 2026-12-05 (batch 32) — english-32 lessons
+- Topic gate: money already appeared as cash assistance to families (record 13), the household bulk premium (record 14), kitchen fuel (english-25)
+  and funding a TB basket (english-28). A food bank's inventory gap filled with cash (Daily Bread: shelf-stable donations vs fresh produce, dairy,
+  protein; bulk; real-time needs) now covered by english-32. When a brief asks for "a materially different angle", keep the subject and change the
+  mechanism and donor message, and record which episodes the angle avoids.
+- Thumbnail choice: a single bright empty container (a fridge) beats a busy shelf with gaps at 160 px; when the winning frame-zero suits the
+  mechanism, carry it through the episode (gaps → question → filled) for continuity.
+- ASR in the full voice track can differ from a single-sentence test ("in bulk at reduced cost" → "and bowl get reduced cost"); always check the
+  full-track ASR before cues and captions.
+- Caption tool: try hyphen alignment before drop-one (a hyphenated word is two ASR tokens; dropping a real word shifts the next card late).
+- Keep source lines short and right of the "Illustrative diagram" mark (src() centred at x 610).

@@ -1,0 +1,35 @@
+# QA — `help-30s-english32-01.mp4` (2026-12-05, batch 32) — English narration + captions
+
+All checks on the **final exported MP4**. SHA-256 `4140451d4aea0300a85c6b7b9c1d9b0a644ce6b6580d559ae7e909180c3aa4d5`, 13.5 MB (13,483,706 bytes). Thumbnail `help-30s-english32-thumbnail.png` (1080×1920 PNG, SHA-256 `da87a6fc3903a6803ee30a196c36db7d5b440065fade882c3f663083e0c05e78`).
+
+| Check | Result | Evidence |
+|---|---|---|
+| Duplicate / active-work / disk check | Before starting: no render, ffmpeg or voice process running; batch 31 complete and on `origin/claude-video/help` (HEAD = origin `7de5c50`; MP4 SHA prefix 64b669c8, untouched); no `2026-12-05-english-32` folder locally or on the remote; disk 58 GB free; toolchain present | context 45 |
+| Duration / streams | container **30.000000 s**; video h264 **High**, **1080×1920**, **yuv420p**, **30/1**, **900 frames** (counted); audio **AAC-LC 48 kHz stereo**, 30.000000 s | `qa/ffprobe.json` |
+| Full decode | full decode to null output, exit 0, **0 error lines**; 900 video frames read | `qa/full-decode.log`, `qa/ffprobe.json` |
+| First frame | frame 0 = the hook at full lamp level (no fade, no logo): an open, brightly lit, **empty** food-bank fridge beside a tall stack of pasta and cans; plaque "WHAT'S MISSING?" (2 words); no caption on frame 0 (first card 0.07 s); narration from 0.10 s. Pays off at once: dashed gaps labelled PRODUCE, DAIRY and PROTEIN (with ghosts of the missing items) appear in the fridge at 1.8–2.4 s | `qa/frame-000.png`, `qa/contact-sheet.png` |
+| Frame-zero / thumbnail candidates | Two truthful candidates tiled at 160 px wide (3:4 centre crop and 9:16) beside the batch 30–31 thumbnails: **A — a shelf unit full of pasta and cans with three dashed gaps**, **B — an open empty fridge beside stacked shelf-stable food**. Round 1: A's gaps faded at 160 px → rebuilt as dark voids with heavier dashes. Round 2: **B wins** — one strong focal point (the bright empty fridge) with immediate tension against the full stack, spare; A is legible but busy (dozens of small items). Hooks equally legible. B also fits the source (the gaps are fresh produce, dairy and protein — the chilled side). The fridge became the episode's mechanism (gaps → question → cash fills it); A's code deleted | context 45 |
+| Thumbnail | = frame 0 (plaque hidden) + "WHAT'S / MISSING?" (150 px, cream/yellow on a dark band inside the 3:4 crop) + Help badge; readable at 160 px | `help-30s-english32-thumbnail.png` |
+| Loudness | **−15.0 LUFS**, LRA 3.1 LU, **true peak −1.7 dBTP**; music below narration (ducked); SFX only in pauses | `qa/loudness.txt` |
+| Voice / soundtrack | Established narrator (Meshline): Kokoro-82M af_bella 0.7 + am_puck 0.3, en-us, 0.98, synthesized fresh; established original pad + mallet motif + percussion accents; no Hindi. 77 words, 23.9 s of speech, ~0.6 s between sentences, 1.8 s before the CTA | `src/script.json`, `audio/mix30.py`, `build/mix_info.json` |
+| Intelligibility | **I did not listen** (no audio playback available to me). Offline English ASR (Vosk small-en-us-0.15) on the audio decoded from the final MP4 recognises the script except near-homophones: "pasta and" → "pastor in" (the second "pasta" is recognised), "fill" → "feel", "collects" → "collect", "But" → "what". Window passes on the proof (14.9–20.3 s), payoff and CTA match the script word for word | `qa/asr-final-mix.txt`, `qa/asr-voice-track.txt`, `qa/asr-cta-window.txt` |
+| Story / pacing | Hook 0.10–2.63 s · superhook 3.26–12.68 s (Daily Bread collects shelf-stable food; the nutritional gaps are fresh produce, dairy and protein) · question 13.31–14.38 s · proof 15.10–19.85 s (cash buys in bulk for less; buys what's needed now) · payoff 20.50–25.27 s · CTA 27.10–29.67 s | `src/cues.json`, `build/mix_info.json` |
+| Captions | 13 cards from ASR word times, no overlaps; every spoken word in exactly one card. Zone (2026-11-19 brief, kept): ink **x 146–854, y 316–436** → **0 violations** in 26 checked frames (rule x 100–900, y 280–460) | `src/captions.json`, `qa/caption-bounds.json` |
+| Picture / transitions | Contact sheet (frame 0 + every second) and every scene cut (2.96, 8.55, 13.01, 14.8, 17.8, 20.2, 26.9 s; −0.3 / 0 / +0.3 s) inspected on the final file; every incoming scene has its anchor from the slide-in (food-drive bags, fridge + stack, banknotes, gauge + clock, fridge). One headline at a time: WHAT'S MISSING? → DAILY BREAD / FOOD BANK → NUTRITIONAL GAPS → HOW TO FILL THEM? → BUYS IN BULK → WHAT'S NEEDED NOW → WHEN THEY ASK / FOR MONEY → CASH FILLS / THE GAPS → LUCKNOW. Vital elements kept left of x 900 | `qa/contact-sheet.png`, `qa/scene-transitions.png` |
+| Icon | Play listing re-downloaded 2026-12-05 before writing QA ("Updated on Sep 15, 2026"): =s512 icon byte-identical to `assets/icon.png` (SHA-256 0646d82d…eebd4); the CTA draws that file. The listing links no App Store page | context 45 |
+
+## Defects found and fixed
+- Topic: money had appeared in english-25 (fuel can't be given in kind), english-28 (fund a TB scheme basket), record 13 (cash assistance to families) and record 14 (bulk is cheaper per kilo for households) → kept the brief's subject with a materially different angle: a food bank's **inventory gap** (shelf-stable donations vs fresh produce, dairy and protein) and how cash fills it; reasons in context 45.
+- Voice: "buys food in bulk at reduced cost" was heard as "and bowl get reduced cost" in the full track → "buys food in bulk, for less" (recognised).
+- Captions: the aligner dropped "collects" instead of treating "shelf-stable" as two ASR tokens (second card 0.36 s late) → hyphen alignment is now tried before drop-one.
+- Frame zero: candidate A strengthened before the final comparison; the winner (B) carried through as the gap mechanism.
+- Stills pass: source lines ran full width over the "Illustrative diagram" mark → shortened and moved right.
+
+## Remaining limits
+- No human listening pass and no real-time viewing (ASR + loudness + frame sheets only).
+- One organisation (Daily Bread Food Bank, Toronto) is the documented example; its donate page (updated Nov 2026) states the uses of cash quoted here, but no figures for how much it spends or what it bought this year are claimed. The 2022 blog is supporting background only (not narrated).
+- "The nutritional gaps are fresh produce, dairy and protein" condenses Daily Bread's "fill nutritional gaps with fresh produce, dairy, and proteins". The empty fridge and its labels are an illustration of those gaps, not a photograph of the food bank.
+- The payoff is conditional ("when a food bank asks for money"); it does not say cash is always better than food, and the CTA remains Help's established essentials CTA (Help is not presented as collecting money for food banks).
+- People, packaging ("PASTA", "BEANS", "MILK") and the fridge are illustrative and generic; no logo or branding of the food bank is drawn.
+- A 0.3 s blur-in at 26.6 s overlaps the payoff with the CTA (the established CTA transition).
+- Desktop/video-review is not reachable from this cloud session; the MP4 and thumbnail are attached in chat and pushed.

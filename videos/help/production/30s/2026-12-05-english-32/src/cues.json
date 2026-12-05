@@ -1,0 +1,83 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  3.26,
+  8.85,
+  13.31,
+  15.1,
+  18.1,
+  20.5,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_gaps": [
+   0.0,
+   2.96
+  ],
+  "B_donated": [
+   2.96,
+   8.55
+  ],
+  "C_gaps": [
+   8.55,
+   13.01
+  ],
+  "D_question": [
+   13.01,
+   14.8
+  ],
+  "E_bulk": [
+   14.8,
+   17.8
+  ],
+  "F_now": [
+   17.8,
+   20.2
+  ],
+  "G_payoff": [
+   20.2,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "shelves": 0.09,
+  "pasta": 0.57,
+  "cans": 1.05,
+  "missing": 2.13,
+  "toronto": 3.24,
+  "daily": 3.93,
+  "collects": 5.19,
+  "shelf": 5.55,
+  "pasta2": 6.99,
+  "beans": 7.68,
+  "says": 9.03,
+  "gaps": 9.93,
+  "fresh": 10.38,
+  "produce": 10.71,
+  "dairy": 11.46,
+  "protein": 12.03,
+  "fill": 13.86,
+  "money": 15.27,
+  "bulk": 16.5,
+  "less": 17.01,
+  "needed": 18.93,
+  "now": 19.47,
+  "asks": 21.36,
+  "money2": 21.81,
+  "cash": 22.5,
+  "fills": 22.89,
+  "gaps2": 23.22,
+  "cover": 24.84,
+  "done": 25.6,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Topic kept with a materially different angle: earlier money episodes were english-25 (fuel can't be given in kind), english-28 (fund a TB scheme basket), record 13 (cash assistance to families) and record 14 (bulk is cheaper per kilo for households); this one is a food bank's inventory gap \u2014 shelf-stable donations vs fresh produce, dairy and protein \u2014 and how cash fills it (Daily Bread Food Bank, Toronto, donate page updated Nov 2026). frame0 = winning thumbnail candidate (see QA.md); 0-2.96 hook (shelves full of pasta and cans with empty fresh/dairy/protein slots: what's missing? answered at once), 2.96-13.01 superhook (shelf-stable donations; the nutritional gaps), 13.01-14.8 question, 14.8-20.2 proof (cash buys in bulk for less; buys what's needed now), 20.2-26.9 payoff (when a food bank asks for money, cash fills gaps donated food may not cover), 26.9-30 CTA."
+}
