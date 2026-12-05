@@ -295,7 +295,7 @@ function update(t) {
   const spd = id === 'S7' || id === 'S1' ? 7.5 : 4.5; CLOUDS.children.forEach((c) => { c.position.x = ((c.userData.x0 - t * spd * 0.6 + 9) % 18 + 18) % 18 - 9; });
   STREAK.forEach((m) => { const u = ((t * spd * 0.35 + m.userData.s) % 1); m.position.set(JP.x + 3.5 - 7 * u, JP.y + m.userData.y, JP.z + m.userData.z); m.material.opacity = 0.35 * Math.sin(Math.PI * u); });
   if (id === 'S1' && !isB) { key.intensity = KEY0 * 0.85; const k = 0.85 + 0.15 * Math.sin(t * 7); VAPOR.material.opacity = 0.75 * k; VAPOR.scale.set(1, 1 + 0.04 * Math.sin(t * 9), 1 + 0.04 * Math.sin(t * 9)); RINGS.forEach((r, i) => (r.material.opacity = 0.6 + 0.2 * Math.sin(t * 11 + i))); }
-  if (isB) { setMach(1.031 + 0.002 * Math.sin(t * 9)); key.intensity = KEY0 * 0.8; }
+  if (isB) { setMach(1.031); NEEDLE.rotation.z += 0.012 * Math.sin(t * 9); key.intensity = KEY0 * 0.8; }   // readout fixed at the record; only the needle trembles
   if (id === 'S2') { MEDALS.forEach((g, i) => { const k = prog(t, E.two - 0.25 + i * 0.28, E.two + 0.15 + i * 0.28, outBack); g.position.set(JP.x - 0.75 + i * 1.5, JP.y - 1.25, JP.z + 0.9); g.scale.setScalar(Math.max(0.001, clamp(k, 0, 1.2) * 0.85)); g.rotation.y = 0.4 * Math.sin(t * 1.5 + i); }); }
   if (id === 'S3' || id === 'S4') { const Minf = id === 'S3' ? lerp(0.7, 0.95, prog(t, sh('S3').in + 0.3, E.supersonic)) : 0.95;
     const sup = id === 'S3' ? prog(t, E.supersonic - 0.35, E.supersonic + 0.3) : 1; const shk = id === 'S4' ? prog(t, E.appears - 0.15, E.appears + 0.2) : 0; flowUpdate(t, Minf, sup, shk);
