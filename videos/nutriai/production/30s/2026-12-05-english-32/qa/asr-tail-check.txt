@@ -1,0 +1,8 @@
+small.en (no VAD) on the full MP4 appended a sentence after the CTA ('Tofu keeps the protein from curdling.'). Check of the 28.94-30.00 s tail:
+  voice stem build/voice.wav 28.60-28.94 s: peak -16.2 dBFS
+  voice stem build/voice.wav 28.94-29.20 s: peak -68.0 dBFS
+  voice stem build/voice.wav 29.20-30.00 s: peak -240.0 dBFS
+The narration ends at 28.94 s (end of the CTA take); after that the stem is a fade tail and then digital silence, so the sentence is a Whisper hallucination over the music-only tail.
+base.en with VAD on the full MP4 (asr-final-mp4.txt) ends at 'calmetre.' (28.78 s).
+small.en (no VAD) on the MP4's first 29.2 s (audio extracted with ffmpeg -t 29.2, 16 kHz mono):
+  Soybeans become tofu, so where does the fiber go? A third cup of cooked soybeans and half a cup of firm tofu. About a hundred calories each. Protein, about 10 grams versus 11. But fiber, about three and a half grams versus one. Making tofu strains out okara, the fiber-rich bean pulp. Then the soy milk is curdled. Its protein forms curds that are pressed. Tofu keeps the protein. The whole bean keeps the fiber. Track your nutrition with calmeter.

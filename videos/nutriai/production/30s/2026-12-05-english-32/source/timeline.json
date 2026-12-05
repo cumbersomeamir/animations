@@ -1,0 +1,416 @@
+{
+ "_doc": "CalMeter English 30 s english-32 (batch 32, 2026-12-05): soybeans -> tofu, 'WHERE'S THE FIBRE?'. Requested topic kept (tofu/okara/soy milk never delivered; see SOURCES.md for partial overlaps). Equal-calorie household portions from USDA SR Legacy: FDC 174271 boiled soybeans (cup 172 g -> 1/3 cup 57 g = 99 kcal, 10.4 g protein, 3.4 g fibre) vs FDC 172448 firm tofu (1/2 cup 126 g = 98 kcal, 11.4 g protein, 1.1 g fibre). Process: slurry filtered into soy milk + okara (fibre-rich pulp); soy milk coagulated into protein curds that are pressed (Joo, Kerr & Cavender 2023; McHugh, IFT Food Technology). 30 fps, 900 frames; captions 80 px in y 280-460; one headline at a time.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 3.6
+  },
+  {
+   "id": "T2",
+   "at": 9.35
+  },
+  {
+   "id": "T3",
+   "at": 12.15
+  },
+  {
+   "id": "T4",
+   "at": 15.45
+  },
+  {
+   "id": "T5",
+   "at": 19.4
+  },
+  {
+   "id": "T6",
+   "at": 23.75
+  },
+  {
+   "id": "T9",
+   "at": 27.3
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 52,
+   "lines": [
+    [
+     "Soybeans",
+     4
+    ],
+    [
+     "become tofu.",
+     18
+    ]
+   ]
+  },
+  {
+   "in": 55,
+   "out": 100,
+   "lines": [
+    [
+     "So where does",
+     56
+    ],
+    [
+     "the fibre go?",
+     70
+    ]
+   ]
+  },
+  {
+   "in": 106,
+   "out": 151,
+   "lines": [
+    [
+     "A third cup of",
+     108
+    ],
+    [
+     "cooked soybeans",
+     130
+    ]
+   ]
+  },
+  {
+   "in": 152,
+   "out": 207,
+   "lines": [
+    [
+     "and half a cup",
+     154
+    ],
+    [
+     "of firm tofu:",
+     177
+    ]
+   ]
+  },
+  {
+   "in": 214,
+   "out": 268,
+   "lines": [
+    [
+     "about 100 calories",
+     216
+    ],
+    [
+     "each.",
+     242
+    ]
+   ]
+  },
+  {
+   "in": 278,
+   "out": 354,
+   "lines": [
+    [
+     "Protein: about",
+     280
+    ],
+    [
+     "10 grams versus 11.",
+     306
+    ]
+   ]
+  },
+  {
+   "in": 362,
+   "out": 452,
+   "lines": [
+    [
+     "But fibre: about",
+     364
+    ],
+    [
+     "3.5 grams versus 1.",
+     396
+    ]
+   ]
+  },
+  {
+   "in": 462,
+   "out": 527,
+   "lines": [
+    [
+     "Making tofu",
+     464
+    ],
+    [
+     "strains out okara,",
+     479
+    ]
+   ]
+  },
+  {
+   "in": 529,
+   "out": 575,
+   "lines": [
+    [
+     "the fibre-rich",
+     531
+    ],
+    [
+     "bean pulp.",
+     548
+    ]
+   ]
+  },
+  {
+   "in": 580,
+   "out": 636,
+   "lines": [
+    [
+     "Then the soy milk",
+     582
+    ],
+    [
+     "is curdled:",
+     605
+    ]
+   ]
+  },
+  {
+   "in": 638,
+   "out": 706,
+   "lines": [
+    [
+     "its protein forms curds",
+     640
+    ],
+    [
+     "that are pressed.",
+     681
+    ]
+   ]
+  },
+  {
+   "in": 710,
+   "out": 758,
+   "lines": [
+    [
+     "Tofu keeps",
+     712
+    ],
+    [
+     "the protein.",
+     728
+    ]
+   ]
+  },
+  {
+   "in": 759,
+   "out": 812,
+   "lines": [
+    [
+     "The whole bean",
+     761
+    ],
+    [
+     "keeps the fibre.",
+     777
+    ]
+   ]
+  },
+  {
+   "in": 817,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     819
+    ],
+    [
+     "with CalMeter",
+     836
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "drop": 6,
+  "squeeze": 30,
+  "milk": 36,
+  "pop": 46,
+  "look": 70,
+  "poke": 76,
+  "whipAB": 100,
+  "cupL": 110,
+  "cupR": 160,
+  "kcal": 211,
+  "k100": 224,
+  "prot": 280,
+  "t10": 306,
+  "t11": 334,
+  "fib": 364,
+  "r35": 396,
+  "r1": 436,
+  "dive": 454,
+  "pour": 466,
+  "drain": 480,
+  "okara": 503,
+  "rich": 531,
+  "pan": 576,
+  "drops": 592,
+  "curd": 611,
+  "curds": 642,
+  "press": 681,
+  "block": 694,
+  "whipDE": 706,
+  "tofuHero": 712,
+  "tProt": 728,
+  "beanHero": 761,
+  "tFib": 777,
+  "cta": 812,
+  "ctaWord": 850,
+  "sDrop": 27,
+  "sPop": 46,
+  "sBoing": 76,
+  "sThudL": 114,
+  "sThudR": 164,
+  "sTicks": 244,
+  "sClack": 284,
+  "sTick11": 356,
+  "sRope": 368,
+  "sTick1": 452,
+  "sPour2": 470,
+  "sTear": 505,
+  "sDrip": 592,
+  "sCreak": 681,
+  "sThud": 696,
+  "sBoing2": 716,
+  "sBoing3": 764,
+  "sBoing4": 866,
+  "sWhipDE": 701,
+  "sCta": 810
+ },
+ "sfx": [
+  {
+   "ev": "sDrop",
+   "type": "patter",
+   "dur": 0.7,
+   "gain": -33
+  },
+  {
+   "ev": "sPop",
+   "type": "pop",
+   "gain": -31
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -32
+  },
+  {
+   "ev": "whipAB",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sThudL",
+   "type": "thud",
+   "gain": -30
+  },
+  {
+   "ev": "sThudR",
+   "type": "thud",
+   "gain": -30
+  },
+  {
+   "ev": "sTicks",
+   "type": "ticks",
+   "dur": 0.5,
+   "gain": -34
+  },
+  {
+   "ev": "sClack",
+   "type": "clack",
+   "dur": 0.6,
+   "gain": -35
+  },
+  {
+   "ev": "sTick11",
+   "type": "tick",
+   "gain": -29
+  },
+  {
+   "ev": "sRope",
+   "type": "swish",
+   "dur": 0.4,
+   "gain": -34
+  },
+  {
+   "ev": "sTick1",
+   "type": "tick",
+   "gain": -29
+  },
+  {
+   "ev": "dive",
+   "type": "whoosh",
+   "dur": 0.45,
+   "gain": -32
+  },
+  {
+   "ev": "sPour2",
+   "type": "pour",
+   "dur": 1.2,
+   "gain": -37
+  },
+  {
+   "ev": "sTear",
+   "type": "tear",
+   "gain": -33
+  },
+  {
+   "ev": "sDrip",
+   "type": "juice",
+   "gain": -31
+  },
+  {
+   "ev": "sCreak",
+   "type": "creak",
+   "gain": -36
+  },
+  {
+   "ev": "sThud",
+   "type": "thud",
+   "gain": -30
+  },
+  {
+   "ev": "sWhipDE",
+   "type": "whoosh",
+   "dur": 0.3,
+   "gain": -31
+  },
+  {
+   "ev": "sBoing2",
+   "type": "boing",
+   "gain": -32
+  },
+  {
+   "ev": "sBoing3",
+   "type": "boing",
+   "gain": -32
+  },
+  {
+   "ev": "sCta",
+   "type": "swish",
+   "dur": 0.5,
+   "gain": -34
+  },
+  {
+   "ev": "sBoing4",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "to be checked against the final word times: no foley should sit on a spoken number at speech level"
+}

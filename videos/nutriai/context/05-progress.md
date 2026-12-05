@@ -273,3 +273,39 @@ PAUSED (2026-11-02). Status: 30 s campaign source in progress (rig, props, phone
 - Fixes: 27 headline runs past x 940 → eight labels narrowed to 680 px; absorption nuggets enlarged (6 × 64 px); stale pixels in the zoom-dive margins (frames 316–323) → incoming-scene gradient painted under the dive; CTA boing moved off the end of "CalMeter".
 - Verification: 900 frames / 30.000 s / H.264 High yuv420p / AAC 48 kHz stereo; full decode clean; −15.0 LUFS, −1.5 dBFS true peak; 0 black, 0 freeze (default and strict); captions 0 outside x 100–900 / y 280–460; labels/CTA 0 outside x 100–940 / y 480–1450; 25/25 caption lines within ±0.25 s (20 base.en + 5 voice-stem); small.en and base.en verbatim; voice-to-background median 19.3 dB; dense review every 6th frame + changed spans. No human watch/listen.
 - Unresolved: none blocking. Next step: none requested.
+
+## 39. Batch 32 (2026-12-05), english-32 soybeans → tofu, where the protein and fibre go, "WHERE'S THE FIBRE?" (CalMeter; English)
+- Pre-check: CLAUDE.md and this file reread; batch 31 complete and pushed (`d0e2b13`); no batch-32 folder.
+- Topic: the request was kept. Tofu, okara and soy milk were never delivered, and processing keep-vs-remove was never covered. Angle: equal-calorie household portions plus the okara straining mechanism. Partial overlaps disclosed: english-14 edamame, the pomegranate juice line, feedback-05 paneer, english-28's rejected tofu-calcium idea. Details: `context/47-production-30s-english32-soy-tofu.md`.
+- Facts: USDA SR Legacy FDC 174271 (boiled soybeans; 1 cup 172 g) and FDC 172448 (firm tofu, nigari; 1/2 cup 126 g). 1/3 cup soybeans = 98.6 kcal, 10.4 g protein, 3.44 g fibre; 1/2 cup tofu = 98.3 kcal, 11.4 g protein, 1.13 g fibre. Process from Joo et al. 2023 (*Foods* 12:3004) and IFT *Food Technology* 2016. Excerpts hashed in `research/`.
+- Thumbnail: two frame-zero candidates (`--thumb`, `--thumb --candB`) compared at 160 px and in a phone grid. A won (tofu shrugging with one fibre rope beside a soybean with three, dark indigo) and is the only export. B (okara bundle over a pot) read as an onion. Evidence in `qa/thumbnail-candidates/`.
+- Commands, from `production/30s/2026-12-05-english-32/source/`:
+  - `python audio/voice_kokoro.py <onnx> <voices.bin> script.json audio/voice-takes` (T9 = cached CTA take)
+  - `python3 assemble.py`
+  - `python audio/mix.py`
+  - `node render.mjs` (≈ 37 s)
+  - `./master.sh`
+  - `PY=<venv python> ASR=<asr_takes.py> ./qa_run.sh`
+  - `python3 qa_sync.py`
+  - `python qa_stem.py "<line>=<s>" …`
+  - `python qa_audio.py`
+  - `node render.mjs --thumb` (saved as an RGB PNG)
+- Fixes:
+  - Okara phoneme override; T5 reworded for ASR clarity.
+  - Thumbnail and payoff redrawn away from onion-like shapes; payoff mirrors the hook with block pedestals.
+  - Jug redrawn as glass; the strainer lifts out during the pan.
+  - The "PRESSED" overlap cleared.
+  - 151 out-of-zone label runs → 0 (headlines moved down 25–30 px, cups moved inward, three-column towers).
+  - Calorie badges corrected to 99 (soybeans) and 98 (tofu).
+  - Bed −1.3 dB and quieter transition foley.
+- Verification:
+  - Streams and decode: 900 frames / 30.000 s / H.264 High yuv420p / AAC 48 kHz stereo; full decode clean.
+  - Loudness: −15.0 LUFS, −1.5 dBFS true peak.
+  - Black/freeze: 0 black; 0 freeze (default and strict).
+  - Bounds: captions 0 outside x 100–900 / y 280–460; labels and CTA 0 outside x 100–940 / y 480–1450.
+  - Sync: 28/28 caption lines within ±0.25 s (27 base.en + 1 voice-stem).
+  - ASR: small.en (cut at 29.2 s) and base.en verbatim. small.en on the full file hallucinates a sentence over the music-only tail; the voice stem is silent there.
+  - Audio balance: voice-to-background median 18.7 dB; 1 word-edge window under 6 dB.
+  - Visual: dense review of every 6th frame plus the badge span on the final encode.
+  - No human watch/listen.
+- Unresolved: none blocking. Next step: none requested.

@@ -1,0 +1,38 @@
+USDA National Nutrient Database for Standard Reference, Legacy Release (SR28) ASCII rows, extracted 2026-12-05 from sr28asc.zip (sha256 8308fd1d224ef1e5331093748007180da01a7ac713cbac6a1f5bc2a03e1ee70a; https://www.ars.usda.gov/arsuserfiles/80400535/data/sr28/dnload/sr28asc.zip).
+NDB 16109 = FDC 174271 'Soybeans, mature cooked, boiled, without salt'; NDB 16126 = FDC 172448 'Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)'; NDB 16426 = FDC 172475 'Tofu, raw, firm, prepared with calcium sulfate' (cross-check only).
+Nutrients: 208 energy (kcal), 255 water (g), 203 protein (g), 204 total fat (g), 291 total dietary fibre (g); per 100 g edible portion.
+NUT_DATA fields: NDB_No ^ Nutr_No ^ Nutr_Val ^ Num_Data_Pts ^ Std_Error ^ Src_Cd ^ Deriv_Cd ^ ... ^ Min ^ Max ^ DF ^ LowEB ^ UpEB ^ Stat_cmt ^ AddMod_Date.
+Src_Cd 1 = analytical or derived from analytical; 4 = calculated or imputed; 6 = aggregated data involving combinations of source codes 1 & 12. Deriv_Cd A = analytical data; JA = (aggregated) analytical; NC = calculated from other nutrients.
+
+FOOD_DES:
+~16109~^~1600~^~Soybeans, mature cooked, boiled, without salt~
+~16126~^~1600~^~Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)~
+~16426~^~1600~^~Tofu, raw, firm, prepared with calcium sulfate~
+
+NUT_DATA:
+~16109~^~203~^18.21^0^^~1~^~~^~~^~~^^^^^^^~~^07/2015^
+~16109~^~204~^8.97^69^0.125^~1~^~~^~~^~~^^^^^^^~~^12/1986^
+~16109~^~208~^172^0^^~4~^~NC~^~~^~~^^^^^^^~~^07/2015^
+~16109~^~255~^62.55^69^0.209^~1~^~~^~~^~~^^^^^^^~~^12/1986^
+~16109~^~291~^6.0^0^^~1~^~~^~~^~~^^^^^^^~~^12/1986^
+~16126~^~203~^9.04^4^0.225^~1~^~A~^~~^~~^1^8.56^9.50^3^8.324^9.757^~2, 3~^07/2015^
+~16126~^~204~^4.17^7^0.120^~1~^~A~^~~^~~^2^3.42^4.46^4^3.840^4.509^~2, 3~^12/2003^
+~16126~^~208~^78^0^^~4~^~NC~^~~^~~^^^^^^^~~^08/2015^
+~16126~^~255~^82.93^10^0.985^~6~^~JA~^~~^~~^4^71.10^86.14^1^72.054^93.810^~2, 3~^08/2015^
+~16126~^~291~^0.9^5^0.020^~6~^~JA~^~~^~~^3^0.4^2.3^1^0.626^1.134^~2, 3~^05/2004^
+~16426~^~203~^17.27^6^0.493^~1~^~~^~~^~~^^^^^^^~~^07/2015^
+~16426~^~204~^8.72^6^0.591^~1~^~~^~~^~~^^^^^^^~~^12/1986^
+~16426~^~208~^144^0^^~4~^~NC~^~~^~~^^^^^^^~~^07/2015^
+~16426~^~255~^69.83^0^^~1~^~~^~~^~~^^^^^^^~~^12/1986^
+~16426~^~291~^2.3^0^^~4~^~BFZN~^~~^~~^^^^^^^~~^04/1996^
+
+WEIGHT (NDB ^ Seq ^ Amount ^ Msre_Desc ^ Gm_Wgt):
+~16109~^1^1^~cup~^172^^
+~16109~^2^1^~tbsp~^10.7^^
+~16126~^1^.5^~cup~^126^^
+~16126~^2^.25^~block~^81^^
+~16126~^3^.2^~block~^91^^
+~16426~^1^.5^~cup~^126^^
+~16426~^2^.25^~block~^81^^
+
+Reading: soybeans 1 cup = 172 g (so 1/3 cup = 57.3 g); firm tofu (nigari) 0.5 cup = 126 g. Soybean protein and fibre have Num_Data_Pts 0 (no analytical points listed for this cooked form; values derived), energy is calculated (NC). Firm-tofu protein n = 4 (A), fibre n = 5 (JA).

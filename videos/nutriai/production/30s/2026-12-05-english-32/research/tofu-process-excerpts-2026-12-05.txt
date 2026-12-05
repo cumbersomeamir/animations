@@ -1,0 +1,17 @@
+Tofu process: verbatim excerpts from primary/authoritative sources, retrieved 2026-12-05 (quoted for verification only).
+
+1) Joo KH, Kerr WL, Cavender GA. "The Effects of Okara Ratio and Particle Size on the Physical Properties and Consumer Acceptance of Tofu." Foods 2023, 12(16):3004 (published 9 August 2023). doi:10.3390/foods12163004. Open access (CC BY 4.0).
+   Retrieved as PMC JATS XML, https://pmc.ncbi.nlm.nih.gov/articles/PMC10453527 (file sha256 16e4ef6d48fb5860df0b727705789817cc0079f0cbdd009e558892e10634b673).
+   Abstract: "Okara, the solid byproduct of soymilk production, poses a sustainability concern, despite being rich in fiber and other healthful compounds."
+   Introduction: "Gupta et al. [10] analyzed okara and found high levels of fiber (52.8–58.1% of the total dry mass), significant amounts of protein (25.4–28.4%) and oil (9.3–10.9%) ... In contrast, tofu has roughly one-tenth the fiber of okara (5.4%) but a much higher protein (53.9%) and oil (30.2%) content [11, 12]."
+   Methods 2.2: "Next, the cooked soy slurry was separated into the okara (residue) and the soymilk (filtrate) by filtration through six layers of grade 90 cheesecloth."
+   Methods 2.2: "When the soymilk samples cooled to 60–65 °C, an aliquot of liquid coagulant (53.9 g of nigari dissolved in 70 mL DI water) was added to the soymilk, followed by 1 min of vigorous stirring. The tofu curd was allowed to coagulate for 1 h, then poured into perforated tofu molds (21 × 26 cm), which were lined with three layers of grade 90 cheesecloth. After the mold was filled, the cheesecloth was folded over the top of the curd before applying the weight to press the tofu."
+
+2) Tara McHugh. "How Tofu Is Processed." Food Technology Magazine (Institute of Food Technologists), Processing column, February 1, 2016. https://www.ift.org/food-technology-magazine/how-tofu-is-processed
+   Retrieved HTML sha256 ed6d0d7fdbb04bd8ab8325e8ed31779a765d7e42198f58ba992ab2654bc65837 (page metadata: datePublished 2016-02-01, author Tara McHugh).
+   "It is a nutritious, protein-rich bean curd made by coagulating soy milk."
+   "Separating the Soy Milk. Then the soy milk needs to be separated from the solid soy pulp or fiber, also known as okara. This can be done through centrifugation and/or filtration."
+   "Coagulating the Soy Milk. The coagulation step is the most important step in the manufacture of tofu. Its purpose is to coagulate the protein and oil in the soy milk."
+   "Pressing the Tofu. Traditionally, tofu curds were pressed with hand-turned screw presses or simple lever presses. ... For standard firm and extra firm tofu, the soy curd is pressed to release the excess liquid (whey permeate) using cheese cloth or muslin."
+
+How the script uses them: "Making tofu strains out okara, the fibre-rich bean pulp." (1 Methods + Abstract; 2 "solid soy pulp or fiber, also known as okara ... filtration"); "Then the soy milk is curdled: its protein forms curds that are pressed." (2 "coagulate the protein and oil in the soy milk", "the soy curd is pressed"; 1 Methods). The okara may also be separated by centrifugation (2); the video shows the household/lab filtration route (cloth-lined strainer).
