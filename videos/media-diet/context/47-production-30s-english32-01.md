@@ -62,5 +62,11 @@ Every take transcribed exactly by Whisper medium ("shock wave forms" heard "wave
 Dependencies symlinked from episode 29; frames and encode on disk; scratch in the session scratchpad. Bombardier's site refuses scripted
 downloads; its release was read through the web-fetch agent (quotes in SOURCES.md).
 
-## QA / limits
-(filled in at delivery; details in the output folder's QA.md)
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 688575d60a76dd5f3a66c6915ba89848057c55cd870504c634655dd3c88b8ded (17.4 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.0 LUFS / −1.9 dBTP; captions ink y 368–573,
+x 189–891; labels x 202–876, y 1346–1478; 0 violations; caption↔speech 8/8; Whisper per line 1.0 (full pass 0.987: "drags shoots");
+14 chunk starts continuous; full 900-frame spike scan clean. Thumbnail = frame 0 = candidate B as JPEG (SHA-256 1a9782ea…42f0), mean abs
+diff vs encoded frame 0 = 1.71/255. Cuts 1.45 · 5.39 · 9.52 · 13.25 · 15.48 · 20.96 · 26.09 s.
+Fixes: candidate geometry/framing, two script rewordings, framing passes, hook readout fixed at 1.031 (frames 0–59 re-rendered, rebuilt).
+Limits: Bombardier's figures; mechanism from NASA's guide, illustrated generically; not yet watched or listened to by a human.

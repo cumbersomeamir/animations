@@ -1,0 +1,122 @@
+[
+ {
+  "line": "V1",
+  "text": "FASTER THAN / SOUND?",
+  "cue": [
+   0.0,
+   1.45
+  ],
+  "speech": [
+   0.082,
+   0.958
+  ],
+  "lead_s": 0.082,
+  "tail_s": 0.492,
+  "ok": true
+ },
+ {
+  "line": "V2",
+  "text": "Bombardier's Global 8000 / just set two speed records.",
+  "cue": [
+   1.47,
+   5.37
+  ],
+  "speech": [
+   1.571,
+   5.065
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.305,
+  "ok": true
+ },
+ {
+  "line": "V3",
+  "text": "Near the speed of sound, air over / the wing goes supersonic first.",
+  "cue": [
+   5.39,
+   9.5
+  ],
+  "speech": [
+   5.491,
+   9.189
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.311,
+  "ok": true
+ },
+ {
+  "line": "V4",
+  "text": "A shock wave appears, / and drag shoots up: the sound barrier.",
+  "cue": [
+   9.52,
+   13.23
+  ],
+  "speech": [
+   9.622,
+   12.919
+  ],
+  "lead_s": 0.102,
+  "tail_s": 0.311,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "So jets don't cruise / near Mach 1.",
+  "cue": [
+   13.25,
+   15.46
+  ],
+  "speech": [
+   13.353,
+   15.157
+  ],
+  "lead_s": 0.103,
+  "tail_s": 0.303,
+  "ok": true
+ },
+ {
+  "line": "V6",
+  "text": "It tops out at Mach 0.95, the fastest / civilian plane since Concorde.",
+  "cue": [
+   15.48,
+   20.94
+  ],
+  "speech": [
+   15.583,
+   20.635
+  ],
+  "lead_s": 0.103,
+  "tail_s": 0.305,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "In tests, chased by a NASA jet, / it hit Mach 1.031.",
+  "cue": [
+   20.96,
+   26.07
+  ],
+  "speech": [
+   21.061,
+   25.756
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.314,
+  "ok": true
+ },
+ {
+  "line": "V8",
+  "text": "Follow Media Diet for the / physics behind the headlines.",
+  "cue": [
+   26.09,
+   29.593
+  ],
+  "speech": [
+   26.224,
+   29.246
+  ],
+  "lead_s": 0.134,
+  "tail_s": 0.347,
+  "ok": true
+ }
+]
