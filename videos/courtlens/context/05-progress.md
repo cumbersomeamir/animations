@@ -4,6 +4,66 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-05 (english-32, batch 32): "No bill under ₹200?": the GST small-sale exception and its limit
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at ab4c256
+  - **no batch-32 folder or file locally or remotely**; no render active; disk 25 GB free
+- **Topic:** the bill-refusal question overlaps **episode 10** (CPA s.2(47)(vii) general rule). A materially different
+  verified angle was used: CGST s.31(3)(b) with the r.46 proviso. Record:
+  `context/episodes/2026-12-05-english32-no-bill-under-200.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail are committed.
+
+### Verified facts (details: `production/30s/2026-12-05-english-32/notes/LEGAL-SOURCES.md`)
+- **CGST Act s.31(3)(b):** no tax invoice needed under ₹200 "subject to such conditions…" (CBIC updated text).
+- **CGST Rules r.46 proviso** (CBIC rules page; current consolidated State GST copy):
+  - conditions: (a) the recipient is unregistered, and (b) the recipient does not require an invoice
+  - a consolidated tax invoice at the close of each day
+  - multiplex cinema tickets are excluded
+  - Notification 20/2024-CT omitted a different proviso.
+- **GST Council flyer:** the same ₹200 rule.
+
+### Creative decisions
+- **Thumbnail A/B:**
+  - **A won:** a big navy receipt printer at ₹150 with a torn stub and a red ✕ (subject RMS contrast 0.53 vs 0.139;
+    dark silhouette 4852 vs 73).
+  - B (the ₹200 line, a bag and a drifting receipt) was diffuse.
+  - Only A is exported. The grid is in scratch at
+    `/tmp/claude-0/-home-user-animations/26c71293-3026-5150-a819-735137bad454/scratchpad/cand32/grid160_x3.png`.
+- **Opening payoff:** the bill starts printing, then is torn off on "too small for a bill".
+- **Beats:**
+  - INDIA · GST / SMALL-SALE INVOICE stamp
+  - the ₹200 line, a ghost receipt, "BILL, PLEASE?", the bill prints ✓ (ASK, AND GET IT)
+  - CLOSING TIME, six slips merge into a DAY INVOICE (ONE INVOICE, DAY END)
+  - "BILL, PLEASE." prints (JUST ASK)
+  - unchanged CTA
+- **Narration:** 23.7 s of speech. Mix gain 5.9 dB (the pre-render mix measured −15.2 LUFS at 6.7 dB).
+- **Engine fix:** the large-hook layout floor was lowered to 96 px, with a two-line fallback, so a long hook can't
+  leave the layout empty.
+- **Stills fixes:**
+  - payoff bubble covered by the receipt
+  - small rule printer
+  - ₹200 line drawn over the receipt
+  - printer base touching the pill
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-05-english-32/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand32 candA.png; VARIANT=B node render.cjs thumb $S/cand32 candB.png
+node render.cjs thumb .. courtlens-30s-english32-01-thumbnail.png      # = A (default)
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build32 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english32-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english32-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english32-01.mp4 ../courtlens-30s-english32-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Next
+- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+
 ## Round 2026-12-04 (english-31, batch 31): "Must you say why?": RTI without a reason
 
 ### Status

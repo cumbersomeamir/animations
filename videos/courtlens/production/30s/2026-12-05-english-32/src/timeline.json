@@ -1,0 +1,168 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l1",
+   "start": 0.05
+  },
+  {
+   "id": "l2",
+   "start": 2.1
+  },
+  {
+   "id": "l3",
+   "start": 6.35
+  },
+  {
+   "id": "l4",
+   "start": 8.7
+  },
+  {
+   "id": "l5",
+   "start": 12.4
+  },
+  {
+   "id": "l6",
+   "start": 14.1
+  },
+  {
+   "id": "l7",
+   "start": 16.6
+  },
+  {
+   "id": "l8",
+   "start": 22.2
+  },
+  {
+   "id": "l9",
+   "start": 26.95
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "NO BILL UNDER ₹200?",
+   "hl": [
+    "₹200?"
+   ],
+   "hook": true,
+   "big": true
+  },
+  {
+   "start": 2.0,
+   "end": 3.95,
+   "text": "You spend ₹150,",
+   "hl": [
+    "₹150,"
+   ]
+  },
+  {
+   "start": 3.95,
+   "end": 6.2,
+   "text": "and the shop says it's too small for a bill.",
+   "hl": [
+    "too",
+    "small"
+   ]
+  },
+  {
+   "start": 6.2,
+   "end": 8.55,
+   "text": "India's GST rules say:",
+   "hl": [
+    "GST"
+   ]
+  },
+  {
+   "start": 8.55,
+   "end": 12.25,
+   "text": "a registered shop can skip the invoice under ₹200,",
+   "hl": [
+    "skip"
+   ]
+  },
+  {
+   "start": 12.25,
+   "end": 13.95,
+   "text": "only if you don't ask for one.",
+   "hl": [
+    "don't",
+    "ask"
+   ]
+  },
+  {
+   "start": 13.95,
+   "end": 16.45,
+   "text": "Ask, and they must give it to you.",
+   "hl": [
+    "must"
+   ]
+  },
+  {
+   "start": 16.45,
+   "end": 18.5,
+   "text": "And the skipped sales still go",
+   "hl": [
+    "skipped",
+    "sales"
+   ]
+  },
+  {
+   "start": 18.5,
+   "end": 21.95,
+   "text": "on one combined invoice at the end of the day.",
+   "hl": [
+    "combined",
+    "invoice"
+   ]
+  },
+  {
+   "start": 21.95,
+   "end": 26.75,
+   "text": "Small purchase? Just say: bill, please.",
+   "hl": [
+    "bill,",
+    "please."
+   ]
+  },
+  {
+   "start": 26.75,
+   "end": 30.0,
+   "text": "Follow Courtlens for everyday Indian law, explained.",
+   "hl": [
+    "Courtlens"
+   ]
+  }
+ ],
+ "events": {
+  "v2c": 2.0,
+  "start": 2.4,
+  "tear": 4.9,
+  "v3": 6.2,
+  "stamp": 6.45,
+  "v4": 8.55,
+  "skip": 10.1,
+  "line": 11.2,
+  "askQ": 13.25,
+  "ask": 14.15,
+  "print": 14.9,
+  "gotIt": 15.6,
+  "askLab": 15.3,
+  "v5": 16.45,
+  "fly": 16.9,
+  "close": 18.4,
+  "merge": 19.4,
+  "dayLab": 19.9,
+  "v6": 21.95,
+  "say": 23.1,
+  "hand": 23.6,
+  "okPay": 24.3,
+  "payLab": 24.5,
+  "v9": 26.75
+ }
+}
