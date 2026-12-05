@@ -286,6 +286,7 @@ This is reference for later rounds. **No automation has been created.** Each rou
 | 31 | 2026-12-02-english-29 | How phones measure distance by timing radio (Wi-Fi RTT: round trip × speed of light; ~30 cm per ns; 20 ns there and back ≈ 3 m; three access points typically 1–2 m; peer Wi-Fi Aware with no other connectivity), **English** + thumbnail | `production/30s/2026-12-02-english-29/meshline-30s-english29-01.mp4` |
 | 32 | 2026-12-03-english-30 | Why listening to a narrower slice hears a weaker signal (noise power ∝ bandwidth, ITU-R P.372; a quarter of the slice, a quarter of the noise; LTE REFSENS −100 dBm at 5 MHz vs −94 dBm at 20 MHz; the message must fit), **English** + thumbnail | `production/30s/2026-12-03-english-30/meshline-30s-english30-01.mp4` |
 | 33 | 2026-12-04-english-31 | How a train underground gets radio from a leaky cable (radio fades in tunnels and at bends; slotted copper shield leaks signal out and couples replies in, RFS datasheet; US mine railways used leaky feeders for dispatch, Bureau of Mines 1980; the cable acts as a very long antenna), **English** + thumbnail | `production/30s/2026-12-04-english-31/meshline-30s-english31-01.mp4` |
+| 34 | 2026-12-05-english-32 | How a mountain repeater hears and talks at once (47 CFR 95.303: receive on an input channel, simultaneously retransmit on an output channel, from a high site; steep ridge cuts 50+ mi line of sight to a few miles, US Forest Service 2006; duplexer ≥ 80 dB Tx–Rx isolation on one antenna; GMRS hand-helds 467 MHz in, repeaters 462 MHz out), **English** + thumbnail | `production/30s/2026-12-05-english-32/meshline-30s-english32-01.mp4` |
 
 ## Production notes 2026-11-15, batch english-18 (specific adjustments only; the standing briefs still apply)
 - **Topics now taken:** route breaks and rediscovery under mobility (20). Still unused planned titles: what 5G changes; how a phone picks a tower.
@@ -357,3 +358,9 @@ This is reference for later rounds. **No automation has been created.** Each rou
 - **Unsourceable named example:** swap to a primary-sourced example and name no operator, rather than keep an unverified one.
 - **Citations:** put a source on the scene tag that makes the claim, never on the header of an illustrative graph.
 - **Right-side controls:** callout footnotes and labels stay left of x ≈ 880; check stills against an 880 px guide.
+
+## Production notes 2026-12-05, batch english-32 (specific adjustments only; the standing briefs still apply)
+- **Topics now taken:** repeater input/output channel pair, simultaneous retransmission, duplexer isolation, GMRS 467/462 MHz (34). The hilltop-repeater setting is now used twice (batch 02, 34); avoid it as a core next time.
+- **Repeat handling:** when the requested subject was already shown as "extends range", explain the mechanism instead and keep the old setting as context only.
+- **Drawn geometry:** verify numerically that drawn radio paths clear the terrain profile and that a summit antenna sits on the highest point.
+- **ASR:** run whisper-small per line as well; fused words ("peak's repeater hears" → "peaks repeat her") need a rephrase.

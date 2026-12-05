@@ -1,0 +1,51 @@
+[
+ {
+  "id": "l1",
+  "start": 0.25,
+  "end": 4.563,
+  "text": "A ridge blocks your radio. The repeater on the peak hears and talks at once.",
+  "speech_band_db": 23.3
+ },
+ {
+  "id": "l2",
+  "start": 5.07,
+  "end": 8.259,
+  "text": "A steep ridge can cut a fifty-mile link to a few miles.",
+  "speech_band_db": 23.5
+ },
+ {
+  "id": "l3",
+  "start": 8.766,
+  "end": 11.607,
+  "text": "So it hears on one channel and resends on another.",
+  "speech_band_db": 21.6
+ },
+ {
+  "id": "l4",
+  "start": 12.114,
+  "end": 15.435,
+  "text": "A filter stops its loud output from deafening its receiver.",
+  "speech_band_db": 24.5
+ },
+ {
+  "id": "l5",
+  "start": 15.942,
+  "end": 22.006,
+  "text": "In US GMRS, radios send on four sixty-seven, repeaters on four sixty-two.",
+  "speech_band_db": 26.3
+ },
+ {
+  "id": "l6",
+  "start": 22.513,
+  "end": 25.01,
+  "text": "So your words cross the ridge while you're still talking.",
+  "speech_band_db": 23.3
+ },
+ {
+  "id": "l7",
+  "start": 25.614,
+  "end": 29.55,
+  "text": "Download Meshline for private nearby messages, even offline.",
+  "speech_band_db": 22.0
+ }
+]

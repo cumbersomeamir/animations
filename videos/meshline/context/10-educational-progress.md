@@ -155,3 +155,6 @@
 
 ## Production 2026-12-04-english-31 (English, how a train underground gets radio from a leaky cable): complete
 - See `44-production-30s-english31-01.md`; output sha256 `754e09c5f56bf1d4c55e6bd259cf2e7792c468e9a3557d4f77f92928dc80bf07`; thumbnail = frame-zero composition (candidate A of two).
+
+## Production 2026-12-05-english-32 (English, how a mountain repeater hears and talks at once): complete
+- See `45-production-30s-english32-01.md`; output sha256 `21c013245f7694331922588b4d48a6b366338a64ca1afa35e3abf0025c192265`; thumbnail = frame-zero composition (candidate A of two).

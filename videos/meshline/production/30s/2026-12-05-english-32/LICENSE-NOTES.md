@@ -1,0 +1,12 @@
+# Licence notes: batch 2026-12-05-english-32
+- **Visuals:** original Canvas2D code (`src/repeater.mjs`). Art direction comes from the Transit Map STYLE.md (lemomo-ai/lemo-opuscar), which was read only; nothing from it was copied or executed.
+  - A generic ridge with distant ranges, a lattice tower and equipment hut, two unbranded hand-held radios, radio arcs, voice tokens, a duplexer block diagram (antenna, four cavity cans, transmitter, receiver), tags and a two-lane readout are code-drawn shapes. The duplexer diagram follows a public manufacturer datasheet's description (pass-notch cavities on one common antenna); no datasheet artwork was copied.
+- **Palette and signature icon:** `videos/meshline/assets/icon.png` (an approved app asset).
+- **Fonts:** Inter / Inter Display (OFL-1.1), from `videos/meshline/project/fonts`.
+- **Voice:** Kokoro-82M ONNX (Apache-2.0), approved Meshline English blend 0.7 af_bella + 0.3 am_puck, speed 0.98, en-us, run locally. It imitates no person, and no Hindi audio is reused.
+- **Music and SFX:** synthesised from scratch (`audio/mix_e32.py` plus `education/pilot-01/audio/mix.py` helpers). No samples.
+- **ASR check:** faster-whisper 1.1.1 (MIT) with Systran faster-whisper-base.en and faster-whisper-small (MIT), local, QA only.
+- **Tools:** `@napi-rs/canvas` 1.0.11 (MIT), FFmpeg 6.1, numpy, scipy, Pillow (grid comparison only).
+- **Research documents:** 47 CFR Part 95 (eCFR, US government work), US Forest Service MTDC 0671-2344 (2006, US government work), EMR 65544/SNC(CT) duplexer datasheet and Decibel Products "About Duplexers" (1970). Only short attributed quotes and figures appear in `research/claims.md`.
+- **Thumbnail:** `meshline-30s-english32-01-thumbnail.png` (1080x1920) is rendered by the same scene code (`node src/render.mjs --thumb <file>`) with the official icon. No stock art. The losing frame-zero candidate B was not exported; it appears only as a 160 px tile in `qa/frame0-candidates-phone-grid.png` (which also shows earlier Meshline thumbnails as feed neighbours).
+- **CTA button:** "Download free · Android" is plain text on a code-drawn blue pill (listing facts: price 0, Android). No store badge or third-party logo.

@@ -1,0 +1,8 @@
+Caption text vs spoken script (case/punctuation ignored; numerals 50/467/462 read as spoken)
+l1 MATCH | spoken: A ridge blocks your radio. The repeater on the peak hears and talks at once. | caption: A ridge blocks your radio. The repeater on the peak hears and talks at once.
+l2 MATCH | spoken: A steep ridge can cut a fifty-mile link to a few miles. | caption: A steep ridge can cut a 50-mile link to a few miles.
+l3 MATCH | spoken: So it hears on one channel and resends on another. | caption: So it hears on one channel and resends on another.
+l4 MATCH | spoken: A filter stops its loud output from deafening its receiver. | caption: A filter stops its loud output from deafening its receiver.
+l5 MATCH | spoken: In US GMRS, radios send on four sixty-seven, repeaters on four sixty-two. | caption: In US GMRS, radios send on 467, repeaters on 462.
+l6 MATCH | spoken: So your words cross the ridge while you're still talking. | caption: So your words cross the ridge while you're still talking.
+l7 MATCH | spoken: Download Meshline for private nearby messages, even offline. | caption: Download Meshline for private nearby messages, even offline.

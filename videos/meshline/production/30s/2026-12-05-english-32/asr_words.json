@@ -1,0 +1,401 @@
+{
+ "l1": [
+  {
+   "w": "A",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "w": "ridge",
+   "start": 0.06,
+   "end": 0.26
+  },
+  {
+   "w": "blocks",
+   "start": 0.26,
+   "end": 0.62
+  },
+  {
+   "w": "your",
+   "start": 0.62,
+   "end": 0.86
+  },
+  {
+   "w": "radio.",
+   "start": 0.86,
+   "end": 1.22
+  },
+  {
+   "w": "The",
+   "start": 1.9,
+   "end": 1.9
+  },
+  {
+   "w": "repeater",
+   "start": 1.9,
+   "end": 2.3
+  },
+  {
+   "w": "on",
+   "start": 2.3,
+   "end": 2.46
+  },
+  {
+   "w": "the",
+   "start": 2.46,
+   "end": 2.56
+  },
+  {
+   "w": "peak",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "w": "hears",
+   "start": 2.72,
+   "end": 3.08
+  },
+  {
+   "w": "and",
+   "start": 3.08,
+   "end": 3.36
+  },
+  {
+   "w": "talks",
+   "start": 3.36,
+   "end": 3.56
+  },
+  {
+   "w": "at",
+   "start": 3.56,
+   "end": 3.76
+  },
+  {
+   "w": "once.",
+   "start": 3.76,
+   "end": 3.96
+  }
+ ],
+ "l2": [
+  {
+   "w": "A",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "w": "steep",
+   "start": 0.06,
+   "end": 0.28
+  },
+  {
+   "w": "ridge",
+   "start": 0.28,
+   "end": 0.62
+  },
+  {
+   "w": "can",
+   "start": 0.62,
+   "end": 0.92
+  },
+  {
+   "w": "cut",
+   "start": 0.92,
+   "end": 1.16
+  },
+  {
+   "w": "a",
+   "start": 1.16,
+   "end": 1.24
+  },
+  {
+   "w": "50",
+   "start": 1.24,
+   "end": 1.46
+  },
+  {
+   "w": "mile",
+   "start": 1.46,
+   "end": 1.76
+  },
+  {
+   "w": "link",
+   "start": 1.76,
+   "end": 2.06
+  },
+  {
+   "w": "to",
+   "start": 2.06,
+   "end": 2.32
+  },
+  {
+   "w": "a",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "w": "few",
+   "start": 2.4,
+   "end": 2.54
+  },
+  {
+   "w": "miles.",
+   "start": 2.54,
+   "end": 2.8
+  }
+ ],
+ "l3": [
+  {
+   "w": "So",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "it",
+   "start": 0.12,
+   "end": 0.22
+  },
+  {
+   "w": "hears",
+   "start": 0.22,
+   "end": 0.38
+  },
+  {
+   "w": "on",
+   "start": 0.38,
+   "end": 0.6
+  },
+  {
+   "w": "one",
+   "start": 0.6,
+   "end": 0.76
+  },
+  {
+   "w": "channel",
+   "start": 0.76,
+   "end": 1.22
+  },
+  {
+   "w": "and",
+   "start": 1.22,
+   "end": 1.76
+  },
+  {
+   "w": "resends",
+   "start": 1.76,
+   "end": 2.1
+  },
+  {
+   "w": "on",
+   "start": 2.1,
+   "end": 2.32
+  },
+  {
+   "w": "another.",
+   "start": 2.32,
+   "end": 2.62
+  }
+ ],
+ "l4": [
+  {
+   "w": "A",
+   "start": 0.0,
+   "end": 0.04
+  },
+  {
+   "w": "filter",
+   "start": 0.04,
+   "end": 0.28
+  },
+  {
+   "w": "stops",
+   "start": 0.28,
+   "end": 0.66
+  },
+  {
+   "w": "its",
+   "start": 0.66,
+   "end": 0.94
+  },
+  {
+   "w": "loud",
+   "start": 0.94,
+   "end": 1.2
+  },
+  {
+   "w": "output",
+   "start": 1.2,
+   "end": 1.68
+  },
+  {
+   "w": "from",
+   "start": 1.68,
+   "end": 2.1
+  },
+  {
+   "w": "deafening",
+   "start": 2.1,
+   "end": 2.46
+  },
+  {
+   "w": "its",
+   "start": 2.46,
+   "end": 2.64
+  },
+  {
+   "w": "receiver.",
+   "start": 2.64,
+   "end": 2.92
+  }
+ ],
+ "l5": [
+  {
+   "w": "In",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "w": "U",
+   "start": 0.08,
+   "end": 0.24
+  },
+  {
+   "w": ".S.",
+   "start": 0.24,
+   "end": 0.46
+  },
+  {
+   "w": "GMRS,",
+   "start": 0.74,
+   "end": 1.22
+  },
+  {
+   "w": "radios",
+   "start": 1.7,
+   "end": 2.06
+  },
+  {
+   "w": "send",
+   "start": 2.06,
+   "end": 2.5
+  },
+  {
+   "w": "on",
+   "start": 2.5,
+   "end": 2.72
+  },
+  {
+   "w": "467,",
+   "start": 2.72,
+   "end": 3.48
+  },
+  {
+   "w": "repeaters",
+   "start": 4.14,
+   "end": 4.58
+  },
+  {
+   "w": "on",
+   "start": 4.58,
+   "end": 4.88
+  },
+  {
+   "w": "462.",
+   "start": 4.88,
+   "end": 5.62
+  }
+ ],
+ "l6": [
+  {
+   "w": "So",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "w": "your",
+   "start": 0.1,
+   "end": 0.2
+  },
+  {
+   "w": "words",
+   "start": 0.2,
+   "end": 0.42
+  },
+  {
+   "w": "cross",
+   "start": 0.42,
+   "end": 0.68
+  },
+  {
+   "w": "the",
+   "start": 0.68,
+   "end": 0.98
+  },
+  {
+   "w": "ridge",
+   "start": 0.98,
+   "end": 1.16
+  },
+  {
+   "w": "while",
+   "start": 1.16,
+   "end": 1.44
+  },
+  {
+   "w": "you're",
+   "start": 1.44,
+   "end": 1.58
+  },
+  {
+   "w": "still",
+   "start": 1.58,
+   "end": 1.76
+  },
+  {
+   "w": "talking.",
+   "start": 1.76,
+   "end": 2.2
+  }
+ ],
+ "l7": [
+  {
+   "w": "Download",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "Meshline",
+   "start": 0.32,
+   "end": 0.9
+  },
+  {
+   "w": "for",
+   "start": 0.9,
+   "end": 1.14
+  },
+  {
+   "w": "private",
+   "start": 1.14,
+   "end": 1.46
+  },
+  {
+   "w": "nearby",
+   "start": 1.46,
+   "end": 1.7
+  },
+  {
+   "w": "messages,",
+   "start": 1.7,
+   "end": 2.26
+  },
+  {
+   "w": "even",
+   "start": 2.84,
+   "end": 3.14
+  },
+  {
+   "w": "offline.",
+   "start": 3.14,
+   "end": 3.4
+  }
+ ]
+}

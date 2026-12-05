@@ -118,3 +118,6 @@
 
 ## Production 2026-12-04-english-31 (English, leaky feeder: a slotted cable as a tunnel-long antenna; US mine railway, 1980; kept, never covered)
 - Done. Output `production/30s/2026-12-04-english-31/meshline-30s-english31-01.mp4`, sha256 `754e09c5…bf07`, plus a thumbnail equal to frame zero (candidate A "THE CABLE IS AN ANTENNA", chosen at 160 px over B, `qa/frame0-candidates-phone-grid.png`). CTA format kept. The London Underground example was dropped (no readable primary source). Details are in `44-production-30s-english31-01.md`.
+
+## Production 2026-12-05-english-32 (English, mountain repeater: one channel in, another out, at once; duplexer; GMRS 467/462 MHz; requested ridge-relay framing repeated batch 02, so a materially different angle was used)
+- Done. Output `production/30s/2026-12-05-english-32/meshline-30s-english32-01.mp4`, sha256 `21c01324…2265`, plus a thumbnail equal to frame zero (candidate A "OVER THE RIDGE", chosen at 160 px over B, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `45-production-30s-english32-01.md`.

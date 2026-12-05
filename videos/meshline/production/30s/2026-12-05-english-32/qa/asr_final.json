@@ -1,0 +1,72 @@
+{
+ "reference": "A ridge blocks your radio. The repeater on the peak hears and talks at once. A steep ridge can cut a fifty-mile link to a few miles. So it hears on one channel and resends on another. A filter stops its loud output from deafening its receiver. In US GMRS, radios send on four sixty-seven, repeaters on four sixty-two. So your words cross the ridge while you're still talking. Download Meshline for private nearby messages, even offline.",
+ "asr": "A ridge blocks your radio. The repeater on the peak hears and talks at once. A steep ridge can cut a 50-mile link to a few miles. So it hears on one channel and resends on another. A filter stops its loud output from deafening its receiver. In US GMRS, radios send on 467, repeaters on 462. So your words cross the ridge while you're still talking. Download Meshline for private nearby messages, even offline. . . . . .",
+ "wer": 0.087,
+ "segments": [
+  [
+   0.0,
+   2.0,
+   "A ridge blocks your radio."
+  ],
+  [
+   2.0,
+   5.0,
+   "The repeater on the peak hears and talks at once."
+  ],
+  [
+   5.0,
+   8.0,
+   "A steep ridge can cut a 50-mile link to a few miles."
+  ],
+  [
+   8.0,
+   12.0,
+   "So it hears on one channel and resends on another."
+  ],
+  [
+   12.0,
+   16.0,
+   "A filter stops its loud output from deafening its receiver."
+  ],
+  [
+   16.0,
+   22.0,
+   "In US GMRS, radios send on 467, repeaters on 462."
+  ],
+  [
+   22.0,
+   25.0,
+   "So your words cross the ridge while you're still talking."
+  ],
+  [
+   25.0,
+   29.0,
+   "Download Meshline for private nearby messages, even offline."
+  ],
+  [
+   30.0,
+   35.0,
+   "."
+  ],
+  [
+   35.0,
+   40.0,
+   "."
+  ],
+  [
+   40.0,
+   45.0,
+   "."
+  ],
+  [
+   45.0,
+   49.0,
+   "."
+  ],
+  [
+   49.0,
+   52.0,
+   "."
+  ]
+ ]
+}
