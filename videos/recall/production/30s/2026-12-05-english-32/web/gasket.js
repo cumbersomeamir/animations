@@ -39,10 +39,10 @@ function profileHolePts(doorZ, pocketZ) {   // the bellows' hollow (inside wall,
 
 export function buildGiantGasket(scene, origin) {
   const G = new THREE.Group(); G.position.set(...origin); scene.add(G);
-  const steel = flat('#DDE2E6', { metalness: 0.6, roughness: 0.3 }), steelEdge = flat('#8F979D', { metalness: 0.5, roughness: 0.4 });
+  const steel = flat('#EEF2F5', { metalness: 0.5, roughness: 0.3, emissive: '#9FB0BA', emissiveIntensity: 0.25 }), steelEdge = flat('#8F979D', { metalness: 0.5, roughness: 0.4 });
   const lime = flat(PAL.lime), foam = flat('#3F3A32'), liner = flat('#C9CCC4');
-  const rubber = flat('#EEF0EA', { roughness: 0.75, side: THREE.DoubleSide }), rubberCut = flat('#D6D9D2', { roughness: 0.8, side: THREE.DoubleSide });
-  const magM = flat('#2B2F33', { roughness: 0.6, emissive: PAL.lime, emissiveIntensity: 0 });
+  const rubber = flat('#EEF0EA', { roughness: 0.75, side: THREE.DoubleSide, transparent: true, opacity: 1 }), rubberCut = flat('#D6D9D2', { roughness: 0.8, side: THREE.DoubleSide });
+  const magM = flat('#3A4046', { roughness: 0.6, emissive: PAL.lime, emissiveIntensity: 0 });
   const nM = new THREE.MeshBasicMaterial({ color: '#F06A5B', toneMapped: false }), sM = new THREE.MeshBasicMaterial({ color: '#5BA8F0', toneMapped: false });
   const L = GK.y1 - GK.y0, yc = (GK.y0 + GK.y1) / 2;
 
@@ -119,7 +119,8 @@ export function buildGiantGasket(scene, origin) {
       else { p.position.set(-1.9 + 0.25 * Math.sin(t * 2 + i), yy, 0.5 + 0.2 * Math.cos(t * 1.7 + i)); }
     });
     coldM.opacity = st.cold || 0; interior.material.opacity = 0.55 * (st.interior ?? 1);
-    cab.visible = st.cabinet !== false;
+    cab.visible = st.cabinet !== false; door.visible = st.doorVis !== false;
+    rubber.opacity = 1 - 0.8 * (st.ghost || 0); rubber.depthWrite = (st.ghost || 0) < 0.05;
     Object.assign(P, { interior: V(-1.75, GK.y1, -0.55), magnet: V(0, GK.y1, pocketZ + 0.25), bellows: V(0.75, GK.y1, pocketZ + GK.pocketH + 0.3), face: V(-1.4, GK.y1 + 0.3, 0), door: V(0, GK.y1, doorZ + 0.6), gap: V(0, GK.y1, pocketZ / 2) });
   }
   return { group: G, set, P };

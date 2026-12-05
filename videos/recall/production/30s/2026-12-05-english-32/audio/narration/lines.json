@@ -1,0 +1,79 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "A magnet in the seal.",
+      "file": "l01.wav",
+      "duration": 1.078,
+      "sr": 24000,
+      "words_per_s": 4.64
+    },
+    {
+      "id": "l02",
+      "text": "This soft seal holds the door shut. No latch.",
+      "file": "l02.wav",
+      "duration": 2.805,
+      "sr": 24000,
+      "words_per_s": 3.21
+    },
+    {
+      "id": "l03",
+      "text": "Inside the hollow rubber runs a flexible magnet strip.",
+      "file": "l03.wav",
+      "duration": 3.335,
+      "sr": 24000,
+      "words_per_s": 2.7
+    },
+    {
+      "id": "l04",
+      "text": "Its poles swap in stripes, so it only grips up close.",
+      "file": "l04.wav",
+      "duration": 3.114,
+      "sr": 24000,
+      "words_per_s": 3.53
+    },
+    {
+      "id": "l05",
+      "text": "Closing, it reaches out and clamps onto the steel.",
+      "file": "l05.wav",
+      "duration": 2.658,
+      "sr": 24000,
+      "words_per_s": 3.39
+    },
+    {
+      "id": "l06",
+      "text": "The bellows flexes over every bump to seal in the cold.",
+      "file": "l06.wav",
+      "duration": 2.974,
+      "sr": 24000,
+      "words_per_s": 3.7
+    },
+    {
+      "id": "l07",
+      "text": "So why a magnet? American law says fridges must open from the inside.",
+      "file": "l07.wav",
+      "duration": 4.601,
+      "sr": 24000,
+      "words_per_s": 2.83
+    },
+    {
+      "id": "l08",
+      "text": "It seals tight, yet a push pops it open.",
+      "file": "l08.wav",
+      "duration": 2.468,
+      "sr": 24000,
+      "words_per_s": 3.65
+    },
+    {
+      "id": "l09",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l09.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}

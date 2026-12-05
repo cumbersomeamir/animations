@@ -86,18 +86,13 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
   const boxes = [], push = b => b && boxes.push(b);
   const T = (k, text, a, opt = {}) => P[k] && push(tag(g, text, P[k + 'T'].x, P[k + 'T'].y, a, opt));
   const SKY = '#9FD8F0';
-  T('spool', 'spool', o.spoolTag, { size: 56 });
-  T('spring', 'spring', o.springTag, { color: PAPER, size: 56 });
-  if (P.arcA && P.arcB && (o.lagArc || 0) > 0.01) {   // the lag: from the spool's mark back to the wheel's mark
-    const a0 = Math.atan2(P.arcA.y - P.arcC.y, P.arcA.x - P.arcC.x), a1 = Math.atan2(P.arcB.y - P.arcC.y, P.arcB.x - P.arcC.x), r = Math.hypot(P.arcA.x - P.arcC.x, P.arcA.y - P.arcC.y);
-    g.save(); g.globalAlpha = o.lagArc; g.lineCap = 'round';
-    let d = a0 - a1; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI;
-    for (const [w, c] of [[14, INK], [7, LIME]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.arc(P.arcC.x, P.arcC.y, r, a1, a1 + d, d < 0); g.stroke(); }
-    g.restore(); }
-  T('lag', 'lag', o.lagTag, { size: 56 });
-  T('pawl', 'pawl', o.pawlTag, { size: 56 });
-  T('ball', 'steel ball', o.ballTag, { color: PAPER, size: 52 });
-  T('arm', 'arm', o.armTag, { size: 56 });
+  T('mag', 'magnet strip', o.magTag, { size: 52 });
+  T('n', 'N', o.nTag, { color: '#F06A5B', size: 60 });
+  T('s', 'S', o.sTag, { color: '#5BA8F0', size: 60 });
+  T('steel', 'steel', o.steelTag, { color: PAPER, size: 56 });
+  T('bellows', 'bellows', o.bellowsTag, { size: 56 });
+  T('inside', 'inside', o.insideTag, { color: '#9FD8F0', size: 54 });
+  T('push', 'push', o.pushTag, { size: 56 });
   if (o.brand > 0.01 && icon) {
     g.save(); g.globalAlpha = o.brand; g.font = `700 36px ${BRAND_FONT}`;
     const tw = g.measureText('Recall').width, w = 14 + 46 + 14 + tw + 26, x = 540 - w / 2, y = 568;
@@ -113,7 +108,7 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
 }
 
 /** The separate vertical thumbnail (1080x1920): the hook's close-up with 2–4 large words. */
-export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant retractor: belt caught by the pawl + title words) is already drawn; add the Recall pill
+export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant gasket section: the magnet reaching for the steel + title words) is already drawn; add the Recall pill
   if (!icon) return;
   g.save(); g.scale(W / 1080, H / 1920);
   g.font = `700 36px ${BRAND_FONT}`;

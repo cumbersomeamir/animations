@@ -3,28 +3,128 @@
  "frames": 900,
  "duration": 30.0,
  "language": "en",
- "narration": [],
- "shots": [
+ "narration": [
   {
-   "id": "candA",
-   "t0": 0,
-   "t1": 1.0
+   "id": "l01",
+   "start": 0.05
   },
   {
-   "id": "candB",
-   "t0": 1.0,
-   "t1": 2.0
+   "id": "l02",
+   "start": 2.3
+  },
+  {
+   "id": "l03",
+   "start": 5.3
+  },
+  {
+   "id": "l04",
+   "start": 8.85
+  },
+  {
+   "id": "l05",
+   "start": 12.15
+  },
+  {
+   "id": "l06",
+   "start": 15.0
+  },
+  {
+   "id": "l07",
+   "start": 18.2
+  },
+  {
+   "id": "l08",
+   "start": 23.0
+  },
+  {
+   "id": "l09",
+   "start": 26.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook_giant",
+   "t0": 0,
+   "t1": 2.15
+  },
+  {
+   "id": "cafe_react",
+   "t0": 2.15,
+   "t1": 5.2
+  },
+  {
+   "id": "giant_strip",
+   "t0": 5.2,
+   "t1": 8.75
+  },
+  {
+   "id": "giant_poles",
+   "t0": 8.75,
+   "t1": 12.05
+  },
+  {
+   "id": "giant_reach",
+   "t0": 12.05,
+   "t1": 14.9
+  },
+  {
+   "id": "giant_seal",
+   "t0": 14.9,
+   "t1": 18.1
+  },
+  {
+   "id": "giant_why",
+   "t0": 18.1,
+   "t1": 22.9
+  },
+  {
+   "id": "giant_pop",
+   "t0": 22.9,
+   "t1": 26.45
   },
   {
    "id": "cafe_cta",
-   "t0": 2.0,
+   "t0": 26.45,
    "t1": 30.0
   }
  ],
  "cues": {
+  "seal1": 0.65,
+  "holds2": 2.92,
+  "shut2": 3.58,
+  "no2": 4.4,
+  "latch2": 4.52,
+  "hollow3": 5.88,
+  "flexible3": 7.26,
+  "magnet3": 7.68,
+  "poles4": 8.99,
+  "swap4": 9.23,
+  "stripes4": 9.75,
+  "so4": 10.53,
+  "grips4": 10.95,
+  "close4": 11.39,
+  "reaches5": 12.87,
+  "clamps5": 13.61,
+  "steel5": 14.27,
+  "bellows6": 15.08,
+  "flexes6": 15.42,
+  "bump6": 16.42,
+  "seal6": 16.94,
+  "cold6": 17.46,
+  "why7": 18.32,
+  "american7": 19.56,
+  "law7": 19.92,
+  "open7": 21.26,
+  "inside7": 22.06,
+  "seals8": 23.08,
+  "yet8": 24.02,
+  "push8": 24.3,
+  "pops8": 24.48,
+  "open8": 25.0,
   "cta": 26.45,
   "smile2": 27.0,
-  "end": 29.0
+  "end": 29.0,
+  "hookSnap": 1.25
  },
  "captions": [
   {
@@ -45,17 +145,307 @@
     ]
    ],
    "title": true
+  },
+  {
+   "start": 2.3,
+   "end": 4.340000000000001,
+   "lines": [
+    [
+     [
+      "This soft seal holds",
+      0
+     ]
+    ],
+    [
+     [
+      "the door ",
+      0
+     ],
+     [
+      "shut.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 4.340000000000001,
+   "end": 5.2,
+   "lines": [
+    [
+     [
+      "No latch.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 5.3,
+   "end": 8.75,
+   "lines": [
+    [
+     [
+      "Inside the hollow rubber runs",
+      0
+     ]
+    ],
+    [
+     [
+      "a ",
+      0
+     ],
+     [
+      "flexible magnet",
+      1
+     ],
+     [
+      " strip.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 8.85,
+   "end": 10.469999999999999,
+   "lines": [
+    [
+     [
+      "Its poles swap in ",
+      0
+     ],
+     [
+      "stripes,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 10.469999999999999,
+   "end": 12.05,
+   "lines": [
+    [
+     [
+      "so it only grips",
+      0
+     ]
+    ],
+    [
+     [
+      "up close.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 12.15,
+   "end": 14.9,
+   "lines": [
+    [
+     [
+      "Closing, it ",
+      0
+     ],
+     [
+      "reaches out",
+      1
+     ]
+    ],
+    [
+     [
+      "and clamps onto the steel.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 15.0,
+   "end": 18.1,
+   "lines": [
+    [
+     [
+      "The ",
+      0
+     ],
+     [
+      "bellows",
+      1
+     ],
+     [
+      " flexes over",
+      0
+     ]
+    ],
+    [
+     [
+      "every bump to ",
+      0
+     ],
+     [
+      "seal",
+      1
+     ],
+     [
+      " in the cold.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 18.2,
+   "end": 19.5,
+   "lines": [
+    [
+     [
+      "So why a magnet?",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 19.5,
+   "end": 22.9,
+   "lines": [
+    [
+     [
+      "American law says fridges",
+      0
+     ]
+    ],
+    [
+     [
+      "must ",
+      0
+     ],
+     [
+      "open from the inside.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 23.0,
+   "end": 23.96,
+   "lines": [
+    [
+     [
+      "It seals tight,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 23.96,
+   "end": 26.45,
+   "lines": [
+    [
+     [
+      "yet a push ",
+      0
+     ],
+     [
+      "pops it open.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 26.45,
+   "end": 30.0,
+   "lines": [
+    [
+     [
+      "Download ",
+      0
+     ],
+     [
+      "Recall",
+      1
+     ],
+     [
+      " to turn your",
+      0
+     ]
+    ],
+    [
+     [
+      "study material into lessons.",
+      0
+     ]
+    ]
+   ]
   }
  ],
  "music_sections": [
   [
    0,
-   30,
+   5.2,
    [
     53,
     57,
     60,
     64
+   ]
+  ],
+  [
+   5.2,
+   12.05,
+   [
+    50,
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   12.05,
+   18.1,
+   [
+    48,
+    53,
+    55,
+    58
+   ]
+  ],
+  [
+   18.1,
+   22.9,
+   [
+    46,
+    50,
+    53,
+    57
+   ]
+  ],
+  [
+   22.9,
+   26.45,
+   [
+    45,
+    48,
+    52,
+    57
+   ]
+  ],
+  [
+   26.45,
+   30.0,
+   [
+    46,
+    50,
+    53,
+    55,
+    62
    ]
   ]
  ]
