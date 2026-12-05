@@ -1,0 +1,62 @@
+{
+ "fps": 30,
+ "frames": 900,
+ "duration": 30.0,
+ "language": "en",
+ "narration": [],
+ "shots": [
+  {
+   "id": "candA",
+   "t0": 0,
+   "t1": 1.0
+  },
+  {
+   "id": "candB",
+   "t0": 1.0,
+   "t1": 2.0
+  },
+  {
+   "id": "cafe_cta",
+   "t0": 2.0,
+   "t1": 30.0
+  }
+ ],
+ "cues": {
+  "cta": 26.45,
+  "smile2": 27.0,
+  "end": 29.0
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "lines": [
+    [
+     [
+      "A MAGNET",
+      0
+     ]
+    ],
+    [
+     [
+      "IN THE SEAL",
+      1
+     ]
+    ]
+   ],
+   "title": true
+  }
+ ],
+ "music_sections": [
+  [
+   0,
+   30,
+   [
+    53,
+    57,
+    60,
+    64
+   ]
+  ]
+ ]
+}
