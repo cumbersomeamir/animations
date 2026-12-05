@@ -1,0 +1,58 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {
+  "ˈɪkθɪˌɑːsɔːɹ": "ˈɪkθiəsˌɔːɹ",
+  "bˈɛzɔːɹ": "bˈiːzɔːɹ"
+ },
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Mary Anning kept finding strange stones inside ichthyosaur skeletons.",
+   "tts": "Mary Anning kept finding strange stones inside ichthyosaur skeletons."
+  },
+  {
+   "id": "S2",
+   "start": 4.8,
+   "text": "Collectors at Lyme called them bezoar stones.",
+   "tts": "Collectors at Lyme called them bezoar stones."
+  },
+  {
+   "id": "S3",
+   "start": 7.45,
+   "text": "She found them in the belly of almost every complete skeleton.",
+   "tts": "She found them in the belly of almost every complete skeleton."
+  },
+  {
+   "id": "S4",
+   "start": 10.95,
+   "text": "Broken open, they held fish scales and bones.",
+   "tts": "Broken open, they held fish scales and bones."
+  },
+  {
+   "id": "S5",
+   "start": 14.0,
+   "text": "Some even held bones of smaller ichthyosaurs.",
+   "tts": "Some even held bones of smaller ichthyosaurs."
+  },
+  {
+   "id": "S6",
+   "start": 16.75,
+   "text": "In 1829, William Buckland named them coprolites, fossil dung, crediting her finds.",
+   "tts": "In eighteen twenty-nine, William Buckland named them coprolites, fossil dung, crediting her finds."
+  },
+  {
+   "id": "S7",
+   "start": 23.3,
+   "text": "Lesson: where a clue lies can tell you what it is.",
+   "tts": "Lesson: where a clue lies can tell you what it is."
+  },
+  {
+   "id": "S8",
+   "start": 27.1,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

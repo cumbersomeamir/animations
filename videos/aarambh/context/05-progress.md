@@ -266,3 +266,13 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`.
 - **Open:** a human listen (name pronunciation); the portrait's US status (PD-India only).
 - **Read first next time:** 25 (incl. both addenda), then 11 and 45.
+
+## 2026-12-05: english-32 #01 (English; thirteenth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 31 was complete and pushed (`54bc618`; record 45); no batch-32 folder existed; 58 GB free disk; the environment survived (CTA md5 unchanged).
+- **Angle change:** Mary Anning (as briefed) was episode 21's subject (her first ichthyosaur). Per the brief, the episode keeps her and the ichthyosaur but takes a materially different verified angle: the "bezoar stones" in the skeletons' bellies, which Buckland identified in 1829 as coprolites (fossil dung) holding fish scales and bones, crediting her. Reasoning and claim map in 46.
+- **Thumbnail:** two frame-0 candidates (A glowing stone in the rib cage, B one giant cracked stone) were compared at phone-grid size beside the last four episodes; B won and only B was exported (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`). The hook sinks the same stone into the skeleton's ribs.
+- `videos/aarambh/production/30s/2026-12-05-english-32/aarambh-30s-english32-01.mp4` (sha256 `e262ab9ad7029acebb0cc23b920e6043a5433e88b541183e8bd680eb6a380005`) and thumbnail = frame 0 (sha256 `48652022b6d0ea154a41eeeda36b5d051c1090ae830c933f638765d49c4067e4`).
+  - Story: the cracked stone, WHAT'S INSIDE? → it sinks into the 1824 skeleton's ribs → Buckland's page: Lyme collectors, "Bezoar stones" (his Pl. XXVIII) → her words as he printed them: "within the ribs or near the pelvis of almost every perfect skeleton" → dive: the stone cracks open, fish scales, bones → Pl. XXIX: ichthyosaur backbone, a smaller ichthyosaur → 1829, W. BUCKLAND, COPROLITES = fossil dung, "the skill and industry of Miss Mary Anning" → lesson "check where it lies" → Aarambh CTA.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; cut-outs via `python tools/cutouts.py`.
+- **Open:** a human listen ("bezoar" voiced BEE-zor); the 1847 Donne portrait could not be fetched (Commons downloads failed), so the NHM portrait from episode 21 is reused.
+- **Read first next time:** 25 (incl. both addenda), then 11 and 46.

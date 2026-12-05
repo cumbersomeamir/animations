@@ -1,0 +1,17 @@
+Thumbnail / frame-0 candidates, compared at phone-grid size (160 px wide, qa/thumbnail_phone_grid.png, beside the last four episodes: 31, 30, 29, 28).
+
+Both candidates: one archival subject on the deep-green brand palette, a 2-word hook (Inter 800 up to 168 px on 1080 -> cap height about 18 px at 160 px wide), no portrait in frame 0 (it arrives at 0.25 s).
+Candidate A ("BELLY"): a close-up of Conybeare's 1824 Ichthyosaurus restoration drawn as light lines on dark; one gold stone (Buckland's Pl. XXIX fig. 1) glows inside the rib cage, ringed in gold; hook "STONES IN / ITS BELLY".
+Candidate B ("STONE"): Buckland's large coprolite (Pl. XXIX fig. 1) as one giant lit subject on a diagonal, a glowing gold crack across it; hook "WHAT'S / INSIDE?".
+
+Round 1 (A revised): A's whole skeleton was small and thin (a band across the middle with a large empty top); it was enlarged into a rib-cage close-up with a bigger stone and ring. B's crack read lime-green against the green glow and ran past the stone's edge; it was recoloured gold and kept inside the stone, and the stone was moved right to clear the portrait.
+Final (after B's stone was moved right to clear the portrait, which arrives at 0.25 s): A subject-region luminance mean 87.1 sd 55.0 | B subject-region luminance mean 143.4 sd 61.3
+
+decision: B (the stone). Reasons:
+- one strong focal point: a single bright object fills the frame at 160 px, while A's fine engraved rib lines thin out at that size and leave a small glow to carry the shot;
+- immediate visual tension: the glowing crack says "about to break open", and "WHAT'S INSIDE?" is a truthful question the video answers (fish scales and bones; then fossil dung);
+- spare, large text (two words) and the higher subject contrast (sd 61.3 vs 55.0);
+- distinct from the last four covers (no portrait, no diagonal stalk or arm, no glider, no glassware);
+- the opening shot pays it off at once: on "inside ichthyosaur skeletons" the same stone sinks into the 1824 skeleton's rib cage (candidate A's composition becomes the hook's end frame), and at 10.9 s the stone is broken open.
+A is kept only as the comparison render (build/cand, not exported); its rib-cage composition returns at the end of the hook.
+exported thumbnail = frame 0 of the final render = candidate B (mean abs difference vs the candidate B render 0.42/255; signature and grain only).

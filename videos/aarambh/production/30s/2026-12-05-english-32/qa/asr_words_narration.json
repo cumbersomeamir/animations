@@ -1,0 +1,371 @@
+{
+ "model": "faster-whisper tiny.en int8",
+ "words": [
+  {
+   "w": "Mary",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "w": "Anning",
+   "start": 0.46,
+   "end": 0.78
+  },
+  {
+   "w": "kept",
+   "start": 0.78,
+   "end": 1.1
+  },
+  {
+   "w": "finding",
+   "start": 1.1,
+   "end": 1.5
+  },
+  {
+   "w": "strange",
+   "start": 1.5,
+   "end": 1.92
+  },
+  {
+   "w": "stones",
+   "start": 1.92,
+   "end": 2.42
+  },
+  {
+   "w": "inside",
+   "start": 2.42,
+   "end": 3.2
+  },
+  {
+   "w": "ichthyosaur",
+   "start": 3.2,
+   "end": 3.8
+  },
+  {
+   "w": "skeletons.",
+   "start": 3.8,
+   "end": 4.4
+  },
+  {
+   "w": "Collectors",
+   "start": 4.92,
+   "end": 5.34
+  },
+  {
+   "w": "at",
+   "start": 5.34,
+   "end": 5.54
+  },
+  {
+   "w": "Lyme",
+   "start": 5.54,
+   "end": 5.8
+  },
+  {
+   "w": "called",
+   "start": 5.8,
+   "end": 6.02
+  },
+  {
+   "w": "them",
+   "start": 6.02,
+   "end": 6.28
+  },
+  {
+   "w": "bees",
+   "start": 6.28,
+   "end": 6.48
+  },
+  {
+   "w": "or",
+   "start": 6.48,
+   "end": 6.7
+  },
+  {
+   "w": "stones.",
+   "start": 6.7,
+   "end": 7.12
+  },
+  {
+   "w": "She",
+   "start": 7.54,
+   "end": 7.68
+  },
+  {
+   "w": "found",
+   "start": 7.68,
+   "end": 7.96
+  },
+  {
+   "w": "them",
+   "start": 7.96,
+   "end": 8.18
+  },
+  {
+   "w": "in",
+   "start": 8.18,
+   "end": 8.38
+  },
+  {
+   "w": "the",
+   "start": 8.38,
+   "end": 8.52
+  },
+  {
+   "w": "belly",
+   "start": 8.52,
+   "end": 8.68
+  },
+  {
+   "w": "of",
+   "start": 8.68,
+   "end": 8.9
+  },
+  {
+   "w": "almost",
+   "start": 8.9,
+   "end": 9.32
+  },
+  {
+   "w": "every",
+   "start": 9.32,
+   "end": 9.62
+  },
+  {
+   "w": "complete",
+   "start": 9.62,
+   "end": 10.08
+  },
+  {
+   "w": "skeleton.",
+   "start": 10.08,
+   "end": 10.66
+  },
+  {
+   "w": "Broken",
+   "start": 11.18,
+   "end": 11.24
+  },
+  {
+   "w": "open,",
+   "start": 11.24,
+   "end": 11.72
+  },
+  {
+   "w": "they",
+   "start": 11.98,
+   "end": 12.12
+  },
+  {
+   "w": "held",
+   "start": 12.12,
+   "end": 12.34
+  },
+  {
+   "w": "fish",
+   "start": 12.34,
+   "end": 12.6
+  },
+  {
+   "w": "scales",
+   "start": 12.6,
+   "end": 12.94
+  },
+  {
+   "w": "and",
+   "start": 12.94,
+   "end": 13.12
+  },
+  {
+   "w": "bones.",
+   "start": 13.12,
+   "end": 13.6
+  },
+  {
+   "w": "Some",
+   "start": 14.12,
+   "end": 14.26
+  },
+  {
+   "w": "even",
+   "start": 14.26,
+   "end": 14.52
+  },
+  {
+   "w": "held",
+   "start": 14.52,
+   "end": 14.74
+  },
+  {
+   "w": "bones",
+   "start": 14.74,
+   "end": 15.08
+  },
+  {
+   "w": "of",
+   "start": 15.08,
+   "end": 15.38
+  },
+  {
+   "w": "smaller",
+   "start": 15.38,
+   "end": 15.72
+  },
+  {
+   "w": "ichthyosores.",
+   "start": 15.72,
+   "end": 16.52
+  },
+  {
+   "w": "In",
+   "start": 16.8,
+   "end": 17.0
+  },
+  {
+   "w": "1829,",
+   "start": 17.0,
+   "end": 17.96
+  },
+  {
+   "w": "William",
+   "start": 18.54,
+   "end": 18.64
+  },
+  {
+   "w": "Buckland",
+   "start": 18.64,
+   "end": 19.08
+  },
+  {
+   "w": "named",
+   "start": 19.08,
+   "end": 19.32
+  },
+  {
+   "w": "them",
+   "start": 19.32,
+   "end": 19.62
+  },
+  {
+   "w": "copper",
+   "start": 19.62,
+   "end": 19.96
+  },
+  {
+   "w": "lights.",
+   "start": 19.96,
+   "end": 20.5
+  },
+  {
+   "w": "Fossil",
+   "start": 20.98,
+   "end": 21.24
+  },
+  {
+   "w": "dung,",
+   "start": 21.24,
+   "end": 21.7
+  },
+  {
+   "w": "crediting",
+   "start": 21.86,
+   "end": 22.16
+  },
+  {
+   "w": "her",
+   "start": 22.16,
+   "end": 22.48
+  },
+  {
+   "w": "finds.",
+   "start": 22.48,
+   "end": 22.96
+  },
+  {
+   "w": "Lesson",
+   "start": 23.5,
+   "end": 23.84
+  },
+  {
+   "w": "where",
+   "start": 23.84,
+   "end": 24.2
+  },
+  {
+   "w": "a",
+   "start": 24.2,
+   "end": 24.26
+  },
+  {
+   "w": "clue",
+   "start": 24.26,
+   "end": 24.44
+  },
+  {
+   "w": "lies",
+   "start": 24.44,
+   "end": 24.7
+  },
+  {
+   "w": "can",
+   "start": 24.7,
+   "end": 24.88
+  },
+  {
+   "w": "tell",
+   "start": 24.88,
+   "end": 25.1
+  },
+  {
+   "w": "you",
+   "start": 25.1,
+   "end": 25.26
+  },
+  {
+   "w": "what",
+   "start": 25.26,
+   "end": 25.32
+  },
+  {
+   "w": "it",
+   "start": 25.32,
+   "end": 25.5
+  },
+  {
+   "w": "is.",
+   "start": 25.5,
+   "end": 26.04
+  },
+  {
+   "w": "Download",
+   "start": 26.04,
+   "end": 27.6
+  },
+  {
+   "w": "RM",
+   "start": 27.6,
+   "end": 28.06
+  },
+  {
+   "w": "to",
+   "start": 28.06,
+   "end": 28.58
+  },
+  {
+   "w": "support",
+   "start": 28.58,
+   "end": 28.92
+  },
+  {
+   "w": "livelihood",
+   "start": 28.92,
+   "end": 29.3
+  },
+  {
+   "w": "tools.",
+   "start": 29.3,
+   "end": 29.78
+  }
+ ],
+ "text": "Mary Anning kept finding strange stones inside ichthyosaur skeletons. Collectors at Lyme called them bees or stones. She found them in the belly of almost every complete skeleton. Broken open, they held fish scales and bones. Some even held bones of smaller ichthyosores. In 1829, William Buckland named them copper lights. Fossil dung, crediting her finds. Lesson where a clue lies can tell you what it is. Download RM to support livelihood tools."
+}
