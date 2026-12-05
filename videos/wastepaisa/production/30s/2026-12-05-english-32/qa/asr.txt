@@ -1,0 +1,34 @@
+English intelligibility and timing evidence: wastepaisa-30s-english32-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 0.86 | onset plan 0.10 heard 0.09 | offset plan 2.16 heard 2.16 | heard: can old jeans carry a mechanics tools
+   L2 word acc 0.60 | onset plan 2.47 heard 2.50 | offset plan 5.62 heard 5.62 | heard: a u s pro toolmaker cells denim tool roles
+   L3 word acc 1.00 | onset plan 5.93 heard 5.93 | offset plan 9.76 heard 9.77 | heard: in mumbai third grade denim sold for twenty rupees per kilo
+   L4 word acc 1.00 | onset plan 10.07 heard 10.01 | offset plan 13.42 heard 13.40 | heard: thin pairs are sorted out then washed and cut into panels
+   L5 word acc 1.00 | onset plan 13.73 heard 13.73 | offset plan 17.17 heard 17.15 | heard: spanner pockets are stitched on plus a strap to tie it shut
+   L6 word acc 0.93 | onset plan 17.48 heard 17.48 | offset plan 22.39 heard 22.40 | heard: see a cycle repair shop buys ten at three fifty thirty five hundred rupees
+   L7 word acc 1.00 | onset plan 22.70 heard 22.70 | offset plan 26.85 heard 26.84 | heard: after denim thread labor and delivery about fifteen hundred is left
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.909; every onset and offset within 0.06 s of plan (L4 onset 0.06 s early; all others within 0.03 s). Full record in qa/asr-english-vosk.json.
+   Misses: L2 is a spelling/homophone score, not a lost word: "toolmaker" is one token against the script's "tool maker", "sells" ->
+   "cells" and "rolls" -> "roles" are homophones, and "U.S." comes out as "u s". "mechanic's" -> "mechanics" (apostrophe), "say" -> "see",
+   and the brand is out of vocabulary. The same misses appear when Vosk reads the clean narration WAVs with no music or SFX, so they come
+   from the lgraph model, not the mix. Whisper hears all of them correctly.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   Can old jeans carry a mechanic's tools? A U.S. pro toolmaker sells denim tool rolls. In Mumbai, third grade denim sold for 20 rupees per kilo. Thin pairs are sorted out, then washed and cut into panels. Spanner pockets are stitched on, plus a strap to tie it shut. Say a cycle repair shop buys 10 at 350, 3500 rupees. After denim, thread, labor and delivery about 1500 is left. Join Waste Pisa and put your scrap to use.
+   Differences: "toolmaker" as one word, numerals for spoken numbers, and the brand spelling. Every other word matches the script.
+
+3) Draft-stage fixes found by ASR on the narration WAVs:
+   draft 1 ran 27.98 s of speech before the CTA, so lines were shortened and the 2019 date moved to an on-screen label;
+   "₹20 a kilo" was heard as "twenty rupees aquila" (Vosk) -> "₹20 per kilo";
+   "with a tie to roll it shut" was heard as "with a title role it's shut" (Vosk) -> "plus a strap to tie it shut";
+   "Say a cycle shop" was heard as "cycle shot" (Vosk) -> "Say a cycle repair shop" (also names the buyer more exactly);
+   Whisper heard "jeans" as its homophone "genes" on the clean WAV of L1; on the export (with the jeans on screen and in the caption) it
+   wrote "jeans"; the line was kept.
+
+4) Levels (qa/loudness.txt, qa/clipping.txt): -15.0 LUFS integrated, true peak -1.5 dBFS, LRA 2.8 LU, sample peak -1.50 dBFS,
+   flat factor 0 (no clipped runs). The scissors click (0.62 s) is a short, low cap click on "jeans"; the other cues (whooshes, a bench
+   tap, a shop thud, pops) sit between lines (audio/cues.json). The spanner drops, the tie burst and the roll flights are visual only.

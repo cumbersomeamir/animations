@@ -188,6 +188,9 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     2022, Global Indian 2022 and jaggerybags.com, US FMVSS 209; assumed ten-tote batch with revenue vs profit).
     Used bicycle inner tubes checked, split, washed and stitched into slim wallets (english-31; fresh; Alchemy Goods materials, about,
     story, Belltown wallet and wholesale pages; assumed shop resale margin and 20-wallet batch with revenue vs profit).
+    Discarded denim sorted, washed, cut and stitched into spanner tool rolls for cycle repair shops (english-32; denim repeat of english-19
+    bags/patches and english-26 acoustic panels handled with a different product, a business buyer and new demand proof: Wright Tool's
+    "Denim Tool Rolls" category; Dwij's 2019 ₹20/kg kept as one cost line; assumed ten-roll order with revenue vs profit).
   - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
     recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
     palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.

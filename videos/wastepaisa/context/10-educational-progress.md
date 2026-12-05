@@ -900,6 +900,40 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
     published). Shop and batch prices are assumptions; no Indian price was verified (Faire 403, greenfrogindia.com 503).
   - Episode record: `context/44-english-31-01.md`. No automation.
 
+## english-32 (2026-12-05-english-32) episode 01: COMPLETE (English)
+- **Topic (repeat handled):** discarded denim stitched into spanner tool rolls that a cycle repair shop buys. Denim was delivered before
+  (english-19 patchwork bags and repair patches for shoppers; english-26 shredded acoustic panels), so this episode uses a different
+  product (a workshop tool roll), a business buyer (one ten-roll order) and new demand proof (Wright Tool's "Denim Tool Rolls" category).
+  Dwij's 2019 ₹20/kg price, also used in english-19, appears only as one cost line.
+  - Spine: can old jeans carry a mechanic's tools? A US pro tool maker sells denim tool rolls. In Mumbai, third-grade denim sold for ₹20
+    per kilo. Thin pairs are sorted out, then washed and cut into panels. Spanner pockets are stitched on, plus a strap to tie it shut.
+  - Assumed order: a cycle repair shop buys ten at ₹350 = ₹3,500 (revenue). Denim + wash ₹260 + thread + ties ₹250 + labour ₹1,200
+    (12 artisan-hours) + tools + delivery ₹290 = ₹2,000, leaving about ₹1,500 before rent, machine and tax.
+- **Start state:** english-31 pushed (4119420); no active render; scratchpad toolchain still present; 57 GB free.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates: A, the biggest spanner falling toward the one empty pocket of an open denim tool roll on the dark stage;
+    B, old jeans on a vivid orange disc with a dashed panel on one leg and open scissors poised at it.
+  - Both were compared at 160 px in a phone grid with e28–e31. B won: one strong focal point (the jeans silhouette), immediate tension
+    (scissors on the cut line), four words of text; at 160 px A's roll became a plain blue panel and split attention with the spanner.
+  - Only B was exported. The opening shot pays it off: the scissors cut the panel, it grows into a tool roll and six spanners drop in.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-05-english-32/wastepaisa-30s-english32-01.mp4`,
+  SHA-256 `4ab4b92bbd3df1bdc49858d8876cea3010505e56adac0e1e68717cb71e7b302f`; thumbnail `wastepaisa-30s-english32-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.5 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 119.6–880.4, y 288.5–461.5; hook caption at frame 0; frame 0 matches the thumbnail (subject-region diff ≈ 2/255).
+  - Vosk mean 0.909 (its misses are spelling/homophone scores that also occur on the clean WAVs); Whisper matches the script apart from
+    "toolmaker", numerals and the brand spelling.
+  - 48 decoded frames across every cut.
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - wrighttool.com home/about (Barberton, Ohio, 1927, hand tools for professionals) and site search for "denim roll" (category "Clip
+    Rails, Denim Tool Rolls & Pouches"). The Better India, 28 Mar 2019, on Dwij (third-grade denim from Mumbai traders at Rs 20/kg;
+    segregated by quality, industrially cleaned, cut and tailored).
+  - The buyer, the ₹350 price and all costs except the denim are assumptions; Indian tool-roll prices were snippets only (IndiaMART and
+    Flipkart 429).
+  - Episode record: `context/45-english-32-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

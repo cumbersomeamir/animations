@@ -1,0 +1,117 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english32-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.909,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Can old jeans carry a mechanic's tools?",
+   "heard": "can old jeans carry a mechanics tools",
+   "word_acc": 0.857,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 2.164,
+   "heard_off": 2.16,
+   "missed": [
+    [
+     "mechanic's"
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "ref": "A U.S. pro tool maker sells denim tool rolls.",
+   "heard": "a u s pro toolmaker cells denim tool roles",
+   "word_acc": 0.6,
+   "plan_on": 2.47,
+   "heard_on": 2.5,
+   "plan_off": 5.615,
+   "heard_off": 5.62,
+   "missed": [
+    [
+     "tool",
+     "maker",
+     "sells"
+    ],
+    [
+     "rolls"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "In Mumbai, third-grade denim sold for twenty rupees per kilo.",
+   "heard": "in mumbai third grade denim sold for twenty rupees per kilo",
+   "word_acc": 1.0,
+   "plan_on": 5.93,
+   "heard_on": 5.93,
+   "plan_off": 9.759,
+   "heard_off": 9.77,
+   "missed": []
+  },
+  {
+   "id": "L4",
+   "ref": "Thin pairs are sorted out, then washed and cut into panels.",
+   "heard": "thin pairs are sorted out then washed and cut into panels",
+   "word_acc": 1.0,
+   "plan_on": 10.07,
+   "heard_on": 10.01,
+   "plan_off": 13.415,
+   "heard_off": 13.4,
+   "missed": []
+  },
+  {
+   "id": "L5",
+   "ref": "Spanner pockets are stitched on, plus a strap to tie it shut.",
+   "heard": "spanner pockets are stitched on plus a strap to tie it shut",
+   "word_acc": 1.0,
+   "plan_on": 13.73,
+   "heard_on": 13.73,
+   "plan_off": 17.169,
+   "heard_off": 17.15,
+   "missed": []
+  },
+  {
+   "id": "L6",
+   "ref": "Say a cycle repair shop buys ten at three-fifty: thirty-five hundred rupees.",
+   "heard": "see a cycle repair shop buys ten at three fifty thirty five hundred rupees",
+   "word_acc": 0.929,
+   "plan_on": 17.48,
+   "heard_on": 17.48,
+   "plan_off": 22.395,
+   "heard_off": 22.4,
+   "missed": [
+    [
+     "say"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "After denim, thread, labor and delivery, about fifteen hundred is left.",
+   "heard": "after denim thread labor and delivery about fifteen hundred is left",
+   "word_acc": 1.0,
+   "plan_on": 22.7,
+   "heard_on": 22.7,
+   "plan_off": 26.848,
+   "heard_off": 26.84,
+   "missed": []
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

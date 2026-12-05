@@ -1,0 +1,78 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 27.37,
+  "words": 76,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Can old jeans carry a mechanic's tools?",
+      "start": 0.1,
+      "phonemes": "kæn ˈoʊld dʒˈiːnz kˈæɹi ɐ mᵻkˈænɪkz tˈuːlz?",
+      "duration": 2.064,
+      "end": 2.164
+    },
+    {
+      "id": "L2",
+      "text": "A US pro tool maker sells denim tool rolls.",
+      "tts": "A U.S. pro tool maker sells denim tool rolls.",
+      "start": 2.47,
+      "phonemes": "ɐ jˈuː.ˈɛs. pɹˈoʊ tˈuːl mˈeɪkɚ sˈɛlz dˈɛnɪm tˈuːl ɹˈoʊlz.",
+      "duration": 3.145,
+      "end": 5.615
+    },
+    {
+      "id": "L3",
+      "text": "In Mumbai, third-grade denim sold for ₹20 per kilo.",
+      "tts": "In Mumbai, third-grade denim sold for twenty rupees per kilo.",
+      "start": 5.93,
+      "phonemes": "ɪn mʊmbˈaɪ, θˈɜːdɡɹˈeɪd dˈɛnɪm sˈoʊld fɔːɹ twˈɛnti ɹˈuːpiːz pɜː kˈiːloʊ.",
+      "duration": 3.829,
+      "end": 9.759
+    },
+    {
+      "id": "L4",
+      "text": "Thin pairs are sorted out, then washed and cut into panels.",
+      "start": 10.07,
+      "phonemes": "θˈɪn pˈɛɹz ɑːɹ sˈɔːɹɾᵻd ˈaʊt, ðˈɛn wˈɑːʃt ænd kˈʌt ˌɪntʊ pˈænəlz.",
+      "duration": 3.345,
+      "end": 13.415
+    },
+    {
+      "id": "L5",
+      "text": "Spanner pockets are stitched on, plus a strap to tie it shut.",
+      "start": 13.73,
+      "phonemes": "spˈænɚ pˈɑːkɪts ɑːɹ stˈɪtʃt ˈɔn, plˈʌs ɐ stɹˈæp tə tˈaɪ ɪt ʃˈʌt.",
+      "duration": 3.439,
+      "end": 17.169
+    },
+    {
+      "id": "L6",
+      "text": "Say a cycle repair shop buys ten at ₹350: ₹3,500.",
+      "tts": "Say a cycle repair shop buys ten at three-fifty: thirty-five hundred rupees.",
+      "start": 17.48,
+      "phonemes": "sˈeɪ ɐ sˈaɪkəl ɹᵻpˈɛɹ ʃˈɑːp bˈaɪz tˈɛn æt θɹˈiːfˈɪfti: θˈɜːɾifˈaɪv hˈʌndɹɪd ɹˈuːpiːz.",
+      "duration": 4.915,
+      "end": 22.395
+    },
+    {
+      "id": "L7",
+      "text": "After denim, thread, labour and delivery, about ₹1,500 is left.",
+      "tts": "After denim, thread, labor and delivery, about fifteen hundred is left.",
+      "start": 22.7,
+      "phonemes": "ˈæftɚ dˈɛnɪm, θɹˈɛd, lˈeɪbɚɹ ænd dᵻlˈɪvɚɹi, ɐbˌaʊt fˈɪftiːn hˈʌndɹɪd ɪz lˈɛft.",
+      "duration": 4.148,
+      "end": 26.848
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+ "sfx_cues": [
+  [
+   0.62,
+   "scissors finish the cut (short and low: it lands on \"jeans\"; checked with ASR on the export)"
+  ],
+  [
+   2.22,
+   "to the tool maker card (after \"tools?\", before \"A US\")"
+  ],
+  [
+   5.7,
+   "to the Mumbai scale (between lines)"
+  ],
+  [
+   9.84,
+   "jeans line up for sorting (between lines)"
+  ],
+  [
+   13.5,
+   "panel slides onto the bench (between lines)"
+  ],
+  [
+   17.25,
+   "repair-shop scene lands (between lines)"
+  ],
+  [
+   22.47,
+   "revenue bar appears (between lines)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-16.88",
+  "input_tp": "-3.08",
+  "input_lra": "3.30",
+  "input_thresh": "-27.34",
+  "output_i": "-15.08",
+  "output_tp": "-1.50",
+  "output_lra": "2.80",
+  "output_thresh": "-25.53",
+  "normalization_type": "dynamic",
+  "target_offset": "0.08"
+ }
+}
