@@ -13,8 +13,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
 - **Topic:** the bill-refusal question overlaps **episode 10** (CPA s.2(47)(vii) general rule). A materially different
   verified angle was used: CGST s.31(3)(b) with the r.46 proviso. Record:
   `context/episodes/2026-12-05-english32-no-bill-under-200.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
-  thumbnail are committed.
+- CHECKPOINT (before the full render, commit 0fb6c67): sources, narration, audio lines, timeline, scene, notes and
+  the winning thumbnail were committed.
+- DELIVERED:
+  - `production/30s/2026-12-05-english-32/courtlens-30s-english32-01.mp4`
+    sha256 `da1fe5f668a01f0399d3b1106b438f82dc4a6b2f4b49e1ef3c970eb46552ab8a`
+  - `courtlens-30s-english32-01-thumbnail.png`
+    sha256 `6490934b3a81b7fcc648cd6f11d902df9cb35a3052c5cf3640575afb22990a95`
+  - QA: `production/30s/2026-12-05-english-32/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-05-english-32/notes/LEGAL-SOURCES.md`)
 - **CGST Act s.31(3)(b):** no tax invoice needed under ₹200 "subject to such conditions…" (CBIC updated text).
@@ -61,8 +67,24 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english32-01.mp4 ../courtlens-30s-english32-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.0 LUFS, true peak −2.4 dBFS; 9/9 lines at +3 ms; CTA 26.95–29.90 s.
+- ASR WER 0.013 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Hook y 320–518 (intended); regular captions y 305–448, with no ink at the band edge; y<280 clear (darkest 178).
+- Frame 0 vs thumbnail mean abs diff 1.56/255.
+- Render: 900/900 frames in one pass. Frame review found no defect needing a re-render.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Rule 46 source:** the current consolidated text is from a State GST department copy (c. Aug 2025); the CBIC rules
+  page carries the same proviso. CBIC's taxinformation portal was not reachable (episode 10 note).
+- **Hook size:** the large hook is kept, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26 and 28 remain open.
+
 ### Next
-- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build32/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-04 (english-31, batch 31): "Must you say why?": RTI without a reason
 

@@ -1,0 +1,444 @@
+{
+ "full_wer": 0.013,
+ "heard": "No bill under 200 rupees. You spend $150, and the shop says it's too small for a bill. India's GST. Rules say. A registered shop can skip the invoice under 200 rupees. Only if you don't ask for one. Ask and they must give it to you. and the skipped sales still go on one combined invoice at the end of the day. Small purchase, just say bill please. Follow Courtlands for everyday Indian law explained.",
+ "per_line": [
+  {
+   "id": "l1",
+   "script": "No bill under two hundred rupees?",
+   "heard": "No bill under 200 rupees.",
+   "wer": 0.0
+  },
+  {
+   "id": "l2",
+   "script": "You spend a hundred and fifty, and the shop says it's too small for a bill.",
+   "heard": "You spend $150, and the shop says it's too small for a bill.",
+   "wer": 0.0
+  },
+  {
+   "id": "l3",
+   "script": "India's G.S.T. rules say:",
+   "heard": "India's GST. Rules say.",
+   "wer": 0.0
+  },
+  {
+   "id": "l4",
+   "script": "a registered shop can skip the invoice under two hundred rupees,",
+   "heard": "A registered shop can skip the invoice under 200 rupees.",
+   "wer": 0.0
+  },
+  {
+   "id": "l5",
+   "script": "only if you don't ask for one.",
+   "heard": "Only if you don't ask for one.",
+   "wer": 0.0
+  },
+  {
+   "id": "l6",
+   "script": "Ask, and they must give it to you.",
+   "heard": "Ask and they must give it to you.",
+   "wer": 0.0
+  },
+  {
+   "id": "l7",
+   "script": "And the skipped sales still go on one combined invoice at the end of the day.",
+   "heard": "and the skipped sales still go on one combined invoice at the end of the day.",
+   "wer": 0.0
+  },
+  {
+   "id": "l8",
+   "script": "Small purchase? Just say: bill, please.",
+   "heard": "Small purchase, just say bill please.",
+   "wer": 0.0
+  },
+  {
+   "id": "l9",
+   "script": "Follow Courtlens for everyday Indian law explained.",
+   "heard": "Follow Courtlands for everyday Indian law explained.",
+   "wer": 0.143
+  }
+ ],
+ "words": [
+  [
+   "No",
+   0.0,
+   0.36
+  ],
+  [
+   "bill",
+   0.36,
+   0.6
+  ],
+  [
+   "under",
+   0.6,
+   0.88
+  ],
+  [
+   "200",
+   0.88,
+   1.32
+  ],
+  [
+   "rupees.",
+   1.32,
+   1.7
+  ],
+  [
+   "You",
+   1.9,
+   2.32
+  ],
+  [
+   "spend",
+   2.32,
+   2.58
+  ],
+  [
+   "$150,",
+   2.58,
+   3.24
+  ],
+  [
+   "and",
+   3.66,
+   4.0
+  ],
+  [
+   "the",
+   4.0,
+   4.18
+  ],
+  [
+   "shop",
+   4.18,
+   4.38
+  ],
+  [
+   "says",
+   4.38,
+   4.58
+  ],
+  [
+   "it's",
+   4.58,
+   4.84
+  ],
+  [
+   "too",
+   4.84,
+   5.0
+  ],
+  [
+   "small",
+   5.0,
+   5.36
+  ],
+  [
+   "for",
+   5.36,
+   5.6
+  ],
+  [
+   "a",
+   5.6,
+   5.74
+  ],
+  [
+   "bill.",
+   5.74,
+   5.92
+  ],
+  [
+   "India's",
+   6.15,
+   7.01
+  ],
+  [
+   "GST.",
+   7.01,
+   7.65
+  ],
+  [
+   "Rules",
+   7.87,
+   8.09
+  ],
+  [
+   "say.",
+   8.09,
+   8.41
+  ],
+  [
+   "A",
+   8.5,
+   8.94
+  ],
+  [
+   "registered",
+   8.94,
+   9.38
+  ],
+  [
+   "shop",
+   9.38,
+   9.74
+  ],
+  [
+   "can",
+   9.74,
+   10.06
+  ],
+  [
+   "skip",
+   10.06,
+   10.3
+  ],
+  [
+   "the",
+   10.3,
+   10.56
+  ],
+  [
+   "invoice",
+   10.56,
+   10.86
+  ],
+  [
+   "under",
+   10.86,
+   11.14
+  ],
+  [
+   "200",
+   11.14,
+   11.62
+  ],
+  [
+   "rupees.",
+   11.62,
+   12.02
+  ],
+  [
+   "Only",
+   12.2,
+   12.72
+  ],
+  [
+   "if",
+   12.72,
+   12.88
+  ],
+  [
+   "you",
+   12.88,
+   13.0
+  ],
+  [
+   "don't",
+   13.0,
+   13.16
+  ],
+  [
+   "ask",
+   13.16,
+   13.4
+  ],
+  [
+   "for",
+   13.4,
+   13.62
+  ],
+  [
+   "one.",
+   13.62,
+   13.76
+  ],
+  [
+   "Ask",
+   13.9,
+   14.5
+  ],
+  [
+   "and",
+   14.5,
+   14.7
+  ],
+  [
+   "they",
+   14.7,
+   14.82
+  ],
+  [
+   "must",
+   14.82,
+   15.06
+  ],
+  [
+   "give",
+   15.06,
+   15.24
+  ],
+  [
+   "it",
+   15.24,
+   15.38
+  ],
+  [
+   "to",
+   15.38,
+   15.5
+  ],
+  [
+   "you.",
+   15.5,
+   15.7
+  ],
+  [
+   "and",
+   16.4,
+   16.78
+  ],
+  [
+   "the",
+   16.78,
+   16.96
+  ],
+  [
+   "skipped",
+   16.96,
+   17.18
+  ],
+  [
+   "sales",
+   17.18,
+   17.64
+  ],
+  [
+   "still",
+   17.64,
+   18.12
+  ],
+  [
+   "go",
+   18.12,
+   18.32
+  ],
+  [
+   "on",
+   18.32,
+   18.58
+  ],
+  [
+   "one",
+   18.58,
+   18.86
+  ],
+  [
+   "combined",
+   18.86,
+   19.36
+  ],
+  [
+   "invoice",
+   19.36,
+   19.82
+  ],
+  [
+   "at",
+   19.82,
+   20.08
+  ],
+  [
+   "the",
+   20.08,
+   20.16
+  ],
+  [
+   "end",
+   20.16,
+   20.3
+  ],
+  [
+   "of",
+   20.3,
+   20.46
+  ],
+  [
+   "the",
+   20.46,
+   20.54
+  ],
+  [
+   "day.",
+   20.54,
+   20.78
+  ],
+  [
+   "Small",
+   22.0,
+   22.6
+  ],
+  [
+   "purchase,",
+   22.6,
+   23.12
+  ],
+  [
+   "just",
+   23.48,
+   23.58
+  ],
+  [
+   "say",
+   23.58,
+   23.8
+  ],
+  [
+   "bill",
+   23.8,
+   24.02
+  ],
+  [
+   "please.",
+   24.02,
+   24.48
+  ],
+  [
+   "Follow",
+   26.75,
+   27.37
+  ],
+  [
+   "Courtlands",
+   27.37,
+   27.87
+  ],
+  [
+   "for",
+   27.87,
+   28.19
+  ],
+  [
+   "everyday",
+   28.19,
+   28.63
+  ],
+  [
+   "Indian",
+   28.63,
+   29.01
+  ],
+  [
+   "law",
+   29.01,
+   29.27
+  ],
+  [
+   "explained.",
+   29.27,
+   29.85
+  ]
+ ],
+ "words_outside_captions": [],
+ "caption_alignment_pass": true
+}
