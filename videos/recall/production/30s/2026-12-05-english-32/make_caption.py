@@ -11,15 +11,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 S = json.load(open(os.path.join(HERE, "script.json")))
 L = {l["id"]: l["text"] for l in S["lines"]}
 SOURCES = [
-    ("NSK Autoliv, US Patent 6,726,141 (emergency locking retractor)", "https://patents.google.com/patent/US6726141B1/en"),
-    ("TRW, US Patent 5,014,926, Web sensitive and vehicle sensitive retractor", "https://patents.google.com/patent/US5014926A/en"),
-    ("US FMVSS No. 209 (49 CFR 571.209)", "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.209"),
+    ("B.F. Goodrich, US Patent 3,184,807, Gasket containing a permanent magnet", "https://patents.google.com/patent/US3184807A/en"),
+    ("M. Baermann, US Patent 2,959,832, Flexible or resilient permanent magnets", "https://patents.google.com/patent/US2959832A/en"),
+    ("16 CFR part 1750 (refrigerator doors must open from inside)", "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1750"),
 ]
 text = "\n\n".join([
     L["l01"],
     " ".join(L[k] for k in ("l02", "l03", "l04", "l05", "l06", "l07", "l08")),
     L["l09"],
-    "One locking mechanism is shown, simplified; designs differ (many use a two-stage sensor chain, and not all retractors have both sensors). Angles and speeds are exaggerated.",
+    "The gasket is a simplified cross-section; profiles and pole layouts vary by maker, and gaps and motion are exaggerated.",
     "Sources:\n" + "\n".join(f"{t}: {u}" for t, u in SOURCES),
     "#howitworks #engineering #everydayscience",
 ]) + "\n"
