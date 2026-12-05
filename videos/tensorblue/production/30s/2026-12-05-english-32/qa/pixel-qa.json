@@ -1,0 +1,245 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "You pan back, and the map",
+    "is already there."
+   ],
+   "t0": 0.04,
+   "tEnd": 2.26,
+   "frame": 19,
+   "box": {
+    "x0": 148,
+    "x1": 850,
+    "y0": 315,
+    "y1": 428,
+    "n": 18051
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "How?"
+   ],
+   "t0": 2.26,
+   "tEnd": 2.97,
+   "frame": 85,
+   "box": {
+    "x0": 430,
+    "x1": 570,
+    "y0": 351,
+    "y1": 389,
+    "n": 2467
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The map is cut into",
+    "square tiles,"
+   ],
+   "t0": 2.97,
+   "tEnd": 4.92,
+   "frame": 107,
+   "box": {
+    "x0": 254,
+    "x1": 744,
+    "y0": 312,
+    "y1": 428,
+    "n": 12896
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "each with an address."
+   ],
+   "t0": 4.92,
+   "tEnd": 6.21,
+   "frame": 166,
+   "box": {
+    "x0": 216,
+    "x1": 781,
+    "y0": 349,
+    "y1": 390,
+    "n": 9175
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Pan right, and only the",
+    "new column downloads."
+   ],
+   "t0": 6.21,
+   "tEnd": 8.9,
+   "frame": 204,
+   "box": {
+    "x0": 187,
+    "x1": 812,
+    "y0": 311,
+    "y1": 416,
+    "n": 19718
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Pan back, and",
+    "nothing downloads."
+   ],
+   "t0": 8.9,
+   "tEnd": 10.74,
+   "frame": 285,
+   "box": {
+    "x0": 245,
+    "x1": 753,
+    "y0": 314,
+    "y1": 428,
+    "n": 14883
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Tiles you’ve seen",
+    "stay cached."
+   ],
+   "t0": 10.74,
+   "tEnd": 12.65,
+   "frame": 340,
+   "box": {
+    "x0": 274,
+    "x1": 724,
+    "y0": 312,
+    "y1": 428,
+    "n": 12419
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test in Leaflet:",
+    "twice around the block."
+   ],
+   "t0": 12.65,
+   "tEnd": 15.3,
+   "frame": 398,
+   "box": {
+    "x0": 194,
+    "x1": 801,
+    "y0": 317,
+    "y1": 422,
+    "n": 17410
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Caching off,",
+    "seventy-six downloads."
+   ],
+   "t0": 15.3,
+   "tEnd": 17.62,
+   "frame": 477,
+   "box": {
+    "x0": 191,
+    "x1": 806,
+    "y0": 311,
+    "y1": 427,
+    "n": 15598
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "On, thirty."
+   ],
+   "t0": 17.62,
+   "tEnd": 18.74,
+   "frame": 547,
+   "box": {
+    "x0": 372,
+    "x1": 626,
+    "y0": 344,
+    "y1": 396,
+    "n": 4041
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "OpenStreetMap’s rules even",
+    "require apps to cache tiles."
+   ],
+   "t0": 18.74,
+   "tEnd": 22.29,
+   "frame": 580,
+   "box": {
+    "x0": 134,
+    "x1": 864,
+    "y0": 315,
+    "y1": 428,
+    "n": 24099
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building a map?"
+   ],
+   "t0": 22.29,
+   "tEnd": 23.48,
+   "frame": 687,
+   "box": {
+    "x0": 297,
+    "x1": 703,
+    "y0": 343,
+    "y1": 396,
+    "n": 7208
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Fetch only the new edge.",
+    "Keep the rest."
+   ],
+   "t0": 23.48,
+   "tEnd": 26.95,
+   "frame": 722,
+   "box": {
+    "x0": 176,
+    "x1": 822,
+    "y0": 313,
+    "y1": 426,
+    "n": 16422
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

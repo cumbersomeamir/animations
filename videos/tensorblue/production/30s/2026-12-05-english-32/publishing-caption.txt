@@ -1,0 +1,20 @@
+PAN BACK. 0 DOWNLOADS? How a map app reuses the tiles it already has while you pan.
+
+You pan back, and the map is already there. How? The map is cut into square tiles, each with an address. Pan right, and only the new column downloads. Pan back, and nothing downloads. Tiles you've seen stay cached.
+
+Our test in Leaflet: twice around the block. Caching off, seventy-six downloads. On, thirty. OpenStreetMap's rules even require apps to cache tiles. Building a map? Fetch only the new edge. Keep the rest.
+
+Our test: the open-source map library Leaflet 1.9.4 in a headless Chrome browser, with a phone-sized 390 x 844 px view at zoom 15. The tiles (256 x 256 px, addressed zoom/column/row) came from our own local server drawing our own made-up city, and the server counted every tile request. The same pan path (one tile right and back, then twice around a 2 x 2 tile block) ran in fresh browsers. With Leaflet's defaults and a 7-day cache header: 30 tile downloads. With caching off (no kept tiles, "no-store" header): 76. The opening view was 12 tiles; one pan right added exactly 4; panning back added 0.
+
+Note: the city map is our own drawing, not OpenStreetMap data. The board, tile drop-ins and colours are our illustration. The counts are from one scripted path in one browser; real apps and settings give different numbers.
+
+Sources:
+- OpenStreetMap Foundation Tile Usage Policy ("Cache tiles locally according to HTTP caching headers (or at least 7 days if your cache cannot read them)"; tile URL https://tile.openstreetmap.org/{z}/{x}/{y}.png): https://operations.osmfoundation.org/policies/tiles/
+- Leaflet API reference (GridLayer and TileLayer; keepBuffer: "When panning the map, keep this many rows and columns of tiles before unloading them", default 2): https://leafletjs.com/reference.html
+- Google Maps JavaScript API, map and tile coordinates (imagery broken into 256 x 256 tiles per zoom level; when the map scrolls, the API works out which tiles it needs): https://developers.google.com/maps/documentation/javascript/coordinates
+- OpenStreetMap Wiki, Slippy map tilenames ("Tiles are 256 × 256 pixel PNG files"; "each column is a subdirectory"; "Filename (URL) format is /zoom/x/y.png"): https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames
+- leaflet on npm (BSD-2-Clause): https://www.npmjs.com/package/leaflet
+
+Follow Tensorblue for software explained simply.
+
+#AppDevelopment #SystemDesign #SoftwareExplained

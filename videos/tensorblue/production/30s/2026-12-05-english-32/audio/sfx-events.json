@@ -1,0 +1,276 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 0.142,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 0.53,
+   "type": "confirm"
+  },
+  {
+   "t": 2.27,
+   "type": "pop"
+  },
+  {
+   "t": 2.907,
+   "type": "wipe"
+  },
+  {
+   "t": 3.43,
+   "type": "carve"
+  },
+  {
+   "t": 5.08,
+   "type": "swish2"
+  },
+  {
+   "t": 5.38,
+   "type": "pop"
+  },
+  {
+   "t": 6.153,
+   "type": "wipe"
+  },
+  {
+   "t": 6.323,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 7.34,
+   "type": "drop"
+  },
+  {
+   "t": 7.93,
+   "type": "pop"
+  },
+  {
+   "t": 8.839,
+   "type": "wipe"
+  },
+  {
+   "t": 8.979,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 9.41,
+   "type": "confirm"
+  },
+  {
+   "t": 9.536,
+   "type": "pop"
+  },
+  {
+   "t": 11.061,
+   "type": "chime"
+  },
+  {
+   "t": 12.594,
+   "type": "wipe"
+  },
+  {
+   "t": 13.114,
+   "type": "tick"
+  },
+  {
+   "t": 13.274,
+   "type": "tick"
+  },
+  {
+   "t": 13.434,
+   "type": "tick"
+  },
+  {
+   "t": 13.594,
+   "type": "tick"
+  },
+  {
+   "t": 13.754,
+   "type": "tick"
+  },
+  {
+   "t": 13.914,
+   "type": "tick"
+  },
+  {
+   "t": 14.074,
+   "type": "tick"
+  },
+  {
+   "t": 14.234,
+   "type": "tick"
+  },
+  {
+   "t": 14.394,
+   "type": "tick"
+  },
+  {
+   "t": 14.554,
+   "type": "tick"
+  },
+  {
+   "t": 14.714,
+   "type": "tick"
+  },
+  {
+   "t": 14.874,
+   "type": "tick"
+  },
+  {
+   "t": 15.034,
+   "type": "tick"
+  },
+  {
+   "t": 15.194,
+   "type": "tick"
+  },
+  {
+   "t": 15.354,
+   "type": "tick"
+  },
+  {
+   "t": 15.514,
+   "type": "tick"
+  },
+  {
+   "t": 15.674,
+   "type": "tick"
+  },
+  {
+   "t": 15.834,
+   "type": "tick"
+  },
+  {
+   "t": 16.044,
+   "type": "stamp"
+  },
+  {
+   "t": 17.957,
+   "type": "confirm"
+  },
+  {
+   "t": 18.684,
+   "type": "wipe"
+  },
+  {
+   "t": 18.734,
+   "type": "paper"
+  },
+  {
+   "t": 18.754,
+   "type": "pop"
+  },
+  {
+   "t": 20.298,
+   "type": "tap"
+  },
+  {
+   "t": 21.135,
+   "type": "stamp"
+  },
+  {
+   "t": 22.233,
+   "type": "wipe"
+  },
+  {
+   "t": 23.493,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 23.97,
+   "type": "drop"
+  },
+  {
+   "t": 24.24,
+   "type": "drop"
+  },
+  {
+   "t": 24.693,
+   "type": "chime"
+  },
+  {
+   "t": 26.6,
+   "type": "wipe"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.182,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "pan1": 0.182,
+  "back1": 0.457,
+  "already": 1.282,
+  "there": 1.657,
+  "how": 2.32,
+  "cut": 3.48,
+  "square": 3.88,
+  "tiles2": 4.205,
+  "each": 4.98,
+  "address": 5.43,
+  "pan3": 6.273,
+  "right3": 6.505,
+  "only3": 7.13,
+  "new3": 7.505,
+  "column": 7.68,
+  "downloads3": 8.03,
+  "pan4": 8.959,
+  "back4": 9.186,
+  "nothing": 9.586,
+  "tiles4": 10.799,
+  "seen": 11.261,
+  "cached4": 11.849,
+  "test": 12.857,
+  "leaflet": 13.369,
+  "twice": 13.869,
+  "block": 14.544,
+  "caching": 15.357,
+  "seventy6": 16.094,
+  "downloads5": 16.769,
+  "on5": 17.682,
+  "thirty": 18.007,
+  "open6": 18.804,
+  "rules": 19.773,
+  "require": 20.398,
+  "cache6": 21.235,
+  "tiles6": 21.56,
+  "building": 22.353,
+  "fetch": 23.543,
+  "edge": 24.343,
+  "keep": 24.843,
+  "rest": 25.168,
+  "follow": 27,
+  "tb": 27.282,
+  "scenes": [
+   0,
+   2.907,
+   6.153,
+   8.839,
+   12.594000000000001,
+   18.683999999999997,
+   22.233,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

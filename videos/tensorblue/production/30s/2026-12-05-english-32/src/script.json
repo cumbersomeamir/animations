@@ -1,0 +1,71 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "t\u02c8\u025bns\u0259\u0279bl\u02ccu (not in the misaki lexicon; accepted CTA)",
+  "OpenStreetMap": "spoken as three words via the line's \"tts\" text; captions keep the name"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "at": 0.1,
+   "text": "You pan back, and the map is already there. How?",
+   "after": 0.3
+  },
+  {
+   "id": "L2",
+   "text": "The map is cut into square tiles, each with an address.",
+   "after": 0.25
+  },
+  {
+   "id": "L3",
+   "text": "Pan right, and only the new column downloads.",
+   "after": 0.25
+  },
+  {
+   "id": "L4",
+   "text": "Pan back, and nothing downloads. Tiles you've seen stay cached.",
+   "after": 0.3
+  },
+  {
+   "id": "L5",
+   "text": "Our test in Leaflet: twice around the block. Caching off, seventy-six downloads. On, thirty.",
+   "after": 0.3
+  },
+  {
+   "id": "L6",
+   "text": "OpenStreetMap's rules even require apps to cache tiles.",
+   "tts": "Open Street Map's rules even require apps to cache tiles.",
+   "after": 0.3
+  },
+  {
+   "id": "L7",
+   "text": "Building a map?",
+   "after": 0.4
+  },
+  {
+   "id": "L7B",
+   "text": "Fetch only the new edge. Keep the rest.",
+   "after": 0.3
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/t\u02c8\u025bns\u0259\u0279bl\u02ccu/) for software explained simply.",
+   "after": 0.0
+  }
+ ]
+}

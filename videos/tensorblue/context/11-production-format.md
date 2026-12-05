@@ -322,6 +322,26 @@ Practical system design · useful new GitHub tools · research explained through
     - **A spoken name ASR mishears ("Wolt's" → "Walt's") can move to an on-screen tag.**
   - Notes: `45-production-30s-english31-01.md`.
 
+- **2026-12-05 brief (batch32) — english-32:**
+  - **Topic kept** after the history check: how a map app reuses cached tiles as you pan. No episode covered map tiles, Leaflet or OpenStreetMap. The nearest episodes differ:
+    - english-16: rerouting around a jam (routing graph);
+    - english-22: the blue dot in a tunnel (dead reckoning);
+    - round 01: server-side CDN copies. This one is the client keeping what it already downloaded.
+  - **Branding re-checked on tensorblue.com (5 Dec):** core palette and tokens unchanged; the site logo SVG is byte-identical to `assets/brand/tensorblue-logo.svg`.
+  - **Test:** real Leaflet 1.9.4 (npm, BSD-2-Clause) in the pre-installed headless Chromium, with tiles from our own local server drawing our own procedural city. The server counted every request.
+    - A 390 × 844 viewport: the opening view is 12 tiles, one pan right adds exactly 4, panning back adds 0.
+    - Twice around a 2 × 2 block: 30 downloads with Leaflet's defaults and a 7-day cache header; 76 with keepBuffer 0 and `no-store`.
+    - The browser HTTP cache alone also gives 30.
+    - OSM's tile usage policy requires apps to "Cache tiles locally according to HTTP caching headers (or at least 7 days…)".
+    - Payoff: "fetch only the new edge; keep the rest".
+  - **Frame zero:** **PAN BACK. / 0 DOWNLOADS?** with the kept tile held up to the lens, green ✓. Candidate B (held tile) beat A (the whole board, which turns to texture noise at 160 px). On "pan" the tile drops into its slot as the phone frame slides back onto it.
+  - **Practices added:**
+    - **Fit cameras to the content, don't eyeball them.** `fitcam.mjs` takes a shot's tiles and every phone-frame position along its path and solves the camera distance and target for a fixed viewing direction, so the vital content fills x 120–900 above y 1525. Three hand-placed passes had left content at y 1680–1860 and past x 1040.
+    - **Measure transients, not just resting layouts.** A dropping tile and an overshooting slip crossed x 920 for a few frames only. Sample extents every 0.2 s per shot, and prefer ease-out over back-overshoot near an edge.
+    - **Make the visual follow the real data step by step.** The proof shot asserts that the tiles it drops at each step are exactly the tiles the real test downloaded, by address, and the counters count completed steps.
+    - **A chip that repeats the headline is clutter.** "+4 tiles" under "ONLY 4 NEW" was dropped. When a shot's numbers are the story, the counters can be the headline.
+  - Notes: `46-production-30s-english32-01.md`.
+
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/
 - https://www.instagram.com/p/DfKmIL6C5vq/
