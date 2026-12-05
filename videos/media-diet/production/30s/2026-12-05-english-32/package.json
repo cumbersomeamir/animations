@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english32-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: why jets don't cruise near Mach 1 — air over the wing goes supersonic first, a shock wave forms and drag jumps — and how the Bombardier Global 8000 tops out at Mach 0.95 and hit Mach 1.031 in tests (3 Dec 2026)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}

@@ -1,0 +1,177 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "Faster than sound?",
+   "cues": [
+    [
+     "FASTER THAN",
+     "SOUND?"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 1.55,
+   "say": "Bombardier's Global 8000 just set two speed records.",
+   "cues": [
+    [
+     "Bombardier's Global 8000",
+     "just set two speed records."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 5.47,
+   "say": "Near the speed of sound, air over the wing goes supersonic first.",
+   "cues": [
+    [
+     "Near the speed of sound, air over",
+     "the wing goes supersonic first."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 9.6,
+   "say": "A shock wave appears, and drag shoots up: the sound barrier.",
+   "cues": [
+    [
+     "A shock wave appears,",
+     "and drag shoots up: the sound barrier."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 13.33,
+   "say": "So jets don't cruise near Mach one.",
+   "cues": [
+    [
+     "So jets don't cruise",
+     "near Mach 1."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 15.56,
+   "say": "It tops out at Mach 0.95, the fastest civilian plane since Concorde.",
+   "cues": [
+    [
+     "It tops out at Mach 0.95, the fastest",
+     "civilian plane since Concorde."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 21.04,
+   "say": "In tests, chased by a NASA jet, it hit Mach 1.031.",
+   "cues": [
+    [
+     "In tests, chased by a NASA jet,",
+     "it hit Mach 1.031."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 26.17,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 1.45,
+   "beat": "frame 0 / thumbnail (winning candidate)"
+  },
+  {
+   "id": "S2",
+   "in": 1.45,
+   "out": 5.39,
+   "beat": "generic business jet over paper clouds; two record medals pop in on \"two\"; \"2 Guinness speed records\" + Bombardier 3 Dec 2026 chip"
+  },
+  {
+   "id": "S3",
+   "in": 5.39,
+   "out": 9.52,
+   "beat": "airfoil cutaway: flow speeds up as Mach rises 0.70 → 0.95; on \"supersonic\" the flow over the top turns red (local Mach > 1); \"over the wing: Mach > 1\""
+  },
+  {
+   "id": "S4",
+   "in": 9.52,
+   "out": 13.25,
+   "beat": "a shock wave stands on the wing at \"appears\"; the drag arrow shoots out at \"drag\"; \"shock wave → drag jumps\" + NASA Glenn chip"
+  },
+  {
+   "id": "S5",
+   "in": 13.25,
+   "out": 15.48,
+   "beat": "Mach ruler 0–1.2 with a red drag wall at 1.0; \"drag wall near Mach 1\" + NASA Glenn chip"
+  },
+  {
+   "id": "S6",
+   "in": 15.48,
+   "out": 20.96,
+   "beat": "proof: a mini jet slides along the ruler to 0.95, just short of the wall; \"Mach 0.95 top speed\" + Concorde chip"
+  },
+  {
+   "id": "S7",
+   "in": 20.96,
+   "out": 26.09,
+   "beat": "payoff: jet with a grey chase fighter; the Mach gauge climbs 0.95 → 1.031 into the red; a vapour cone and shock rings form; \"test record: Mach 1.031\" + NASA F/A-18 chip"
+  },
+  {
+   "id": "S8",
+   "in": 26.09,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "two": 4.01,
+  "supersonic": 8.13,
+  "appears": 10.3,
+  "drag": 11.0,
+  "barrier": 12.32,
+  "mach1": 14.63,
+  "n095": 16.9,
+  "civilian": 19.02,
+  "nasa": 22.54,
+  "hit": 23.64,
+  "m1031": 24.3,
+  "sign": 26.35
+ }
+}

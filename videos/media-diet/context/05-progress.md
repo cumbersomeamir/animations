@@ -632,3 +632,10 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english31-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
 - Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
   Earlier outputs untouched.
+
+## Checkpoint 2026-12-05 — english-32 / batch 32 (topic + sources recorded; rendering on disk)
+- Start state: container restarted, disk intact (checkout at remote tip a49ef93; batch 31 complete); nothing rendering.
+- Candidates: Bombardier Global 8000 speed records (Bombardier 3 Dec 2026) + NASA Glenn mechanism → chosen; Celtic Interconnector and NAU
+  air capture rejected. Record context/47; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: A (jet in a vapour cone) vs B (Mach gauge past 1.0), hook "FASTER THAN / SOUND?", 160-px grid → B.
+- Script 73 words / 26.5 s (Whisper-exact). Next: render, spike scan, build, QA, push.
