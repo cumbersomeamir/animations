@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        3.93
+      ],
+      "script": "Who posts raw data? Spotify Wrapped turns it into cards.",
+      "heard": "who posts raw data. Spotify wrap turns it into cards.",
+      "words": "9/10"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        4,
+        7.62
+      ],
+      "script": "In 2019, Wrapped moved into the app as stories.",
+      "heard": "In 2019, Rapped moved into the app as stories.",
+      "words": "7/8"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7.6,
+        10.08
+      ],
+      "script": "Each story got its own shareable card.",
+      "heard": "Each story got its own shareable card.",
+      "words": "7/7"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        10.3,
+        14.58
+      ],
+      "script": "Spotify pre-made about 535 million images.",
+      "heard": "Spotify premade about 535 million images.",
+      "words": "4/6"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        14.7,
+        18.8
+      ],
+      "script": "In 2021, your top two moods became a color aura.",
+      "heard": "In 2021, your top two moods became a color aura.",
+      "words": "9/9"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        18.8,
+        21.99
+      ],
+      "script": "And this year, top artists come as trading cards.",
+      "heard": "And this year, top artists come as trading cards.",
+      "words": "9/9"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        22.05,
+        25.93
+      ],
+      "script": "Don't send customers a report. Give each fact its own card.",
+      "heard": "Don't send customers a report. Give each fact its own card.",
+      "words": "11/11"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "who posts raw data, Spotify wrapped turns it into cards. In 2019, wrapped moved into the app as stories. Each story got its own shareable card. Spotify premade about 535 million images. In 2021, your top two moods became a color aura. And this year, top artists come as trading cards. Don't send customers a report. Give each fact its own card. Follow Wurbins to decode how brands sell."
+}

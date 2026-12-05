@@ -172,3 +172,23 @@
   Lessons: synth foley types need their own parameters (tick freq, creak/slice dur, thud size) or the SFX stem goes NaN and loudnorm
   fails; re-read the source for every "no …" line before rendering.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
+- English-32 (batch32 2026-12-05-english-32) DELIVERED `production/30s/2026-12-05-english-32/werbens-30s-english32-01.mp4`
+  + thumbnail (how Spotify Wrapped packaged listening data into shareable cards; "WHO POSTS RAW DATA?"). Topic check: a repeat of #25
+  English-23 (Wrapped as identity sharing), so this episode takes the card format and its production instead — 2019 in-app stories
+  with a shareable card each, about 535 million images pre-made for launch, the 2021 two-colour Audio Aura, 2026 trading cards; payoff
+  "Don't send customers a report. Give each fact its own card."; sources: Spotify Engineering ×2 and Spotify Newsroom ×4 (context/48).
+  Facts vs. decisions: "535 million images", not share cards (the source does not say which images); aura colours are app-palette
+  tints (illustration); no share-count or reach claim anywhere. Frame 0 = B (the sheet lies flat, the card stands up behind its empty
+  cut) from two candidates at 160 px (`qa/thumbnail-phone-grid.png`); both were reframed first so the headline sits on dark navy.
+  New camera grammar "the card table". Render 2 is the delivered file (render 1 had a nearly empty frame at 22.4 s: the report now
+  slides in as the trading cards begin to clear); sha256 1694669f; 0 decode errors, −15.0 LUFS / −2.0 dBTP, DOM every frame 0 issues,
+  ASR L3/L5/L6/L7 exact, L1/L2 "wrap"/"Rapped" homophones per line ("wrapped" in the full-mix pass), L4 "premade", L8 "Warbins"
+  (known). Frame review: transition, contact and dense cut sheets (`qa/cuts*.png`), no empty frames, nothing behind the caption pill
+  (the sheet's swing-up peaks at y 537). All 34 earlier MP4s match their committed blobs.
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `node src/render.mjs --thumb --stills 0 --out build/thumb`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english32-01.mp4` (see build.sh).
+  Lessons: a flat prop under a glow sprite slices it (turn depthTest off while flat); after each prop swap, check the hand-over frames
+  for gaps (the 22.4 s gap only showed in the full-render frame review); the mid-line `//` grep check caught one more swallowed
+  statement before rendering.
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
