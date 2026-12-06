@@ -661,3 +661,17 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   (focal contrast 15.1 vs 8.1, edge density 0.16 vs 0.18).
 - Script 83 words / 26.05 s (Whisper-exact). Cuts 1.45 · 5.39 · 8.07 · 12.79 · 16.85 · 20.27 · 25.91. Next: render, spike scan, build, QA, push.
 
+## Checkpoint 2026-12-06 — english-33 / batch 33 delivered (produced on disk)
+- production/30s/2026-12-06-english-33/media-diet-30s-english33-01.mp4 (SHA-256 103aa4a124eef5ea41c2425d97ec5229764d7699ecfe365debc5dc5408ae2620,
+  16.9 MB, CRF 20) + thumbnail-english33-01.jpg (= frame 0 = frame-zero candidate B; A not exported); record context/48; context/11 log
+  row → delivered; QA.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.1 LUFS /
+  −1.9 dBTP; captions y 353–595, x 186–896; labels y 1341–1478; 0 violations; caption↔speech 8/8; Whisper recall 1.0 full + per line;
+  14 chunk starts continuous; full-frame spike scan clean; contact sheets inspected (JPEG previews).
+- Commands (in production/30s/2026-12-06-english-33): `TMPDIR=<scratch>/tmp bash build/render_chunks.sh …` (3 workers) →
+  `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english33-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
+- Privacy: the session email is no longer written into new records (the auto-mode check refused a push containing it); earlier records
+  (context/18…47) still contain it — left untouched, flagged to the user.
+- Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
+  Earlier outputs untouched.
+

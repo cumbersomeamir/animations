@@ -1,0 +1,89 @@
+{
+ "engine": "faster-whisper 1.1.1, model Systran/faster-whisper-medium (int8, CPU), language=en",
+ "transcript_full_pass": "Sails that spin. China just delivered an Airbus parts ship with six rotor sails. Each tall cylinder spins in the passing wind. Its surface drags the air along, faster on one side, slower on the other. That bends the airflow and pushes the cylinder sideways to the wind. Point that push forward, and the wind helps drive the ship. The builder says that cuts main engine power 15 to 20 percent, in ideal seas. Follow Media Diet for the physics behind the headlines. You",
+ "recall_full_pass": 1.0,
+ "lines": [
+  {
+   "id": "V1",
+   "window": [
+    0.05,
+    1.07
+   ],
+   "transcript": "Sails that spin.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V2",
+   "window": [
+    1.55,
+    5.05
+   ],
+   "transcript": "China just delivered an Airbus parts ship with six rotor sails.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V3",
+   "window": [
+    5.47,
+    7.73
+   ],
+   "transcript": "Each tall cylinder spins in the passing wind.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V4",
+   "window": [
+    8.15,
+    12.45
+   ],
+   "transcript": "Its surface drags the air along, faster on one side, slower on the other.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V5",
+   "window": [
+    12.87,
+    16.51
+   ],
+   "transcript": "That bends the airflow and pushes the cylinder sideways to the wind.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V6",
+   "window": [
+    16.93,
+    19.93
+   ],
+   "transcript": "Point that push forward, and the wind helps drive the ship.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V7",
+   "window": [
+    20.35,
+    25.57
+   ],
+   "transcript": "The builder says that cuts main engine power 15 to 20% in ideal seas.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V8",
+   "window": [
+    25.99,
+    29.11
+   ],
+   "transcript": "Follow Media Diet for the physics behind the headlines.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  }
+ ],
+ "transcript": "Sails that spin. China just delivered an Airbus parts ship with six rotor sails. Each tall cylinder spins in the passing wind. Its surface drags the air along, faster on one side, slower on the other. That bends the airflow and pushes the cylinder sideways to the wind. Point that push forward, and the wind helps drive the ship. The builder says that cuts main engine power 15 to 20% in ideal seas. Follow Media Diet for the physics behind the headlines.",
+ "recall_overall": 1.0
+}

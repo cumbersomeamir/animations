@@ -61,5 +61,12 @@ Every take transcribed exactly by Whisper medium.
 Dependencies symlinked from episode 29; frames and encode on disk; scratch in the session scratchpad. Global Times page saved and read
 directly; NASA Glenn page read via the web-fetch agent.
 
-## QA / limits
-Pending — filled in after the render and build.
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 103aa4a124eef5ea41c2425d97ec5229764d7699ecfe365debc5dc5408ae2620 (16.9 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.1 LUFS / −1.9 dBTP; captions ink y 353–595,
+x 186–896; labels x 200–878, y 1341–1478; 0 violations; caption↔speech 8/8; Whisper word recall 1.0 full pass and per line; music
+10.9–21.2 dB under speech; 14 chunk starts continuous; full 900-frame spike scan clean. Thumbnail = frame 0 = candidate B as JPEG
+(SHA-256 a30752ac…c752), mean abs diff vs encoded frame 0 = 2.21/255. Cuts 1.45 · 5.39 · 8.07 · 12.79 · 16.85 · 20.27 · 25.91 s.
+Fixes: portrait relayout, potential-flow streamlines, framing passes (see QA.md).
+Limits: builder's figure for ideal seas; mechanism from NASA's guide, illustrated generically; rotor layout illustrative; not yet watched
+or listened to by a human.
