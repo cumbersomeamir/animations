@@ -1,0 +1,228 @@
+{
+ "what": "One family emoji measured with Node built-ins: String.length, code points, UTF-8 bytes, Intl.Segmenter graphemes, and a naive cut at 10 code units.",
+ "node": "v22.23.5",
+ "icu": "78.3",
+ "unicode": "17.0",
+ "emoji": "👨‍👩‍👧‍👦",
+ "sequence_name": "family: man, woman, girl, boy",
+ "counts": {
+  "length_utf16_code_units": 11,
+  "code_points": 7,
+  "utf8_bytes": 25,
+  "graphemes": 1
+ },
+ "code_points": [
+  {
+   "cp": "U+1F468",
+   "name": "MAN",
+   "utf16": [
+    "D83D",
+    "DC68"
+   ],
+   "utf8": [
+    "F0",
+    "9F",
+    "91",
+    "A8"
+   ]
+  },
+  {
+   "cp": "U+200D",
+   "name": "ZERO WIDTH JOINER",
+   "utf16": [
+    "200D"
+   ],
+   "utf8": [
+    "E2",
+    "80",
+    "8D"
+   ]
+  },
+  {
+   "cp": "U+1F469",
+   "name": "WOMAN",
+   "utf16": [
+    "D83D",
+    "DC69"
+   ],
+   "utf8": [
+    "F0",
+    "9F",
+    "91",
+    "A9"
+   ]
+  },
+  {
+   "cp": "U+200D",
+   "name": "ZERO WIDTH JOINER",
+   "utf16": [
+    "200D"
+   ],
+   "utf8": [
+    "E2",
+    "80",
+    "8D"
+   ]
+  },
+  {
+   "cp": "U+1F467",
+   "name": "GIRL",
+   "utf16": [
+    "D83D",
+    "DC67"
+   ],
+   "utf8": [
+    "F0",
+    "9F",
+    "91",
+    "A7"
+   ]
+  },
+  {
+   "cp": "U+200D",
+   "name": "ZERO WIDTH JOINER",
+   "utf16": [
+    "200D"
+   ],
+   "utf8": [
+    "E2",
+    "80",
+    "8D"
+   ]
+  },
+  {
+   "cp": "U+1F466",
+   "name": "BOY",
+   "utf16": [
+    "D83D",
+    "DC66"
+   ],
+   "utf8": [
+    "F0",
+    "9F",
+    "91",
+    "A6"
+   ]
+  }
+ ],
+ "utf16_code_units": [
+  "D83D",
+  "DC68",
+  "200D",
+  "D83D",
+  "DC69",
+  "200D",
+  "D83D",
+  "DC67",
+  "200D",
+  "D83D",
+  "DC66"
+ ],
+ "utf8_bytes_hex": [
+  "F0",
+  "9F",
+  "91",
+  "A8",
+  "E2",
+  "80",
+  "8D",
+  "F0",
+  "9F",
+  "91",
+  "A9",
+  "E2",
+  "80",
+  "8D",
+  "F0",
+  "9F",
+  "91",
+  "A7",
+  "E2",
+  "80",
+  "8D",
+  "F0",
+  "9F",
+  "91",
+  "A6"
+ ],
+ "cut_at_10": {
+  "code": "s.slice(0, 10)",
+  "length": 10,
+  "utf16_code_units": [
+   "D83D",
+   "DC68",
+   "200D",
+   "D83D",
+   "DC69",
+   "200D",
+   "D83D",
+   "DC67",
+   "200D",
+   "D83D"
+  ],
+  "well_formed": false,
+  "graphemes": [
+   {
+    "code_units": [
+     "D83D",
+     "DC68",
+     "200D",
+     "D83D",
+     "DC69",
+     "200D",
+     "D83D",
+     "DC67",
+     "200D"
+    ],
+    "well_formed": true
+   },
+   {
+    "code_units": [
+     "D83D"
+    ],
+    "well_formed": false
+   }
+  ],
+  "utf8_bytes_hex": [
+   "F0",
+   "9F",
+   "91",
+   "A8",
+   "E2",
+   "80",
+   "8D",
+   "F0",
+   "9F",
+   "91",
+   "A9",
+   "E2",
+   "80",
+   "8D",
+   "F0",
+   "9F",
+   "91",
+   "A7",
+   "E2",
+   "80",
+   "8D",
+   "EF",
+   "BF",
+   "BD"
+  ],
+  "utf8_ends_with_replacement_character": true,
+  "after_utf8_round_trip": [
+   "U+1F468",
+   "U+200D",
+   "U+1F469",
+   "U+200D",
+   "U+1F467",
+   "U+200D",
+   "U+FFFD"
+  ]
+ },
+ "safe_cut_at_10": {
+  "code": "keep whole graphemes while they fit",
+  "result_length": 0,
+  "keeps_whole_emoji_or_nothing": true
+ }
+}

@@ -1,0 +1,338 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 0.812,
+   "type": "pop"
+  },
+  {
+   "t": 1.999,
+   "type": "tap"
+  },
+  {
+   "t": 3.385,
+   "type": "unpop"
+  },
+  {
+   "t": 3.435,
+   "type": "hop",
+   "hi": false
+  },
+  {
+   "t": 3.585,
+   "type": "hop",
+   "hi": false
+  },
+  {
+   "t": 3.735,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 3.885,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 3.962,
+   "type": "tap"
+  },
+  {
+   "t": 4.112,
+   "type": "tap"
+  },
+  {
+   "t": 4.262,
+   "type": "tap"
+  },
+  {
+   "t": 4.412,
+   "type": "tap"
+  },
+  {
+   "t": 5.233,
+   "type": "slot"
+  },
+  {
+   "t": 5.403,
+   "type": "slot"
+  },
+  {
+   "t": 5.573,
+   "type": "slot"
+  },
+  {
+   "t": 6.626,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 6.741,
+   "type": "tick"
+  },
+  {
+   "t": 6.871,
+   "type": "tick"
+  },
+  {
+   "t": 7.001,
+   "type": "tick"
+  },
+  {
+   "t": 7.131,
+   "type": "tick"
+  },
+  {
+   "t": 7.261,
+   "type": "tick"
+  },
+  {
+   "t": 7.391,
+   "type": "tick"
+  },
+  {
+   "t": 7.521,
+   "type": "tick"
+  },
+  {
+   "t": 8.224,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 8.268,
+   "type": "pop"
+  },
+  {
+   "t": 9.993,
+   "type": "carve"
+  },
+  {
+   "t": 10.593,
+   "type": "carve"
+  },
+  {
+   "t": 10.723,
+   "type": "carve"
+  },
+  {
+   "t": 10.853,
+   "type": "carve"
+  },
+  {
+   "t": 11.081,
+   "type": "tick"
+  },
+  {
+   "t": 11.145,
+   "type": "tick"
+  },
+  {
+   "t": 11.209,
+   "type": "tick"
+  },
+  {
+   "t": 11.273,
+   "type": "tick"
+  },
+  {
+   "t": 11.337,
+   "type": "tick"
+  },
+  {
+   "t": 11.401,
+   "type": "tick"
+  },
+  {
+   "t": 11.465,
+   "type": "tick"
+  },
+  {
+   "t": 11.529,
+   "type": "tick"
+  },
+  {
+   "t": 11.593,
+   "type": "tick"
+  },
+  {
+   "t": 11.657,
+   "type": "tick"
+  },
+  {
+   "t": 11.721,
+   "type": "tick"
+  },
+  {
+   "t": 11.798,
+   "type": "stamp"
+  },
+  {
+   "t": 12.574,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 12.874,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 13.822,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 14.584,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 16.252,
+   "type": "swish2"
+  },
+  {
+   "t": 16.742,
+   "type": "strike"
+  },
+  {
+   "t": 17.274,
+   "type": "fall"
+  },
+  {
+   "t": 17.324,
+   "type": "reject"
+  },
+  {
+   "t": 17.924,
+   "type": "wipe"
+  },
+  {
+   "t": 18.094,
+   "type": "paper"
+  },
+  {
+   "t": 18.114,
+   "type": "pop"
+  },
+  {
+   "t": 19.475,
+   "type": "tap"
+  },
+  {
+   "t": 20.725,
+   "type": "tick"
+  },
+  {
+   "t": 21.495,
+   "type": "wipe"
+  },
+  {
+   "t": 21.665,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 21.865,
+   "type": "pop"
+  },
+  {
+   "t": 22.876,
+   "type": "swish2"
+  },
+  {
+   "t": 23.046,
+   "type": "confirm"
+  },
+  {
+   "t": 24.197,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 24.649,
+   "type": "reject"
+  },
+  {
+   "t": 25.354,
+   "type": "chime"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.179,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "one": 0.112,
+  "emoji1": 0.299,
+  "eleven1": 0.862,
+  "chars1": 1.262,
+  "why": 2.049,
+  "family": 2.942,
+  "four": 3.555,
+  "people2": 3.792,
+  "joined": 4.505,
+  "invisible": 5.017,
+  "glue": 5.542,
+  "seven": 6.801,
+  "points": 7.376,
+  "all": 7.776,
+  "js": 8.348,
+  "stores": 8.898,
+  "each": 9.323,
+  "two": 10.073,
+  "halves": 10.273,
+  "so": 11.061,
+  "length4": 11.273,
+  "eleven4": 11.848,
+  "test": 12.809,
+  "node": 13.21,
+  "length5": 13.872,
+  "one5": 14.634,
+  "screen": 15.472,
+  "cut5": 16.372,
+  "ten": 16.722,
+  "breaks": 17.284,
+  "telegram": 18.164,
+  "api": 19.037,
+  "measures": 19.575,
+  "formatting": 20.125,
+  "units": 20.925,
+  "building": 21.735,
+  "chat": 22.086,
+  "count": 22.926,
+  "see": 23.604,
+  "never": 24.317,
+  "cut7": 24.629,
+  "inside": 24.867,
+  "emoji7": 25.404,
+  "follow": 27,
+  "tb": 27.279,
+  "scenes": [
+   0,
+   2.628,
+   6.626,
+   8.224,
+   12.574000000000002,
+   18.044,
+   21.615,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

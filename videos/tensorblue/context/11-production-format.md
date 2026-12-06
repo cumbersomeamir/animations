@@ -341,6 +341,26 @@ Practical system design · useful new GitHub tools · research explained through
     - **Make the visual follow the real data step by step.** The proof shot asserts that the tiles it drops at each step are exactly the tiles the real test downloaded, by address, and the counters count completed steps.
     - **A chip that repeats the headline is clutter.** "+4 tiles" under "ONLY 4 NEW" was dropped. When a shot's numbers are the story, the counters can be the headline.
   - Notes: `46-production-30s-english32-01.md`.
+- **2026-12-06 brief (batch33) — english-33:**
+  - **Topic replaced** after the history check. The proposal (show an outgoing bubble at once, reconcile on the server's acknowledgement) repeats:
+    - episode 02: optimistic updates, pending → confirmed / rolled back;
+    - english-20: WhatsApp keeps and resends until the server acknowledges (one tick), de-duplicated by message id;
+    - english-17: Figma applies local changes before acknowledgement;
+    - its retry side is the idempotency topic (episode 14), already declined three times.
+  - **Replacement, same genre (a messaging app):** why one family emoji counts as 11 characters, and why cutting it at 10 breaks it. No earlier round mentions emoji, Unicode, graphemes or UTF-16.
+  - **Branding re-checked on tensorblue.com (6 Dec):** core palette and tokens unchanged; the logo SVG is byte-identical. amber-400 is used for the family figures.
+  - **Test:** Node's built-ins only (v22.23.5, ICU 78.3, Unicode 17.0), on the RGI sequence "family: man, woman, girl, boy".
+    - `length` 11, 7 code points, 25 UTF-8 bytes, 1 grapheme (`Intl.Segmenter`).
+    - `s.slice(0, 10)` leaves a lone `D83D` that UTF-8 turns into U+FFFD.
+    - A grapheme-safe cut keeps the whole emoji or nothing.
+    - Telegram's Bot API documents MessageEntity offset and length "in UTF-16 code units".
+  - **Frame zero:** **ONE EMOJI. / 11 CHARACTERS?** with our drawn family tile and a red "length 11" counter. Candidate A (one tile) beat B (the tile above all 11 numbered units, a busy strip at 160 px).
+  - **Practices added:**
+    - **Answer "lacks 3D depth" with perspective, not decoration.** A row of tiles seen front-on wasted the portrait frame and looked flat. A strong diagonal (camera about 45° off the row) makes the near tiles big, the row recede and the sides and shadows read. Fit it with `fitcam.mjs`; a lens shift (principal point x 510) centres the stage in the safe box.
+    - **Keep the source object in frame through a transition.** A 70° camera swing while blocks hopped out of the tile sent them off-screen. Gliding the tile into the next shot's view first, then popping it, reads as cause and effect.
+    - **A screen-placed card must use the camera it will be seen through.** A card placed with one shot's camera drifted into the headline when the camera pushed in. Either hold the camera or place the card with the final camera.
+    - **Draw our own emoji.** Platform emoji art belongs to its vendors. An original pictogram plus the real code points keeps the video truthful and legal; note that real rendering varies by app and font.
+  - Notes: `47-production-30s-english33-01.md`.
 
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/

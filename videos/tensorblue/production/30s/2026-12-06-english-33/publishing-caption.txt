@@ -1,0 +1,22 @@
+ONE EMOJI. 11 CHARACTERS? Why a family emoji counts as eleven characters in a chat app, and why cutting it breaks it.
+
+One emoji. Eleven characters? Why? This family is four people, joined by invisible glue characters. Seven code points in all. JavaScript stores each person in two halves, so length says eleven.
+
+Our test in Node: length eleven, one emoji on screen. Cut at ten, and it breaks. Telegram's bot API measures formatting in these units. Building chat? Count what people see, and never cut inside an emoji.
+
+Our test: Node.js 22 (Unicode 17.0), using only its built-ins, on the emoji "family: man, woman, girl, boy". That is U+1F468 U+200D U+1F469 U+200D U+1F467 U+200D U+1F466: four people joined by three zero width joiners (ZWJ). String.length is 11 (UTF-16 code units). It has 7 code points, 25 UTF-8 bytes and 1 grapheme (Intl.Segmenter). s.slice(0, 10) leaves the family of three plus a lone half (D83D), which turns into U+FFFD (the replacement character) when encoded as UTF-8. A grapheme-safe cut keeps the whole emoji or nothing.
+
+Note: the family picture is our own drawing, not any platform's emoji art, and real apps and fonts show a broken emoji differently. The count is for JavaScript strings; other languages count differently.
+
+Sources:
+- MDN, String: length ("This property returns the number of code units in the string. JavaScript uses UTF-16 encoding, where each Unicode character may be encoded as one or two code units"): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length
+- MDN, String (UTF-16 code units, surrogate pairs, code points and grapheme clusters; "splits into the "Man" and "Boy" emoji, joined by a ZWJ"): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+- MDN, Intl.Segmenter ("get meaningful items (graphemes, words or sentences) from a string"): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter
+- Unicode UAX #29, Text Segmentation (grapheme clusters are "user-perceived characters"; "Do not break within emoji modifier sequences or emoji zwj sequences"): https://www.unicode.org/reports/tr29/
+- Unicode UTS #51, Unicode Emoji ("The U+200D ZERO WIDTH JOINER (ZWJ) can be used between the elements of a sequence of characters to indicate that a single glyph should be presented if available"): https://www.unicode.org/reports/tr51/
+- Unicode emoji-zwj-sequences.txt ("1F468 200D 1F469 200D 1F467 200D 1F466 ; RGI_Emoji_ZWJ_Sequence ; family: man, woman, girl, boy"): https://www.unicode.org/Public/emoji/latest/emoji-zwj-sequences.txt
+- Telegram Bot API, MessageEntity ("Offset in UTF-16 code units to the start of the entity"; "Length of the entity in UTF-16 code units"): https://core.telegram.org/bots/api#messageentity
+
+Follow Tensorblue for software explained simply.
+
+#AppDevelopment #SystemDesign #SoftwareExplained

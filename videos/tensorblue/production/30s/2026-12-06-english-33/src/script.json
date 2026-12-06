@@ -1,0 +1,69 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "at": 0.1,
+   "text": "One emoji. Eleven characters? Why?",
+   "after": 0.3
+  },
+  {
+   "id": "L2",
+   "text": "This family is four people, joined by invisible glue characters.",
+   "after": 0.25
+  },
+  {
+   "id": "L3",
+   "text": "Seven code points in all.",
+   "after": 0.25
+  },
+  {
+   "id": "L4",
+   "text": "JavaScript stores each person in two halves, so length says eleven.",
+   "after": 0.3
+  },
+  {
+   "id": "L5",
+   "text": "Our test in Node: length eleven, one emoji on screen. Cut at ten, and it breaks.",
+   "after": 0.3
+  },
+  {
+   "id": "L6",
+   "text": "Telegram's bot API measures formatting in these units.",
+   "after": 0.3
+  },
+  {
+   "id": "L7",
+   "text": "Building chat?",
+   "after": 0.4
+  },
+  {
+   "id": "L7B",
+   "text": "Count what people see, and never cut inside an emoji.",
+   "after": 0.3
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.",
+   "after": 0.0
+  }
+ ]
+}

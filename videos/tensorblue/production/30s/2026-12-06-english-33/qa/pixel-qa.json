@@ -1,0 +1,274 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "One emoji."
+   ],
+   "t0": 0.04,
+   "tEnd": 0.8,
+   "frame": 19,
+   "box": {
+    "x0": 363,
+    "x1": 635,
+    "y0": 344,
+    "y1": 396,
+    "n": 4540
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Eleven characters?"
+   ],
+   "t0": 0.8,
+   "tEnd": 1.99,
+   "frame": 42,
+   "box": {
+    "x0": 255,
+    "x1": 745,
+    "y0": 351,
+    "y1": 389,
+    "n": 8209
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Why?"
+   ],
+   "t0": 1.99,
+   "tEnd": 2.69,
+   "frame": 76,
+   "box": {
+    "x0": 427,
+    "x1": 571,
+    "y0": 345,
+    "y1": 394,
+    "n": 2716
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "This family is four people,"
+   ],
+   "t0": 2.69,
+   "tEnd": 4.45,
+   "frame": 99,
+   "box": {
+    "x0": 165,
+    "x1": 832,
+    "y0": 344,
+    "y1": 396,
+    "n": 10912
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "joined by invisible",
+    "glue characters."
+   ],
+   "t0": 4.45,
+   "tEnd": 6.69,
+   "frame": 151,
+   "box": {
+    "x0": 265,
+    "x1": 731,
+    "y0": 311,
+    "y1": 428,
+    "n": 15086
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Seven code points in all."
+   ],
+   "t0": 6.69,
+   "tEnd": 8.28,
+   "frame": 219,
+   "box": {
+    "x0": 186,
+    "x1": 811,
+    "y0": 344,
+    "y1": 396,
+    "n": 9948
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "JavaScript stores each",
+    "person in two halves,"
+   ],
+   "t0": 8.28,
+   "tEnd": 11,
+   "frame": 267,
+   "box": {
+    "x0": 203,
+    "x1": 794,
+    "y0": 312,
+    "y1": 428,
+    "n": 18575
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "so length says eleven."
+   ],
+   "t0": 11,
+   "tEnd": 12.63,
+   "frame": 348,
+   "box": {
+    "x0": 212,
+    "x1": 785,
+    "y0": 345,
+    "y1": 395,
+    "n": 9312
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test in Node:"
+   ],
+   "t0": 12.63,
+   "tEnd": 13.81,
+   "frame": 397,
+   "box": {
+    "x0": 282,
+    "x1": 715,
+    "y0": 349,
+    "y1": 390,
+    "n": 6955
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "length eleven,",
+    "one emoji on screen."
+   ],
+   "t0": 13.81,
+   "tEnd": 16.31,
+   "frame": 432,
+   "box": {
+    "x0": 231,
+    "x1": 766,
+    "y0": 314,
+    "y1": 427,
+    "n": 14561
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Cut at ten,",
+    "and it breaks."
+   ],
+   "t0": 16.31,
+   "tEnd": 18.1,
+   "frame": 507,
+   "box": {
+    "x0": 325,
+    "x1": 672,
+    "y0": 315,
+    "y1": 417,
+    "n": 9814
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Telegram’s bot API measures",
+    "formatting in these units."
+   ],
+   "t0": 18.1,
+   "tEnd": 21.68,
+   "frame": 561,
+   "box": {
+    "x0": 123,
+    "x1": 875,
+    "y0": 314,
+    "y1": 428,
+    "n": 23372
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building chat?"
+   ],
+   "t0": 21.68,
+   "tEnd": 22.87,
+   "frame": 668,
+   "box": {
+    "x0": 319,
+    "x1": 681,
+    "y0": 343,
+    "y1": 396,
+    "n": 6753
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Count what people see,"
+   ],
+   "t0": 22.87,
+   "tEnd": 24.26,
+   "frame": 704,
+   "box": {
+    "x0": 194,
+    "x1": 803,
+    "y0": 345,
+    "y1": 394,
+    "n": 10030
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "and never cut",
+    "inside an emoji."
+   ],
+   "t0": 24.26,
+   "tEnd": 26.95,
+   "frame": 746,
+   "box": {
+    "x0": 299,
+    "x1": 699,
+    "y0": 315,
+    "y1": 428,
+    "n": 12163
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

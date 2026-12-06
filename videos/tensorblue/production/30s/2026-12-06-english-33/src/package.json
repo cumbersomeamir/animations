@@ -1,0 +1,13 @@
+{
+  "name": "tensorblue-30s-english33-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Original Blue Receipt Theatre canvas renderer + toy3d depth module for Tensorblue 30s english-33 episode 01 (why one family emoji counts as 11 characters: ZWJ sequences, UTF-16 code units, grapheme clusters; real Node test with Intl.Segmenter).",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.1.0"
+  }
+}
