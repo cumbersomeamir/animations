@@ -4,6 +4,72 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-06 (english-33, batch 33): "Not our area?": police can't refuse your complaint over jurisdiction
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at 2212cbe
+  - **no batch-33 folder or file locally or remotely**; no render active; disk 25 GB free
+- **Topic:** the proposed restaurant service-charge question repeats **episode 06** (already rejected as a repeat in
+  batches 14 and 22). Replaced with a verified, unrelated topic in the same genre: BNSS 2023 s.173 (zero FIR). Record:
+  `context/episodes/2026-12-06-english33-zero-fir-not-our-area.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail are committed.
+
+### Verified facts (details: `production/30s/2026-12-06-english-33/notes/LEGAL-SOURCES.md`)
+- **BNSS s.173(1)** (Gazette print, PRS copy):
+  - information on a cognizable offence "irrespective of the area where the offence is committed" may be given to
+    an officer in charge of a police station
+  - oral information "shall be reduced to writing … and be read over to the informant"
+- **s.173(2):** a copy "shall be given forthwith, free of cost, to the informant or the victim".
+- **s.173(4):** if refused, send it "in writing and by post, to the Superintendent of Police concerned"; then the
+  Magistrate.
+- **Theft:** cognizable (First Schedule 303(2)).
+- **In force since 1 Jul 2024** (Akashvani). PIB Annexure-I uses "Zero FIR" and "free copy of FIR".
+- **Maharashtra 2026 bills** change only s.173(3)(i) (14 days → six weeks).
+- **Service-charge status (search-level only):** the Division Bench admitted the appeals without interim relief;
+  episode 06 is unaffected.
+
+### Creative decisions
+- **Thumbnail A/B:**
+  - **A won:** a navy police station shoving out a COMPLAINT sheet with a red ✕ (subject RMS contrast 0.516 vs 0.314;
+    dark silhouette 6991 vs 4304; headline 0.84 vs 0.85).
+  - B (a map pin outside a red jurisdiction line) read as "location".
+  - Only A is exported. The grid is in scratch at
+    `/tmp/claude-0/-home-user-animations/26c71293-3026-5150-a819-735137bad454/scratchpad/cand33/grid160_x3.png`.
+- **Opening payoff:** the complaint rewinds into the slot; the phone is stolen (it zips away, leaving a dashed outline
+  and ✕); on "turns you away" the complaint is shoved back out (the frame-zero state).
+- **Beats:**
+  - INDIA · BNSS 2023 / SECTION 173 stamp
+  - a map with dissolving jurisdiction lines; every station ✓ (ANY STATION)
+  - an FIR written down; YOUR COPY with a ₹0 tag (FREE COPY)
+  - refused ✕ → envelope → red pillar post box → SP shield ✓ (POST TO THE SP)
+  - "ZERO FIR, PLEASE." → an FIR comes out ✓ (RIGHT THERE)
+  - unchanged CTA
+- **Narration:** about 25.0 s of speech; line 7 was rephrased after ASR heard "and your" as "in your". Mix gain 5.7 dB
+  (the test mix measured −15.8 LUFS at 5.9 dB).
+- **Stills fixes:**
+  - the phone covered the POLICE sign (moved up and shrunk)
+  - the theft pin overlapped a station marker (repositioned)
+  - the folding sheet left a thin line (now fades out)
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-06-english-33/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand33 candA.png; VARIANT=B node render.cjs thumb $S/cand33 candB.png
+$S/tts/venv/bin/python $S/thumbcmp.py $S/cand33/grid160_x3.png <ep30 ep31 thumbs> $S/cand33/candA.png <ep32 thumb> $S/cand33/candB.png <ep29 thumb>
+node render.cjs thumb .. courtlens-30s-english33-01-thumbnail.png      # = A (default); cmp == candA.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build33 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english33-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english33-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english33-01.mp4 ../courtlens-30s-english33-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Next
+- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+
 ## Round 2026-12-05 (english-32, batch 32): "No bill under ₹200?": the GST small-sale exception and its limit
 
 ### Status
