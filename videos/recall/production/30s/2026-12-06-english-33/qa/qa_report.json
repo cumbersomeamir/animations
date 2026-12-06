@@ -1,0 +1,429 @@
+{
+  "file": "production/30s/2026-12-06-english-33/recall-30s-english33-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "2378911"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "192708"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 9678501,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.7,
+    "lra_lu": 2.2,
+    "true_peak_dbfs": -1.6
+  },
+  "decoded_audio_peak": 0.8331859707832336,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "Why only this key? The wrong key won't budge. This one turns. Inside, a plug sits in a fixed shell. Springs push stacks of pins down across the gap between them. Each stack is split in two, and the bottom pins differ in length. The right key lifts every split exactly to the gap. Nothing crosses it, so the plug can turn. A copy with one bad cut leaves a pin across, and it jams. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "Why",
+        "t": 0.0
+      },
+      {
+        "w": "only",
+        "t": 0.16
+      },
+      {
+        "w": "this",
+        "t": 0.32
+      },
+      {
+        "w": "key?",
+        "t": 0.54
+      },
+      {
+        "w": "The",
+        "t": 2.22
+      },
+      {
+        "w": "wrong",
+        "t": 2.36
+      },
+      {
+        "w": "key",
+        "t": 2.52
+      },
+      {
+        "w": "won't",
+        "t": 2.76
+      },
+      {
+        "w": "budge.",
+        "t": 3.02
+      },
+      {
+        "w": "This",
+        "t": 3.76
+      },
+      {
+        "w": "one",
+        "t": 3.78
+      },
+      {
+        "w": "turns.",
+        "t": 3.96
+      },
+      {
+        "w": "Inside,",
+        "t": 5.46
+      },
+      {
+        "w": "a",
+        "t": 5.7
+      },
+      {
+        "w": "plug",
+        "t": 5.74
+      },
+      {
+        "w": "sits",
+        "t": 5.9
+      },
+      {
+        "w": "in",
+        "t": 6.12
+      },
+      {
+        "w": "a",
+        "t": 6.32
+      },
+      {
+        "w": "fixed",
+        "t": 6.4
+      },
+      {
+        "w": "shell.",
+        "t": 6.52
+      },
+      {
+        "w": "Springs",
+        "t": 7.68
+      },
+      {
+        "w": "push",
+        "t": 7.68
+      },
+      {
+        "w": "stacks",
+        "t": 8.06
+      },
+      {
+        "w": "of",
+        "t": 8.32
+      },
+      {
+        "w": "pins",
+        "t": 8.62
+      },
+      {
+        "w": "down",
+        "t": 8.82
+      },
+      {
+        "w": "across",
+        "t": 9.22
+      },
+      {
+        "w": "the",
+        "t": 9.48
+      },
+      {
+        "w": "gap",
+        "t": 9.74
+      },
+      {
+        "w": "between",
+        "t": 9.94
+      },
+      {
+        "w": "them.",
+        "t": 10.3
+      },
+      {
+        "w": "Each",
+        "t": 11.12
+      },
+      {
+        "w": "stack",
+        "t": 11.2
+      },
+      {
+        "w": "is",
+        "t": 11.54
+      },
+      {
+        "w": "split",
+        "t": 11.72
+      },
+      {
+        "w": "in",
+        "t": 11.94
+      },
+      {
+        "w": "two,",
+        "t": 12.1
+      },
+      {
+        "w": "and",
+        "t": 12.78
+      },
+      {
+        "w": "the",
+        "t": 12.94
+      },
+      {
+        "w": "bottom",
+        "t": 13.02
+      },
+      {
+        "w": "pins",
+        "t": 13.32
+      },
+      {
+        "w": "differ",
+        "t": 13.6
+      },
+      {
+        "w": "in",
+        "t": 13.9
+      },
+      {
+        "w": "length.",
+        "t": 14.12
+      },
+      {
+        "w": "The",
+        "t": 15.02
+      },
+      {
+        "w": "right",
+        "t": 15.12
+      },
+      {
+        "w": "key",
+        "t": 15.28
+      },
+      {
+        "w": "lifts",
+        "t": 15.6
+      },
+      {
+        "w": "every",
+        "t": 16.14
+      },
+      {
+        "w": "split",
+        "t": 16.52
+      },
+      {
+        "w": "exactly",
+        "t": 16.86
+      },
+      {
+        "w": "to",
+        "t": 17.16
+      },
+      {
+        "w": "the",
+        "t": 17.56
+      },
+      {
+        "w": "gap.",
+        "t": 17.64
+      },
+      {
+        "w": "Nothing",
+        "t": 18.36
+      },
+      {
+        "w": "crosses",
+        "t": 18.68
+      },
+      {
+        "w": "it,",
+        "t": 18.96
+      },
+      {
+        "w": "so",
+        "t": 19.52
+      },
+      {
+        "w": "the",
+        "t": 19.72
+      },
+      {
+        "w": "plug",
+        "t": 19.82
+      },
+      {
+        "w": "can",
+        "t": 20.02
+      },
+      {
+        "w": "turn.",
+        "t": 20.2
+      },
+      {
+        "w": "A",
+        "t": 21.28
+      },
+      {
+        "w": "copy",
+        "t": 21.36
+      },
+      {
+        "w": "with",
+        "t": 21.62
+      },
+      {
+        "w": "one",
+        "t": 21.82
+      },
+      {
+        "w": "bad",
+        "t": 22.02
+      },
+      {
+        "w": "cut",
+        "t": 22.28
+      },
+      {
+        "w": "leaves",
+        "t": 22.54
+      },
+      {
+        "w": "a",
+        "t": 22.84
+      },
+      {
+        "w": "pin",
+        "t": 23.02
+      },
+      {
+        "w": "across,",
+        "t": 23.16
+      },
+      {
+        "w": "and",
+        "t": 23.96
+      },
+      {
+        "w": "it",
+        "t": 24.16
+      },
+      {
+        "w": "jams.",
+        "t": 24.26
+      },
+      {
+        "w": "Download",
+        "t": 25.86
+      },
+      {
+        "w": "Recall",
+        "t": 26.6
+      },
+      {
+        "w": "to",
+        "t": 27.14
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.9
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.66
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 217.2476806640625,
+    "right": 862.4683227539062,
+    "top": 341.5,
+    "bottom": 590.58
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 1.419,
+    "min_frame_diff": 0.0,
+    "longest_static_run_frames": 14,
+    "max_frame_diff": 83.23,
+    "max_diff_at_s": 4.967
+  },
+  "luma_min_mean_max": [
+    45.3,
+    72.7,
+    124.3
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}

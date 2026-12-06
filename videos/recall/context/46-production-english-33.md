@@ -64,10 +64,19 @@ Same verified wording as E13–E32: "Download Recall to turn your study material
 
 ## Progress
 - 2026-12-06: topic replaced (E18 repeat); sources verified; two frame-0 candidates (A chosen); narration (ASR matched first time); scene +
-  choreography; preview passes; mix −14.65 LUFS, −1.6 dBTP, voice +16.3…+20.0 dB; checkpoints pushed; full render.
+  choreography; preview passes; mix −14.65 LUFS, −1.6 dBTP, voice +16.3…+20.0 dB; checkpoints pushed; full render (all checks passed); one framing fix via partial re-render; final QA
+  passed; committed and pushed.
 
 ## QA summary (verification results; details in the output folder's qa/QA.md)
-- (filled in after the full render)
+- Final MP4 sha256 `79e04892…6c68`, 9,678,501 bytes; thumbnail sha256 `28b04ced…97cd`.
+- 25/25 automated checks pass; narration sync (all 9 lines within 0.1 ms) and caption sync (13 groups, 0.00–0.06 s) pass.
+- H.264 High 1080x1920 yuv420p 30 fps, 900 decoded frames, video/audio/container 30.000000 s, full decode clean; AAC-LC 48 kHz stereo.
+- −14.7 LUFS, −1.6 dBTP, LRA 2.2, 0 clipped samples; ASR WER 0.0; voice +16.3…+20.0 dB; pill captions y 342–465, frame-0 hook y 354–591;
+  longest static run 14 frames.
+- Thumbnail: two candidates compared at 160 px; A exported; frame 0 = thumbnail (pill rows excluded: mean abs diff 1.53/255); final
+  thumbnail re-checked at 160 px beside E31/E32.
+- Visual-review fix: café caption touching the eyebrows (camera pulled back); partial re-render of frames 65–148 (neighbouring frame files
+  not rewritten), re-mux, QA re-run.
 
 ## Publishing caption
 `production/30s/2026-12-06-english-33/publishing-caption.txt` (from `script.json`; exact transcript + illustration note + 3 sources +

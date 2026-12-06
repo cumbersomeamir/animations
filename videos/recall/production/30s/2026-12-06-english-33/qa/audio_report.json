@@ -1,0 +1,208 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.65,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 0.992,
+      "text": "Why only this key?",
+      "words": 4,
+      "words_per_s": 4.25,
+      "voice_over_bed_db": 19.3
+    },
+    {
+      "id": "l02",
+      "start": 2.3,
+      "end": 4.61,
+      "text": "The wrong key won't budge. This one turns.",
+      "words": 8,
+      "words_per_s": 3.46,
+      "voice_over_bed_db": 17.4
+    },
+    {
+      "id": "l03",
+      "start": 5.1,
+      "end": 7.079,
+      "text": "Inside, a plug sits in a fixed shell.",
+      "words": 8,
+      "words_per_s": 4.04,
+      "voice_over_bed_db": 20.0
+    },
+    {
+      "id": "l04",
+      "start": 7.45,
+      "end": 10.702,
+      "text": "Springs push stacks of pins down across the gap between them.",
+      "words": 11,
+      "words_per_s": 3.38,
+      "voice_over_bed_db": 18.9
+    },
+    {
+      "id": "l05",
+      "start": 11.1,
+      "end": 14.564,
+      "text": "Each stack is split in two, and the bottom pins differ in length.",
+      "words": 13,
+      "words_per_s": 3.75,
+      "voice_over_bed_db": 16.9
+    },
+    {
+      "id": "l06",
+      "start": 15.05,
+      "end": 18.038,
+      "text": "The right key lifts every split exactly to the gap.",
+      "words": 10,
+      "words_per_s": 3.35,
+      "voice_over_bed_db": 16.7
+    },
+    {
+      "id": "l07",
+      "start": 18.4,
+      "end": 20.734,
+      "text": "Nothing crosses it, so the plug can turn.",
+      "words": 8,
+      "words_per_s": 3.43,
+      "voice_over_bed_db": 16.8
+    },
+    {
+      "id": "l08",
+      "start": 21.3,
+      "end": 24.907,
+      "text": "A copy with one bad cut leaves a pin across, and it jams.",
+      "words": 13,
+      "words_per_s": 3.6,
+      "voice_over_bed_db": 16.3
+    },
+    {
+      "id": "l09",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 84,
+  "speech_s": 24.16,
+  "overall_words_per_s": 2.8,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.35,
+      "beat": 0.7,
+      "sfx": "camera swings to the plug face (frame-0 hook)"
+    },
+    {
+      "t": 1.3,
+      "beat": 2.6,
+      "sfx": "the right key turns the plug"
+    },
+    {
+      "t": 1.95,
+      "beat": 3.9,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.41,
+      "beat": 4.82,
+      "sfx": "wrong key won't budge"
+    },
+    {
+      "t": 3.36,
+      "beat": 6.72,
+      "sfx": "key swapped"
+    },
+    {
+      "t": 3.91,
+      "beat": 7.82,
+      "sfx": "caf\u00e9 key turns"
+    },
+    {
+      "t": 4.46,
+      "beat": 8.92,
+      "sfx": "lid pops"
+    },
+    {
+      "t": 4.75,
+      "beat": 9.5,
+      "sfx": "cut to the giant lock"
+    },
+    {
+      "t": 5.79,
+      "beat": 11.58,
+      "sfx": "plug tag"
+    },
+    {
+      "t": 6.61,
+      "beat": 13.22,
+      "sfx": "shell tag"
+    },
+    {
+      "t": 7.45,
+      "beat": 14.9,
+      "sfx": "springs"
+    },
+    {
+      "t": 9.26,
+      "beat": 18.52,
+      "sfx": "pins across the gap"
+    },
+    {
+      "t": 11.77,
+      "beat": 23.54,
+      "sfx": "split tag"
+    },
+    {
+      "t": 13.02,
+      "beat": 26.04,
+      "sfx": "bottom pins"
+    },
+    {
+      "t": 15.25,
+      "beat": 30.5,
+      "sfx": "the right key slides in, lifting each stack"
+    },
+    {
+      "t": 17.65,
+      "beat": 35.3,
+      "sfx": "every split at the shear line"
+    },
+    {
+      "t": 20.05,
+      "beat": 40.1,
+      "sfx": "the plug turns (cam)"
+    },
+    {
+      "t": 21.2,
+      "beat": 42.4,
+      "sfx": "the copy slides in"
+    },
+    {
+      "t": 23.98,
+      "beat": 47.96,
+      "sfx": "it jams"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.488,
+  "voice_gain": 1.0
+}

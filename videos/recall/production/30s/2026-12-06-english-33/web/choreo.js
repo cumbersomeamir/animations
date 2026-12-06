@@ -76,7 +76,7 @@ export function makeChoreo(tl) {
     const sec = (x, y, d) => ({ pos: g(x, y, d), target: g(x, y, 0), fov: 40, up: UP });   // section view, rolled diagonal
     switch (sh.id) {
       case 'hook_giant': return mixC(sec(0.6, 2.0, 16.5), { pos: g(-10.5, 2.6, 5.4), target: g(-1.6, 0.4, 0), fov: 40, up: V(0, 1, 0) }, seg(t, 0.35, 1.25, E.io));   // starts on the chosen frame-0 candidate A, swings to the front to show the turn
-      case 'cafe_react': return mixC({ pos: V(-0.28, 1.56, 0.98), target: V(0.0, 1.33, -0.25), fov: 50 }, { pos: V(-0.24, 1.56, 0.88), target: V(0.0, 1.34, -0.25), fov: 50 }, ee);
+      case 'cafe_react': return mixC({ pos: V(-0.3, 1.62, 1.2), target: V(0.0, 1.42, -0.25), fov: 50 }, { pos: V(-0.27, 1.62, 1.1), target: V(0.0, 1.43, -0.25), fov: 50 }, ee);
       case 'giant_shell': return mixC(sec(0.2, 1.4, 18.5), sec(0.2, 1.4, 17.5), ee);
       case 'giant_springs': return mixC(sec(0.3, 2.6, 12.5), sec(0.4, 2.5, 11.5), ee);
       case 'giant_lengths': return mixC(sec(0.3, 1.2, 11.5), sec(0.3, 1.1, 10.8), ee);
