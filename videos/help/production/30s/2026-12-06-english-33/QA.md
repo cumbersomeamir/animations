@@ -1,0 +1,33 @@
+# QA — `help-30s-english33-01.mp4` (2026-12-06, batch 33) — English narration + captions
+
+All checks on the **final exported MP4**. SHA-256 `dbbda7d7e3a74d4826a90ca69560e8d02f80b9177cdd2c2e02ecabb597d826e2`, 12.9 MB (12,906,819 bytes). Thumbnail `help-30s-english33-thumbnail.png` (1080×1920 PNG, SHA-256 `e31ff11a4c890cb49e89c19bc6c44817f4027b95bab564e14e194466f82bd860`).
+
+| Check | Result | Evidence |
+|---|---|---|
+| Duplicate / active-work / disk check | Before starting: no render, ffmpeg or voice process running; batch 32 complete and on `origin/claude-video/help` (HEAD = origin `b6f0932`; MP4 SHA prefix 4140451d, untouched); no `2026-12-06-english-33` folder locally or on the remote; disk 58 GB free; toolchain present | context 46 |
+| Duration / streams | container **30.000000 s**; video h264 **High**, **1080×1920**, **yuv420p**, **30/1**, **900 frames** (counted); audio **AAC-LC 48 kHz stereo**, 30.000000 s | `qa/ffprobe.json` |
+| Full decode | full decode to null output, exit 0, **0 error lines**; 900 video frames read | `qa/full-decode.log`, `qa/ffprobe.json` |
+| First frame | frame 0 = the hook at full lamp level (no fade, no logo): a large dark, polished steel plate tilted on a dark backdrop with one bright white drop of milk poised near its upper edge; plaque "PURE OR WATERED?" (3 words); no caption on frame 0 (first card 0.07 s); narration from 0.10 s. Pays off at once: the drop slides slowly down the plate leaving a white trail, "WHITE TRAIL" tag at 2.7 s | `qa/frame-000.png`, `qa/contact-sheet.png` |
+| Frame-zero / thumbnail candidates | Two truthful concepts of the same FSSAI milk test, tiled at 160 px wide (3:4 centre crop and 9:16) beside the batch 31–32 thumbnails: **A — macro: a milk drop on a tilted steel plate**, **B — a bare hand tipping a spoon over the plate, a drop mid-air, a glass of milk beside**. Round 1: both failed on the key subject (small white drop on a light plate) → plate darkened to gunmetal, drop enlarged in both. Round 2: **A wins** — one strong focal point (white drop on dark steel), immediate tension (a drop poised on a slope), spare; B says "milk" more literally but splits attention between hand, spoon, plate and glass. Hooks equally legible. Only A exported; B's code deleted | context 46 |
+| Thumbnail | = frame 0 (plaque hidden) + "PURE OR / WATERED?" (150 px, cream/yellow on a dark band inside the 3:4 crop) + Help badge; readable at 160 px | `help-30s-english33-thumbnail.png` |
+| Loudness | **−15.0 LUFS**, LRA 2.7 LU, **true peak −1.7 dBTP**; original music below narration (ducked); SFX only in pauses | `qa/loudness.txt` |
+| Voice / soundtrack | Established narrator (Meshline): Kokoro-82M af_bella 0.7 + am_puck 0.3, en-us, 0.98, synthesized fresh; established original pad + mallet motif + percussion accents; no Hindi. 78 words, 23.3 s of speech, ~0.6 s between sentences, 2.0 s before the CTA | `src/script.json`, `audio/mix30.py`, `build/mix_info.json` |
+| Intelligibility | **I did not listen** (no audio playback available to me). Offline English ASR (Vosk small-en-us-0.15) on the audio decoded from the final MP4 recognises the script word for word except "flows" → "flow", "runs" → "run" and "report it" → "reported" (same sounds run together); payoff and CTA window passes match | `qa/asr-final-mix.txt`, `qa/asr-voice-track.txt`, `qa/asr-cta-window.txt` |
+| Story / pacing | Hook 0.10–3.27 s · superhook 3.90–7.55 s (the regulator lists this home test) · proof 8.20–13.93 s (pure: slow, white trail; watered: runs off, no mark) · question 14.70–16.05 s · proof 2 16.80–19.74 s (chalk in sugar settles) · payoff 20.60–25.12 s · CTA 27.10–29.67 s | `src/cues.json`, `build/mix_info.json` |
+| Captions | 13 cards from ASR word times, no overlaps; every spoken word in exactly one card. Upper safe area (2026-11-19 brief, kept): ink **x 134–866, y 316–436** → **0 violations** in 26 checked frames (rule x 100–900, y 280–460) | `src/captions.json`, `qa/caption-bounds.json` |
+| Picture / transitions | Contact sheet (frame 0 + every second) and every scene cut (3.6, 7.9, 11.25, 14.4, 16.5, 20.3, 26.9 s; −0.3 / 0 / +0.3 s) inspected on the final file; every incoming scene has its anchor from the slide-in (DART booklet, plate, plate, jars, glass, donation bag). One headline at a time: PURE OR WATERED? → FSSAI HOME TEST → PURE MILK → WATERED MILK → WHAT ELSE? → SUGAR TEST → DON'T DONATE IT → REPORT IT → LUCKNOW. Vital elements kept left of x 900 | `qa/contact-sheet.png`, `qa/scene-transitions.png` |
+| Icon | Play listing re-downloaded 2026-12-06 before writing QA ("Updated on Sep 15, 2026"): =s512 icon byte-identical to `assets/icon.png` (SHA-256 0646d82d…eebd4); the CTA draws that file. The listing links no App Store page | context 46 |
+
+## Defects found and fixed
+- Topic: the brief's proposal (surplus-food rescue of unsold bakery bread to a community programme) repeats round-02 (record 15: a shop's surplus crate, food-rescue groups with timely pickups, safe storage and planned routes) and the community fridge (record 25: businesses share surplus food) → replaced with a substantially different, verified same-genre topic (FSSAI's home tests for food adulteration); reasons in context 46.
+- Voice: the first draft ran 27.6 s ("F S S A I" spelled twice) → FSSAI named on screen, payoff shortened.
+- Frame zero round 1: the milk drop vanished on a light plate in both candidates → gunmetal plate, larger drop; then compared again.
+
+## Remaining limits
+- No human listening pass and no real-time viewing (ASR + loudness + frame sheets only).
+- DART tests are FSSAI's household quick tests ("common quick tests for detection of some food adulterants at household"); they screen, they do not replace a laboratory test, and a pure result does not prove a food is safe. The narration presents them as tests the regulator lists, not as proof.
+- The drop, trail, plate and sediment are illustrations of the tests' described outcomes. The video shows two of the DART tests; others (e.g. spices) are not claimed.
+- "If a test fails, don't donate it" is editorial advice; "Report it on the Food Safety Connect app" rests on FSSAI's 1 Aug 2025 press release describing the app. FSSAI's grievance page (another listed channel) could not be read (proxy 502) and was not used.
+- People, packaging and the phone screen are illustrative and generic; no FSSAI or app logo is drawn (names in text only).
+- A 0.3 s blur-in at 26.6 s overlaps the payoff with the CTA (the established CTA transition).
+- Desktop/video-review is not reachable from this cloud session; the MP4 and thumbnail are attached in chat and pushed.

@@ -1,0 +1,88 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  3.9,
+  8.2,
+  11.55,
+  14.7,
+  16.8,
+  20.6,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_drop": [
+   0.0,
+   3.6
+  ],
+  "B_regulator": [
+   3.6,
+   7.9
+  ],
+  "C_pure": [
+   7.9,
+   11.25
+  ],
+  "D_watered": [
+   11.25,
+   14.4
+  ],
+  "E_question": [
+   14.4,
+   16.5
+  ],
+  "F_sugar": [
+   16.5,
+   20.3
+  ],
+  "G_payoff": [
+   20.3,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "drop": 0.18,
+  "milk": 0.63,
+  "tilted": 1.05,
+  "plate": 1.5,
+  "leave": 2.49,
+  "trail": 2.67,
+  "regulator": 4.65,
+  "lists": 5.49,
+  "test": 6.3,
+  "watered": 6.81,
+  "milk2": 7.17,
+  "pure": 8.19,
+  "flows": 8.73,
+  "slowly": 8.97,
+  "white": 10.23,
+  "trail2": 10.5,
+  "watered2": 11.55,
+  "runs": 12.21,
+  "straight": 12.4,
+  "off": 12.75,
+  "mark": 13.5,
+  "check": 15.3,
+  "stir": 16.77,
+  "sugar": 17.07,
+  "water": 17.64,
+  "chalk": 18.36,
+  "settles": 18.69,
+  "bottom": 19.23,
+  "fails": 21.15,
+  "donate": 21.93,
+  "report": 22.92,
+  "connect": 24.36,
+  "app": 24.78,
+  "done": 25.6,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Replacement topic (proposal = surplus-food rescue of unsold bakery bread: repeats round-02 / record 15, food rescue with timely pickups, storage and routes, and the community fridge / record 25): FSSAI's DART home tests for food adulteration (Eat Right India DART page; FSSAI Food Safety Connect press release 1 Aug 2025). frame0 = winning thumbnail candidate (see QA.md); 0-3.6 hook (a milk drop on a tilted steel plate leaves a white trail: the test shown at once), 3.6-7.9 superhook (the regulator lists this test), 7.9-14.4 proof (pure: slow, white trail; watered: runs off, no mark), 14.4-16.5 question, 16.5-20.3 proof 2 (chalk in sugar settles), 20.3-26.9 payoff (if a test fails, don't donate it; report it on Food Safety Connect), 26.9-30 CTA."
+}

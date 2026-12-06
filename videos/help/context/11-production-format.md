@@ -458,3 +458,11 @@ icon should be taken from play store or app store"
   full-track ASR before cues and captions.
 - Caption tool: try hyphen alignment before drop-one (a hyphenated word is two ASR tokens; dropping a real word shifts the next card late).
 - Keep source lines short and right of the "Illustrative diagram" mark (src() centred at x 610).
+
+## Update 2026-12-06 (batch 33) — english-33 lessons
+- Topic gate: surplus-food rescue (bakery bread, shop crates → community programmes) is round-02 (record 15) and the community fridge (record 25) —
+  replace such proposals. FSSAI DART home tests for adulteration (milk drop, chalk in sugar; report on Food Safety Connect) now covered by english-33.
+- A white subject needs a dark ground: the milk drop vanished on a light steel plate at 160 px until the plate went gunmetal. Check the key subject's
+  contrast first when comparing thumbnail candidates.
+- Spelled acronyms cost seconds in Kokoro ("F S S A I" ≈ 1.2 s each); name the body on screen and say "India's food regulator".
+- Household quick tests are screening: phrase them as "the regulator lists this test", never as proof of safety.
