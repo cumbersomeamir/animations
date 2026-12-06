@@ -192,3 +192,24 @@
   for gaps (the 22.4 s gap only showed in the full-render frame review); the mid-line `//` grep check caught one more swallowed
   statement before rendering.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
+- English-33 (batch33 2026-12-06-english-33) DELIVERED `production/30s/2026-12-06-english-33/werbens-30s-english33-01.mp4`
+  + thumbnail (how Amazon's Frustration-Free Packaging redesigned the opening of a package; "WRAP RAGE?"). Topic check: the brief's
+  Share a Coke (names on bottles) repeats #27 English-25 "FIND YOUR NAME?", so it was replaced by this same-genre packaging topic, not
+  covered before. Facts (four press.aboutamazon.com releases, Nov 2008 / Nov 2009 / Dec 2013 / Nov 2017; context/49 §4): launched
+  Nov 2008 with 19 products; no clamshells or plastic-coated wire ties; "an easy-to-open, recyclable cardboard box"; products "ship in
+  their original packaging, eliminating the need for an additional shipping box"; "wrap rage" is Amazon's term; 307 million shipping
+  boxes avoided "to date" in Nov 2017 (Amazon's count for its packaging innovations overall — said as "Amazon counted", BY 2017 chip).
+  Facts vs. decisions: no sales, review, injury or time-to-open claim (none in the sources); all props generic (no Amazon logo, box
+  print or certification logo; the seal is a generic check mark). Frame 0 = A (frontal sealed clamshell pack with scissors jammed in its
+  rim) over B (3/4 close-up; logo row covered the blades) at 160 px (`qa/thumbnail-phone-grid.png`). New camera grammar "the packing
+  bench". Render 2 is the delivered file (render 1: a mostly empty crane frame at 7.6–8.6 s and the payoff lid rising into the label at
+  26.2 s); sha256 876b246a; 0 decode errors, −15.0 LUFS / −1.9 dBTP, DOM every frame 0 issues, ASR L1/L2/L4–L7 exact, L3 "clam
+  shells", L8 "Wurbens" (known). Frame review: transition, contact and dense cut sheets (`qa/cuts*.png`), no empty frames, nothing
+  behind the caption pill. All 35 earlier MP4s match their committed blobs.
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `node src/render.mjs --thumb --stills 0 --out build/thumb`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english33-01.mp4` (see build.sh).
+  Lessons: from a high camera, a lid tipped back past vertical looks taller, not lower (open it partway toward the camera instead);
+  props that only appear on a late word leave the crane shot empty before it — start them on the lead-in word; re-check every source
+  sentence a line paraphrases (the 2017 "307 million" is cumulative and covers Amazon's packaging innovations overall).
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.

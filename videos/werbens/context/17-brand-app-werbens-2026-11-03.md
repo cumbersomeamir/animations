@@ -190,3 +190,10 @@ colour table, fonts Manrope / Space Grotesk, logo URL) is byte-identical to the 
 816c1761… unchanged and byte-identical to `assets/brand/app-werbens-logo.svg`. Live feedback "only color theme and logo needs to be
 changed, take from app.werbens.com" applied: dark-navy theme, app palette on the card table (including the aura tints), the unchanged
 logo SVG on the CTA tile and the thumbnail (context/48 §3).
+
+## Re-check for english-33 (batch33, 2026-12-06)
+Re-loaded with the batch-31 check script (HTTP 200 → /app, scratchpad `appweb-dl-1206`): the saved `app-info.json` (status, computed-
+colour table, fonts Manrope / Space Grotesk, logo URL) is byte-identical to the 2026-12-05 snapshot (`appweb-dl-1205`); logo SVG sha256
+816c1761… unchanged and byte-identical to `assets/brand/app-werbens-logo.svg`. Live feedback "only color theme and logo needs to be
+changed, take from app.werbens.com" applied: dark-navy theme, app palette on the packing bench (amber only in the "rage" burst; kraft
+for the cardboard), the unchanged logo SVG on the CTA tile and the thumbnail (context/49 §3).

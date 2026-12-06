@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        3.81
+      ],
+      "script": "Need scissors to open it? Amazon called that wrap rage.",
+      "heard": "Need scissors to open it? Amazon called that wrap rage.",
+      "words": "10/10"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        3.8,
+        7.66
+      ],
+      "script": "In 2008, it launched Frustration-Free Packaging.",
+      "heard": "In 2008, it launched frustration-free packaging.",
+      "words": "6/6"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7.6,
+        11.79
+      ],
+      "script": "It started with 19 products, no clamshells or wire ties.",
+      "heard": "It started with 19 products, no clam shells or wire ties.",
+      "words": "8/9"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        11.8,
+        15.42
+      ],
+      "script": "Just an easy-to-open, recyclable cardboard box.",
+      "heard": "Just an easy to open, recyclable cardboard box.",
+      "words": "8/8"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        15.4,
+        19.1
+      ],
+      "script": "Certified items ship as they are. No extra box.",
+      "heard": "Certified items ship as they are. No extra box.",
+      "words": "9/9"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        19.05,
+        23.11
+      ],
+      "script": "Amazon counted 307 million boxes avoided.",
+      "heard": "Amazon counted 307 million boxes avoided.",
+      "words": "5/5"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        23.1,
+        26.34
+      ],
+      "script": "Open your own package. If it takes scissors, fix it.",
+      "heard": "Open your own package, if it takes scissors fix it.",
+      "words": "10/10"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Wurbens to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Need scissors to open it? Amazon called that wrap rage. In 2008, it launched frustration-free packaging. It started with 19 products, no clam shells or wire ties. Just an easy-to-open, recyclable cardboard box. Certified items ship as they are. No extra box. Amazon counted 307 million boxes avoided. Open your own package if it takes scissors fix it. Follow Wurbans to decode how brands sell."
+}
