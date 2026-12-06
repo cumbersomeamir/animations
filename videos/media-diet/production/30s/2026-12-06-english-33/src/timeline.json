@@ -1,0 +1,180 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "Sails that spin?",
+   "cues": [
+    [
+     "SAILS THAT",
+     "SPIN?"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 1.55,
+   "say": "China just delivered an Airbus parts ship with six rotor sails.",
+   "cues": [
+    [
+     "China just delivered an Airbus parts ship",
+     "with six rotor sails."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 5.47,
+   "say": "Each tall cylinder spins in the passing wind.",
+   "cues": [
+    [
+     "Each tall cylinder spins",
+     "in the passing wind."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 8.15,
+   "say": "Its surface drags the air along: faster on one side, slower on the other.",
+   "cues": [
+    [
+     "Its surface drags the air along:",
+     "faster on one side, slower on the other."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 12.87,
+   "say": "That bends the airflow and pushes the cylinder sideways to the wind.",
+   "cues": [
+    [
+     "That bends the airflow and pushes",
+     "the cylinder sideways to the wind."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 16.93,
+   "say": "Point that push forward, and the wind helps drive the ship.",
+   "cues": [
+    [
+     "Point that push forward, and",
+     "the wind helps drive the ship."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 20.35,
+   "say": "The builder says that cuts main engine power fifteen to twenty percent, in ideal seas.",
+   "cues": [
+    [
+     "The builder says that cuts main engine power",
+     "15 to 20 percent, in ideal seas."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 25.99,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 1.45,
+   "beat": "frame 0 / thumbnail (winning candidate)"
+  },
+  {
+   "id": "S2",
+   "in": 1.45,
+   "out": 5.39,
+   "beat": "generic Ro-Ro ship at sea with six spinning rotor sails; \"6 rotor sails · Airbus parts ship\" + CSSC via CCTV 4 Dec 2026 chip"
+  },
+  {
+   "id": "S3",
+   "in": 5.39,
+   "out": 8.07,
+   "beat": "close on one rotor spinning while wind streaks cross the deck; \"spinning in a cross-wind\""
+  },
+  {
+   "id": "S4",
+   "in": 8.07,
+   "out": 12.79,
+   "beat": "top-down rotor cross-section: the spinning surface drags the flow; fast (cyan) on one side, slow (pink) on the other; \"faster here · slower there\" + NASA Glenn chip"
+  },
+  {
+   "id": "S5",
+   "in": 12.79,
+   "out": 16.85,
+   "beat": "the streamlines turn behind the rotor and a green force arrow grows perpendicular to the wind; \"force ⟂ wind\" + NASA Glenn chip"
+  },
+  {
+   "id": "S6",
+   "in": 16.85,
+   "out": 20.27,
+   "beat": "top view of the ship: wind across the deck, six force arrows point forward, a gold thrust arrow at the bow; \"the push points forward\""
+  },
+  {
+   "id": "S7",
+   "in": 20.27,
+   "out": 25.91,
+   "beat": "payoff: main-engine power bar drops from 100% into the 80-85% band; \"−15 to −20% engine power\" + builder's figure / ideal seas chip"
+  },
+  {
+   "id": "S8",
+   "in": 25.91,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "rotor": 4.27,
+  "spins": 6.37,
+  "drags": 8.75,
+  "faster": 10.43,
+  "slower": 11.61,
+  "bends": 13.09,
+  "pushes": 14.45,
+  "sideways": 15.33,
+  "forward": 17.59,
+  "drive": 19.13,
+  "cuts": 21.39,
+  "n15": 22.69,
+  "n20": 23.35,
+  "ideal": 24.75,
+  "sign": 26.2
+ }
+}

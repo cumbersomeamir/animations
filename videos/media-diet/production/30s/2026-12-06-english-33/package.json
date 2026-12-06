@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english33-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: how a spinning rotor sail turns a cross-wind into forward push — the spinning surface drags the air, the flow speeds up on one side and slows on the other, the airflow bends and the force acts at 90° to the wind — on China's six-rotor-sail Airbus parts Ro-Ro ship, which its builder says cuts main engine power 15–20% in ideal seas (delivered 4 Dec 2026)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}

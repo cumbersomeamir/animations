@@ -651,3 +651,13 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english32-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
 - Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
   Earlier outputs untouched.
+
+## Checkpoint 2026-12-06 — english-33 / batch 33 (topic + sources recorded; rendering on disk)
+- Start state: disk intact (checkout at remote tip a61e8ec; batch 32 complete); nothing rendering. Dependencies symlinked from episode 29.
+- Candidates: CSSC six-rotor-sail Ro-Ro ship for Airbus parts (Global Times 4 Dec 2026, CCTV citing CSSC) + NASA Glenn "Lift of a
+  Rotating Cylinder" → chosen; optical time reflection and humanoid-robot pricing rejected. Record context/48; SOURCES.md; log row in
+  context/11 (in progress).
+- Frame zero: A (ship's rotor towers) vs B (rotor from above, bent streamlines, sideways push), hook "SAILS THAT / SPIN?", 160-px grid → B
+  (focal contrast 15.1 vs 8.1, edge density 0.16 vs 0.18).
+- Script 83 words / 26.05 s (Whisper-exact). Cuts 1.45 · 5.39 · 8.07 · 12.79 · 16.85 · 20.27 · 25.91. Next: render, spike scan, build, QA, push.
+
