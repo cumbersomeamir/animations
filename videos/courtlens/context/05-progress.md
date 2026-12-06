@@ -13,8 +13,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
 - **Topic:** the proposed restaurant service-charge question repeats **episode 06** (already rejected as a repeat in
   batches 14 and 22). Replaced with a verified, unrelated topic in the same genre: BNSS 2023 s.173 (zero FIR). Record:
   `context/episodes/2026-12-06-english33-zero-fir-not-our-area.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
-  thumbnail are committed.
+- CHECKPOINT (before the full render, commit 07268da): sources, narration, audio lines, timeline, scene, notes and
+  the winning thumbnail were committed.
+- DELIVERED:
+  - `production/30s/2026-12-06-english-33/courtlens-30s-english33-01.mp4`
+    sha256 `4621e3fdc00187efed5e9870eb7eb84bf343650775d91efee17c8f85fb890a6c`
+  - `courtlens-30s-english33-01-thumbnail.png`
+    sha256 `e395df8539d73ba0ef45d58f19e3432728b7a200952609834ddaf36afaab9c7d`
+  - QA: `production/30s/2026-12-06-english-33/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-06-english-33/notes/LEGAL-SOURCES.md`)
 - **BNSS s.173(1)** (Gazette print, PRS copy):
@@ -46,7 +52,7 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
   - refused ✕ → envelope → red pillar post box → SP shield ✓ (POST TO THE SP)
   - "ZERO FIR, PLEASE." → an FIR comes out ✓ (RIGHT THERE)
   - unchanged CTA
-- **Narration:** about 25.0 s of speech; line 7 was rephrased after ASR heard "and your" as "in your". Mix gain 5.7 dB
+- **Narration:** 24.7 s of speech; line 7 was rephrased after ASR heard "and your" as "in your". Mix gain 5.7 dB
   (the test mix measured −15.8 LUFS at 5.9 dB).
 - **Stills fixes:**
   - the phone covered the POLICE sign (moved up and shrunk)
@@ -67,8 +73,27 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english33-01.mp4 ../courtlens-30s-english33-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.1 LUFS, true peak −2.3 dBFS; 8/8 lines at +3 ms; CTA 26.95–29.90 s.
+- ASR WER 0.013 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Hook y 294–554 (intended); regular captions y 305–450, with no ink at the band edge; y<280 clear (darkest 178).
+- Frame 0 vs thumbnail mean abs diff 1.55/255.
+- Render: 900/900 frames in one pass. Frame review found no defect needing a re-render.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **BNSS text:** taken from the PRS copy of the Gazette print; the eGazette, Legislative Department and India Code
+  were unreachable. The commencement notification number is from secondary sources; the 1 Jul 2024 date is from
+  Akashvani.
+- **Maharashtra 2026 bills:** assent not checked; they change only s.173(3)(i), which is not narrated.
+- **Service-charge appeal status:** search-level only, not verified on the Delhi HC site.
+- **Hook size:** the large hook is kept, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26 and 28 remain open.
+
 ### Next
-- Full render, QA, QA.md, delivery commit and push, attach the MP4 and thumbnail.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build33/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-05 (english-32, batch 32): "No bill under ₹200?": the GST small-sale exception and its limit
 

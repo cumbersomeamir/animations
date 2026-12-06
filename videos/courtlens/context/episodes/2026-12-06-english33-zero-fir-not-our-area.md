@@ -34,7 +34,7 @@ precedence. Batch 33 was authorised on 6 Dec in this continuation session.
 criminal law says: you can report a crime like theft at any police station, wherever it happened. They must write it
 down, and give you a free copy. Still refused? Send it in writing, by post, to the Superintendent of Police. Turned
 away? Ask for a zero FIR, right there. Follow Courtlens for everyday Indian law explained."
-(About 25.0 s of speech; the TTS input spells "F.I.R.". An earlier line 7, "…a zero F.I.R., and your free copy", was
+(24.7 s of speech; the TTS input spells "F.I.R.". An earlier line 7, "…a zero F.I.R., and your free copy", was
 heard as "in your free copy" and was rephrased.)
 
 ## Citations [VERIFIED; full text in production notes/LEGAL-SOURCES.md]
