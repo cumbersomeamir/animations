@@ -1,0 +1,89 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 27.256,
+  "words": 77,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Can power-plant ash become a brick?",
+      "start": 0.1,
+      "phonemes": "kæn pˈaʊɚplˈænt ˈæʃ bɪkˌʌm ɐ bɹˈɪk?",
+      "duration": 1.707,
+      "end": 1.807
+    },
+    {
+      "id": "L2",
+      "text": "In Bihar, one machine can press 18,000 fly ash bricks a day.",
+      "tts": "In Bihar, one machine can press eighteen thousand fly ash bricks a day.",
+      "start": 2.14,
+      "phonemes": "ɪn bᵻhˈɑːɹ, wˈʌn məʃˈiːn kæn pɹˈɛs ˈeɪtiːn θˈaʊzənd flˈaɪ ˈæʃ bɹˈɪks ɐ dˈeɪ.",
+      "duration": 4.233,
+      "end": 6.373
+    },
+    {
+      "id": "L3",
+      "text": "The ash is mixed with lime, gypsum, sand and cement.",
+      "start": 6.7,
+      "phonemes": "ðɪ ˈæʃ ɪz mˈɪkst wɪð lˈaɪm, dʒˈɪpsəm, sˈænd ænd sᵻmˈɛnt.",
+      "duration": 3.188,
+      "end": 9.888
+    },
+    {
+      "id": "L4",
+      "text": "The machine presses each brick; it cures without a kiln.",
+      "start": 10.22,
+      "phonemes": "ðə məʃˈiːn pɹˈɛsᵻz ˈiːtʃ bɹˈɪk; ɪt kjˈʊɹz wɪðˌaʊt ɐ kˈɪln.",
+      "duration": 3.136,
+      "end": 13.356
+    },
+    {
+      "id": "L5",
+      "text": "Builders near power plants were told to use ash products.",
+      "start": 13.68,
+      "phonemes": "bˈɪldɚz nˌɪɹ pˈaʊɚ plˈænts wɜː tˈoʊld tə jˈuːz ˈæʃ pɹˈɑːdʌkts.",
+      "duration": 3.099,
+      "end": 16.779
+    },
+    {
+      "id": "L6",
+      "text": "A government model: ₹110 lakh in sales a year.",
+      "tts": "A government model: a hundred and ten lakh rupees in sales a year.",
+      "start": 17.11,
+      "ph_sub": [
+        [
+          "lˈæk",
+          "lˈɑːk"
+        ]
+      ],
+      "phonemes": "ɐ ɡˈʌvɚnmənt mˈɑːdəl: ɐ hˈʌndɹɪd ænd tˈɛn lˈɑːk ɹˈuːpiːz ɪn sˈeɪlz ɐ jˈɪɹ.",
+      "duration": 4.052,
+      "end": 21.162
+    },
+    {
+      "id": "L7",
+      "text": "Costs take ₹107 lakh, leaving about ₹2.8 lakh profit in year one.",
+      "tts": "Costs take a hundred and seven lakh, leaving about two point eight lakh profit in year one.",
+      "start": 21.49,
+      "ph_sub": [
+        [
+          "lˈæk",
+          "lˈɑːk"
+        ]
+      ],
+      "phonemes": "kˈɔsts tˈeɪk ɐ hˈʌndɹɪd ænd sˈɛvən lˈɑːk, lˈiːvɪŋ ɐbˌaʊt tˈuː pˈɔɪnt ˈeɪt lˈɑːk pɹˈɑːfɪt ɪn jˈɪɹ wˌʌn.",
+      "duration": 5.356,
+      "end": 26.846
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

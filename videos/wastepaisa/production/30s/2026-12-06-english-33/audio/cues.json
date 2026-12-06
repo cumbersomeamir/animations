@@ -1,0 +1,49 @@
+{
+ "sfx_cues": [
+  [
+   1.49,
+   "brick lands on the new stack (short and low: it lands on \"brick\"; checked with ASR on the export)"
+  ],
+  [
+   1.92,
+   "to the Bihar press (after \"brick?\", before \"In Bihar\")"
+  ],
+  [
+   6.45,
+   "to the pan mixer (between lines)"
+  ],
+  [
+   9.97,
+   "press scene lands (between lines)"
+  ],
+  [
+   13.44,
+   "to the builders map (between lines)"
+  ],
+  [
+   16.86,
+   "government model card scene (between lines)"
+  ],
+  [
+   21.24,
+   "cost bar starts (between lines)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.83",
+  "input_tp": "-3.07",
+  "input_lra": "5.50",
+  "input_thresh": "-28.36",
+  "output_i": "-15.03",
+  "output_tp": "-1.50",
+  "output_lra": "5.30",
+  "output_thresh": "-25.56",
+  "normalization_type": "dynamic",
+  "target_offset": "0.03"
+ }
+}

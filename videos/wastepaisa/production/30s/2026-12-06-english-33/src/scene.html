@@ -1,0 +1,444 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-800-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+html,body{margin:0;background:#000} canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// WastePaisa english-33 episode 01 "Can power-plant ash become a brick?" (coal power-plant fly ash -> mixed with lime, gypsum, sand and cement -> pressed by a hydraulic machine -> water-cured, no kiln -> sold to builders near power plants; revenue vs costs vs profit from a government project model; English).
+// Accepted 'Scrap Shop X-ray' renderer copied from 2026-12-05-english-32/src/scene.html (round-02 lineage, with the english-27 caption auto-shrink),
+// kept as-is (point-cloud shop, camera grammar, mascot, caption panel and CTA layout). Captions centred at x 500 in y ~290-460.
+// New: two frame-zero candidates (A dark stage: a press ram coming down on a mould heaped with loose fly ash; B orange disc: a grey brick breaking out of a heap of fly ash; the winner is HERO_PICK),
+// fly ash brick, brick stack, ash heap, ash puff, particle streams, power plant, hydraulic brick press, pan mixer, ingredient sacks, struck-out kiln, sprinkler, building sites with a 300 km ring, sales and cost bars.
+// Every frame is a pure function of t.
+const W = 1080, H = 1920, BASE = '/production/30s/2026-12-06-english-33';
+const cv = document.getElementById('c'); const g = cv.getContext('2d');
+const C = { bg: '#07090b', dot: '233,241,242', cyan: '143,211,224', warm: '#f46d12', warmRGB: '244,109,18', cream: '#fef7ee', green: '#1a6535', ink: '#1d130e',
+  tin: '#c4c9cf', tinLight: '#dde1e5', tinDark: '#959ca4', copper: '#d9822b', copperDark: '#a85a1c', alu: '#cfd4da', aluDark: '#8f969e', glove: '#ee7a1e',
+  sheath: '#3a4048', panel: 'rgba(8,10,12,0.74)' };
+const timing = await (await fetch(`${BASE}/audio/narration/timing.json`)).json();
+const icon = new Image(); icon.src = '/assets/icon.png'; await icon.decode();
+await document.fonts.load('800 58px "Baloo 2"'); await document.fonts.load('700 30px "Baloo 2"');
+await document.fonts.load('800 62px "Baloo 2"', 'कबाड़ ₹'); await document.fonts.load('700 40px "Baloo 2"', 'कबाड़ ₹');
+if (!document.fonts.check('800 62px "Baloo 2"', 'कबाड़') || !document.fonts.check('700 40px "Baloo 2"', 'कबाड़')) throw new Error('Devanagari Baloo 2 face not loaded');
+
+// ---------- helpers ----------
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let r = Math.imul(a ^ (a >>> 15), 1 | a); r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r; return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; }
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const ease = (k) => k * k * (3 - 2 * k);
+const easeOut = (k) => 1 - Math.pow(1 - k, 3);
+const back = (k) => { const s = 1.6; return 1 + (s + 1) * Math.pow(k - 1, 3) + s * Math.pow(k - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function textC(s, x, y, size, col, weight = 800) { g.font = `${weight} ${size}px "Baloo 2"`; g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y); }
+function label(s, x, y, a, o = {}) { // short readable label on a dark chip, optional leader line to a point
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.font = `700 ${o.size || 32}px "Baloo 2"`; const w = g.measureText(s).width + 36, h = (o.size || 32) + 20;
+  if (o.to) { g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y); g.lineTo(o.to[0], o.to[1]); g.stroke(); g.beginPath(); g.arc(o.to[0], o.to[1], 7, 0, 7); g.fillStyle = o.warm ? C.warm : C.cream; g.fill(); }
+  rr(x - w / 2, y - h / 2, w, h, h / 2); g.fillStyle = o.warm ? C.warm : 'rgba(18,22,26,0.92)'; g.fill(); g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.35)'; g.lineWidth = 2; g.stroke();
+  g.fillStyle = o.warm ? '#1d130e' : C.cream; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y + 2); g.restore();
+}
+
+// ---------- point-cloud scrap shop (world space, seeded once, never re-randomised) ----------
+const PTS = [];
+function line3(a, b, step, warm = false, cyan = false) { const d = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]); const n = Math.max(2, Math.round(d / step));
+  for (let i = 0; i <= n; i++) { const u = i / n; PTS.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, warm ? 2 : cyan ? 1 : 0]); } }
+function box3(x0, y0, z0, x1, y1, z1, step, warm, cyan) { const P = [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]];
+  [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(([i, j]) => line3(P[i], P[j], step, warm, cyan)); }
+function coil3(cx, cy, z, r, step) { const n = Math.round(2 * Math.PI * r / step); for (let k = 0; k < 2; k++) for (let i = 0; i < n; i++) { const a = i / n * 6.283; PTS.push([cx + Math.cos(a) * (r - k * 0.05), cy + Math.sin(a) * (r - k * 0.05), z, 1]); } }
+(() => {
+  const S = 0.075;
+  for (let x = -4.5; x <= 4.5; x += 1.0) line3([x, 0, -1.5], [x, 0, -9], S * 1.4); // floor plan grid
+  for (let z = -1.5; z >= -9; z -= 1.0) line3([-4.5, 0, z], [4.5, 0, z], S * 1.4);
+  box3(-4.5, 0, -9, 4.5, 3.4, -9, S); // back wall outline
+  for (const side of [-1, 1]) { const xa = side * 1.7, xb = side * 4.2; // shelving units with scrap on them
+    for (const y of [0.05, 0.75, 1.45, 2.15, 2.85]) line3([Math.min(xa, xb), y, -7.6], [Math.max(xa, xb), y, -7.6], S), line3([Math.min(xa, xb), y, -6.9], [Math.max(xa, xb), y, -6.9], S);
+    for (const x of [xa, (xa + xb) / 2, xb]) line3([x, 0, -7.6], [x, 2.85, -7.6], S), line3([x, 0, -6.9], [x, 2.85, -6.9], S);
+    const r = rng(side > 0 ? 7 : 9);
+    for (const y of [0.05, 0.75, 1.45, 2.15]) for (let i = 0; i < 3; i++) { const x = Math.min(xa, xb) + 0.4 + i * 0.8 + r() * 0.2;
+      if (r() < 0.5) coil3(x, y + 0.28, -7.25, 0.24, S * 0.8); else box3(x - 0.25, y, -7.5, x + 0.25, y + 0.45, -7.0, S); } }
+  box3(-2.3, 0, -3.6, 2.3, 1.0, -2.6, S * 0.9); // the X-ray counter (warm top edge = the small accent)
+  line3([-2.3, 1.0, -2.6], [2.3, 1.0, -2.6], S * 0.5, true); line3([-2.3, 1.0, -3.6], [2.3, 1.0, -3.6], S * 0.5, true);
+  box3(-0.4, 3.0, -4.6, 0.4, 3.1, -4.2, S * 0.6, true); // hanging scan lamp
+})();
+const CAM = [[0, [0, 1.95, 3.6]], [1.98, [0, 1.6, 2.4]], [6.54, [0.2, 1.7, 2.6]], [10.06, [-0.25, 1.5, 2.0]], [13.52, [0.2, 1.85, 3.1]], [16.95, [0, 2.35, 3.7]], [21.33, [0.15, 2.0, 3.2]], [27.0, [0, 2.05, 5.0]], [30, [0, 2.05, 5.5]]]; // same moves, re-timed to this episode
+function camAt(t) { for (let i = 1; i < CAM.length; i++) if (t <= CAM[i][0]) { const [ta, a] = CAM[i - 1], [tb, b] = CAM[i]; const k = ease(clamp((t - ta) / (tb - ta))); return a.map((v, j) => lerp(v, b[j], k)); } return CAM[CAM.length - 1][1]; }
+function pointCloud(t, dim) {
+  const [cx, cy, cz] = camAt(t), f = 1050;
+  g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const vg = g.createRadialGradient(W / 2, H * 0.55, 100, W / 2, H * 0.55, 1200); vg.addColorStop(0, 'rgba(30,40,46,0.55)'); vg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  for (const [x, y, z, k] of PTS) {
+    const d = cz - z; if (d < 0.4) continue;
+    const sx = W / 2 + f * (x - cx) / d, sy = H * 0.56 - f * (y - cy) / d;
+    if (sx < -10 || sx > W + 10 || sy < -10 || sy > H + 10) continue;
+    const a = clamp(3.4 / d, 0.24, 0.85) * dim, r = clamp(4.2 / d + 0.9, 1.2, 2.7);
+    g.fillStyle = k === 2 ? `rgba(${C.warmRGB},${Math.min(1, a * 1.6)})` : k === 1 ? `rgba(${C.cyan},${a})` : `rgba(${C.dot},${a * 0.8})`;
+    g.beginPath(); g.arc(sx, sy, r, 0, 6.283); g.fill();
+  }
+}
+
+// ---------- the accepted simplified open-lid can mascot (cylinder, lid, two eyes, two arms) ----------
+function mascot(x, base, s, p) {
+  const bw = 170 * s, bh = 215 * s, X = x, Y = base - (p.hop || 0), top = Y - bh;
+  const shoulder = (side) => [X + side * bw / 2, top + bh * 0.56];
+  const hand = (side, a) => { const [sx, sy] = shoulder(side); return [sx + Math.cos(a[0]) * a[1] * s * side, sy + Math.sin(a[0]) * a[1] * s]; };
+  const arm = (side, a, white) => { const [sx, sy] = shoulder(side), [hx, hy] = hand(side, a); g.beginPath(); g.moveTo(sx, sy);
+    g.quadraticCurveTo(sx + side * 40 * s, (sy + hy) / 2 + 30 * s, hx, hy); g.strokeStyle = white ? '#fff6e8' : '#c47a42'; g.lineWidth = (white ? 24 : 11) * s; g.lineCap = 'round'; g.stroke();
+    g.beginPath(); g.arc(hx, hy, (white ? 25 : 17) * s, 0, 7); g.fillStyle = white ? '#fff6e8' : C.glove; g.fill(); };
+  const lidA = p.lid ?? -0.5;
+  const drawLid = (white) => { g.save(); g.translate(X - bw * 0.06, top - 4 * s); g.rotate(lidA); g.beginPath(); g.ellipse(0, -bw * 0.42, bw * 0.47 + (white ? 10 : 0), bw * 0.47 + (white ? 10 : 0), 0, 0, 7); g.fillStyle = white ? '#fff6e8' : C.tinLight; g.fill();
+    if (!white) { g.strokeStyle = C.tinDark; g.lineWidth = 6 * s; g.stroke(); } g.restore(); };
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 14 * s; g.shadowBlur = 24 * s;
+  drawLid(true); arm(-1, p.armR, true); arm(1, p.armL, true); rr(X - bw / 2 - 10 * s, top - 14 * s, bw + 20 * s, bh + 24 * s, 26 * s); g.fillStyle = '#fff6e8'; g.fill();
+  g.shadowColor = 'transparent'; drawLid(false);
+  rr(X - bw / 2, top, bw, bh, 18 * s); g.fillStyle = C.tin; g.fill();
+  g.fillStyle = C.tinLight; g.fillRect(X - bw / 2 + 12 * s, top + 6 * s, 22 * s, bh - 12 * s); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(X + bw / 2 - 30 * s, top + 6 * s, 22 * s, bh - 12 * s);
+  g.beginPath(); g.ellipse(X, top + 3 * s, bw / 2 - 4 * s, 13 * s, 0, 0, 7); g.fillStyle = C.tinDark; g.fill(); g.beginPath(); g.ellipse(X, top + 5 * s, bw / 2 - 16 * s, 8 * s, 0, 0, 7); g.fillStyle = '#5c6168'; g.fill();
+  const ly = top + bh * 0.52; g.fillStyle = C.cream; g.fillRect(X - bw / 2, ly, bw, bh * 0.34); g.fillStyle = C.warm; g.fillRect(X - bw / 2, ly, bw, 10 * s); g.fillStyle = C.green; g.fillRect(X - bw / 2, ly + bh * 0.34 - 7 * s, bw, 7 * s);
+  for (const side of [-1, 1]) { const ex = X + side * bw * 0.22, ey = top + bh * 0.3; g.beginPath(); g.ellipse(ex, ey, 27 * s, 30 * s, 0, 0, 7); g.fillStyle = '#fffaf0'; g.fill();
+    const [lx, lyy] = p.look || [0, 0]; g.beginPath(); g.arc(ex + lx * 9 * s, ey + lyy * 9 * s, 12 * s, 0, 7); g.fillStyle = C.ink; g.fill(); g.beginPath(); g.arc(ex + lx * 9 * s + 4 * s, ey + lyy * 9 * s - 5 * s, 3.5 * s, 0, 7); g.fillStyle = '#fff'; g.fill();
+    if (p.blink) { g.fillStyle = C.tin; g.fillRect(ex - 30 * s, ey - 32 * s, 60 * s, 62 * s * p.blink); }
+    if (p.stern) { g.strokeStyle = C.ink; g.lineWidth = 6 * s; g.beginPath(); g.moveTo(ex - 22 * s, ey - 38 * s - side * 6 * s); g.lineTo(ex + 22 * s, ey - 38 * s + side * 6 * s); g.stroke(); } }
+  arm(-1, p.armR, false); arm(1, p.armL, false);
+  g.restore();
+  return { hand: (side) => hand(side, side > 0 ? p.armL : p.armR) };
+}
+
+// ---------- shared props ----------
+function xrayClip(x0, y0, x1, y1, reveal, draw) { // draw() inside the part of the box the scan has passed, plus scan bar
+  if (reveal <= 0) return; const rx = x0 + (x1 - x0) * reveal; g.save(); g.beginPath(); g.rect(x0, y0, rx - x0, y1 - y0); g.clip(); draw(); g.restore();
+  if (reveal < 1) { g.fillStyle = 'rgba(143,211,224,0.35)'; g.fillRect(rx - 10, y0, 20, y1 - y0); g.fillStyle = 'rgba(200,240,250,0.95)'; g.fillRect(rx - 2, y0, 4, y1 - y0); }
+}
+function ticket(x, y, rot, title, value, a, w = 320) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(rot); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  rr(-w / 2, -96, w, 192, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -72, 9, 0, 7); g.fillStyle = '#07090b'; g.fill();
+  textC(title, 0, -26, 38, C.ink, 800); textC(value, 0, 40, 62, C.warm, 800); g.restore(); }
+function priceTag(x, y, line1, line2, a, sway = 0) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(sway); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; rr(-120, -60, 240, 120, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; textC(line1, 0, -20, 32, C.ink, 800); textC(line2, 0, 28, 50, C.warm, 800); g.restore(); }
+function stamp(x, y, text, k, rot = -0.12, size = 48) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 44;
+  rr(-w / 2, -size * 0.75, w, size * 1.5, 14); g.fillStyle = 'rgba(18,22,26,0.85)'; g.fill(); g.strokeStyle = C.warm; g.lineWidth = 5; g.stroke(); textC(text, 0, 4, size, C.warm, 800); g.restore(); }
+const fly = (x0, y0, x1, y1, k, arc = 120) => [lerp(x0, x1, k), lerp(y0, y1, k) - Math.sin(Math.PI * k) * arc];
+// ---------- fly-ash brick props (solid foreground objects): grey fly ash brick in an oblique 3/4 view with fine speckle, brick stack, ash heap with grain, ash puff and crumbs, particle streams, generic coal power plant, hydraulic brick press with mould and ram, pan mixer with turning rollers, ingredient sacks, fired clay-brick kiln (struck out), water sprinkler, building site with crane and rising wall, sales and cost bars ----------
+const TB = { body: '#141619', rub: '#1f2226', rubMid: '#2c3036', strip: ['#25282d', '#1d2024', '#2a2e33'], chrome: '#d9dee3', chromeLo: '#737b84', chromeHi: '#f7f9fb', brass: '#c9a24a', patch: '#e2562b', thread: '#f46d12', note: '#dfe6cf', card: '#f46d12', wood: '#7a5129', woodHi: '#9a6a3a' };
+function spot(x, y, r, a = 1) { // soft key light pooling behind the subject (depth + lighting)
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; const gr = g.createRadialGradient(x, y, 10, x, y, r); gr.addColorStop(0, 'rgba(255,236,214,0.16)'); gr.addColorStop(0.55, 'rgba(255,236,214,0.06)'); gr.addColorStop(1, 'rgba(255,236,214,0)');
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function shade(c, k) { const p = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return `rgb(${p.map((v) => Math.round(Math.min(255, v * k))).join(',')})`; }
+function mixc(a, b, k) { const p = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), q = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16)); return '#' + p.map((v, i) => Math.round(lerp(v, q[i], k)).toString(16).padStart(2, '0')).join(''); }
+function bez3(p0, p1, p2, p3, n = 48) { const P = []; for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u; P.push([v * v * v * p0[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * p3[0], v * v * v * p0[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * p3[1]]); } return P; }
+function dense(P, s = 4) { const O = [P[0]]; for (let i = 1; i < P.length; i++) { const [ax, ay] = P[i - 1], [bx, by] = P[i], d = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.round(d / s)); for (let j = 1; j <= n; j++) O.push([ax + (bx - ax) * j / n, ay + (by - ay) * j / n]); } return O; }
+function pathOf(P, close) { g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); if (close) g.closePath(); }
+function burst(x, y, k, r0 = 50) { if (k <= 0 || k >= 1) return; g.save(); g.globalAlpha *= 1 - k; g.strokeStyle = C.warm; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, r0 + k * 130, 0, 7); g.stroke();
+  for (let i = 0; i < 8; i++) { const an = i / 8 * 6.283 + 0.2, a0 = r0 + 30 + k * 70, a1 = a0 + 44; g.beginPath(); g.moveTo(x + Math.cos(an) * a0, y + Math.sin(an) * a0); g.lineTo(x + Math.cos(an) * a1, y + Math.sin(an) * a1); g.stroke(); } g.restore(); }
+function shopFront(x, base, s, o = {}) { /* small shop front: wall, sign, striped awning, window, door */
+  g.save(); g.globalAlpha *= o.a ?? 1; g.translate(x, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; rr(-170, -300, 340, 300, 10); g.fillStyle = o.col || '#34475a'; g.fill(); g.restore();
+  rr(-170, -300, 340, 46, 8); g.fillStyle = '#1f2b36'; g.fill(); if (o.sign) textC(o.sign, 0, -275, 30, C.cream, 800);
+  for (let i = 0; i < 7; i++) { const x0 = -185 + i * 52.86; g.beginPath(); g.moveTo(x0, -254); g.lineTo(x0 + 52.86, -254); g.lineTo(x0 + 52.86, -200); g.quadraticCurveTo(x0 + 26.4, -184, x0, -200); g.closePath(); g.fillStyle = i % 2 ? C.cream : C.warm; g.fill(); }
+  rr(-148, -172, 176, 132, 8); g.fillStyle = 'rgba(143,211,224,0.22)'; g.fill(); g.strokeStyle = 'rgba(254,247,238,0.5)'; g.lineWidth = 3; g.stroke();
+  if (o.bike) { g.strokeStyle = C.cream; g.lineWidth = 5; g.lineCap = 'round'; for (const cx of [-110, -22]) { g.beginPath(); g.arc(cx, -78, 25, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-110, -78); g.lineTo(-78, -118); g.lineTo(-36, -118); g.lineTo(-22, -78); g.moveTo(-78, -118); g.lineTo(-64, -78); g.lineTo(-36, -118); g.stroke(); }
+  rr(52, -172, 92, 172, 6); g.fillStyle = '#1a222b'; g.fill(); g.beginPath(); g.arc(126, -86, 5, 0, 7); g.fillStyle = TB.brass; g.fill();
+  g.restore(); }
+function scissors(x, y, s, open, ang) { /* blades point to local -x from the pivot; warm loop handles to +x */
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 6; g.shadowBlur = 10;
+  for (const sd of [-1, 1]) { g.save(); g.rotate(sd * open * 0.42); g.fillStyle = sd > 0 ? TB.chrome : TB.chromeHi; g.beginPath(); g.moveTo(8, -7); g.lineTo(-120, -1); g.lineTo(-120, 3); g.lineTo(8, 9); g.closePath(); g.fill(); g.strokeStyle = C.warm; g.lineWidth = 11; g.beginPath(); g.ellipse(44, sd * 20, 26, 15, 0, 0, 7); g.stroke(); g.restore(); }
+  g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, 0, 7, 0, 7); g.fillStyle = TB.chromeLo; g.fill(); g.restore(); }
+function washTub(TX, TY, k, t, inside) { if (k <= 0) return; g.save(); g.globalAlpha *= k;
+  g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, 7); g.fillStyle = '#2b3d4a'; g.fill();
+  if (inside) { g.save(); g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.clip(); inside(); g.restore(); }
+  g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.fillStyle = 'rgba(143,211,224,0.42)'; g.fill();
+  const R = rng(21), nb = inside ? 26 : 8; for (let i = 0; i < nb; i++) { const bx = TX + (R() - 0.5) * 320, by = TY - 6 - R() * 40 - ((t * 30 + R() * 40) % 30), br = 7 + R() * 12; g.beginPath(); g.arc(bx, by, br, 0, 7); g.fillStyle = 'rgba(250,252,255,0.75)'; g.fill(); g.strokeStyle = 'rgba(143,211,224,0.9)'; g.lineWidth = 2; g.stroke(); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 18; g.beginPath(); g.moveTo(TX - 190, TY); g.lineTo(TX + 190, TY); g.lineTo(TX + 148, TY + 175); g.lineTo(TX - 148, TY + 175); g.closePath();
+  const gr = g.createLinearGradient(TX - 190, 0, TX + 190, 0); gr.addColorStop(0, '#34495a'); gr.addColorStop(0.4, '#6b8ea8'); gr.addColorStop(1, '#2e4252'); g.fillStyle = gr; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 4; g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, Math.PI); g.stroke(); g.restore(); }
+function assumedTag(t, t0) { const k = back(prog(t, t0, t0 + 0.3)); if (k <= 0) return; g.save(); g.translate(260, 640); g.scale(k, k); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+function pill(text, x, y, k, size = 46, col = C.warm, ink = '#1d130e') { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 64; rr(-w / 2, -size, w, size * 2, size); g.fillStyle = col; g.fill(); textC(text, 0, 4, size, ink, 800); g.restore(); }
+function vignette(x, y) { g.save(); const vg = g.createRadialGradient(x, y, 220, x, y, 1150); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); g.restore(); }
+function halo(x, y, r, a = 0.32) { g.save(); const h = g.createRadialGradient(x, y, 40, x, y, r); h.addColorStop(0, `rgba(255,190,140,${a})`); h.addColorStop(0.6, `rgba(255,190,140,${a * 0.3})`); h.addColorStop(1, 'rgba(255,190,140,0)'); g.fillStyle = h; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function fitC(s, x, y, size, col, maxW = 990) { g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(s).width; textC(s, x, y, w > maxW ? Math.floor(size * maxW / w) : size, col, 800); }
+const FA = { a0: '#5e646b', a1: '#868c93', a2: '#a9aeb4', a3: '#c9cdd1', a4: '#e1e4e7', stHi: '#5a646e', stMid: '#3b434b', stLo: '#1a1f24', lime: '#efece2', gyp: '#dccfb8', sand: '#d2a865', cem: '#8f9499' };
+function quad(P) { g.beginPath(); g.moveTo(P[0][0], P[0][1]); for (let i = 1; i < P.length; i++) g.lineTo(P[i][0], P[i][1]); g.closePath(); }
+function brick(x, y, w, o = {}) { /* grey fly ash brick (230 x 110 x 75 mm) in an oblique 3/4 view; (x, y) = centre of the front face; o.ang, o.green (fresh, damp), o.wet (water sheen), o.glow (warm rim), o.seed (speckle) */
+  const h = w * 75 / 230, dx = w * 0.26, dy = -w * 0.2, x0 = -w / 2, y0 = -h / 2, col = (c) => (o.green ? shade(c, 0.84) : c);
+  const OUT = [[x0, y0], [x0 + dx, y0 + dy], [-x0 + dx, y0 + dy], [-x0 + dx, -y0 + dy], [-x0, -y0], [x0, -y0]];
+  g.save(); g.translate(x, y); if (o.ang) g.rotate(o.ang); if (o.a != null) g.globalAlpha *= o.a;
+  if (o.shadow !== false) { g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = w * 0.12; g.shadowOffsetY = w * 0.06; quad(OUT); g.fillStyle = FA.a1; g.fill(); g.restore(); }
+  quad([[x0, y0], [x0 + dx, y0 + dy], [-x0 + dx, y0 + dy], [-x0, y0]]); g.fillStyle = col(FA.a4); g.fill();
+  quad([[-x0, y0], [-x0 + dx, y0 + dy], [-x0 + dx, -y0 + dy], [-x0, -y0]]); g.fillStyle = col(FA.a1); g.fill();
+  const fg = g.createLinearGradient(0, y0, 0, -y0); fg.addColorStop(0, col(FA.a3)); fg.addColorStop(1, col(FA.a2)); g.fillStyle = fg; g.fillRect(x0, y0, w, h);
+  const r = rng(o.seed || 11); g.fillStyle = 'rgba(40,44,48,0.3)'; for (let i = 0; i < 46; i++) { const s = 0.8 + r() * w * 0.007; g.fillRect(x0 + r() * w, y0 + r() * h, s, s); }
+  g.fillStyle = 'rgba(255,255,255,0.25)'; for (let i = 0; i < 20; i++) g.fillRect(x0 + r() * w, y0 + r() * h, 1.4, 1.4);
+  g.lineJoin = 'round'; g.strokeStyle = 'rgba(20,24,28,0.5)'; g.lineWidth = Math.max(1, w * 0.008); quad(OUT); g.stroke();
+  g.beginPath(); g.moveTo(x0, y0); g.lineTo(-x0, y0); g.lineTo(-x0, -y0); g.moveTo(-x0, y0); g.lineTo(-x0 + dx, y0 + dy); g.strokeStyle = 'rgba(255,255,255,0.4)'; g.stroke();
+  if (o.wet) { g.save(); g.globalAlpha *= o.wet; const wg = g.createLinearGradient(x0, y0, -x0, -y0); wg.addColorStop(0, 'rgba(143,211,224,0.05)'); wg.addColorStop(0.5, 'rgba(190,235,245,0.4)'); wg.addColorStop(1, 'rgba(143,211,224,0.05)'); g.fillStyle = wg; g.fillRect(x0, y0, w, h); g.restore(); }
+  if (o.glow) { g.globalAlpha *= o.glow; g.strokeStyle = C.warm; g.lineWidth = Math.max(3, w * 0.022); quad(OUT); g.stroke(); }
+  g.restore(); }
+function brickStack(x, base, cols, rows, w, o = {}) { /* bricks stacked in rows from the bottom; o.n = how many are placed so far */
+  const h = w * 75 / 230, gap = w * 0.04, n = o.n ?? cols * rows; let i = 0;
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { if (i >= n) return; brick(x + (c - (cols - 1) / 2) * (w + gap), base - h / 2 - r * (h + gap), w, { seed: 100 + i, shadow: r === 0, wet: o.wet, green: o.green }); i++; } }
+function slot(x, base, cols, w, i) { const h = w * 75 / 230, gap = w * 0.04, c = i % cols, r = Math.floor(i / cols); return [x + (c - (cols - 1) / 2) * (w + gap), base - h / 2 - r * (h + gap)]; }
+function ashHeap(cx, base, w, h, o = {}) { /* mound of fine grey fly ash with grain and a soft top light; o.t lifts a few fine motes off the crest */
+  if (h <= 1) return; const P = bez3([cx - w / 2, base], [cx - w * 0.3, base - h * 0.5], [cx - w * 0.2, base - h], [cx, base - h]).concat(bez3([cx, base - h], [cx + w * 0.2, base - h], [cx + w * 0.3, base - h * 0.5], [cx + w / 2, base]));
+  g.save(); if (o.a != null) g.globalAlpha *= o.a; g.save(); g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowBlur = 30; g.shadowOffsetY = 10; pathOf(P, true);
+  const hg = g.createLinearGradient(cx - w * 0.3, base - h, cx + w * 0.3, base); hg.addColorStop(0, FA.a4); hg.addColorStop(0.5, FA.a2); hg.addColorStop(1, FA.a0); g.fillStyle = hg; g.fill(); g.restore();
+  g.save(); pathOf(P, true); g.clip(); const r = rng(o.seed || 5); for (let i = 0; i < 240; i++) { const s = 1 + r() * 2.4; g.fillStyle = r() < 0.5 ? 'rgba(40,44,48,0.35)' : 'rgba(245,247,249,0.4)'; g.fillRect(cx - w / 2 + r() * w, base - r() * h * 1.05, s, s); } g.restore();
+  if (o.t != null) { const r2 = rng(9); for (let i = 0; i < 12; i++) { const sp = 0.35 + r2() * 0.4, off = r2(), ox = (r2() - 0.5) * w * 0.4, ph = (o.t * sp + off) % 1; g.beginPath(); g.arc(cx + ox + ph * 50, base - h - ph * 110, 3 + ph * 7, 0, 7); g.fillStyle = `rgba(214,218,222,${0.5 * (1 - ph)})`; g.fill(); } }
+  g.restore(); }
+function puff(x, y, k, n = 16, spread = 240, seed = 3) { /* ash squeezed out sideways under the ram */
+  if (k <= 0 || k >= 1) return; const r = rng(seed), e = easeOut(k); g.save();
+  for (let i = 0; i < n; i++) { const dir = i % 2 ? 1 : -1, d = 30 + r() * spread, rise = 10 + r() * 70, rad = 8 + r() * 16; g.beginPath(); g.arc(x + dir * d * e, y - rise * e, rad * (0.6 + e), 0, 7); g.fillStyle = `rgba(205,209,213,${0.65 * (1 - k)})`; g.fill(); }
+  g.restore(); }
+function crumbs(x, y, k, w, seed = 21) { if (k <= 0 || k >= 1) return; const r = rng(seed); g.save(); for (let i = 0; i < 12; i++) { const px = x + (r() - 0.5) * w, vy = 300 + r() * 500, s = 3 + r() * 5; g.fillStyle = `rgba(190,195,200,${0.9 * (1 - k)})`; g.fillRect(px, y + vy * k * k * 0.8 + r() * 10, s, s); } g.restore(); }
+function stream(x0, y0, x1, y1, t, t0, t1, col, arc = 120, n = 18, size = 7) { /* particles flowing along an arc while [t0, t1] is active */
+  for (let i = 0; i < n; i++) { const st = t0 + (i / n) * (t1 - t0), u = (t - st) / 0.32; if (u <= 0 || u >= 1) continue; const [x, y] = fly(x0, y0, x1, y1, u, arc); g.beginPath(); g.arc(x + Math.sin(i * 7.3) * 8, y + Math.cos(i * 3.1) * 5, size * (0.7 + (i % 3) * 0.25), 0, 7); g.fillStyle = col; g.fill(); } }
+function powerPlant(x, base, s, t, o = {}) { /* generic coal power plant: hyperbolic cooling tower, chimney with warm bands, turbine hall, steam */
+  g.save(); if (o.a != null) g.globalAlpha *= o.a; g.translate(x, base); g.scale(s, s);
+  for (let i = 0; i < 6; i++) { const ph = (t * 0.32 + i / 6) % 1; g.beginPath(); g.arc(-10 + ph * 70 + Math.sin(i * 2) * 20, -330 - ph * 250, 40 + ph * 70, 0, 7); g.fillStyle = `rgba(240,244,247,${0.4 * (1 - ph)})`; g.fill(); }
+  for (let i = 0; i < 4; i++) { const ph = (t * 0.4 + i / 4) % 1; g.beginPath(); g.arc(197 + ph * 50, -455 - ph * 150, 16 + ph * 32, 0, 7); g.fillStyle = `rgba(200,206,212,${0.34 * (1 - ph)})`; g.fill(); }
+  const T = bez3([-150, 0], [-95, -150], [-95, -230], [-115, -320]).concat(bez3([115, -320], [95, -230], [95, -150], [150, 0]));
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 24; pathOf(T, true); const tg = g.createLinearGradient(-150, 0, 150, 0); tg.addColorStop(0, '#959ca3'); tg.addColorStop(0.42, '#d7dbdf'); tg.addColorStop(1, '#666d74'); g.fillStyle = tg; g.fill(); g.restore();
+  g.beginPath(); g.ellipse(0, -320, 115, 16, 0, 0, 7); g.fillStyle = '#41474e'; g.fill();
+  rr(170, -440, 54, 440, 6); const cg = g.createLinearGradient(170, 0, 224, 0); cg.addColorStop(0, '#8d949b'); cg.addColorStop(0.5, '#c8cdd2'); cg.addColorStop(1, '#636a71'); g.fillStyle = cg; g.fill(); g.fillStyle = C.warm; g.fillRect(170, -420, 54, 24); g.fillRect(170, -362, 54, 12);
+  rr(-260, -130, 130, 130, 4); g.fillStyle = '#48505a'; g.fill(); g.fillStyle = 'rgba(255,214,150,0.65)'; for (let i = 0; i < 3; i++) g.fillRect(-244 + i * 38, -104, 22, 26);
+  g.restore(); }
+const PR = { tw: 480, colX: 205, mW: 300, mH: 120, beamY: -700 };
+function steel(x, y, w, h, r = 6) { rr(x, y, w, h, r); const sg = g.createLinearGradient(x, 0, x + w, 0); sg.addColorStop(0, FA.stHi); sg.addColorStop(0.5, FA.stMid); sg.addColorStop(1, FA.stLo); g.fillStyle = sg; g.fill(); }
+function pressRig(cx, base, s, o = {}) { /* hydraulic brick press: table, steel mould, two chrome columns, top beam, cylinder with warm hoses, ram plate; o.ram 0 (up) .. 1 (pressed); o.heap loose ash heaped on the mould 0..1; o.brick a pressed brick rising out of the mould 0..1; o.speed motion lines */
+  const ram = clamp(o.ram ?? 0), mt = -70 - PR.mH, rb = lerp(mt - 300, mt + 22, ram);
+  g.save(); g.translate(cx, base); g.scale(s, s); if (o.a != null) g.globalAlpha *= o.a;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 40; g.shadowOffsetY = 16; steel(-PR.tw / 2, -70, PR.tw, 70, 8); g.restore();
+  steel(-PR.tw / 2 + 20, 0, 44, 28, 4); steel(PR.tw / 2 - 64, 0, 44, 28, 4);
+  for (const sx of [-1, 1]) { const x = sx * PR.colX, cg = g.createLinearGradient(x - 16, 0, x + 16, 0); cg.addColorStop(0, '#e6ebef'); cg.addColorStop(0.5, '#9ca4ac'); cg.addColorStop(1, '#58606a'); g.fillStyle = cg; g.fillRect(x - 16, PR.beamY, 32, -70 - PR.beamY); }
+  steel(-72, PR.beamY - 110, 144, 120, 12); g.strokeStyle = C.warm; g.lineWidth = 9; g.lineCap = 'round';
+  g.beginPath(); g.moveTo(72, PR.beamY - 80); g.bezierCurveTo(150, PR.beamY - 90, 190, PR.beamY - 160, 270, PR.beamY - 120); g.stroke(); g.beginPath(); g.moveTo(72, PR.beamY - 40); g.bezierCurveTo(140, PR.beamY - 40, 200, PR.beamY - 70, 270, PR.beamY - 60); g.stroke();
+  steel(-PR.tw / 2 - 10, PR.beamY, PR.tw + 20, 74, 10);
+  const rg = g.createLinearGradient(-20, 0, 20, 0); rg.addColorStop(0, '#f3f6f8'); rg.addColorStop(0.5, '#aab2b9'); rg.addColorStop(1, '#69717a'); g.fillStyle = rg; g.fillRect(-20, PR.beamY + 74, 40, rb - 60 - (PR.beamY + 74));
+  if (o.speed > 0) { g.save(); g.strokeStyle = `rgba(254,247,238,${0.55 * o.speed})`; g.lineCap = 'round'; for (const [ox, len, lw] of [[-100, 80, 6], [-40, 120, 8], [40, 120, 8], [100, 80, 6]]) { g.lineWidth = lw; g.beginPath(); g.moveTo(ox, rb - 90 - len); g.lineTo(ox, rb - 90); g.stroke(); } g.restore(); }
+  const hh = Math.min(115 * clamp(o.heap ?? 0), Math.max(0, mt - rb)); if (hh > 2) ashHeapLocal(0, mt + 4, 270, hh);
+  if (o.brick != null) brick(0, lerp(mt + 70, mt - 52, clamp(o.brick)), 230, { seed: 31, shadow: false, green: true });
+  steel(-138, rb - 60, 276, 60, 6); g.fillStyle = C.warm; g.fillRect(-138, rb - 60, 276, 8);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.4)'; g.shadowBlur = 16; steel(-PR.mW / 2, mt, PR.mW, PR.mH, 6); g.restore();
+  g.fillStyle = 'rgba(255,255,255,0.18)'; g.fillRect(-PR.mW / 2 + 8, mt + 6, PR.mW - 16, 4); g.fillStyle = '#12161a'; for (const bx of [-110, 110]) { g.beginPath(); g.arc(bx, mt + 60, 9, 0, 7); g.fill(); }
+  g.restore(); }
+function ashHeapLocal(cx, base, w, h) { const P = bez3([cx - w / 2, base], [cx - w * 0.32, base - h * 0.6], [cx - w * 0.2, base - h], [cx, base - h]).concat(bez3([cx, base - h], [cx + w * 0.2, base - h], [cx + w * 0.32, base - h * 0.6], [cx + w / 2, base]));
+  pathOf(P, true); const hg = g.createLinearGradient(0, base - h, 0, base); hg.addColorStop(0, FA.a4); hg.addColorStop(1, FA.a1); g.fillStyle = hg; g.fill();
+  g.save(); pathOf(P, true); g.clip(); const r = rng(17); for (let i = 0; i < 90; i++) { const s = 1 + r() * 2.2; g.fillStyle = r() < 0.5 ? 'rgba(40,44,48,0.35)' : 'rgba(250,250,250,0.4)'; g.fillRect(cx - w / 2 + r() * w, base - r() * h, s, s); } g.restore(); }
+function panMixer(cx, cy, s, t, o = {}) { /* steel pan mixer seen from the front-top: drum, contents, two turning rollers, legs */
+  const rx = 290 * s, ry = 100 * s, dep = 120 * s; g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  g.fillStyle = FA.stLo; for (const lx of [-0.75, 0.75]) g.fillRect(cx + lx * rx - 14 * s, cy + dep, 28 * s, 150 * s); steel(cx - 90 * s, cy + dep + 40 * s, 180 * s, 90 * s, 8);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 30; g.shadowOffsetY = 12; g.beginPath(); g.moveTo(cx - rx, cy); g.lineTo(cx - rx, cy + dep); g.ellipse(cx, cy + dep, rx, ry, 0, Math.PI, 0, true); g.lineTo(cx + rx, cy); g.ellipse(cx, cy, rx, ry, 0, 0, Math.PI, false); g.closePath();
+  const dg = g.createLinearGradient(cx - rx, 0, cx + rx, 0); dg.addColorStop(0, '#5a646e'); dg.addColorStop(0.35, '#9aa3ab'); dg.addColorStop(1, '#2a3036'); g.fillStyle = dg; g.fill(); g.restore();
+  g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, 0, 7); g.fillStyle = '#14181c'; g.fill();
+  const f = clamp(o.fill ?? 0); if (f > 0) { g.save(); g.beginPath(); g.ellipse(cx, cy + 10 * s, rx * 0.93, ry * 0.86, 0, 0, 7); g.clip(); g.globalAlpha *= clamp(f * 1.6); g.fillStyle = o.col || FA.a2; g.fillRect(cx - rx, cy - ry, 2 * rx, 2 * ry + 20); const r = rng(41); for (let i = 0; i < 140; i++) { const sz = 1 + r() * 2.5; g.fillStyle = r() < 0.5 ? 'rgba(30,34,38,0.3)' : 'rgba(255,255,255,0.32)'; const a = r() * 6.283 + t * 1.6 * (r() < 0.5 ? 1 : 0.6), rr_ = Math.sqrt(r()); g.fillRect(cx + Math.cos(a) * rx * 0.9 * rr_, cy + 10 * s + Math.sin(a) * ry * 0.8 * rr_, sz, sz); } g.restore(); }
+  const th = t * 2.4, R = [th, th + Math.PI].map((a) => [a, Math.sin(a)]).sort((p, q) => p[1] - q[1]);
+  g.fillStyle = '#20262c'; g.beginPath(); g.arc(cx, cy, 16 * s, 0, 7); g.fill();
+  for (const [a] of R) { const px = cx + Math.cos(a) * rx * 0.48, py = cy + Math.sin(a) * ry * 0.48; g.strokeStyle = '#2a3036'; g.lineWidth = 10 * s; g.beginPath(); g.moveTo(cx, cy); g.lineTo(px, py); g.stroke();
+    g.save(); g.translate(px, py); g.rotate(a * 0.08); rr(-62 * s, -26 * s, 124 * s, 52 * s, 24 * s); const wg = g.createLinearGradient(0, -26 * s, 0, 26 * s); wg.addColorStop(0, '#b7bfc6'); wg.addColorStop(0.5, '#5c656e'); wg.addColorStop(1, '#262c32'); g.fillStyle = wg; g.fill(); g.restore(); }
+  g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, 0, Math.PI, false); g.strokeStyle = '#c3cad0'; g.lineWidth = 6 * s; g.stroke(); g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, Math.PI, 2 * Math.PI, false); g.strokeStyle = '#6c757e'; g.lineWidth = 4 * s; g.stroke();
+  g.restore(); }
+function sack(x, y, s, name, col, tilt = 0) { g.save(); g.translate(x, y); g.rotate(tilt); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 16; g.shadowOffsetY = 8; g.beginPath(); g.moveTo(-70, -66); g.quadraticCurveTo(0, -80, 70, -66); g.quadraticCurveTo(86, 10, 74, 80); g.quadraticCurveTo(0, 94, -74, 80); g.quadraticCurveTo(-86, 10, -70, -66); g.closePath(); g.fillStyle = col; g.fill(); g.restore();
+  g.beginPath(); g.moveTo(-70, -66); g.lineTo(-36, -98); g.lineTo(36, -98); g.lineTo(70, -66); g.closePath(); g.fillStyle = shade(col, 0.82); g.fill(); g.fillStyle = shade(col, 0.6); g.fillRect(-40, -84, 80, 10);
+  g.strokeStyle = 'rgba(0,0,0,0.12)'; g.lineWidth = 3; g.beginPath(); g.moveTo(-40, -50); g.quadraticCurveTo(-30, 10, -46, 70); g.moveTo(44, -50); g.quadraticCurveTo(34, 10, 48, 70); g.stroke();
+  rr(-68, -6, 136, 46, 10); g.fillStyle = 'rgba(18,22,26,0.88)'; g.fill(); textC(name, 0, 18, name.length > 5 ? 24 : 28, C.cream, 800);
+  g.restore(); }
+function kiln(x, base, s, t, cross = 0) { /* fired clay-brick kiln (for contrast): red brick body, glowing arch, chimney smoke, flames; o.cross strikes it out */
+  g.save(); g.translate(x, base); g.scale(s, s);
+  for (let i = 0; i < 4; i++) { const ph = (t * 0.45 + i / 4) % 1; g.beginPath(); g.arc(92 + ph * 40, -270 - ph * 150, 18 + ph * 30, 0, 7); g.fillStyle = `rgba(120,120,124,${0.4 * (1 - ph)})`; g.fill(); }
+  rr(72, -270, 40, 140, 4); g.fillStyle = '#7a3420'; g.fill();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 20; g.beginPath(); g.moveTo(-150, 0); g.lineTo(-112, -150); g.lineTo(112, -150); g.lineTo(150, 0); g.closePath(); g.fillStyle = '#93402a'; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(0,0,0,0.3)'; g.lineWidth = 3; for (let y = -30, i = 0; y > -150; y -= 30, i++) { const hw = 150 - (-y) * 38 / 150; g.beginPath(); g.moveTo(-hw, y); g.lineTo(hw, y); g.stroke(); for (let x = -hw + (i % 2) * 22; x < hw; x += 44) { g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 30); g.stroke(); } }
+  const fl = 0.85 + Math.sin(t * 17) * 0.15; g.beginPath(); g.arc(0, 0, 54, Math.PI, 0); g.closePath(); const ag = g.createRadialGradient(0, -10, 4, 0, -10, 60); ag.addColorStop(0, '#fff1b8'); ag.addColorStop(0.5, '#ffb347'); ag.addColorStop(1, '#e2561b'); g.fillStyle = ag; g.globalAlpha *= fl; g.fill(); g.globalAlpha /= fl;
+  for (let i = -1; i <= 1; i++) { const hgt = 60 + Math.sin(t * 13 + i * 2) * 14; g.beginPath(); g.moveTo(i * 60 - 22, -150); g.quadraticCurveTo(i * 60 - 18, -150 - hgt * 0.6, i * 60, -150 - hgt); g.quadraticCurveTo(i * 60 + 18, -150 - hgt * 0.6, i * 60 + 22, -150); g.closePath(); g.fillStyle = 'rgba(255,170,60,0.9)'; g.fill(); }
+  if (cross > 0) { g.save(); g.lineCap = 'round'; for (const [P, k] of [[[[-185, -250], [185, 40]], clamp(cross * 2)], [[[185, -250], [-185, 40]], clamp(cross * 2 - 1)]]) { if (k <= 0) continue; const [a, b] = P, e = [lerp(a[0], b[0], k), lerp(a[1], b[1], k)]; g.strokeStyle = 'rgba(0,0,0,0.6)'; g.lineWidth = 30; g.beginPath(); g.moveTo(...a); g.lineTo(...e); g.stroke(); g.strokeStyle = C.cream; g.lineWidth = 20; g.beginPath(); g.moveTo(...a); g.lineTo(...e); g.stroke(); } g.restore(); }
+  g.restore(); }
+function sprinkler(x0, x1, y, t, k) { /* water pipe with nozzles and falling drops (water curing) */
+  if (k <= 0) return; g.save(); g.globalAlpha *= clamp(k * 3); g.fillStyle = '#4a7f93'; rr(x0, y - 9, x1 - x0, 18, 9); g.fill(); g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(x0 + 8, y - 6, x1 - x0 - 16, 4);
+  const n = 6; for (let i = 0; i < n; i++) { const nx = lerp(x0 + 30, x1 - 30, i / (n - 1)); g.fillStyle = '#36606f'; g.fillRect(nx - 7, y + 6, 14, 14);
+    for (let j = 0; j < 5; j++) { const ph = (t * 1.6 + j / 5 + i * 0.37) % 1, dx = (j - 2) * 16 * ph; g.fillStyle = `rgba(160,220,236,${0.85 * (1 - ph * 0.6) * k})`; g.beginPath(); g.ellipse(nx + dx, y + 26 + ph * 210, 4, 9, 0, 0, 7); g.fill(); } }
+  g.restore(); }
+function site(x, base, s, wallK, o = {}) { /* building site: tower crane + a grey brick wall that rises course by course */
+  g.save(); if (o.a != null) g.globalAlpha *= o.a; g.translate(x, base); g.scale(s, s);
+  g.strokeStyle = '#e9b949'; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.moveTo(70, 0); g.lineTo(70, -330); g.moveTo(100, 0); g.lineTo(100, -330); for (let y = 0; y > -330; y -= 30) { g.moveTo(70, y); g.lineTo(100, y - 30); } g.moveTo(-90, -330); g.lineTo(230, -330); g.moveTo(-90, -310); g.lineTo(230, -310); g.moveTo(85, -380); g.lineTo(-90, -330); g.moveTo(85, -380); g.lineTo(230, -330); g.stroke();
+  g.fillStyle = '#5b636b'; g.fillRect(-110, -342, 40, 44); g.strokeStyle = 'rgba(254,247,238,0.7)'; g.lineWidth = 2; g.beginPath(); g.moveTo(190, -310); g.lineTo(190, -230); g.stroke();
+  const courses = 6, bw = 46, bh = 15, cols = 5; for (let c = 0; c < courses; c++) { const k = clamp(wallK * courses - c); if (k <= 0) break; const nb = Math.ceil(k * cols - 1e-6); for (let i = 0; i < nb; i++) { const bx = -150 + (c % 2 ? bw / 2 : 0) + i * (bw + 3), by = -bh - c * (bh + 3); g.fillStyle = (i + c) % 3 ? FA.a3 : FA.a2; g.fillRect(bx, by, bw, bh); g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(bx, by, bw, 3); } }
+  g.fillStyle = 'rgba(254,247,238,0.35)'; g.fillRect(-170, 0, 300, 4);
+  g.restore(); }
+function sumBar(x, w, bot, val, px, rise, col) { const hh = val * px * rise; if (hh <= 0) return; g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(x, bot - hh, w, hh, 10); g.fillStyle = col; g.fill(); g.restore(); }
+
+// ---------- frame-zero worlds (two visually distinct candidates; the winner is HERO_PICK) ----------
+const HZ = { slam: 0.28 };
+function heroA(t) { // CANDIDATE A (dark stage, press poised): a hydraulic press ram coming down on a mould heaped with loose grey fly ash; it slams, the ash is squeezed into a brick that rises out and pops forward
+  const sh = t > HZ.slam && t < HZ.slam + 0.2 ? Math.sin((t - HZ.slam) * 90) * 9 * (1 - (t - HZ.slam) / 0.2) : 0;
+  g.save(); g.translate(sh, 0); vignette(540, 1250); halo(540, 1300, 760, 0.42);
+  const ram = t < HZ.slam ? lerp(0.32, 1, Math.pow(prog(t, 0, HZ.slam), 2)) : t < 0.5 ? 1 : 1 - ease(prog(t, 0.5, 0.82));
+  const bk = ease(prog(t, 0.78, 1.02)), pop = prog(t, 1.02, 1.42), cx = 540, base = 1660, s = 1.15, mt = base + (-70 - PR.mH) * s;
+  pressRig(cx, base, s, { ram, heap: t < HZ.slam ? 1 : 0, brick: t >= HZ.slam && pop <= 0 ? bk : null, speed: t < HZ.slam ? 1 - prog(t, 0.1, HZ.slam) : 0 });
+  puff(cx, mt - 6, prog(t, HZ.slam, HZ.slam + 0.6), 18, 300, 4); burst(cx, mt - 40, prog(t, HZ.slam, HZ.slam + 0.45), 90);
+  if (pop > 0) { const k = easeOut(pop), dt = t - 1.42, b = dt > 0 ? -16 * Math.abs(Math.sin(Math.min(Math.PI, dt * 10))) * Math.exp(-dt * 5) : 0, [x, y] = fly(cx, mt - 52 * s, 540, 1210, k, 150);
+    brick(x, y + b, lerp(230 * s, 440, k), { seed: 31, green: pop < 1, glow: prog(t, 1.4, 1.55) * (1 - prog(t, 1.7, 1.95)) }); }
+  g.restore(); }
+function heroB(t) { // CANDIDATE B (bold orange-disc macro): a heap of grey fly ash on a vivid orange disc with one crisp grey brick breaking out of it; the brick lifts free, the heap turns into a neat stack of bricks and the first brick lands on top
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 70; const dg = g.createRadialGradient(470, 1120, 60, 540, 1220, 480); dg.addColorStop(0, '#ff9a4d'); dg.addColorStop(0.7, '#f46d12'); dg.addColorStop(1, '#d8550a'); g.beginPath(); g.arc(540, 1220, 480, 0, 7); g.fillStyle = dg; g.fill(); g.restore();
+  const lift = ease(prog(t, 0.1, 0.62)), conv = ease(prog(t, 0.62, 1.2)), fall = prog(t, 1.22, 1.48), base = 1540, sw = 190;
+  brickStack(540, base, 3, 2, sw, { n: Math.floor(conv * 6.99) });
+  const restY = slot(540, base, 3, sw, 3)[1] - sw * 75 / 230 / 2 - 6 - 300 * 75 / 230 / 2 - sw * 0.2 * 0.5;
+  let bx = lerp(585, 540, lift), by = lerp(1290, 965, lift), ang = lerp(-0.5, 0, lift), w = lerp(400, 300, lift);
+  if (fall > 0) { const dt = t - 1.48, b = dt > 0 ? -18 * Math.abs(Math.sin(Math.min(Math.PI, dt * 11))) * Math.exp(-dt * 6) : 0; by = (fall < 1 ? lerp(965, restY, fall * fall) : restY) + b; }
+  brick(bx, by, w, { seed: 7, ang, glow: prog(t, 1.48, 1.6) * (1 - prog(t, 1.75, 1.95)) });
+  crumbs(bx, by + 40, prog(t, 0.15, 0.9), w * 0.8);
+  ashHeap(540, base, lerp(720, 600, conv), lerp(300, 0, conv) , { t, a: 1 - prog(t, 1.05, 1.22) });
+  burst(540, restY, prog(t, 1.48, 1.9), 80);
+  g.restore(); }
+const HEROES = { A: heroA, B: heroB }; let HERO_PICK = 'B';
+function hero(t) { (HEROES[window.__heroPick || HERO_PICK])(t); }
+
+// ---------- scenes ----------
+function sHook(t, a) { g.save(); g.globalAlpha = a; hero(t); g.restore(); } // 0 - 1.98: thumbnail promise paid off (see HERO_PICK)
+function card(x, y, k, w, h, l1, l2, s1 = 56, s2 = 30, l3 = null) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-w / 2, -h / 2, w, h, 26); g.fillStyle = C.cream; g.fill(); g.restore();
+  if (l3) { textC(l1, 0, -h / 2 + 40, s2, C.green, 800); textC(l2, 0, 4, s1, C.ink, 800); textC(l3, 0, h / 2 - 38, s2 - 2, C.ink, 700); } else { textC(l1, 0, -20, s1, C.ink, 800); textC(l2, 0, 38, s2, C.green, 800); } g.restore(); }
+function source(s, y, a) { textC(s, 540, y, 28, `rgba(254,247,238,${0.8 * a})`, 700); }
+function sMachine(t, a) { // 1.98 - 6.54: in Bihar, one machine can press 18,000 fly ash bricks a day (Development Alternatives 'Stories of Change': Indus Fly Ash Bricks, Supaul, Bihar, 'one machine with a capacity to manufacture 18,000 bricks per day')
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  card(540, 680, back(prog(t, 2.2, 2.55)), 620, 160, 'SUPAUL, BIHAR', 'INDUS FLY ASH BRICKS');
+  const T0 = 3.72, P = 0.34, cyc = t < T0 ? -1 : Math.floor((t - T0) / P), u = t < T0 ? 0 : ((t - T0) / P) % 1;
+  const ram = cyc < 0 ? 0 : u < 0.3 ? Math.pow(u / 0.3, 2) : u < 0.42 ? 1 : 1 - ease(clamp((u - 0.42) / 0.36)), heap = cyc < 0 ? 1 : u < 0.3 ? 1 : u > 0.82 ? (u - 0.82) / 0.18 : 0;
+  const PX = 300, PB = 1620, PS = 0.7, mt = PB + (-70 - PR.mH) * PS, pk = back(prog(t, 2.95, 3.3));
+  if (pk > 0) { g.save(); g.translate(PX, PB); g.scale(pk, pk); g.translate(-PX, -PB); pressRig(PX, PB, PS, { ram, heap, brick: cyc >= 0 && u > 0.5 && u < 0.84 ? ease((u - 0.5) / 0.3) : null }); g.restore(); }
+  if (cyc >= 0 && u > 0.3 && u < 0.6) puff(PX, mt - 4, (u - 0.3) / 0.3, 10, 160, 5 + cyc);
+  const SX = 800, SB = 1620, SW = 112; let done = 0;
+  for (let j = 0; j <= cyc; j++) { const te = T0 + j * P + 0.84 * P, k = prog(t, te, te + 0.26); if (k <= 0) continue; if (k >= 1) { done++; continue; } const [tx, ty] = slot(SX, SB, 3, SW, j), [x, y] = fly(PX, mt - 36, tx, ty, easeOut(k), 120); brick(x, y, lerp(161, SW, k), { seed: 100 + j }); }
+  brickStack(SX, SB, 3, 4, SW, { n: done });
+  const ck = prog(t, 3.98, 4.86); if (ck > 0) { const v = Math.round(18000 * easeOut(ck) / 100) * 100, kk = back(prog(t, 3.98, 4.2)); g.save(); g.translate(540, 870); g.scale(kk, kk); textC(v.toLocaleString('en-US'), 0, 0, 128, ck >= 1 ? C.warm : C.cream, 800); textC('BRICKS A DAY · ONE MACHINE', 0, 82, 32, 'rgba(254,247,238,0.85)', 800); g.restore(); }
+  label('FLY ASH BRICKS', SX, 1290, prog(t, 4.95, 5.15), { size: 34, warm: t > 4.95 && t < 6.0, to: slot(SX, SB, 3, SW, 4) });
+  source('Development Alternatives · Stories of Change', 1735, prog(t, 5.3, 5.55));
+  g.restore(); }
+function sMix(t, a) { // 6.54 - 10.06: the ash is mixed with lime, gypsum, sand and cement (CSE 2018: a rotary hydraulic unit mixing 'fly ash, lime, POP, sand and cement'; lime and gypsum stored in bags)
+  g.save(); g.globalAlpha = a; spot(560, 1300, 820);
+  const HX = 215, HB = 1640, hk = easeOut(prog(t, 6.58, 6.85)); ashHeap(HX, HB + 60 * (1 - hk), 330, 200 * (1 - 0.3 * prog(t, 6.9, 7.5)), { t, a: hk });
+  label('FLY ASH', HX, 1300, prog(t, 6.82, 7.0), { size: 36, warm: t > 6.82 && t < 7.6, to: [HX, HB - 150] });
+  const MX = 625, MY = 1420; const ING = [['LIME', FA.lime, 7.66, 330], ['GYPSUM', FA.gyp, 8.35, 520], ['SAND', FA.sand, 8.89, 710], ['CEMENT', FA.cem, 9.40, 900]];
+  let col = FA.a2; ING.forEach(([n, c, wt]) => { col = mixc(col, c, 0.28 * prog(t, wt + 0.1, wt + 0.45)); });
+  panMixer(MX, MY, 0.95, t, { a: easeOut(prog(t, 6.6, 6.9)), fill: prog(t, 7.0, 7.45), col });
+  stream(HX, HB - 140, MX, MY, t, 6.9, 7.35, 'rgba(200,205,210,0.95)', 160);
+  ING.forEach(([n, c, wt, x]) => { const k = back(prog(t, wt - 0.18, wt + 0.08)); if (k <= 0) return; const pour = prog(t, wt + 0.05, wt + 0.5), tilt = Math.sin(Math.PI * pour) * 0.5 * (x < MX ? 1 : -1); g.save(); g.translate(x, 860); g.scale(k, k); sack(0, 0, 0.95, n, c, tilt); g.restore();
+    stream(x, 950, MX + (x - MX) * 0.25, MY, t, wt + 0.05, wt + 0.42, c, 40, 14, 8); });
+  pill('MIXED', 540, 1735, prog(t, 9.72, 9.95), 42);
+  g.restore(); }
+function sPress(t, a) { // 10.06 - 13.52: the machine presses each brick; it cures without a kiln (CSE 2018: rotary hydraulic machine, 'green bricks storage area'; unfired, cured: Wikipedia 'without kiln firing, using curing', JK Cement guide 'water curing 7-14 days', Development Alternatives: coal saved from burning)
+  g.save(); g.globalAlpha = a; spot(540, 1300, 820);
+  const away = ease(prog(t, 11.55, 11.85)), PX = lerp(540, 250, away), PB = 1660, PS = lerp(1.05, 0.6, away), pa = 1 - prog(t, 11.65, 11.9), mt = PB + (-70 - PR.mH) * PS, slam = 10.84;
+  const ram = t < 10.6 ? 0 : t < slam ? Math.pow(prog(t, 10.6, slam), 2) : t < 11.0 ? 1 : 1 - ease(prog(t, 11.0, 11.28)), up = prog(t, 11.22, 11.42);
+  const sh = t > slam && t < slam + 0.18 ? Math.sin((t - slam) * 90) * 8 * (1 - (t - slam) / 0.18) : 0;
+  if (pa > 0) { g.save(); g.translate(sh, 0); pressRig(PX, PB, PS, { a: pa * easeOut(prog(t, 10.06, 10.3)), ram, heap: t < slam ? prog(t, 10.2, 10.5) : 0, brick: t >= slam && t < 11.5 ? ease(up) : null, speed: t > 10.6 && t < slam ? 1 : 0 }); g.restore();
+    stream(PX - 400, 1280, PX, mt - 10, t, 10.12, 10.45, 'rgba(178,180,176,0.95)', 90, 14, 9); }
+  puff(PX, mt - 6, prog(t, slam, slam + 0.55), 16, 260, 8); burst(PX, mt - 40, prog(t, slam, slam + 0.42), 80);
+  label('PRESSED', 540, 1000, prog(t, 10.86, 11.02) * (1 - prog(t, 11.55, 11.7)), { size: 38, warm: true });
+  const SX = 720, SB = 1700, SW = 140, sk = easeOut(prog(t, 11.75, 12.05)), wet = prog(t, 12.25, 12.9);
+  if (sk > 0) { g.save(); g.globalAlpha *= sk; g.translate(0, 50 * (1 - sk)); brickStack(SX, SB, 3, 5, SW, { n: 14, wet }); g.restore(); }
+  const fk = prog(t, 11.5, 11.95); if (t >= 11.5) { const [tx, ty] = slot(SX, SB, 3, SW, 14); if (fk < 1) { const [x, y] = fly(PX, mt - 52 * PS, tx, ty, easeOut(fk), 160); brick(x, y, lerp(230 * PS, SW, fk), { seed: 31, green: true }); } else brick(tx, ty, SW, { seed: 31, wet }); }
+  const top = slot(SX, SB, 3, SW, 14)[1] - 130; sprinkler(SX - 250, SX + 250, top, t, prog(t, 12.05, 12.25));
+  label('WATER CURING', SX, top - 70, prog(t, 12.2, 12.38), { size: 36, warm: t > 12.2 && t < 12.85 });
+  const kk = back(prog(t, 12.5, 12.78)); if (kk > 0) { g.save(); g.translate(250, 1700); g.scale(kk * 0.8, kk * 0.8); kiln(0, 0, 1, t, prog(t, 12.86, 13.1)); g.restore(); }
+  stamp(250, 1350, 'NO KILN', prog(t, 12.95, 13.12), -0.1, 50);
+  g.restore(); }
+function sBuyer(t, a) { // 13.52 - 16.95: builders near power plants were told to use ash products (CSE 2018: MoEF notification of 14 Sep 1999 made fly-ash-based products mandatory in construction within 100 km of thermal power plants; a 2016 amendment raised the radius to 300 km)
+  g.save(); g.globalAlpha = a; spot(560, 1300, 820);
+  const CX = 560, CY = 1340, R = 400, SITES = [[285, 1175, 13.72], [850, 1250, 13.84], [690, 1665, 13.96]];
+  const rk = ease(prog(t, 14.55, 15.05)); if (rk > 0) { g.save(); g.beginPath(); g.arc(CX, CY, R * rk, 0, 7); g.fillStyle = 'rgba(244,109,18,0.07)'; g.fill(); g.setLineDash([22, 14]); g.lineDashOffset = -t * 40; g.strokeStyle = C.warm; g.lineWidth = 6; g.stroke(); g.restore(); }
+  label('300 KM', CX - R * 0.71, CY + R * 0.71, prog(t, 14.95, 15.12), { size: 38, warm: true });
+  powerPlant(CX - 20, CY + 90, 0.42 * back(prog(t, 14.3, 14.6)), t, {});
+  SITES.forEach(([x, y, ts], i) => { const k = back(prog(t, ts, ts + 0.3)); if (k <= 0) return; const wk = 0.25 + 0.75 * ease(prog(t, 16.0 + i * 0.12, 16.45 + i * 0.12)); g.save(); g.translate(x, y); g.scale(k, k); site(0, 0, 0.78, wk); g.restore(); });
+  label('BUILDERS', 285, 1265, prog(t, 13.8, 13.98), { size: 34, warm: t > 13.8 && t < 14.5 });
+  card(540, 740, back(prog(t, 15.12, 15.42)), 760, 170, 'MoEF RULE · 2016', 'WITHIN 300 KM: USE ASH PRODUCTS', 54, 30);
+  SITES.forEach(([x, y], i) => { for (let j = 0; j < 2; j++) { const t0 = 15.85 + i * 0.12 + j * 0.16, k = prog(t, t0, t0 + 0.4); if (k <= 0 || k >= 1) continue; const [bx, by] = fly(CX, CY - 40, x - 40, y - 40, easeOut(k), 140); brick(bx, by, 70, { seed: 60 + i * 2 + j }); } });
+  const cheer = t > 16.1; mascot(915, 1790, 0.55, { armL: cheer ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.9, 60], armR: cheer ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [-0.4, 80], look: cheer ? [-0.3, -0.8] : [-0.9, -0.5], lid: cheer ? -0.9 : -0.5, hop: cheer ? Math.max(0, Math.sin((t - 16.1) * 9)) * 10 : 0 });
+  pill('BUYERS: BUILDERS', 470, 1790, prog(t, 16.2, 16.45), 40);
+  g.restore(); }
+function sMoney(t, a) { // 16.95 - 27.0: a government project model (Govt of Uttar Pradesh MSME 1-Connect 'Fly Ash Bricks Unit', created 7 Nov 2024, 'based on general assumptions'), year 1, ₹ lakh: gross sale 110.16; costs charged 107.38 = raw material & consumables 69.58 + (power 5.94, repair 0.29, wages 13.86, factory 1.10, salary 10.80, selling & admin 3.30, interest 2.34 + 3.00, depreciation 4.13 = 41.76) - closing finished-goods stock 6.96; net profit 2.78 (2.5 % of sales)
+  g.save(); g.globalAlpha = a; spot(560, 1250, 860);
+  card(540, 700, back(prog(t, 17.12, 17.42)), 760, 200, 'GOVT OF UTTAR PRADESH · MSME', 'FLY ASH BRICK UNIT', 56, 30, 'project model, 2024 · general assumptions');
+  const px = 6.6, bot = 1700, SXb = 150, CXb = 390, BW = 170, sales = 110.16, mat = 69.58, oth = 37.80, cost = mat + oth, sTop = bot - sales * px, cTop = bot - cost * px;
+  const PL = 785, PB = 1700, PW = 104, pk = easeOut(prog(t, 17.3, 17.6)), sold = (i) => 18.4 + i * 0.09;
+  if (pk > 0) { g.save(); g.globalAlpha *= pk; for (let i = 0; i < 12; i++) if (t < sold(11 - i)) { const [x, y] = slot(PL, PB, 3, PW, i); brick(x, y, PW, { seed: 200 + i, shadow: i < 3 }); } g.restore(); }
+  for (let i = 0; i < 12; i++) { const k = prog(t, sold(11 - i), sold(11 - i) + 0.35); if (k <= 0 || k >= 1) continue; const [x0, y0] = slot(PL, PB, 3, PW, i), [x, y] = fly(x0, y0, SXb + BW / 2, bot - sales * px * clamp(prog(t, 18.4, 19.5)), easeOut(k), 140); brick(x, y, lerp(PW, 60, k), { seed: 200 + i, a: 1 - k * 0.3 }); }
+  const sr = easeOut(prog(t, 18.4, 19.55)); sumBar(SXb, BW, bot, sales, px, sr, C.cream);
+  const vk = back(prog(t, 19.3, 19.6)); if (vk > 0) { g.save(); g.translate(SXb + BW / 2, sTop - 50); g.scale(vk, vk); textC('₹110.2 L', 0, 0, 50, C.cream, 800); g.restore(); }
+  textC('SALES', SXb + BW / 2, bot + 40, 32, `rgba(254,247,238,${0.85 * prog(t, 18.5, 18.8)})`, 800);
+  pill('PER YEAR', 640, 1060, prog(t, 20.62, 20.85) * (1 - prog(t, 21.3, 21.45)), 40);
+  const m1 = easeOut(prog(t, 21.5, 22.05)), m2 = easeOut(prog(t, 22.15, 22.75));
+  if (m1 > 0) { g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(CXb, bot - mat * px * m1, BW, mat * px * m1, [0, 0, 10, 10]); g.fillStyle = '#6b737b'; g.fill(); g.restore(); }
+  if (m2 > 0) { rr(CXb, bot - mat * px - oth * px * m2, BW, oth * px * m2, [10, 10, 0, 0]); g.fillStyle = '#9aa1a8'; g.fill(); g.strokeStyle = 'rgba(0,0,0,0.25)'; g.lineWidth = 2; g.beginPath(); g.moveTo(CXb, bot - mat * px); g.lineTo(CXb + BW, bot - mat * px); g.stroke(); }
+  textC('COSTS', CXb + BW / 2, bot + 40, 32, `rgba(254,247,238,${0.85 * prog(t, 21.5, 21.8)})`, 800);
+  label('MATERIALS ₹69.6 L', 800, 1470, prog(t, 21.65, 21.85), { size: 32, warm: t > 21.65 && t < 22.2, to: [CXb + BW - 6, bot - mat * px / 2] });
+  label('WAGES, POWER, LOANS ₹37.8 L', 790, 1180, prog(t, 22.3, 22.5), { size: 30, warm: t > 22.3 && t < 22.95, to: [CXb + BW - 6, bot - mat * px - oth * px / 2] });
+  textC('after ₹7.0 L of bricks kept in stock', 790, 1238, 24, `rgba(254,247,238,${0.75 * prog(t, 22.5, 22.75)})`, 700);
+  const ck = back(prog(t, 22.75, 23.05)); if (ck > 0) { g.save(); g.translate(CXb + BW / 2, cTop - 50); g.scale(ck, ck); textC('₹107.4 L', 0, 0, 46, C.cream, 800); g.restore(); }
+  const gk = prog(t, 23.85, 24.25); if (gk > 0) { g.save(); g.setLineDash([12, 8]); g.strokeStyle = `rgba(244,109,18,${gk})`; g.lineWidth = 4; g.beginPath(); g.moveTo(SXb + BW, sTop); g.lineTo(SXb + BW + (CXb + BW + 40 - SXb - BW) * gk, sTop); g.stroke(); g.restore();
+    g.save(); g.globalAlpha *= gk; rr(CXb, sTop, BW, cTop - sTop, 4); g.fillStyle = C.warm; g.fill(); g.restore(); }
+  const pp = back(prog(t, 25.6, 25.9)); if (pp > 0) { g.save(); g.translate(790, 900); g.scale(pp, pp); rr(-215, -48, 430, 96, 48); g.fillStyle = C.warm; g.fill(); textC('PROFIT ≈ ₹2.8 L', 0, 4, 48, '#1d130e', 800); g.restore();
+    g.save(); g.globalAlpha *= clamp(pp); g.strokeStyle = C.warm; g.lineWidth = 4; g.beginPath(); g.moveTo(600, 930); g.lineTo(CXb + BW + 6, (sTop + cTop) / 2); g.stroke(); g.restore(); }
+  textC('YEAR 1 · about 2.5% of sales', 790, 990, 30, `rgba(254,247,238,${0.9 * prog(t, 26.08, 26.3)})`, 800);
+  g.restore(); }
+// ---------- thumbnail (separate vertical image = the frame-zero composition + a short hook sized for a 160 px-wide feed tile) ----------
+window.__thumbFor = (v) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent'; g.filter = 'none'; pointCloud(0, 1); HEROES[v](0);
+  g.save(); const tg = g.createLinearGradient(0, 140, 0, 660); tg.addColorStop(0, 'rgba(7,9,11,0.88)'); tg.addColorStop(1, 'rgba(7,9,11,0)'); g.fillStyle = tg; g.fillRect(0, 140, W, 520); g.restore();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.75)'; g.shadowBlur = 26; g.shadowOffsetY = 6; fitC('COAL ASH', 540, 300, 168, C.cream); fitC('BRICKS?', 540, 486, 210, C.warm); g.restore();
+};
+window.renderThumb = () => window.__thumbFor(HERO_PICK);
+function sCTA(t, a) { // 27.0 - 30: accepted English CTA card
+  g.save(); g.globalAlpha = a;
+  const k = back(prog(t, 27.05, 27.5));
+  g.save(); g.translate(540, 900); g.scale(k, k); g.shadowColor = 'rgba(244,109,18,0.45)'; g.shadowBlur = 60; rr(-130, -130, 260, 260, 56); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent';
+  g.save(); rr(-120, -120, 240, 240, 50); g.clip(); g.drawImage(icon, -120, -120, 240, 240); g.restore(); g.restore();
+  textC('WastePaisa', 540, 1110, 80, C.cream, 800);
+  textC('Put your scrap to use', 540, 1190, 46, C.warm, 700);
+  mascot(895, 1465, 0.85, { armL: [-1.15 + Math.sin(t * 6) * 0.22, 95], armR: [1.2, 65], look: [-0.5, -0.3], lid: -0.5, hop: Math.max(0, Math.sin((t - 27) * 5)) * 8 * (t > 27 && t < 28.3 ? 1 : 0) });
+  g.restore();
+}
+const SCENES = [[sHook, 0, 1.98], [sMachine, 1.98, 6.54], [sMix, 6.54, 10.06], [sPress, 10.06, 13.52], [sBuyer, 13.52, 16.95], [sMoney, 16.95, 27.0], [sCTA, 27.0, 30.1]];
+const XF = 0.35; // dissolve plus a depth push between scenes (incoming grows from 94 %, outgoing grows past 100 %), camera travel carries the move
+
+// ---------- captions (English): centred at x 500 so ink stays inside x 100-900 (clear of the right-side action rail), y ~350-520, max 2 lines ----------
+// A group is 'text' (onset by character share) or ['text', onset-in-seconds-from-line-start] taken from English ASR word times.
+const GROUPS = {
+  L1: ['Can power-plant [ash]|become a [brick?]'],
+  L2: ['In [Bihar,] one|[machine] can press', ['[18,000] fly ash|[bricks a day.]', 1.92]],
+  L3: ['The [ash] is mixed|with [lime,]', ['[gypsum,] [sand]|and [cement.]', 1.65]],
+  L4: ['The machine|[presses] each brick;', ['it [cures]|[without a kiln.]', 1.80]],
+  L5: ['[Builders] near|[power plants]', ['were told to use|[ash products.]', 1.47]],
+  L6: ['A [government model:]', ['[₹110 lakh]|in sales a year.', 1.35]],
+  L7: ['[Costs] take|[₹107 lakh,]', ['leaving about [₹2.8 lakh]|[profit] in year one.', 2.37]],
+  L8: ['Join [WastePaisa]|and put your scrap to use.'],
+};
+const plain = (s) => s.replace(/[\[\]|]/g, ' ').replace(/\s+/g, ' ').trim();
+const CAPS = [];
+timing.lines.forEach((L) => { const gs = GROUPS[L.id].map((e) => (Array.isArray(e) ? e : [e, null])), tot = gs.reduce((a, [s]) => a + plain(s).length, 0); let acc = 0;
+  gs.forEach(([s, at], gi) => { const a = gi === 0 ? L.start - 0.1 : at != null ? L.start + at - 0.06 : L.start + L.duration * (acc / tot) - 0.06; acc += plain(s).length; CAPS.push({ id: `${L.id}.${gi}`, text: s, a, L }); }); });
+CAPS.forEach((c, i) => { const n = CAPS[i + 1]; c.b = n ? (n.L.id === c.L.id ? n.a : Math.min(n.a - 0.08, c.L.end + 0.9)) : 29.85; });
+CAPS[0].a = -0.2; // english-15..18: the hook words are fully visible at frame 0
+function caption(c, t) {
+  const big = c.L.id === 'L1', CX = 500, lines = c.text.split('|'); let fs = big ? 86 : 62; g.font = `800 ${fs}px "Baloo 2"`; const w0 = Math.max(...lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')).width)); if (w0 > 790) { fs = Math.floor(fs * 790 / w0); g.font = `800 ${fs}px "Baloo 2"`; } /* english-27: auto-shrink keeps ink inside x 100-900 */
+  const lh = Math.round((big ? 94 : 70) * fs / (big ? 86 : 62)), ms = lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')));
+  const asc = Math.max(...ms.map((m) => m.actualBoundingBoxAscent)), desc = Math.max(...ms.map((m) => m.actualBoundingBoxDescent));
+  const inkH = asc + desc + (lines.length - 1) * lh, top = 375 - inkH / 2, wMax = Math.max(...ms.map((m) => m.width));
+  const a = Math.min(clamp((t - c.a) / 0.12), clamp((c.b - t) / 0.1));
+  g.save(); g.globalAlpha = a; rr(CX - wMax / 2 - 30, top - 20, wMax + 60, inkH + 40, 26); g.fillStyle = C.panel; g.fill();
+  lines.forEach((l, i) => { const parts = l.split(/(\[[^\]]+\])/).filter(Boolean); let x = CX - ms[i].width / 2; const y = top + asc + i * lh; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    for (const p of parts) { const hl = p.startsWith('['); const s = p.replace(/[\[\]]/g, ''); g.fillStyle = hl ? C.warm : C.cream; g.fillText(s, x, y); x += g.measureText(s).width; } });
+  g.restore();
+  return { id: c.id, inkTop: +top.toFixed(1), inkBottom: +(top + inkH).toFixed(1), x0: +(CX - wMax / 2).toFixed(1), x1: +(CX + wMax / 2).toFixed(1), lines: lines.length };
+}
+
+window.renderAt = (t) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent';
+  const dim = t < 26.9 ? 1 : lerp(1, 0.5, prog(t, 26.9, 27.6));
+  pointCloud(t, dim);
+  const active = [];
+  for (const [f, a, b] of SCENES) { const fadeIn = a === 0 ? 1 : clamp((t - a) / XF), fadeOut = clamp((b + XF - t) / XF); const al = Math.min(fadeIn, fadeOut); if (t >= a - 0.001 && t < b + XF && al > 0) { const sc = fadeIn < 1 ? lerp(0.94, 1, ease(fadeIn)) : fadeOut < 1 ? lerp(1.06, 1, ease(fadeOut)) : 1; g.save(); g.translate(540, 1100); g.scale(sc, sc); g.translate(-540, -1100); f(t, al); g.restore(); active.push(f.name); } }
+  let cap = null; for (const c of CAPS) if (t >= c.a && t < c.b) cap = caption(c, t);
+  return { cap, scenes: active };
+};
+window.__ready = true;
+</script></body></html>

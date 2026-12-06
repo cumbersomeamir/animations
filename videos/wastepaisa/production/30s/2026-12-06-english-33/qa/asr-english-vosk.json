@@ -1,0 +1,119 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english33-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.929,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Can power-plant ash become a brick?",
+   "heard": "can power plant ash become a brick",
+   "word_acc": 1.0,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 1.807,
+   "heard_off": 1.8,
+   "missed": []
+  },
+  {
+   "id": "L2",
+   "ref": "In Bihar, one machine can press eighteen thousand fly ash bricks a day.",
+   "heard": "in bihar one machine can press eighteen thousand fly ash bricks a day",
+   "word_acc": 1.0,
+   "plan_on": 2.14,
+   "heard_on": 2.14,
+   "plan_off": 6.373,
+   "heard_off": 6.37,
+   "missed": []
+  },
+  {
+   "id": "L3",
+   "ref": "The ash is mixed with lime, gypsum, sand and cement.",
+   "heard": "the ashes mixed with lime gypsum sand and cement",
+   "word_acc": 0.8,
+   "plan_on": 6.7,
+   "heard_on": 6.7,
+   "plan_off": 9.888,
+   "heard_off": 9.88,
+   "missed": [
+    [
+     "ash",
+     "is"
+    ]
+   ]
+  },
+  {
+   "id": "L4",
+   "ref": "The machine presses each brick; it cures without a kiln.",
+   "heard": "the machine presses each brick it cures without a kiln",
+   "word_acc": 1.0,
+   "plan_on": 10.22,
+   "heard_on": 10.19,
+   "plan_off": 13.356,
+   "heard_off": 13.34,
+   "missed": []
+  },
+  {
+   "id": "L5",
+   "ref": "Builders near power plants were told to use ash products.",
+   "heard": "builders near power plants were told to use ash products",
+   "word_acc": 1.0,
+   "plan_on": 13.68,
+   "heard_on": 13.68,
+   "plan_off": 16.779,
+   "heard_off": 16.77,
+   "missed": []
+  },
+  {
+   "id": "L6",
+   "ref": "A government model: a hundred and ten lakh rupees in sales a year.",
+   "heard": "a government model one hundred and ten lakh rupees in sales a year",
+   "word_acc": 0.923,
+   "plan_on": 17.11,
+   "heard_on": 17.14,
+   "plan_off": 21.162,
+   "heard_off": 21.16,
+   "missed": [
+    [
+     "a"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "Costs take a hundred and seven lakh, leaving about two point eight lakh profit in year one.",
+   "heard": "costs take one hundred and seven lock leaving about two point eight lock profit in year one",
+   "word_acc": 0.824,
+   "plan_on": 21.49,
+   "heard_on": 21.49,
+   "plan_off": 26.846,
+   "heard_off": 26.83,
+   "missed": [
+    [
+     "a"
+    ],
+    [
+     "lakh"
+    ],
+    [
+     "lakh"
+    ]
+   ]
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

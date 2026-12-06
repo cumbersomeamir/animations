@@ -934,6 +934,41 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
     Flipkart 429).
   - Episode record: `context/45-english-32-01.md`. No automation.
 
+## english-33 (2026-12-06-english-33) episode 01: COMPLETE (English)
+- **Topic (repeat replaced):** the brief proposed seat-belt webbing as tote handles for bag makers, which repeats english-30 (scrapped
+  car seat belts stitched onto totes as shoulder straps, Jaggery). Replaced with a same-genre, fresh, verified topic: coal power-plant
+  fly ash pressed into bricks that builders buy (no earlier episode mentions fly ash or bricks).
+  - Spine: can power-plant ash become a brick? In Bihar, one machine can press 18,000 fly ash bricks a day. The ash is mixed with lime,
+    gypsum, sand and cement. The machine presses each brick; it cures without a kiln. Builders near power plants were told to use ash
+    products.
+  - Grounded money (Govt of Uttar Pradesh MSME project model, year 1): ₹110 lakh sales; costs ₹107 lakh (materials ₹69.6 L + wages,
+    power, loans ₹37.8 L after ₹7.0 L of bricks kept in stock); about ₹2.8 lakh profit (about 2.5% of sales).
+- **Start state:** english-32 pushed (0afd2a1); no active render; scratchpad toolchain still present; 57 GB free.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates: A, a press ram coming down on a mould heaped with loose fly ash on the dark stage; B, a grey brick
+    breaking out of a heap of fly ash on a vivid orange disc. Hook "COAL ASH / BRICKS?".
+  - Compared at 160 px in a phone grid with e29–e32. B won: one focal point (the brick on orange), immediate tension (still half in the
+    ash), four words; at 160 px A became a thin, busy machine with grey-on-dark ash.
+  - Only B was exported. The opening shot pays it off: the brick lifts free, the heap becomes a stack of six bricks, the brick lands on top.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-06-english-33/wastepaisa-30s-english33-01.mp4`,
+  SHA-256 `7162a320e126d7089c4ea0426abef89b0e76490dd6237136974729c6ff5405d5`; thumbnail `wastepaisa-30s-english33-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.5 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 106.6–893.4, y 291–459; hook caption at frame 0; frame 0 matches the thumbnail (subject-region diff ≈ 1.4/255).
+  - Vosk mean 0.929 (misses are run-together "the ashes", "one hundred", "lock" for the Indian "lakh", the brand; same on clean WAVs);
+    Whisper matches the script apart from "lock" for "lakh", numerals and the brand spelling.
+  - 48 decoded frames across every cut.
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - Development Alternatives "Stories of Change" (Indus Fly Ash Bricks, Supaul, Bihar: one machine, capacity 18,000 bricks a day).
+  - CSE "Not So Green" (2018): mix of fly ash, lime, POP, sand and cement in a rotary hydraulic machine; MoEF 1999 rule on fly ash
+    products in construction within 100 km of thermal plants, 300 km after the 2016 amendment.
+  - Govt of Uttar Pradesh MSME 1-Connect "Fly Ash Bricks Unit" project report (2024, general assumptions): year-1 P&L used as is.
+  - Supporting: Wikipedia and a JK Cement blog for unfired curing. The 2021 MoEFCC notification could not be read (404/403/503; one site
+    failed TLS and was not bypassed), so the rule is dated 2016 and spoken in the past tense.
+  - Episode record: `context/46-english-33-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts
