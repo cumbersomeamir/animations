@@ -1,0 +1,12 @@
+# Licence notes: batch 2026-12-06-english-33
+- **Visuals:** original Canvas2D code (`src/alerts.mjs`). Art direction comes from the Transit Map STYLE.md (lemomo-ai/lemo-opuscar), which was read only; nothing from it was copied or executed.
+  - A generic town map with faint transit lines, a hexagonal cell, a generic lattice mast with panel antennas, unbranded phones, an envelope and ✓ token, broadcast rings, a generic phone close-up, a 100-phone grid, tags and a two-row readout are code-drawn shapes. No real alert screen, operator logo or government artwork was copied.
+- **Palette and signature icon:** `videos/meshline/assets/icon.png` (an approved app asset).
+- **Fonts:** Inter / Inter Display (OFL-1.1), from `videos/meshline/project/fonts`.
+- **Voice:** Kokoro-82M ONNX (Apache-2.0), approved Meshline English blend 0.7 af_bella + 0.3 am_puck, speed 0.98, en-us, run locally. It imitates no person.
+- **Music and SFX:** synthesised from scratch (`audio/mix_e33.py` plus `education/pilot-01/audio/mix.py` helpers). No samples. The phone "buzz" is a soft synthetic hum; no real emergency-alert tone is imitated.
+- **ASR check:** faster-whisper 1.1.1 (MIT) with Systran faster-whisper-base.en and faster-whisper-small (MIT), local, QA only.
+- **Tools:** `@napi-rs/canvas` 1.0.11 (MIT), FFmpeg 6.1, numpy, scipy, Pillow (grid comparison and RGB export only).
+- **Research documents:** GOV.UK "How emergency alerts work" (Open Government Licence v3.0), UK Parliament written statement HCWS740 (Open Parliament Licence), 3GPP TS 23.041 and TS 23.040. Only short attributed quotes and figures appear in `research/claims.md`.
+- **Thumbnail:** `meshline-30s-english33-01-thumbnail.png` (1080x1920) is rendered by the same scene code (`node src/render.mjs --thumb <file>`) with the official icon. No stock art. The losing frame-zero candidate A was not exported; it appears only as a 160 px tile in `qa/frame0-candidates-phone-grid.png` (which also shows earlier Meshline thumbnails as feed neighbours).
+- **CTA button:** "Download free · Android" is plain text on a code-drawn blue pill (listing facts: price 0, Android). No store badge or third-party logo.

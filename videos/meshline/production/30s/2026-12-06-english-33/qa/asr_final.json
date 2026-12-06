@@ -1,0 +1,57 @@
+{
+ "reference": "Every phone nearby can get the same alert at once. No one texts them. A text goes to one phone and a delivery report comes back. An alert goes to an area, not a number. Every phone in range hears it. No sign-up, data or Wi-Fi needed. In a UK test about eighty percent of all phones got it. So keep your phone on and updated. Airplane mode may block alerts. Download Meshline for private nearby messages, even offline.",
+ "asr": "Every phone nearby can get the same alert at once. No one texts them. A text goes to one phone and a delivery report comes back. An alert goes to an area, not a number. Every phone in range hears it. No signup, data or Wi-Fi needed. In a UK test, about 80% of all phones got it. So keep your phone on and updated. Airplane mode may block alerts. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.049,
+ "segments": [
+  [
+   0.0,
+   3.0,
+   "Every phone nearby can get the same alert at once."
+  ],
+  [
+   3.0,
+   5.0,
+   "No one texts them."
+  ],
+  [
+   5.0,
+   9.0,
+   "A text goes to one phone and a delivery report comes back."
+  ],
+  [
+   9.0,
+   12.0,
+   "An alert goes to an area, not a number."
+  ],
+  [
+   12.0,
+   14.0,
+   "Every phone in range hears it."
+  ],
+  [
+   14.0,
+   17.0,
+   "No signup, data or Wi-Fi needed."
+  ],
+  [
+   17.0,
+   21.0,
+   "In a UK test, about 80% of all phones got it."
+  ],
+  [
+   21.0,
+   23.0,
+   "So keep your phone on and updated."
+  ],
+  [
+   23.0,
+   25.0,
+   "Airplane mode may block alerts."
+  ],
+  [
+   25.0,
+   29.0,
+   "Download Meshline for private nearby messages, even offline."
+  ]
+ ]
+}

@@ -158,3 +158,6 @@
 
 ## Production 2026-12-05-english-32 (English, how a mountain repeater hears and talks at once): complete
 - See `45-production-30s-english32-01.md`; output sha256 `21c013245f7694331922588b4d48a6b366338a64ca1afa35e3abf0025c192265`; thumbnail = frame-zero composition (candidate A of two).
+
+## Production 2026-12-06-english-33 (English, why one alert reaches every phone at once): complete
+- See `46-production-30s-english33-01.md`; output sha256 `b561da5a39e1deab22b0130b6ab5988ad807538d607558e91f422ed9ae22c982`; thumbnail = frame-zero composition (candidate B of two).

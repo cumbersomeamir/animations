@@ -121,3 +121,6 @@
 
 ## Production 2026-12-05-english-32 (English, mountain repeater: one channel in, another out, at once; duplexer; GMRS 467/462 MHz; requested ridge-relay framing repeated batch 02, so a materially different angle was used)
 - Done. Output `production/30s/2026-12-05-english-32/meshline-30s-english32-01.mp4`, sha256 `21c01324…2265`, plus a thumbnail equal to frame zero (candidate A "OVER THE RIDGE", chosen at 160 px over B, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `45-production-30s-english32-01.md`.
+
+## Production 2026-12-06-english-33 (English, cell broadcast emergency alerts: a text goes to one number, an alert to an area; UK test ~80%; requested polarization topic replaced as a repeat of english-26)
+- Done. Output `production/30s/2026-12-06-english-33/meshline-30s-english33-01.mp4`, sha256 `b561da5a…c982`, plus a thumbnail equal to frame zero (candidate B "NO NUMBER NEEDED", chosen at 160 px over A, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `46-production-30s-english33-01.md`.

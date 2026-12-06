@@ -1,0 +1,9 @@
+Caption text vs spoken script (case/punctuation ignored; hyphens split; "80%" read as spoken)
+l1 MATCH | spoken: Every phone nearby can get the same alert at once. No one texts them. | caption: Every phone nearby can get the same alert at once. No one texts them.
+l2 MATCH | spoken: A text goes to one phone and a delivery report comes back. | caption: A text goes to one phone and a delivery report comes back.
+l3 MATCH | spoken: An alert goes to an area, not a number. Every phone in range hears it. | caption: An alert goes to an area, not a number. Every phone in range hears it.
+l4 MATCH | spoken: No sign-up, data or Wi-Fi needed. | caption: No sign-up, data or Wi-Fi needed.
+l5 MATCH | spoken: In a UK test about eighty percent of all phones got it. | caption: In a UK test about 80% of all phones got it.
+l6 MATCH | spoken: So keep your phone on and updated. Airplane mode may block alerts. | caption: So keep your phone on and updated. Airplane mode may block alerts.
+l7 MATCH | spoken: Download Meshline for private nearby messages, even offline. | caption: Download Meshline for private nearby messages, even offline.
+ALL MATCH

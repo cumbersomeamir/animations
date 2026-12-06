@@ -287,6 +287,7 @@ This is reference for later rounds. **No automation has been created.** Each rou
 | 32 | 2026-12-03-english-30 | Why listening to a narrower slice hears a weaker signal (noise power ∝ bandwidth, ITU-R P.372; a quarter of the slice, a quarter of the noise; LTE REFSENS −100 dBm at 5 MHz vs −94 dBm at 20 MHz; the message must fit), **English** + thumbnail | `production/30s/2026-12-03-english-30/meshline-30s-english30-01.mp4` |
 | 33 | 2026-12-04-english-31 | How a train underground gets radio from a leaky cable (radio fades in tunnels and at bends; slotted copper shield leaks signal out and couples replies in, RFS datasheet; US mine railways used leaky feeders for dispatch, Bureau of Mines 1980; the cable acts as a very long antenna), **English** + thumbnail | `production/30s/2026-12-04-english-31/meshline-30s-english31-01.mp4` |
 | 34 | 2026-12-05-english-32 | How a mountain repeater hears and talks at once (47 CFR 95.303: receive on an input channel, simultaneously retransmit on an output channel, from a high site; steep ridge cuts 50+ mi line of sight to a few miles, US Forest Service 2006; duplexer ≥ 80 dB Tx–Rx isolation on one antenna; GMRS hand-helds 467 MHz in, repeaters 462 MHz out), **English** + thumbnail | `production/30s/2026-12-05-english-32/meshline-30s-english32-01.mp4` |
+| 35 | 2026-12-06-english-33 | Why one alert reaches every phone at once (cell broadcast: a text goes to one phone with a delivery report, 3GPP TS 23.040; an alert is broadcast unacknowledged to an area and repeated, TS 23.041; every compatible phone in range, no number, sign-up, data or Wi-Fi, GOV.UK; UK test 23 Apr 2023 reached an estimated 80% of all UK phones, HCWS740; keep the phone on and updated, airplane mode may block), **English** + thumbnail | `production/30s/2026-12-06-english-33/meshline-30s-english33-01.mp4` |
 
 ## Production notes 2026-11-15, batch english-18 (specific adjustments only; the standing briefs still apply)
 - **Topics now taken:** route breaks and rediscovery under mobility (20). Still unused planned titles: what 5G changes; how a phone picks a tower.
@@ -364,3 +365,8 @@ This is reference for later rounds. **No automation has been created.** Each rou
 - **Repeat handling:** when the requested subject was already shown as "extends range", explain the mechanism instead and keep the old setting as context only.
 - **Drawn geometry:** verify numerically that drawn radio paths clear the terrain profile and that a summit antenna sits on the highest point.
 - **ASR:** run whisper-small per line as well; fused words ("peak's repeater hears" → "peaks repeat her") need a rephrase.
+
+## Production notes 2026-12-06, batch english-33 (specific adjustments only; the standing briefs still apply)
+- **Topics now taken:** cell broadcast emergency alerts, text (one number) vs broadcast (an area), the UK 2023 test (35). The requested polarization topic was an exact repeat of english-26 (28) and was replaced.
+- **Cover framing:** at 160 px a whole-scene diagram reads as tiny dots; prefer a closer crop with fewer, larger subjects, and check the footer against frame zero's bottom row.
+- **Mix:** keep story-turn glints in the gaps between lines; a glint on a first word costs about 2 dB of voice/bed margin. Never imitate real alert tones.

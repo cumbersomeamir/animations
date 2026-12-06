@@ -1,0 +1,49 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "Every phone nearby can get the same alert at once. No one texts them."
+  },
+  {
+   "id": "l2",
+   "start": 5.108,
+   "text": "A text goes to one phone and a delivery report comes back."
+  },
+  {
+   "id": "l3",
+   "start": 9.351,
+   "text": "An alert goes to an area, not a number. Every phone in range hears it."
+  },
+  {
+   "id": "l4",
+   "start": 14.017,
+   "text": "No sign-up, data or Wi-Fi needed."
+  },
+  {
+   "id": "l5",
+   "start": 16.957,
+   "text": "In a UK test about eighty percent of all phones got it."
+  },
+  {
+   "id": "l6",
+   "start": 20.942,
+   "text": "So keep your phone on and updated. Airplane mode may block alerts."
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline."
+  }
+ ]
+}

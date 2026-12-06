@@ -1,0 +1,77 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "Every phone nearby can get the same alert at once. No one texts them.",
+   "file": "l1.wav",
+   "sr": 24000,
+   "duration": 4.257,
+   "end": 4.507
+  },
+  {
+   "id": "l2",
+   "start": 5.108,
+   "text": "A text goes to one phone and a delivery report comes back.",
+   "file": "l2.wav",
+   "sr": 24000,
+   "duration": 3.643,
+   "end": 8.751
+  },
+  {
+   "id": "l3",
+   "start": 9.351,
+   "text": "An alert goes to an area, not a number. Every phone in range hears it.",
+   "file": "l3.wav",
+   "sr": 24000,
+   "duration": 4.065,
+   "end": 13.416
+  },
+  {
+   "id": "l4",
+   "start": 14.017,
+   "text": "No sign-up, data or Wi-Fi needed.",
+   "file": "l4.wav",
+   "sr": 24000,
+   "duration": 2.34,
+   "end": 16.357
+  },
+  {
+   "id": "l5",
+   "start": 16.957,
+   "text": "In a UK test about eighty percent of all phones got it.",
+   "file": "l5.wav",
+   "sr": 24000,
+   "duration": 3.384,
+   "end": 20.341
+  },
+  {
+   "id": "l6",
+   "start": 20.942,
+   "text": "So keep your phone on and updated. Airplane mode may block alerts.",
+   "file": "l6.wav",
+   "sr": 24000,
+   "duration": 4.068,
+   "end": 25.01
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline.",
+   "file": "l7.wav",
+   "sr": 24000,
+   "duration": 3.936,
+   "end": 29.55
+  }
+ ]
+}
