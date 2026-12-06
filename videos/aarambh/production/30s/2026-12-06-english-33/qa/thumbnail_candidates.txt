@@ -1,0 +1,22 @@
+Frame-0 / thumbnail candidates, english-33 #01 (Margaret Knight's paper-bag machine). Both rendered by `node src/render.mjs --candidates` (build/cand, not committed);
+compared at phone-grid size (160 px wide) beside the last four episodes' covers: qa/thumbnail_phone_grid.png (grid33.py in the session scratchpad).
+
+A — "WHOSE / MACHINE?": Fig. 1 of her 1871 drawing sheet (front elevation of the machine) as light engraved lines on deep green, the gear train in gold.
+B — "HER IDEA. / HIS CLAIM.": Fig. 9 of her printed patent ("a perspective view of the finished bag"), its faces filled with kraft-paper tones under the
+    patent's own ink lines, one lit object on deep green.
+Both truthful: the machine and the bag are from her patent; the interference with Charles F. Annan is recorded in pencil on her drawing sheet 1
+("Interference declared with Chas. F. Annan, Sep. 13 1870"); the patent was issued to her (U.S. 116,842, July 11, 1871).
+
+Round 1: A's whole machine was a tangle of fine lines at 160 px; B's glow read lime on green.
+Revisions: A became a close-up on the gear train with heavier lines and a warmer glow; B's bag was enlarged, its glow warmed, given a stronger diagonal
+(rot -0.07) and kept 60 px inside the frame edges.
+Final at 160 px (subject-region luminance, x 20..140, y 60..200): A mean 118.2 sd 49.6; B mean 108.9 sd 45.6. A's higher spread comes from many
+fine lines, not from a clearer subject.
+
+Decision: B.
+- One strong focal point: a single solid object reads instantly at 160 px; A still reads as a drawing of many parts.
+- Immediate tension: four words in two colours state the conflict the story resolves ("HER IDEA." cream / "HIS CLAIM." gold).
+- Spare large text; nothing in the caption zone (y 300..460); the portrait arrives at 0.25 s, so frame 0 has one subject.
+- Distinct from the last four covers (stone, cane, arm, glider): a flat, warm kraft object, no portrait at frame 0.
+The hook animates the same bag: the two name tags (his pencil, her ink) land under it and it is pulled toward his name on "as his own".
+Exported thumbnail = frame 0 = candidate B (the thumbnail render vs the candidate render: 0.43 / 255, signature and grain only).

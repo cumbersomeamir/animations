@@ -276,3 +276,13 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; cut-outs via `python tools/cutouts.py`.
 - **Open:** a human listen ("bezoar" voiced BEE-zor); the 1847 Donne portrait could not be fetched (Commons downloads failed), so the NHM portrait from episode 21 is reused.
 - **Read first next time:** 25 (incl. both addenda), then 11 and 46.
+
+## 2026-12-06: english-33 #01 (English; fourteenth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 32 was complete and pushed (`a72dd82`; record 46); no batch-33 folder existed; 57 GB free disk; the environment survived (CTA md5 unchanged).
+- **Topic replacement:** Josephine Cochrane's rack-and-water-jet dishwasher (briefed) is episode 12's subject, so, per the brief, the episode uses a substantially different verified topic in the same genre: Margaret Knight's flat-bottomed paper-bag machine (U.S. 116,842, 1871) and the 1870 claim she defeated with her records. Reasoning and claim map in 47.
+- **Thumbnail:** two frame-0 candidates (A machine line drawing "WHOSE MACHINE?", B the patent's finished bag in kraft colours "HER IDEA. HIS CLAIM.") were compared at phone-grid size beside the last four episodes; B won and only B was exported (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`). The hook animates the same bag.
+- `videos/aarambh/production/30s/2026-12-06-english-33/aarambh-30s-english33-01.mp4` (sha256 `92bc5f6af7a91025223a7fc91285daf4e38aad2c7d71e7b6b5916b814f5571dc`) and thumbnail = frame 0 (sha256 `4646de2d2b02feec1b0ef0b92598100a487d48897cdc0fd30ddf3d580bdb2628`).
+  - Story: the lit bag, HER IDEA. HIS CLAIM. → his pencil name and her inked name land under it → an envelope bag (1860s) tips over → her Figs. 10–12 fold the tube, the finished bag rises → her drawing sheet: "Interference declared with Chas. F. Annan, Sep. 13 1870", drawings / models / witnesses → "dated July 11, 1871", PATENTED stamp, MARGARETT E. KNIGHT → lesson "keep a record" → Aarambh CTA.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; derived graphics via `python tools/cutouts.py`.
+- **Open:** a human listen ("patent" voiced PAT-nt; tiny.en hears "pattern", small.en "patent").
+- **Read first next time:** 25 (incl. both addenda), then 11 and 47.

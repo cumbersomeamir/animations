@@ -1,0 +1,391 @@
+{
+ "model": "faster-whisper tiny.en int8",
+ "words": [
+  {
+   "w": "A",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "machinist",
+   "start": 0.24,
+   "end": 0.8
+  },
+  {
+   "w": "claimed",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "w": "Margaret",
+   "start": 1.2,
+   "end": 1.54
+  },
+  {
+   "w": "Knight's",
+   "start": 1.54,
+   "end": 2.24
+  },
+  {
+   "w": "paper",
+   "start": 2.24,
+   "end": 2.28
+  },
+  {
+   "w": "bag",
+   "start": 2.28,
+   "end": 2.54
+  },
+  {
+   "w": "machine",
+   "start": 2.54,
+   "end": 3.02
+  },
+  {
+   "w": "as",
+   "start": 3.02,
+   "end": 3.26
+  },
+  {
+   "w": "his",
+   "start": 3.26,
+   "end": 3.46
+  },
+  {
+   "w": "own.",
+   "start": 3.46,
+   "end": 4.1
+  },
+  {
+   "w": "Back",
+   "start": 4.5,
+   "end": 4.56
+  },
+  {
+   "w": "then,",
+   "start": 4.56,
+   "end": 4.96
+  },
+  {
+   "w": "paper",
+   "start": 5.24,
+   "end": 5.26
+  },
+  {
+   "w": "bags",
+   "start": 5.26,
+   "end": 5.64
+  },
+  {
+   "w": "folded",
+   "start": 5.64,
+   "end": 6.04
+  },
+  {
+   "w": "like",
+   "start": 6.04,
+   "end": 6.36
+  },
+  {
+   "w": "envelopes",
+   "start": 6.36,
+   "end": 7.1
+  },
+  {
+   "w": "and",
+   "start": 7.1,
+   "end": 7.4
+  },
+  {
+   "w": "couldn't",
+   "start": 7.4,
+   "end": 7.64
+  },
+  {
+   "w": "stand",
+   "start": 7.64,
+   "end": 7.96
+  },
+  {
+   "w": "up.",
+   "start": 7.96,
+   "end": 8.28
+  },
+  {
+   "w": "Her",
+   "start": 8.62,
+   "end": 8.78
+  },
+  {
+   "w": "machine",
+   "start": 8.78,
+   "end": 9.12
+  },
+  {
+   "w": "cut,",
+   "start": 9.12,
+   "end": 9.58
+  },
+  {
+   "w": "folded,",
+   "start": 9.84,
+   "end": 10.24
+  },
+  {
+   "w": "and",
+   "start": 10.54,
+   "end": 10.68
+  },
+  {
+   "w": "glued",
+   "start": 10.68,
+   "end": 10.96
+  },
+  {
+   "w": "flat",
+   "start": 10.96,
+   "end": 11.28
+  },
+  {
+   "w": "bottoms",
+   "start": 11.28,
+   "end": 11.62
+  },
+  {
+   "w": "from",
+   "start": 11.62,
+   "end": 11.86
+  },
+  {
+   "w": "a",
+   "start": 11.86,
+   "end": 12.06
+  },
+  {
+   "w": "paper",
+   "start": 12.06,
+   "end": 12.22
+  },
+  {
+   "w": "tube.",
+   "start": 12.22,
+   "end": 12.62
+  },
+  {
+   "w": "To",
+   "start": 13.06,
+   "end": 13.22
+  },
+  {
+   "w": "prove",
+   "start": 13.22,
+   "end": 13.42
+  },
+  {
+   "w": "it",
+   "start": 13.42,
+   "end": 13.54
+  },
+  {
+   "w": "was",
+   "start": 13.54,
+   "end": 13.74
+  },
+  {
+   "w": "hers,",
+   "start": 13.74,
+   "end": 14.08
+  },
+  {
+   "w": "she",
+   "start": 14.42,
+   "end": 14.64
+  },
+  {
+   "w": "brought",
+   "start": 14.64,
+   "end": 14.82
+  },
+  {
+   "w": "her",
+   "start": 14.82,
+   "end": 15.06
+  },
+  {
+   "w": "drawings,",
+   "start": 15.06,
+   "end": 15.5
+  },
+  {
+   "w": "models,",
+   "start": 16.16,
+   "end": 16.16
+  },
+  {
+   "w": "and",
+   "start": 16.16,
+   "end": 16.4
+  },
+  {
+   "w": "witnesses",
+   "start": 16.4,
+   "end": 16.76
+  },
+  {
+   "w": "from",
+   "start": 16.76,
+   "end": 17.1
+  },
+  {
+   "w": "the",
+   "start": 17.1,
+   "end": 17.3
+  },
+  {
+   "w": "machine",
+   "start": 17.3,
+   "end": 17.54
+  },
+  {
+   "w": "shops.",
+   "start": 17.54,
+   "end": 18.06
+  },
+  {
+   "w": "In",
+   "start": 18.68,
+   "end": 18.84
+  },
+  {
+   "w": "1871,",
+   "start": 18.84,
+   "end": 19.68
+  },
+  {
+   "w": "she",
+   "start": 19.98,
+   "end": 20.18
+  },
+  {
+   "w": "won,",
+   "start": 20.18,
+   "end": 20.56
+  },
+  {
+   "w": "and",
+   "start": 20.56,
+   "end": 20.84
+  },
+  {
+   "w": "the",
+   "start": 20.84,
+   "end": 21.04
+  },
+  {
+   "w": "patent",
+   "start": 21.04,
+   "end": 21.18
+  },
+  {
+   "w": "was",
+   "start": 21.18,
+   "end": 21.48
+  },
+  {
+   "w": "hers.",
+   "start": 21.48,
+   "end": 21.94
+  },
+  {
+   "w": "Lesson,",
+   "start": 22.58,
+   "end": 22.92
+  },
+  {
+   "w": "keep",
+   "start": 23.08,
+   "end": 23.12
+  },
+  {
+   "w": "a",
+   "start": 23.12,
+   "end": 23.3
+  },
+  {
+   "w": "record",
+   "start": 23.3,
+   "end": 23.5
+  },
+  {
+   "w": "of",
+   "start": 23.5,
+   "end": 23.64
+  },
+  {
+   "w": "your",
+   "start": 23.64,
+   "end": 23.84
+  },
+  {
+   "w": "work.",
+   "start": 23.84,
+   "end": 24.14
+  },
+  {
+   "w": "It",
+   "start": 24.56,
+   "end": 24.58
+  },
+  {
+   "w": "can",
+   "start": 24.58,
+   "end": 24.76
+  },
+  {
+   "w": "prove",
+   "start": 24.76,
+   "end": 24.98
+  },
+  {
+   "w": "what's",
+   "start": 24.98,
+   "end": 25.3
+  },
+  {
+   "w": "yours.",
+   "start": 25.3,
+   "end": 25.76
+  },
+  {
+   "w": "Download",
+   "start": 25.76,
+   "end": 27.5
+  },
+  {
+   "w": "RM",
+   "start": 27.5,
+   "end": 28.02
+  },
+  {
+   "w": "to",
+   "start": 28.02,
+   "end": 28.52
+  },
+  {
+   "w": "support",
+   "start": 28.52,
+   "end": 28.88
+  },
+  {
+   "w": "livelihood",
+   "start": 28.88,
+   "end": 29.26
+  },
+  {
+   "w": "tools.",
+   "start": 29.26,
+   "end": 29.74
+  }
+ ],
+ "text": "A machinist claimed Margaret Knight's paper bag machine as his own. Back then, paper bags folded like envelopes and couldn't stand up. Her machine cut, folded, and glued flat bottoms from a paper tube. To prove it was hers, she brought her drawings, models, and witnesses from the machine shops. In 1871, she won, and the patent was hers. Lesson, keep a record of your work. It can prove what's yours. Download RM to support livelihood tools."
+}
