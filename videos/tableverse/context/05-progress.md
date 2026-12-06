@@ -548,9 +548,44 @@ Brief (verbatim), start checks, topic decision, cover comparison, history table,
   decoded frame 0 (PSNR 37.4 dB); stone counts (heap 15, 5 rounds × 3, piles 5/5/5, 3 rows × 5) and both signs checked
   on contact sheet + 60 frames + stills. Machine-only listening; frame-based viewing; no OCR in this session.
 
+## 2026-12-06 batch english-33 — "Come Back, Kite!" (delivered)
+Brief (verbatim), start checks, topic decision, cover comparison, history table, script, sources:
+31-episode-come-back-kite.md.
+- Session check first: no job active; batch 32 complete on the remote (6f6043b = local HEAD = origin; tree clean); no
+  2026-12-06-english-33 path locally or remotely; disk 25 GB free. Delivery history verified on the branch: 21 tracked
+  MP4s (feedback-01, english13-01 … english32-01).
+- Topic decision: proposal "two kite tails × six bows, 2 × 6 = 12" = feedback-01's equal groups + batch 15's two equal
+  groups (doubling) + 2 × 6 = 12 already in english-13 (7 × 6 = 30 + 12) and batch 25 (12 = 2 × 6) → substantially
+  different verified same-genre topic: predicting an item of a repeating pattern with the 3 times table (England NC Y2
+  statutory "order and arrange combinations of mathematical objects in patterns and sequences", "count in steps of 2, 3,
+  and 5 from 0"; Y3 "recall and use multiplication and division facts for the 3, 4 and 8 multiplication tables"; CCSS
+  4.OA.C.5, 3.OA.D.9): one tail, 20 knots, bows orange, purple, blue, again and again → every third bow is blue → blue at
+  3, 6, 9, 12, 15, 18 → 19 orange, 20 purple → the squirrel at the tail end is place 21 = 3 × 7: blue. Kept: runaway kite,
+  squirrel, paper bows, rush before launch. New setting: spring meadow. Differs from batch 25 (common multiples) and
+  batch 22 (remainder) in core question and strand.
+- Cover: A (close, squirrel dragged up by the kite string, "COME BACK, KITE!", fitted 139 px) vs B (wide meadow, tail
+  with tags 1–20, squirrel under "?", "BOW 20?", 176 px) on a 160 px grid with english-29…32 + measured (subject 7.8 % vs
+  1.2 %; Δ luma 25 vs 16; ΔE76 48.9 vs 53.5; cap 14.4 vs 18.2 px — B's hook is larger, but it has no focal point) → A
+  only. Opening shot pays it off: yank on "kite", drop, peg thunk, pull back.
+- Creative: new cut-paper squirrel (src/squirrel.mjs), kite + bows/ghost bows + tags + peg + string (src/kite.mjs),
+  meadow page, tail path (ground → air), count hops with predicted blue bows, sign "3 times table / 3 6 9 12 15 18",
+  montage, peg pop, launch, blue 21st bow on the squirrel's tail; F-major score at 100 bpm (count chime climbs per
+  multiple of 3); wind, flutter, twang, thunk, patter, pop, chime, zip, whoosh foley (audio/build_audio.py). All 17
+  narration clips matched at the first take (no rewording).
+- Commands: see production/30s/2026-12-06-english-33/README.md (new: qa/stems_check.py writes stem_loudness.txt +
+  vo_stem_gaps.txt).
+- Paths: production/30s/2026-12-06-english-33/ — tableverse-30s-english33-01.mp4 (sha256 a9f9ec96e7369e2f2e72702ae2a5162d9da7d113a7cabde59a4dcf2bfbb70107) +
+  tableverse-30s-english33-01-thumbnail.png (= frame 0, candidate A; sha256 5b59418f…cb5e); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p (BT.709 matrix = tag), AAC 48 kHz stereo, full decode of the final
+  file 0 errors, −16.3 LUFS, −2.2 dBTP; stems VO −17.1 / SFX −28.1 / music −28.6 LUFS, VO 14.1–25.2 dB above the music
+  in every line; whole-file ASR matches the script word for word; all 17 clips + VO stem match; VO stem silent in all 18
+  gaps; captions x 194–806 / y 294–450; all 11 cuts hard on the 18-frame grid (11.5–57.9×); thumbnail = decoded frame 0
+  (PSNR 38.0 dB); bow colours (1–6, predicted blues at 3…18, 19 orange, 20 purple, 13–20 tied in order, blue 21) and the
+  sign checked on contact sheet + 66 frames + stills. Machine-only listening; frame-based viewing; no OCR in this session.
+
 ## Unresolved / next
-- Await user review of english20-01 … english32-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–32 each repeated covered maths; replacements are documented in context/18–30. Any next brief must also differ
-  from batch 32's fair-sharing / fractions-of-a-set jungle-river croc subject and batch 31's primes (core question,
-  setting, mechanism) and from earlier topics.
-- Start the next episode from english-32's src/render.mjs (BT.709 colour-matrix fix).
+- Await user review of english20-01 … english33-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–33 each repeated covered maths; replacements are documented in context/18–31. Any next brief must also differ
+  from batch 33's repeating-pattern / 3-times-table kite-and-squirrel meadow subject, batch 32's fair-sharing /
+  fractions-of-a-set croc subject and batch 31's primes (core question, setting, mechanism) and from earlier topics.
+- Start the next episode from english-33's src/render.mjs (carries english-32's BT.709 colour-matrix fix).

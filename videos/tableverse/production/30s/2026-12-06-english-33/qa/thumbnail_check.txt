@@ -1,0 +1,17 @@
+Thumbnail check — tableverse-30s-english33-01-thumbnail.png (sha256 5b59418f29b7f00dc594b091e53998bc32b70b35c7cc0ddb96d4225a3f0dcb5e, 2 274 532 bytes)
+= frame 0 of the film rendered losslessly (node src/render.mjs --thumb …); identical bytes to the THUMB_CAND=A still (cmp).
+thumbnail vs decoded MP4 frame 0 (ffmpeg -> rgb24): mean abs difference R/G/B 1.7 / 1.7 / 2.2, signed mean -1.2 / -1.5 / -1.2,
+PSNR 38.0 dB (R 39.5, G 41.6, B 35.3) — H.264 and 4:2:0 chroma only (render.mjs encodes with the BT.709 matrix it tags).
+
+Cover subject vs its surround (subject mask = pixels that change by > 18/255 when the subject is hidden with HIDE_SUBJECT=1;
+surround = 24 px ring around the mask; Rec.709 luma; CIELAB dE76 of the mean colours):
+A: subject 7.8% of frame, bbox x179-997 y696-1620; luma subject 154 vs surround 179 -> delta 25/255; mean RGB subject [186 146 137] surround [146 194 121]; dE76 48.9
+   (hidden for the measurement: squirrel, kite and string — a russet squirrel and a violet/orange/yellow kite on green grass)
+B: subject 1.2% of frame, bbox x90-320 y922-1112; luma subject 143 vs surround 159 -> delta 16/255; mean RGB subject [177 135 117] surround [116 179 96]; dE76 53.5
+   (hidden: squirrel and "?" — the same colours, but a small figure in a busy wide scene of 20 knot tags)
+
+Hook type (Fredoka 700, fitted to <= 800 px text width on the 900 px card):
+A 'COME BACK, / KITE!' 156 px fitted to 139 px; cap height 97 px = 14.4 px when the frame is 160 px wide
+B 'BOW 20?' 176 px (fits); cap height 123 px = 18.2 px at 160 px wide
+Phone grid: both candidates and the four previous covers (english-29…32) scaled to 160 x 284 (Lanczos) in a 3 x 2 grid — kept in the
+session scratchpad; only the winner (A) is exported.

@@ -1,0 +1,93 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "Come back, kite!",
+      "seconds": 0.913,
+      "frames": 27.4
+    },
+    "v02": {
+      "text": "Its tail needs twenty bows: orange, purple, blue, again and again!",
+      "seconds": 4.068,
+      "frames": 122.0
+    },
+    "v03": {
+      "text": "Orange, purple or blue for bow twenty?",
+      "seconds": 2.165,
+      "frames": 65.0
+    },
+    "v04": {
+      "text": "Every third bow is blue:",
+      "seconds": 1.277,
+      "frames": 38.3
+    },
+    "c3": {
+      "text": "Three!",
+      "seconds": 0.502,
+      "frames": 15.1
+    },
+    "c6": {
+      "text": "Six!",
+      "seconds": 0.524,
+      "frames": 15.7
+    },
+    "c9": {
+      "text": "Nine!",
+      "seconds": 0.514,
+      "frames": 15.4
+    },
+    "c12": {
+      "text": "Twelve!",
+      "seconds": 0.536,
+      "frames": 16.1
+    },
+    "c15": {
+      "text": "Fifteen!",
+      "seconds": 0.636,
+      "frames": 19.1
+    },
+    "c18": {
+      "text": "Eighteen!",
+      "seconds": 0.583,
+      "frames": 17.5
+    },
+    "v05": {
+      "text": "The three times table!",
+      "seconds": 1.183,
+      "frames": 35.5
+    },
+    "v06": {
+      "text": "So nineteen is orange, and twenty is purple!",
+      "seconds": 2.569,
+      "frames": 77.1
+    },
+    "v07": {
+      "text": "Tie them all, quick!",
+      "seconds": 0.951,
+      "frames": 28.5
+    },
+    "v08": {
+      "text": "Twenty: purple! Yes!",
+      "seconds": 1.304,
+      "frames": 39.1
+    },
+    "v09": {
+      "text": "Up, up and away!",
+      "seconds": 0.837,
+      "frames": 25.1
+    },
+    "v10": {
+      "text": "Twenty-one is three times seven: blue!",
+      "seconds": 2.389,
+      "frames": 71.7
+    },
+    "v11": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}

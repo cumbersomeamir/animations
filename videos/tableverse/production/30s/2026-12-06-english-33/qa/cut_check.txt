@@ -1,0 +1,14 @@
+frames decoded: 900; median frame-to-frame difference 1.47 (0–255 luma)
+planned cut  beat-grid (18 f)  diff(f-1→f)  local median  ratio  verdict
+    54       yes              32.53         2.82     11.5  cut
+   180       yes              24.77         0.43     57.9  cut
+   252       yes              27.97         1.60     17.5  cut
+   324       yes              22.91         1.13     20.2  cut
+   414       yes              29.13         1.76     16.5  cut
+   468       yes              34.10         1.71     20.0  cut
+   558       yes              34.74         0.77     45.1  cut
+   612       yes              29.16         1.01     28.7  cut
+   684       yes              32.38         1.28     25.3  cut
+   720       yes              30.39         1.75     17.4  cut
+   810       yes              30.75         1.87     16.4  cut
+strong changes (> 8.8) that are not planned cuts: [34, 35, 36, 37, 38, 39, 40, 45, 46, 47, 48, 49, 824, 825]
