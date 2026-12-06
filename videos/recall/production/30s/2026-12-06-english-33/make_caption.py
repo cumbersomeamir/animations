@@ -11,15 +11,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 S = json.load(open(os.path.join(HERE, "script.json")))
 L = {l["id"]: l["text"] for l in S["lines"]}
 SOURCES = [
-    ("B.F. Goodrich, US Patent 3,184,807, Gasket containing a permanent magnet", "https://patents.google.com/patent/US3184807A/en"),
-    ("M. Baermann, US Patent 2,959,832, Flexible or resilient permanent magnets", "https://patents.google.com/patent/US2959832A/en"),
-    ("16 CFR part 1750 (refrigerator doors must open from inside)", "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1750"),
+    ("M. Dolev, US Patent 8,950,226, Cylinder lock assembly", "https://patents.google.com/patent/US8950226B2/en"),
+    ("L. Yale Jr., US Patent 48,475, Improvement in Locks (1865)", "https://patents.google.com/patent/US48475A/en"),
+    ("Newfrey, US Patent 7,104,098, Front loading lock assembly", "https://patents.google.com/patent/US7104098B2/en"),
 ]
 text = "\n\n".join([
     L["l01"],
     " ".join(L[k] for k in ("l02", "l03", "l04", "l05", "l06", "l07", "l08")),
     L["l09"],
-    "The gasket is a simplified cross-section; profiles and pole layouts vary by maker, and gaps and motion are exaggerated.",
+    "The lock is a simplified 5-pin cut-away; real locks vary and many add security features.",
     "Sources:\n" + "\n".join(f"{t}: {u}" for t, u in SOURCES),
     "#howitworks #engineering #everydayscience",
 ]) + "\n"
