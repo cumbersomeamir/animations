@@ -309,3 +309,44 @@ PAUSED (2026-11-02). Status: 30 s campaign source in progress (rig, props, phone
   - Visual: dense review of every 6th frame plus the badge span on the final encode.
   - No human watch/listen.
 - Unresolved: none blocking. Next step: none requested.
+
+## 40. Batch 33 (2026-12-06), english-33 canned pink salmon vs light tuna, omega-3s per the same 3 oz, "WHICH CAN?" (CalMeter; English)
+- Pre-check: CLAUDE.md and this file reread; batch 32 complete and pushed (`71de0d90`); no batch-33 folder.
+- Topic: the requested plain vs strained yogurt was **replaced as a repeat**. english-28 (`43`) had rejected the same whey-straining idea, and batch 32 showed straining and pressed curds. Replacement: canned pink salmon vs light tuna in water, omega-3s (EPA + DHA) in the same 3 oz serving. A word-boundary search found no earlier fish, salmon, tuna or omega-3. Details: `context/48-production-30s-english33-salmon-tuna-omega3.md`.
+- Facts:
+  - USDA SR Legacy FDC 175175 (canned pink salmon, drained) and FDC 173709 (light tuna in water, drained); SR28 rows for nutrients 629/621/631/851.
+  - Per 85 g: salmon EPA + DHA 915 mg, fat 4.27 g, 117 kcal; tuna 190 mg, 0.82 g, 73 kcal. Ratio 4.8×; +44 kcal.
+  - MedlinePlus "Omega-3 fats - Good for your heart" (reviewed 4/30/2026) for type of fat, brain cells and "from your diet". NIH ODS blocked automated access and is not cited.
+- Thumbnail: two frame-zero candidates (`--thumb`, `--thumb --candB`) compared at 160 px and in a 3×3 feed of this app's earlier thumbnails (`source/qa_thumbs.py`).
+  - A won: drop cluster over the salmon can, "WHICH CAN?"; subject spread 0.230 vs 0.218.
+  - B (gauge tubes, "SAME 3 OZ?") read as a bar chart.
+  - Frame 0 equals the thumbnail below the headline (pre-encode diff 0.0).
+- Commands, from `production/30s/2026-12-06-english-33/source/`:
+  - `python audio/voice_kokoro.py <onnx> <voices.bin> script.json audio/voice-takes` (T9 = cached CTA take)
+  - `python3 assemble.py`
+  - `python audio/mix.py`
+  - `node render.mjs` (≈ 28 s)
+  - `./master.sh`
+  - `PY=<venv python> ASR=<asr_takes.py> ./qa_run.sh`
+  - `python3 qa_sync.py`
+  - `python qa_stem.py "Why? Omega-3s=10.6" "to build=19.66" "Track your nutrition=26.0"`
+  - `python qa_audio.py`
+  - `node render.mjs --thumb [--candB]`
+  - `python3 qa_thumbs.py`
+- Fixes:
+  - T2 comma ("Light tuna, in water") for ASR; T6 re-voiced "forty-four" to match the badges.
+  - Gauge drops two per row (r ≈ 23 px); fork enlarged.
+  - "200 mg" chip moved 24 px left (13 out-of-zone runs → 0).
+  - Breathing, bob and blinks after the dive (strict freeze at 11.9 s → 0).
+  - Hook drop bob anchored to frame 0; thumbnail subjects enlarged; big headline lowered 18 px.
+- Verification:
+  - Streams and decode: 900 frames / 30.000 s / H.264 High yuv420p / AAC 48 kHz stereo; full decode clean.
+  - Loudness: −15.0 LUFS, −1.5 dBFS true peak.
+  - Black/freeze: 0 black; 0 freeze (default and strict).
+  - Bounds: captions 0 outside x 100–900 / y 280–460; labels and CTA 0 outside x 100–940 / y 480–1450.
+  - Sync: 24/24 caption lines within ±0.25 s (21 base.en + 3 voice-stem).
+  - ASR: small.en verbatim (29.2 s cut and full file, no tail hallucination); base.en verbatim except the brand ("cow meter").
+  - Audio balance: voice-to-background median 20.8 dB; 1 word-edge window under 6 dB.
+  - Visual: dense review of every 6th frame on the final encode.
+  - No human watch/listen.
+- Unresolved: none blocking. Next step: none requested.

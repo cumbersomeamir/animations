@@ -1,0 +1,22 @@
+Take pass (faster-whisper base.en word timestamps, VAD; then small.en text). T9 = cached CTA take (byte-identical to english-32). T2 first read 'Light tuna in water' (heard as 'Light tune/tuner in water'); four variants tested, 'Light tuna, in water' was verbatim on both models and is used. T6 first said 'about forty-five more calories'; replaced by 'forty-four more calories' to match the badges.
+T0.wav Two cans of fish same serving, which has more omega threes.
+    [('Two', 0.0, 0.14), ('cans', 0.14, 0.36), ('of', 0.36, 0.56), ('fish', 0.56, 0.84), ('same', 0.84, 1.16), ('serving,', 1.16, 1.6), ('which', 2.2, 2.26), ('has', 2.26, 2.4), ('more', 2.4, 2.66), ('omega', 2.66, 2.92), ('threes.', 2.92, 3.44)]
+T1.wav canned pink salmon, about 900 milligrams.
+    [('canned', 0.0, 0.24), ('pink', 0.24, 0.5), ('salmon,', 0.5, 0.86), ('about', 1.36, 1.56), ('900', 1.56, 1.92), ('milligrams.', 1.92, 2.74)]
+T2.wav Light tuna in water, about 200.
+    [('Light', 0.0, 0.22), ('tuna', 0.22, 0.48), ('in', 0.48, 0.76), ('water,', 0.76, 1.06), ('about', 1.44, 1.6), ('200.', 1.6, 1.92)]
+T3.wav Why? Omega threes are a type of fat, and salmon is an oily fish.
+    [('Why?', 0.0, 0.22), ('Omega', 0.5, 0.74), ('threes', 0.74, 1.14), ('are', 1.14, 1.32), ('a', 1.32, 1.36), ('type', 1.36, 1.56), ('of', 1.56, 1.7), ('fat,', 1.7, 1.92), ('and', 2.48, 2.5), ('salmon', 2.5, 2.7), ('is', 2.7, 3.06), ('an', 3.06, 3.16), ('oily', 3.16, 3.32), ('fish.', 3.32, 3.82)]
+T4.wav This tuna has under a gram of fat.
+    [('This', 0.0, 0.1), ('tuna', 0.1, 0.34), ('has', 0.34, 0.78), ('under', 0.78, 0.98), ('a', 0.98, 1.08), ('gram', 1.08, 1.28), ('of', 1.28, 1.42), ('fat.', 1.42, 1.68)]
+T5.wav Your body needs them from food to build brain cells.
+    [('Your', 0.0, 0.1), ('body', 0.1, 0.34), ('needs', 0.34, 0.56), ('them', 0.56, 0.76), ('from', 0.76, 0.94), ('food', 0.94, 1.24), ('to', 1.24, 1.76), ('build', 1.76, 1.96), ('brain', 1.96, 2.2), ('cells.', 2.2, 2.56)]
+T6.wav For more omega -3s, pick salmon, 44 more calories.
+    [('For', 0.0, 0.12), ('more', 0.12, 0.28), ('omega', 0.28, 0.6), ('-3s,', 0.6, 1.2), ('pick', 1.3, 1.38), ('salmon,', 1.38, 1.64), ('44', 2.22, 2.4), ('more', 2.4, 2.88), ('calories.', 2.88, 3.18)]
+T0.wav Two cans of fish, same serving, which has more omega-3s.
+T1.wav Canned pink salmon, about 900 milligrams.
+T2.wav Light tuna in water, about 200.
+T3.wav Why, omega threes are a type of fat, and salmon is an oily fish.
+T4.wav This tuna has under a gram of fat.
+T5.wav Your body needs them from food to build brain cells.
+T6.wav For more omega-3s, pick salmon, 44 more calories.

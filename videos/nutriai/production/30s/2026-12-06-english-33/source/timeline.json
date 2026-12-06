@@ -1,0 +1,376 @@
+{
+ "_doc": "CalMeter English 30 s english-33 (batch 33, 2026-12-06): canned pink salmon vs light tuna in water, omega-3s (EPA+DHA) per the same 3 oz (85 g) serving. Requested plain-vs-strained yogurt topic replaced as a repeat (context/43 rejected straining-concentrates-protein; batch 32 strained okara and pressed curds/whey). USDA SR28/SR Legacy: NDB 15260/FDC 175175 canned pink salmon, drained solids (per 85 g: EPA+DHA 915 mg, 4.27 g fat, 117 kcal) vs NDB 15121/FDC 173709 light tuna canned in water, drained (per 85 g: EPA+DHA 190 mg, 0.82 g fat, 73 kcal). Mechanism and role: MedlinePlus 'Omega-3 fats - Good for your heart' (omega-3s are a type of polyunsaturated fat; needed to build brain cells; the body does not make them, they come from the diet). 30 fps, 900 frames; captions 80 px in y 280-460; one headline at a time.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 4.55
+  },
+  {
+   "id": "T2",
+   "at": 7.95
+  },
+  {
+   "id": "T3",
+   "at": 11.3
+  },
+  {
+   "id": "T4",
+   "at": 15.75
+  },
+  {
+   "id": "T5",
+   "at": 18.2
+  },
+  {
+   "id": "T6",
+   "at": 21.8
+  },
+  {
+   "id": "T9",
+   "at": 27.3
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 62,
+   "lines": [
+    [
+     "Two cans of fish,",
+     4
+    ],
+    [
+     "same serving.",
+     29
+    ]
+   ]
+  },
+  {
+   "in": 66,
+   "out": 122,
+   "lines": [
+    [
+     "Which has more",
+     70
+    ],
+    [
+     "omega-3s?",
+     84
+    ]
+   ]
+  },
+  {
+   "in": 134,
+   "out": 228,
+   "lines": [
+    [
+     "Canned pink salmon:",
+     136
+    ],
+    [
+     "about 900 milligrams.",
+     177
+    ]
+   ]
+  },
+  {
+   "in": 236,
+   "out": 315,
+   "lines": [
+    [
+     "Light tuna, in water:",
+     238
+    ],
+    [
+     "about 200.",
+     281
+    ]
+   ]
+  },
+  {
+   "in": 337,
+   "out": 404,
+   "lines": [
+    [
+     "Why? Omega-3s",
+     339
+    ],
+    [
+     "are a type of fat,",
+     373
+    ]
+   ]
+  },
+  {
+   "in": 411,
+   "out": 462,
+   "lines": [
+    [
+     "and salmon is",
+     413
+    ],
+    [
+     "an oily fish.",
+     431
+    ]
+   ]
+  },
+  {
+   "in": 470,
+   "out": 532,
+   "lines": [
+    [
+     "This tuna has",
+     472
+    ],
+    [
+     "under a gram of fat.",
+     496
+    ]
+   ]
+  },
+  {
+   "in": 544,
+   "out": 586,
+   "lines": [
+    [
+     "Your body needs them",
+     546
+    ],
+    [
+     "from food,",
+     569
+    ]
+   ]
+  },
+  {
+   "in": 590,
+   "out": 636,
+   "lines": [
+    [
+     "to build",
+     593
+    ],
+    [
+     "brain cells.",
+     605
+    ]
+   ]
+  },
+  {
+   "in": 652,
+   "out": 712,
+   "lines": [
+    [
+     "For more omega-3s,",
+     654
+    ],
+    [
+     "pick salmon:",
+     693
+    ]
+   ]
+  },
+  {
+   "in": 716,
+   "out": 776,
+   "lines": [
+    [
+     "44 more",
+     720
+    ],
+    [
+     "calories.",
+     740
+    ]
+   ]
+  },
+  {
+   "in": 817,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     819
+    ],
+    [
+     "with CalMeter",
+     836
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "hop": 30,
+  "glint": 84,
+  "look": 96,
+  "whipAB": 124,
+  "canL": 132,
+  "canR": 140,
+  "oz": 146,
+  "dropsS": 160,
+  "epa": 174,
+  "mg900": 183,
+  "dropsT": 272,
+  "mg200": 287,
+  "x5": 314,
+  "dive": 334,
+  "why": 339,
+  "fat": 373,
+  "oily": 432,
+  "cubesS": 436,
+  "tunaHop": 472,
+  "lean": 496,
+  "cubeT": 500,
+  "whipBC": 538,
+  "brain": 543,
+  "fork": 556,
+  "food": 569,
+  "drops": 588,
+  "cells": 605,
+  "whipDE": 640,
+  "pay": 644,
+  "pick": 693,
+  "kcal": 696,
+  "k44": 720,
+  "wink": 770,
+  "cta": 812,
+  "ctaWord": 850,
+  "sBoing": 110,
+  "sThudL": 134,
+  "sThudR": 142,
+  "sPatS": 160,
+  "sPatT": 271,
+  "sPop5": 314,
+  "sClack": 455,
+  "sTick": 525,
+  "sBoing2": 542,
+  "sSwish": 556,
+  "sTicks": 625,
+  "sBoing3": 646,
+  "sTicks2": 698,
+  "sBoing4": 772,
+  "sCta": 810,
+  "sBoing5": 866
+ },
+ "sfx": [
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -33
+  },
+  {
+   "ev": "whipAB",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sThudL",
+   "type": "thud",
+   "gain": -31
+  },
+  {
+   "ev": "sThudR",
+   "type": "thud",
+   "gain": -31
+  },
+  {
+   "ev": "sPatS",
+   "type": "patter",
+   "dur": 0.5,
+   "gain": -35
+  },
+  {
+   "ev": "sPatT",
+   "type": "patter",
+   "dur": 0.28,
+   "gain": -35
+  },
+  {
+   "ev": "sPop5",
+   "type": "pop",
+   "gain": -30
+  },
+  {
+   "ev": "dive",
+   "type": "whoosh",
+   "dur": 0.45,
+   "gain": -32
+  },
+  {
+   "ev": "sClack",
+   "type": "clack",
+   "dur": 0.5,
+   "gain": -35
+  },
+  {
+   "ev": "sTick",
+   "type": "tick",
+   "gain": -29
+  },
+  {
+   "ev": "whipBC",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -28
+  },
+  {
+   "ev": "sBoing2",
+   "type": "boing",
+   "gain": -33
+  },
+  {
+   "ev": "sSwish",
+   "type": "swish",
+   "dur": 0.4,
+   "gain": -35
+  },
+  {
+   "ev": "sTicks",
+   "type": "ticks",
+   "dur": 0.45,
+   "gain": -34
+  },
+  {
+   "ev": "whipDE",
+   "type": "whoosh",
+   "dur": 0.3,
+   "gain": -31
+  },
+  {
+   "ev": "sBoing3",
+   "type": "boing",
+   "gain": -33
+  },
+  {
+   "ev": "sTicks2",
+   "type": "ticks",
+   "dur": 0.5,
+   "gain": -34
+  },
+  {
+   "ev": "sBoing4",
+   "type": "boing",
+   "gain": -32
+  },
+  {
+   "ev": "sCta",
+   "type": "swish",
+   "dur": 0.5,
+   "gain": -34
+  },
+  {
+   "ev": "sBoing5",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "no foley on a spoken number: 900 at 6.11 s (f183), 200 at 9.55 s (f287), 44 at 24.02 s (f721) are clear; drop patter ends before 'about' (f177 / f282); badge ticks end at f713"
+}

@@ -1,0 +1,310 @@
+{
+ "source": "FoodData_Central_sr_legacy_food_json_2021-10-28.zip (sha256 789240d42d51640b931782310403c415eb4aa03383d8f0a52f6315db80f96bc7), https://fdc.nal.usda.gov/download-datasets",
+ "extracted": "2026-12-06 (bulk file downloaded 2026-11-18)",
+ "note": "EPA/DHA/DPA/ALA are also given from SR28 NUT_DATA (nutrients 629/621/631/851) in sr28-salmon-tuna-rows.txt",
+ "foods": [
+  {
+   "fdcId": 173693,
+   "ndbNumber": 15087,
+   "description": "Fish, salmon, sockeye, canned, drained solids",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Fatty acids, total polyunsaturated [646] (g)": {
+     "amount": 1.78,
+     "dataPoints": 0
+    },
+    "Total lipid (fat) [204] (g)": {
+     "amount": 7.39,
+     "dataPoints": 12
+    },
+    "Energy [208] (kcal)": {
+     "amount": 167,
+     "dataPoints": 0
+    },
+    "Water [255] (g)": {
+     "amount": 68.1,
+     "dataPoints": 12
+    },
+    "Calcium, Ca [301] (mg)": {
+     "amount": 232,
+     "dataPoints": 12
+    },
+    "PUFA 18:3 n-3 c,c,c (ALA) [851] (g)": {
+     "amount": 0.054,
+     "dataPoints": 12
+    },
+    "Fatty acids, total saturated [606] (g)": {
+     "amount": 1.44,
+     "dataPoints": 0
+    },
+    "PUFA 22:6 n-3 (DHA) [621] (g)": {
+     "amount": 0.749,
+     "dataPoints": 12
+    },
+    "PUFA 2:5 n-3 (EPA) [629] (g)": {
+     "amount": 0.518,
+     "dataPoints": 12
+    },
+    "PUFA 22:5 n-3 (DPA) [631] (g)": {
+     "amount": 0.139,
+     "dataPoints": 12
+    },
+    "Energy [268] (kJ)": {
+     "amount": 701,
+     "dataPoints": 0
+    },
+    "Sodium, Na [307] (mg)": {
+     "amount": 408,
+     "dataPoints": 12
+    },
+    "Protein [203] (g)": {
+     "amount": 23.6,
+     "dataPoints": 12
+    }
+   },
+   "portions": [
+    {
+     "amount": null,
+     "modifier": "can",
+     "gramWeight": 337.0
+    },
+    {
+     "amount": null,
+     "modifier": "oz",
+     "gramWeight": 85.0
+    }
+   ]
+  },
+  {
+   "fdcId": 173709,
+   "ndbNumber": 15121,
+   "description": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Calcium, Ca [301] (mg)": {
+     "amount": 17.0,
+     "dataPoints": 24
+    },
+    "Total lipid (fat) [204] (g)": {
+     "amount": 0.96,
+     "dataPoints": 24
+    },
+    "Energy [208] (kcal)": {
+     "amount": 86.0,
+     "dataPoints": 0
+    },
+    "Water [255] (g)": {
+     "amount": 78.1,
+     "dataPoints": 24
+    },
+    "Fatty acids, total polyunsaturated [646] (g)": {
+     "amount": 0.277,
+     "dataPoints": 0
+    },
+    "PUFA 22:6 n-3 (DHA) [621] (g)": {
+     "amount": 0.196,
+     "dataPoints": 12
+    },
+    "PUFA 2:5 n-3 (EPA) [629] (g)": {
+     "amount": 0.028,
+     "dataPoints": 12
+    },
+    "PUFA 22:5 n-3 (DPA) [631] (g)": {
+     "amount": 0.004,
+     "dataPoints": 12
+    },
+    "PUFA 18:3 n-3 c,c,c (ALA) [851] (g)": {
+     "amount": 0.002,
+     "dataPoints": 12
+    },
+    "Fatty acids, total saturated [606] (g)": {
+     "amount": 0.211,
+     "dataPoints": 0
+    },
+    "Protein [203] (g)": {
+     "amount": 19.4,
+     "dataPoints": 24
+    },
+    "Energy [268] (kJ)": {
+     "amount": 361,
+     "dataPoints": 0
+    },
+    "Sodium, Na [307] (mg)": {
+     "amount": 247,
+     "dataPoints": 24
+    }
+   },
+   "portions": [
+    {
+     "amount": null,
+     "modifier": "oz",
+     "gramWeight": 85.0
+    },
+    {
+     "amount": null,
+     "modifier": "can",
+     "gramWeight": 165.0
+    },
+    {
+     "amount": null,
+     "modifier": "can (12.5 oz), drained",
+     "gramWeight": 315.0
+    },
+    {
+     "amount": null,
+     "modifier": "cup, solid or chunks",
+     "gramWeight": 154.0
+    },
+    {
+     "amount": null,
+     "modifier": "oz",
+     "gramWeight": 28.35
+    }
+   ]
+  },
+  {
+   "fdcId": 175168,
+   "ndbNumber": 15237,
+   "description": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Calcium, Ca [301] (mg)": {
+     "amount": 15.0,
+     "dataPoints": 0
+    },
+    "Fatty acids, total polyunsaturated [646] (g)": {
+     "amount": 4.55,
+     "dataPoints": 0
+    },
+    "PUFA 22:5 n-3 (DPA) [631] (g)": {
+     "amount": 0.17,
+     "dataPoints": 0
+    },
+    "Fatty acids, total saturated [606] (g)": {
+     "amount": 2.4,
+     "dataPoints": 0
+    },
+    "Water [255] (g)": {
+     "amount": 64.8,
+     "dataPoints": 2
+    },
+    "Total lipid (fat) [204] (g)": {
+     "amount": 12.4,
+     "dataPoints": 2
+    },
+    "Protein [203] (g)": {
+     "amount": 22.1,
+     "dataPoints": 2
+    },
+    "PUFA 22:6 n-3 (DHA) [621] (g)": {
+     "amount": 1.46,
+     "dataPoints": 2
+    },
+    "PUFA 2:5 n-3 (EPA) [629] (g)": {
+     "amount": 0.69,
+     "dataPoints": 2
+    },
+    "Sodium, Na [307] (mg)": {
+     "amount": 61.0,
+     "dataPoints": 2
+    },
+    "Energy [208] (kcal)": {
+     "amount": 206,
+     "dataPoints": 0
+    },
+    "Energy [268] (kJ)": {
+     "amount": 861,
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "amount": null,
+     "modifier": "fillet",
+     "gramWeight": 178.0
+    },
+    {
+     "amount": null,
+     "modifier": "oz",
+     "gramWeight": 85.0
+    }
+   ]
+  },
+  {
+   "fdcId": 175175,
+   "ndbNumber": 15260,
+   "description": "Fish, salmon, pink, canned, drained solids",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Fatty acids, total polyunsaturated [646] (g)": {
+     "amount": 1.51,
+     "dataPoints": 0
+    },
+    "Energy [208] (kcal)": {
+     "amount": 138,
+     "dataPoints": 0
+    },
+    "Water [255] (g)": {
+     "amount": 70.7,
+     "dataPoints": 17
+    },
+    "Total lipid (fat) [204] (g)": {
+     "amount": 5.02,
+     "dataPoints": 17
+    },
+    "Calcium, Ca [301] (mg)": {
+     "amount": 283,
+     "dataPoints": 17
+    },
+    "Energy [268] (kJ)": {
+     "amount": 576,
+     "dataPoints": 0
+    },
+    "Protein [203] (g)": {
+     "amount": 23.1,
+     "dataPoints": 17
+    },
+    "Sodium, Na [307] (mg)": {
+     "amount": 381,
+     "dataPoints": 17
+    },
+    "Fatty acids, total saturated [606] (g)": {
+     "amount": 0.895,
+     "dataPoints": 0
+    },
+    "PUFA 22:6 n-3 (DHA) [621] (g)": {
+     "amount": 0.743,
+     "dataPoints": 17
+    },
+    "PUFA 2:5 n-3 (EPA) [629] (g)": {
+     "amount": 0.334,
+     "dataPoints": 17
+    },
+    "PUFA 22:5 n-3 (DPA) [631] (g)": {
+     "amount": 0.089,
+     "dataPoints": 17
+    },
+    "PUFA 18:3 n-3 c,c,c (ALA) [851] (g)": {
+     "amount": 0.048,
+     "dataPoints": 17
+    }
+   },
+   "portions": [
+    {
+     "amount": null,
+     "modifier": "oz",
+     "gramWeight": 85.0
+    },
+    {
+     "amount": null,
+     "modifier": "can drained solids (total)",
+     "gramWeight": 315.0
+    }
+   ]
+  }
+ ]
+}

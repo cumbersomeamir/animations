@@ -1,0 +1,20 @@
+MedlinePlus (U.S. National Library of Medicine), "Omega-3 fats - Good for your heart", https://medlineplus.gov/ency/patientinstructions/000767.htm
+Review Date 4/30/2026 (updated by Stefania Manetti, RDN, CDCES, RYT200; review provided by VeriMed Healthcare Network; also reviewed by David C. Dugdale, MD).
+Retrieved 2026-12-06 with curl through the session proxy; saved page (not committed) sha256 c6944416a8a2c25adb31009538d0044857784e6dd9ecc01461153bf37ac65491, 31554 bytes.
+Each quote below was checked by string search in the page text (tags stripped, whitespace collapsed); the link markup leaves a space before the full stop in the first quote.
+Quoted for verification only.
+
+1. "Omega-3 fatty acids are a type of polyunsaturated fat. We need these fats to build brain cells and for other important functions."
+   -> used for "Omega-threes are a type of fat" (T3) and "to build brain cells" (T5).
+2. "Your body does not make omega-3 fatty acids on its own. You need to get them from your diet. Certain fish are the best sources of omega-3s."
+   -> used for "Your body needs them from food" (T5).
+3. "Oily fish rich in omega-3s include: Salmon Mackerel Albacore tuna Trout Sardines"
+   -> used for "salmon is an oily fish" (T3). Note: the list names albacore tuna, not light tuna; the video never calls tuna in general lean,
+      only "this tuna" (light tuna canned in water: 0.82 g fat per 3 oz, USDA).
+4. "Oily fish, such as salmon and tuna, contain two kinds of omega-3s. These are EPA and DHA."
+   -> used for the on-screen "EPA + DHA" (the omega-3s counted).
+5. "The American Heart Association (AHA) recommends eating at least 2 servings a week of fish rich in omega-3s. A serving is 3.5 ounces (100 grams)"
+   -> context only (not claimed). The video uses USDA's 3 oz (85 g) household weight for both foods.
+
+Not used: the NIH Office of Dietary Supplements omega-3 fact sheet (ods.od.nih.gov) returned a Cloudflare block page to curl and HTTP 403 to the
+fetch tool on 2026-12-06; it was not retried and is not cited.

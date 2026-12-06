@@ -1,0 +1,4 @@
+Measured on each candidate scaled to 160 x 284 px (Rec.709 luminance, 0-1). Hook background = rows 30-49 (x 20-140, above the headline) plus the 8 px side margins beside the headline (rows 85-129). Subject band = rows 160-249.
+A @160 px: mean luminance 0.298; background luminance around the hook 0.191 (lower = more contrast for white/yellow type); frame luminance spread (std) 0.228; subject-band spread 0.230
+B @160 px: mean luminance 0.291; background luminance around the hook 0.190 (lower = more contrast for white/yellow type); frame luminance spread (std) 0.219; subject-band spread 0.218
+Feed neighbours: nutriai-30s-english26-thumbnail.png, nutriai-30s-english27-thumbnail.png, nutriai-30s-english28-thumbnail.png, nutriai-30s-english29-thumbnail.png, nutriai-30s-english30-thumbnail.png, nutriai-30s-english31-thumbnail.png, nutriai-30s-english32-thumbnail.png, nutriai-30s-english33-thumbnail.png
