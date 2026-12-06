@@ -86,13 +86,13 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
   const boxes = [], push = b => b && boxes.push(b);
   const T = (k, text, a, opt = {}) => P[k] && push(tag(g, text, P[k + 'T'].x, P[k + 'T'].y, a, opt));
   const SKY = '#9FD8F0';
-  T('mag', 'magnet strip', o.magTag, { size: 52 });
-  T('n', 'N', o.nTag, { color: '#F06A5B', size: 60 });
-  T('s', 'S', o.sTag, { color: '#5BA8F0', size: 60 });
-  T('steel', 'steel', o.steelTag, { color: PAPER, size: 56 });
-  T('bellows', 'bellows', o.bellowsTag, { size: 56 });
-  T('inside', 'inside', o.insideTag, { color: '#9FD8F0', size: 54 });
-  T('push', 'push', o.pushTag, { size: 56 });
+  T('plug', 'plug', o.plugTag, { size: 56 });
+  T('shell', 'shell', o.shellTag, { color: PAPER, size: 56 });
+  T('spring', 'springs', o.springTag, { color: PAPER, size: 56 });
+  T('split', 'split', o.splitTag, { size: 56 });
+  T('shear', 'shear line', o.shearTag, { size: 54 });
+  T('cam', 'cam turns', o.camTag, { size: 52 });
+  T('jam', 'jammed', o.jamTag, { color: '#F06A5B', size: 56 });
   if (o.brand > 0.01 && icon) {
     g.save(); g.globalAlpha = o.brand; g.font = `700 36px ${BRAND_FONT}`;
     const tw = g.measureText('Recall').width, w = 14 + 46 + 14 + tw + 26, x = 540 - w / 2, y = 568;
@@ -108,7 +108,7 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
 }
 
 /** The separate vertical thumbnail (1080x1920): the hook's close-up with 2–4 large words. */
-export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant gasket section: the magnet reaching for the steel + title words) is already drawn; add the Recall pill
+export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant pin-tumbler section: the right key lining up every pin + title words) is already drawn; add the Recall pill
   if (!icon) return;
   g.save(); g.scale(W / 1080, H / 1920);
   g.font = `700 36px ${BRAND_FONT}`;

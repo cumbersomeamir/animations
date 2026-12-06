@@ -1,0 +1,79 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why only this key?",
+      "file": "l01.wav",
+      "duration": 0.942,
+      "sr": 24000,
+      "words_per_s": 4.25
+    },
+    {
+      "id": "l02",
+      "text": "The wrong key won't budge. This one turns.",
+      "file": "l02.wav",
+      "duration": 2.31,
+      "sr": 24000,
+      "words_per_s": 3.46
+    },
+    {
+      "id": "l03",
+      "text": "Inside, a plug sits in a fixed shell.",
+      "file": "l03.wav",
+      "duration": 1.979,
+      "sr": 24000,
+      "words_per_s": 4.04
+    },
+    {
+      "id": "l04",
+      "text": "Springs push stacks of pins down across the gap between them.",
+      "file": "l04.wav",
+      "duration": 3.252,
+      "sr": 24000,
+      "words_per_s": 3.38
+    },
+    {
+      "id": "l05",
+      "text": "Each stack is split in two, and the bottom pins differ in length.",
+      "file": "l05.wav",
+      "duration": 3.464,
+      "sr": 24000,
+      "words_per_s": 3.75
+    },
+    {
+      "id": "l06",
+      "text": "The right key lifts every split exactly to the gap.",
+      "file": "l06.wav",
+      "duration": 2.988,
+      "sr": 24000,
+      "words_per_s": 3.35
+    },
+    {
+      "id": "l07",
+      "text": "Nothing crosses it, so the plug can turn.",
+      "file": "l07.wav",
+      "duration": 2.334,
+      "sr": 24000,
+      "words_per_s": 3.43
+    },
+    {
+      "id": "l08",
+      "text": "A copy with one bad cut leaves a pin across, and it jams.",
+      "file": "l08.wav",
+      "duration": 3.607,
+      "sr": 24000,
+      "words_per_s": 3.6
+    },
+    {
+      "id": "l09",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l09.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}

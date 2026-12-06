@@ -1,0 +1,461 @@
+{
+ "fps": 30,
+ "frames": 900,
+ "duration": 30.0,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l01",
+   "start": 0.05
+  },
+  {
+   "id": "l02",
+   "start": 2.3
+  },
+  {
+   "id": "l03",
+   "start": 5.1
+  },
+  {
+   "id": "l04",
+   "start": 7.45
+  },
+  {
+   "id": "l05",
+   "start": 11.1
+  },
+  {
+   "id": "l06",
+   "start": 15.05
+  },
+  {
+   "id": "l07",
+   "start": 18.4
+  },
+  {
+   "id": "l08",
+   "start": 21.3
+  },
+  {
+   "id": "l09",
+   "start": 26.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook_giant",
+   "t0": 0,
+   "t1": 2.15
+  },
+  {
+   "id": "cafe_react",
+   "t0": 2.15,
+   "t1": 4.95
+  },
+  {
+   "id": "giant_shell",
+   "t0": 4.95,
+   "t1": 7.35
+  },
+  {
+   "id": "giant_springs",
+   "t0": 7.35,
+   "t1": 11.0
+  },
+  {
+   "id": "giant_lengths",
+   "t0": 11.0,
+   "t1": 14.95
+  },
+  {
+   "id": "giant_insert",
+   "t0": 14.95,
+   "t1": 18.3
+  },
+  {
+   "id": "giant_turn",
+   "t0": 18.3,
+   "t1": 21.2
+  },
+  {
+   "id": "giant_copy",
+   "t0": 21.2,
+   "t1": 26.45
+  },
+  {
+   "id": "cafe_cta",
+   "t0": 26.45,
+   "t1": 30.0
+  }
+ ],
+ "cues": {
+  "key1": 0.53,
+  "wrong2": 2.36,
+  "budge2": 3.02,
+  "this2": 3.66,
+  "turns2": 3.96,
+  "plug3": 5.74,
+  "fixed3": 6.38,
+  "shell3": 6.56,
+  "springs4": 7.45,
+  "stacks4": 8.05,
+  "across4": 9.21,
+  "gap4": 9.75,
+  "split5": 11.72,
+  "and5": 12.76,
+  "bottom5": 13.02,
+  "differ5": 13.58,
+  "length5": 14.14,
+  "right6": 15.13,
+  "lifts6": 15.63,
+  "every6": 16.17,
+  "exactly6": 16.85,
+  "gap6": 17.65,
+  "nothing7": 18.4,
+  "so7": 19.62,
+  "turn7": 20.2,
+  "copy8": 21.36,
+  "bad8": 22.02,
+  "leaves8": 22.58,
+  "across8": 23.16,
+  "and8": 23.98,
+  "jams8": 24.26,
+  "cta": 26.45,
+  "smile2": 27.0,
+  "end": 29.0,
+  "hookTurn": 0.55
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "lines": [
+    [
+     [
+      "WHY ONLY",
+      0
+     ]
+    ],
+    [
+     [
+      "THIS KEY?",
+      1
+     ]
+    ]
+   ],
+   "title": true
+  },
+  {
+   "start": 2.3,
+   "end": 3.6,
+   "lines": [
+    [
+     [
+      "The wrong key ",
+      0
+     ],
+     [
+      "won't budge.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 3.6,
+   "end": 4.95,
+   "lines": [
+    [
+     [
+      "This one ",
+      0
+     ],
+     [
+      "turns.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 5.1,
+   "end": 7.35,
+   "lines": [
+    [
+     [
+      "Inside, a ",
+      0
+     ],
+     [
+      "plug",
+      1
+     ],
+     [
+      " sits",
+      0
+     ]
+    ],
+    [
+     [
+      "in a fixed ",
+      0
+     ],
+     [
+      "shell.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 7.45,
+   "end": 11.0,
+   "lines": [
+    [
+     [
+      "Springs push stacks of pins",
+      0
+     ]
+    ],
+    [
+     [
+      "down ",
+      0
+     ],
+     [
+      "across the gap",
+      1
+     ],
+     [
+      " between them.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 11.1,
+   "end": 12.7,
+   "lines": [
+    [
+     [
+      "Each stack is ",
+      0
+     ],
+     [
+      "split",
+      1
+     ],
+     [
+      " in two,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 12.7,
+   "end": 14.95,
+   "lines": [
+    [
+     [
+      "and the bottom pins",
+      0
+     ]
+    ],
+    [
+     [
+      "differ in length.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 15.05,
+   "end": 18.3,
+   "lines": [
+    [
+     [
+      "The right key lifts every",
+      0
+     ]
+    ],
+    [
+     [
+      "split",
+      1
+     ],
+     [
+      " exactly to the ",
+      0
+     ],
+     [
+      "gap.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 18.4,
+   "end": 19.560000000000002,
+   "lines": [
+    [
+     [
+      "Nothing",
+      1
+     ],
+     [
+      " crosses it,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 19.560000000000002,
+   "end": 21.2,
+   "lines": [
+    [
+     [
+      "so the plug ",
+      0
+     ],
+     [
+      "can turn.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 21.3,
+   "end": 23.92,
+   "lines": [
+    [
+     [
+      "A copy with one ",
+      0
+     ],
+     [
+      "bad cut",
+      1
+     ]
+    ],
+    [
+     [
+      "leaves a pin across,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 23.92,
+   "end": 26.45,
+   "lines": [
+    [
+     [
+      "and it ",
+      0
+     ],
+     [
+      "jams.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 26.45,
+   "end": 30.0,
+   "lines": [
+    [
+     [
+      "Download ",
+      0
+     ],
+     [
+      "Recall",
+      1
+     ],
+     [
+      " to turn your",
+      0
+     ]
+    ],
+    [
+     [
+      "study material into lessons.",
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "music_sections": [
+  [
+   0,
+   4.95,
+   [
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   4.95,
+   11.0,
+   [
+    50,
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   11.0,
+   18.3,
+   [
+    48,
+    53,
+    55,
+    58
+   ]
+  ],
+  [
+   18.3,
+   21.2,
+   [
+    46,
+    50,
+    53,
+    57
+   ]
+  ],
+  [
+   21.2,
+   26.45,
+   [
+    45,
+    48,
+    52,
+    57
+   ]
+  ],
+  [
+   26.45,
+   30.0,
+   [
+    46,
+    50,
+    53,
+    55,
+    62
+   ]
+  ]
+ ]
+}

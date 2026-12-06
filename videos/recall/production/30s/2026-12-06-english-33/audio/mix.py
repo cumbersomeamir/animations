@@ -1,4 +1,4 @@
-"""Score + event-locked foley + English narration mix for Recall english-32 (how a refrigerator door gasket grips with a flexible magnet;
+"""Score + event-locked foley + English narration mix for Recall english-33 (why only the right key turns a pin-tumbler lock;
 Low-poly Everyday Discovery).
 
 Everything except the narration is synthesised here (numpy/scipy). Same accepted engine, levels and loudness chain as
@@ -300,49 +300,52 @@ def ratchet(n=6, gap=0.055):
     return out
 
 
-def mag_snap(big=1.0):
-    """Gasket clamping onto steel: a soft rubbery thump with a faint metallic tick (illustrative)."""
-    t = ta(0.35)
-    return (0.8 * big * np.sin(2 * np.pi * 120 * t) * np.exp(-t / 0.06) + 0.35 * np.sin(2 * np.pi * 1600 * t) * np.exp(-t / 0.01)
-            + 0.4 * lp(RNG.standard_normal(len(t)), 900, 2) * np.exp(-t / 0.02)) * 0.8
-
-
-def seal_pop():
-    """Door seal breaking: a short suction pop."""
-    t = ta(0.25)
-    f = np.interp(t, [0, 0.08], [260, 520])
-    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.05) + 0.4 * bp(RNG.standard_normal(len(t)), 500, 3000) * np.exp(-t / 0.015)) * 0.7
-
-
-def cold_hiss(d):
+def key_slide(d, rate=18.0):
+    """Key sliding in past the pins: a metallic scrape with a tick for each pin it lifts."""
     t = ta(d)
-    return bp(RNG.standard_normal(len(t)), 2000, 7000) * np.sin(np.pi * t / d) ** 0.7 * 0.25
+    ph = np.cumsum(np.full(len(t), rate)) / SR
+    ticks = np.exp(-((ph % 1.0) * 12) ** 2)
+    return (bp(RNG.standard_normal(len(t)), 2500, 8000) * (0.3 + 0.7 * ticks)) * np.minimum(1, t / 0.03) * np.minimum(1, (d - t) / 0.05) * 0.6
+
+
+def lock_turn():
+    """The plug turning and the cam throwing: a smooth rotation then a solid clunk."""
+    t = ta(0.5)
+    s = bp(RNG.standard_normal(len(t)), 600, 2500) * np.sin(np.pi * np.minimum(1, t / 0.35)) * 0.25 * (t < 0.35)
+    k = np.sin(2 * np.pi * 160 * t) * np.exp(-np.maximum(0, t - 0.33) / 0.05) * (t >= 0.33) * 0.8
+    return (s + k) * 0.8
+
+
+def jam_rattle(d):
+    """Plug trying to turn against a pin: small metallic knocks."""
+    out = np.zeros(int(SR * d))
+    for k in range(int(d / 0.08)):
+        c = tick(1400 + 200 * (k % 3), 0.05) * 0.5; i = int(k * 0.08 * SR); out[i:i + len(c)] += c[: len(out) - i]
+    return out
 
 
 def build_sfx():
     fx = np.zeros((N, 2))
     sh = {s["id"]: (s["t0"], s["t1"]) for s in TL["shots"]}
-    place(fx, cold_hiss(1.1), 0.0, 0.08, -0.2, "cold air leaking through the gap (frame-0 hook)")
-    place(fx, mag_snap(1.2), C["hookSnap"], 0.28, 0.0, "gasket clamps onto the steel")
-    place(fx, whoosh(0.3, 500, 1500) * 0.4, sh["cafe_react"][0] - 0.25, 0.12, 0, "cut to the café")
-    place(fx, whoosh(0.5, 300, 900) * 0.25, 2.65, 0.08, 0.2, "door swings shut")
-    place(fx, mag_snap(0.8), C["shut2"] - 0.05, 0.18, 0.2, "café fridge door shuts")
-    place(fx, seal_pop(), C["latch2"] + 0.02, 0.14, 0.2, "pulled open (no latch)")
-    place(fx, whoosh(0.3, 400, 1300) * 0.4, sh["giant_strip"][0] - 0.2, 0.1, 0, "cut to the giant gasket")
-    place(fx, tick(2200, 0.05), C["magnet3"] + 0.05, 0.06, 0.3, "magnet strip tag")
-    place(fx, blip(1318.5), C["stripes4"], 0.07, -0.2, "N")
-    place(fx, blip(1567.98), C["stripes4"] + 0.15, 0.07, 0.2, "S")
-    place(fx, whoosh(0.5, 300, 800) * 0.2, C["so4"] + 0.1, 0.05, 0.0, "lifted away: the field fades")
-    place(fx, mag_snap(0.6), C["close4"] + 0.4, 0.1, 0.0, "back on")
-    place(fx, whoosh(0.6, 250, 900) * 0.3, 12.1, 0.07, 0.0, "door closing")
-    place(fx, mag_snap(1.0), C["reaches5"] + 0.35, 0.24, 0.0, "reaches out and clamps")
-    place(fx, tick(2000, 0.05), C["steel5"] + 0.05, 0.06, -0.3, "steel tag")
-    place(fx, tick(2400, 0.05), C["bellows6"] + 0.05, 0.06, 0.3, "bellows tag")
-    place(fx, bp(RNG.standard_normal(int(SR * 2.0)), 150, 600) * np.sin(np.pi * np.linspace(0, 1, int(SR * 2.0))) * 0.3, C["flexes6"], 0.06, 0.0, "bellows flexing")
-    place(fx, tick(1800, 0.05), C["inside7"], 0.06, -0.3, "inside tag")
-    place(fx, whoosh(0.5, 200, 700) * 0.3, C["push8"] - 0.1, 0.08, 0.0, "push from inside")
-    place(fx, seal_pop(), C["pops8"], 0.2, 0.0, "seal pops open")
-    place(fx, cold_hiss(1.4), C["pops8"] + 0.05, 0.06, 0.1, "cold air out")
+    place(fx, whoosh(0.8, 250, 900) * 0.25, 0.35, 0.06, 0.0, "camera swings to the plug face (frame-0 hook)")
+    place(fx, lock_turn(), 1.3, 0.3, 0.0, "the right key turns the plug")
+    place(fx, whoosh(0.3, 500, 1500) * 0.4, sh["cafe_react"][0] - 0.2, 0.1, 0, "cut to the café")
+    place(fx, jam_rattle(0.8), C["wrong2"] + 0.05, 0.12, 0.2, "wrong key won't budge")
+    place(fx, key_slide(0.3, 30), C["this2"] - 0.3, 0.06, 0.2, "key swapped")
+    place(fx, lock_turn() * 0.7, C["turns2"] - 0.05, 0.2, 0.2, "café key turns")
+    place(fx, thunk() * 0.4, C["turns2"] + 0.5, 0.06, 0.2, "lid pops")
+    place(fx, whoosh(0.3, 400, 1300) * 0.4, sh["giant_shell"][0] - 0.2, 0.08, 0, "cut to the giant lock")
+    place(fx, tick(2200, 0.05), C["plug3"] + 0.05, 0.06, -0.3, "plug tag")
+    place(fx, tick(2000, 0.05), C["shell3"] + 0.05, 0.06, 0.3, "shell tag")
+    place(fx, spring_creak(0.8), C["springs4"], 0.3, -0.2, "springs")
+    place(fx, jam_rattle(0.5) * 0.7, C["across4"] + 0.05, 0.06, 0.1, "pins across the gap")
+    place(fx, tick(2400, 0.05), C["split5"] + 0.05, 0.06, -0.3, "split tag")
+    place(fx, blip(1318.5), C["bottom5"], 0.06, 0.2, "bottom pins")
+    place(fx, key_slide(C["exactly6"] + 0.1 - 15.25, 4.0), 15.25, 0.08, 0.0, "the right key slides in, lifting each stack")
+    place(fx, blip(1567.98), C["gap6"], 0.08, 0.0, "every split at the shear line")
+    place(fx, lock_turn(), C["turn7"] - 0.15, 0.28, 0.0, "the plug turns (cam)")
+    place(fx, key_slide(C["bad8"] - 0.3 - 21.2, 5.0), 21.2, 0.07, 0.0, "the copy slides in")
+    place(fx, jam_rattle(1.8), C["and8"], 0.12, 0.1, "it jams")
     place(fx, pop() * 0.6, C["cta"] + 0.3, 0.1, 0, "Recall mark")
     place(fx, ding(1567.98) * 0.6, C["smile2"] + 0.1, 0.1, 0, "smile")
     place(fx, ding(1318.5) * 0.5, C["end"] + 0.15, 0.1, 0, None)
