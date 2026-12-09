@@ -68,13 +68,25 @@ Same verified wording as E13–E33: "Download Recall to turn your study material
 ## Skill adjustments learned this round
 - Lime cut-edge geometry should cast but not receive shadows, or moving parts print dark blobs on it.
 - A molecule cloud needs a speed-mixing step to read as one temperature; without it, cold and hot dots coexist and the colour story fails.
+- Keep every heat cue on one code: walls/tint must not glow before the gas warms. With a 180°-rolled camera, re-check what now sits under
+  the caption band (the action end moves to the top).
 
 ## Progress
 - 2026-12-09: topic kept (E14 check); sources verified; two frame-0 candidates (A chosen); narration (one ASR reword); scene, simulation +
-  choreography; preview passes; mix −14.6 LUFS, −1.6 dBTP; checkpoints pushed; full render; QA_PENDING
+  choreography; preview passes; mix −14.6 LUFS, −1.6 dBTP; checkpoints pushed; full render (all checks passed); one visual fix via partial re-render; final QA
+  passed; committed and pushed.
 
 ## QA summary (verification results; details in the output folder's qa/QA.md)
-QA_SUMMARY_PENDING
+- Final MP4 sha256 `366e5cde…e557`, 11,210,803 bytes; thumbnail sha256 `a2a7c012…83f2`.
+- 25/25 automated checks pass; narration sync (all 8 lines within 0.2 ms) and caption sync (14 groups, 0.00–0.06 s) pass.
+- H.264 High 1080x1920 yuv420p 30 fps, 900 decoded frames, video/audio/container 30.000000 s, full decode clean; AAC-LC 48 kHz stereo.
+- −14.6 LUFS, −1.5 dBTP, LRA 2.6, 0 clipped samples; ASR WER 0.0; voice +16.2…+17.7 dB; pill captions y 342–465, frame-0 hook up to y 591;
+  longest static run 7 frames.
+- Thumbnail: two candidates compared at 160 px; A exported; frame 0 = thumbnail (pill rows excluded: mean abs diff 1.51/255); final
+  thumbnail re-checked at 160 px beside E33/E32.
+- Visual-review fix: diesel shot walls glowed red under blue (cool) molecules and the head/flame sat behind the caption → wall glow rises
+  with the squeeze, camera pulled back and lowered; partial re-render of frames 622–793 (neighbouring frame files not rewritten), re-mux,
+  QA re-run.
 
 ## Publishing caption
 `production/30s/2026-12-09-english-34/publishing-caption.txt` (from `script.json`; exact transcript + illustration note + 3 sources +

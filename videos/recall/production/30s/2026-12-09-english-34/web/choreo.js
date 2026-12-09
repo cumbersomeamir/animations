@@ -74,7 +74,7 @@ export function makeChoreo(tl) {
         s.pistonGlow = 0.55 * pulse(t, C.hits4, C.hits4 + 0.5); break;
       case 'giant_heat': s.wallHeat = 0.15 * seg(t, 15.5, 17.9); break;
       case 'giant_fast': s.wallHeat = 0.08 + 0.22 * seg(t, C.heat6, 20.7); s.slowLeak = seg(t, C.escape6 - 0.2, C.escape6 + 0.3); break;
-      case 'giant_diesel': s.handle = false; s.diesel = true; s.wallHeat = 0.15;
+      case 'giant_diesel': s.handle = false; s.diesel = true; s.wallHeat = 0.02 + 0.16 * seg(t, C.until7, C.hot7 + 0.3);   // walls warm with the squeeze (cool air stays blue)
         s.spray = win(t, C.light7 - 0.15, C.fuel7 + 0.35, 0.12, 0.15); s.flame = seg(t, C.fuel7 + 0.08, C.fuel7 + 0.35, E.out) * (1 - seg(t, C.fuel7 + 1.6, C.fuel7 + 2.6));
         s.flameFade = seg(t, C.fuel7 + 0.5, C.fuel7 + 1.6); break;
       default: break;
@@ -119,7 +119,7 @@ export function makeChoreo(tl) {
       case 'giant_bounce': return mixC(front(3.9, 12.6, 0.1), front(3.2, 11.0, 0.1), ee);
       case 'giant_heat': return mixC(front(3.6, 13.0), front(3.0, 12.0), ee);
       case 'giant_fast': return mixC(front(3.3, 12.4, 0.2), front(3.0, 11.6, 0.2), ee);
-      case 'giant_diesel': return mixC(front(3.4, 12.6, 0, V(0, -1, 0)), front(2.6, 10.8, 0, V(0, -1, 0)), ee);   // rolled 180°: the base becomes the cylinder head
+      case 'giant_diesel': return mixC(front(2.45, 14.6, 0, V(0, -1, 0)), front(2.15, 12.5, 0, V(0, -1, 0)), ee);   // head kept below the caption band   // rolled 180°: the base becomes the cylinder head
       case 'cafe_cta': return { pos: V(0.0, 1.72, 2.4).lerp(V(0.02, 1.82, 2.8), ee), target: V(-0.02, 1.36, -0.35).lerp(V(0.0, 1.4, -0.42), ee), fov: 46 };
       default: return { pos: V(0, 1.5, 1.5), target: V(0, 1.2, 0), fov: 35 };
     }

@@ -1,0 +1,204 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.6,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 0.869,
+      "text": "Why so hot?",
+      "words": 3,
+      "words_per_s": 3.66,
+      "voice_over_bed_db": 17.6
+    },
+    {
+      "id": "l02",
+      "start": 2.3,
+      "end": 5.13,
+      "text": "Pump a bike tire fast, and the barrel warms up.",
+      "words": 10,
+      "words_per_s": 3.53,
+      "voice_over_bed_db": 16.5
+    },
+    {
+      "id": "l03",
+      "start": 5.35,
+      "end": 9.407,
+      "text": "Inside, air is countless tiny molecules, bouncing off the walls.",
+      "words": 10,
+      "words_per_s": 2.46,
+      "voice_over_bed_db": 17.6
+    },
+    {
+      "id": "l04",
+      "start": 9.62,
+      "end": 14.056,
+      "text": "Push the piston down, and each molecule that hits it bounces back faster.",
+      "words": 13,
+      "words_per_s": 2.93,
+      "voice_over_bed_db": 17.3
+    },
+    {
+      "id": "l05",
+      "start": 14.28,
+      "end": 17.863,
+      "text": "Faster molecules mean hotter air. Your push turns into heat.",
+      "words": 10,
+      "words_per_s": 2.79,
+      "voice_over_bed_db": 17.3
+    },
+    {
+      "id": "l06",
+      "start": 18.08,
+      "end": 20.585,
+      "text": "Pump fast, and the heat can't escape in time.",
+      "words": 9,
+      "words_per_s": 3.59,
+      "voice_over_bed_db": 17.4
+    },
+    {
+      "id": "l07",
+      "start": 20.82,
+      "end": 25.793,
+      "text": "Diesel engines squeeze air until it's hot enough to light fuel, with no spark plug.",
+      "words": 15,
+      "words_per_s": 3.02,
+      "voice_over_bed_db": 16.2
+    },
+    {
+      "id": "l08",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 79,
+  "speech_s": 26.49,
+  "overall_words_per_s": 2.63,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.1,
+      "beat": 0.2,
+      "sfx": "air heating as the push continues (frame-0 hook)"
+    },
+    {
+      "t": 0.15,
+      "beat": 0.3,
+      "sfx": "the giant stroke finishes"
+    },
+    {
+      "t": 1.95,
+      "beat": 3.9,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.35,
+      "beat": 4.7,
+      "sfx": "caf\u00e9 pump stroke"
+    },
+    {
+      "t": 4.37,
+      "beat": 8.74,
+      "sfx": "fingers touch the warm barrel"
+    },
+    {
+      "t": 5.05,
+      "beat": 10.1,
+      "sfx": "cut to the giant barrel"
+    },
+    {
+      "t": 5.6,
+      "beat": 11.2,
+      "sfx": "molecules bouncing off the walls"
+    },
+    {
+      "t": 7.1,
+      "beat": 14.2,
+      "sfx": "molecules tag"
+    },
+    {
+      "t": 9.72,
+      "beat": 19.44,
+      "sfx": "piston moving down"
+    },
+    {
+      "t": 12.28,
+      "beat": 24.56,
+      "sfx": "the molecule hits the piston"
+    },
+    {
+      "t": 12.42,
+      "beat": 24.84,
+      "sfx": "it leaves faster"
+    },
+    {
+      "t": 14.5,
+      "beat": 29.0,
+      "sfx": "air heating as the piston descends"
+    },
+    {
+      "t": 16.5,
+      "beat": 33.0,
+      "sfx": "your push tag"
+    },
+    {
+      "t": 17.34,
+      "beat": 34.68,
+      "sfx": "heat tag"
+    },
+    {
+      "t": 18.15,
+      "beat": 36.3,
+      "sfx": "fast plunge"
+    },
+    {
+      "t": 18.4,
+      "beat": 36.8,
+      "sfx": "air flashes hot"
+    },
+    {
+      "t": 21.32,
+      "beat": 42.64,
+      "sfx": "diesel compression stroke"
+    },
+    {
+      "t": 23.32,
+      "beat": 46.64,
+      "sfx": "fuel injected"
+    },
+    {
+      "t": 23.7,
+      "beat": 47.4,
+      "sfx": "fuel ignites"
+    },
+    {
+      "t": 24.72,
+      "beat": 49.44,
+      "sfx": "no spark plug tag"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.45,
+  "voice_gain": 1.0
+}

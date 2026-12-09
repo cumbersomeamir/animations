@@ -1,0 +1,82 @@
+[
+ {
+  "id": "l01",
+  "planned_start": 0.05,
+  "measured_start": 0.05,
+  "error_ms": 0.0,
+  "corr": 0.851,
+  "end": 0.869,
+  "shot_at_start": "hook_giant",
+  "shot_at_end": "hook_giant"
+ },
+ {
+  "id": "l02",
+  "planned_start": 2.3,
+  "measured_start": 2.3,
+  "error_ms": -0.2,
+  "corr": 0.845,
+  "end": 5.13,
+  "shot_at_start": "cafe_react",
+  "shot_at_end": "cafe_react"
+ },
+ {
+  "id": "l03",
+  "planned_start": 5.35,
+  "measured_start": 5.35,
+  "error_ms": -0.1,
+  "corr": 0.832,
+  "end": 9.407,
+  "shot_at_start": "giant_air",
+  "shot_at_end": "giant_air"
+ },
+ {
+  "id": "l04",
+  "planned_start": 9.62,
+  "measured_start": 9.62,
+  "error_ms": 0.0,
+  "corr": 0.842,
+  "end": 14.056,
+  "shot_at_start": "giant_bounce",
+  "shot_at_end": "giant_bounce"
+ },
+ {
+  "id": "l05",
+  "planned_start": 14.28,
+  "measured_start": 14.28,
+  "error_ms": 0.0,
+  "corr": 0.836,
+  "end": 17.863,
+  "shot_at_start": "giant_heat",
+  "shot_at_end": "giant_heat"
+ },
+ {
+  "id": "l06",
+  "planned_start": 18.08,
+  "measured_start": 18.08,
+  "error_ms": -0.1,
+  "corr": 0.832,
+  "end": 20.585,
+  "shot_at_start": "giant_fast",
+  "shot_at_end": "giant_fast"
+ },
+ {
+  "id": "l07",
+  "planned_start": 20.82,
+  "measured_start": 20.82,
+  "error_ms": 0.0,
+  "corr": 0.833,
+  "end": 25.793,
+  "shot_at_start": "giant_diesel",
+  "shot_at_end": "giant_diesel"
+ },
+ {
+  "id": "l08",
+  "planned_start": 26.45,
+  "measured_start": 26.45,
+  "error_ms": 0.0,
+  "corr": 0.843,
+  "end": 29.733,
+  "shot_at_start": "cafe_cta",
+  "shot_at_end": "cafe_cta"
+ }
+]

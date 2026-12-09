@@ -1,0 +1,409 @@
+{
+  "file": "production/30s/2026-12-09-english-34/recall-30s-english34-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "2787938"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "192794"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 11210803,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 2.6,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8390807509422302,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "Why so hot? Pump a bike tire fast, and the barrel warms up. Inside, air is countless tiny molecules, bouncing off the walls, push the piston down, and each molecule that hits it bounces back faster. Faster molecules mean hotter air. Your push turns into heat, pump fast, and the heat can't escape in time. Diesel engines squeeze air until it's hot enough to light fuel, with no spark plug. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "Why",
+        "t": 0.0
+      },
+      {
+        "w": "so",
+        "t": 0.18
+      },
+      {
+        "w": "hot?",
+        "t": 0.4
+      },
+      {
+        "w": "Pump",
+        "t": 2.28
+      },
+      {
+        "w": "a",
+        "t": 2.42
+      },
+      {
+        "w": "bike",
+        "t": 2.58
+      },
+      {
+        "w": "tire",
+        "t": 2.8
+      },
+      {
+        "w": "fast,",
+        "t": 3.04
+      },
+      {
+        "w": "and",
+        "t": 3.88
+      },
+      {
+        "w": "the",
+        "t": 4.02
+      },
+      {
+        "w": "barrel",
+        "t": 4.12
+      },
+      {
+        "w": "warms",
+        "t": 4.36
+      },
+      {
+        "w": "up.",
+        "t": 4.78
+      },
+      {
+        "w": "Inside,",
+        "t": 5.38
+      },
+      {
+        "w": "air",
+        "t": 6.02
+      },
+      {
+        "w": "is",
+        "t": 6.18
+      },
+      {
+        "w": "countless",
+        "t": 6.34
+      },
+      {
+        "w": "tiny",
+        "t": 6.6
+      },
+      {
+        "w": "molecules,",
+        "t": 7.04
+      },
+      {
+        "w": "bouncing",
+        "t": 8.12
+      },
+      {
+        "w": "off",
+        "t": 8.36
+      },
+      {
+        "w": "the",
+        "t": 8.72
+      },
+      {
+        "w": "walls,",
+        "t": 8.86
+      },
+      {
+        "w": "push",
+        "t": 9.58
+      },
+      {
+        "w": "the",
+        "t": 9.74
+      },
+      {
+        "w": "piston",
+        "t": 9.96
+      },
+      {
+        "w": "down,",
+        "t": 10.24
+      },
+      {
+        "w": "and",
+        "t": 11.04
+      },
+      {
+        "w": "each",
+        "t": 11.22
+      },
+      {
+        "w": "molecule",
+        "t": 11.42
+      },
+      {
+        "w": "that",
+        "t": 11.92
+      },
+      {
+        "w": "hits",
+        "t": 12.24
+      },
+      {
+        "w": "it",
+        "t": 12.4
+      },
+      {
+        "w": "bounces",
+        "t": 12.6
+      },
+      {
+        "w": "back",
+        "t": 12.86
+      },
+      {
+        "w": "faster.",
+        "t": 13.34
+      },
+      {
+        "w": "Faster",
+        "t": 14.58
+      },
+      {
+        "w": "molecules",
+        "t": 14.58
+      },
+      {
+        "w": "mean",
+        "t": 15.0
+      },
+      {
+        "w": "hotter",
+        "t": 15.34
+      },
+      {
+        "w": "air.",
+        "t": 15.56
+      },
+      {
+        "w": "Your",
+        "t": 16.44
+      },
+      {
+        "w": "push",
+        "t": 16.5
+      },
+      {
+        "w": "turns",
+        "t": 16.72
+      },
+      {
+        "w": "into",
+        "t": 17.06
+      },
+      {
+        "w": "heat,",
+        "t": 17.3
+      },
+      {
+        "w": "pump",
+        "t": 18.06
+      },
+      {
+        "w": "fast,",
+        "t": 18.18
+      },
+      {
+        "w": "and",
+        "t": 18.9
+      },
+      {
+        "w": "the",
+        "t": 19.02
+      },
+      {
+        "w": "heat",
+        "t": 19.12
+      },
+      {
+        "w": "can't",
+        "t": 19.28
+      },
+      {
+        "w": "escape",
+        "t": 19.66
+      },
+      {
+        "w": "in",
+        "t": 19.88
+      },
+      {
+        "w": "time.",
+        "t": 20.08
+      },
+      {
+        "w": "Diesel",
+        "t": 21.1
+      },
+      {
+        "w": "engines",
+        "t": 21.1
+      },
+      {
+        "w": "squeeze",
+        "t": 21.42
+      },
+      {
+        "w": "air",
+        "t": 21.88
+      },
+      {
+        "w": "until",
+        "t": 22.34
+      },
+      {
+        "w": "it's",
+        "t": 22.62
+      },
+      {
+        "w": "hot",
+        "t": 22.88
+      },
+      {
+        "w": "enough",
+        "t": 23.04
+      },
+      {
+        "w": "to",
+        "t": 23.2
+      },
+      {
+        "w": "light",
+        "t": 23.44
+      },
+      {
+        "w": "fuel,",
+        "t": 23.62
+      },
+      {
+        "w": "with",
+        "t": 24.44
+      },
+      {
+        "w": "no",
+        "t": 24.6
+      },
+      {
+        "w": "spark",
+        "t": 24.8
+      },
+      {
+        "w": "plug.",
+        "t": 25.08
+      },
+      {
+        "w": "Download",
+        "t": 25.52
+      },
+      {
+        "w": "Recall",
+        "t": 26.6
+      },
+      {
+        "w": "to",
+        "t": 27.16
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.92
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.6
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 214.91998291015625,
+    "right": 863.9280395507812,
+    "top": 341.5,
+    "bottom": 590.58
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 5.083,
+    "min_frame_diff": 0.0157,
+    "longest_static_run_frames": 7,
+    "max_frame_diff": 95.42,
+    "max_diff_at_s": 5.267
+  },
+  "luma_min_mean_max": [
+    31.9,
+    58.7,
+    121.8
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}
