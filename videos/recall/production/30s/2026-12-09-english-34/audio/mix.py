@@ -1,4 +1,4 @@
-"""Score + event-locked foley + English narration mix for Recall english-33 (why only the right key turns a pin-tumbler lock;
+"""Score + event-locked foley + English narration mix for Recall english-34 (why a bike pump warms up during compression;
 Low-poly Everyday Discovery).
 
 Everything except the narration is synthesised here (numpy/scipy). Same accepted engine, levels and loudness chain as
@@ -300,52 +300,60 @@ def ratchet(n=6, gap=0.055):
     return out
 
 
-def key_slide(d, rate=18.0):
-    """Key sliding in past the pins: a metallic scrape with a tick for each pin it lifts."""
+def pump_stroke():
+    """One downstroke of a hand pump: a breathy air push with a soft knock at the bottom."""
+    t = ta(0.42)
+    air = bp(RNG.standard_normal(len(t)), 700, 3500) * np.sin(np.pi * np.minimum(1, t / 0.36)) ** 1.5 * (t < 0.36) * 0.5
+    knock = np.sin(2 * np.pi * 180 * t) * np.exp(-np.maximum(0, t - 0.34) / 0.03) * (t >= 0.34) * 0.5
+    return air + knock
+
+
+def ping(f=2600, g=0.35):
+    """A tiny bright ping (a molecule hitting a wall)."""
+    t = ta(0.08)
+    return np.sin(2 * np.pi * f * t) * np.exp(-t / 0.015) * g
+
+
+def rise_tone(d, f0, f1, g=0.25):
+    """A warm rising tone (air heating)."""
     t = ta(d)
-    ph = np.cumsum(np.full(len(t), rate)) / SR
-    ticks = np.exp(-((ph % 1.0) * 12) ** 2)
-    return (bp(RNG.standard_normal(len(t)), 2500, 8000) * (0.3 + 0.7 * ticks)) * np.minimum(1, t / 0.03) * np.minimum(1, (d - t) / 0.05) * 0.6
+    f = np.interp(t, [0, d], [f0, f1])
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.3 * np.sin(4 * np.pi * np.cumsum(f) / SR)) * np.sin(np.pi * t / d) ** 0.8 * g
 
 
-def lock_turn():
-    """The plug turning and the cam throwing: a smooth rotation then a solid clunk."""
-    t = ta(0.5)
-    s = bp(RNG.standard_normal(len(t)), 600, 2500) * np.sin(np.pi * np.minimum(1, t / 0.35)) * 0.25 * (t < 0.35)
-    k = np.sin(2 * np.pi * 160 * t) * np.exp(-np.maximum(0, t - 0.33) / 0.05) * (t >= 0.33) * 0.8
-    return (s + k) * 0.8
-
-
-def jam_rattle(d):
-    """Plug trying to turn against a pin: small metallic knocks."""
-    out = np.zeros(int(SR * d))
-    for k in range(int(d / 0.08)):
-        c = tick(1400 + 200 * (k % 3), 0.05) * 0.5; i = int(k * 0.08 * SR); out[i:i + len(c)] += c[: len(out) - i]
-    return out
+def ignite():
+    """Diesel ignition: a deep thump with a short roar."""
+    t = ta(1.2)
+    thump = np.sin(2 * np.pi * np.interp(t, [0, 0.15], [90, 45]) * t) * np.exp(-t / 0.18)
+    roar = lp(RNG.standard_normal(len(t)), 900, 2) * np.exp(-t / 0.35) * 0.6
+    return (thump + roar) * 0.8
 
 
 def build_sfx():
     fx = np.zeros((N, 2))
     sh = {s["id"]: (s["t0"], s["t1"]) for s in TL["shots"]}
-    place(fx, whoosh(0.8, 250, 900) * 0.25, 0.35, 0.06, 0.0, "camera swings to the plug face (frame-0 hook)")
-    place(fx, lock_turn(), 1.3, 0.3, 0.0, "the right key turns the plug")
+    place(fx, rise_tone(1.2, 220, 330), 0.1, 0.1, 0.0, "air heating as the push continues (frame-0 hook)")
+    place(fx, pump_stroke() * 0.8, 0.15, 0.16, 0.0, "the giant stroke finishes")
     place(fx, whoosh(0.3, 500, 1500) * 0.4, sh["cafe_react"][0] - 0.2, 0.1, 0, "cut to the café")
-    place(fx, jam_rattle(0.8), C["wrong2"] + 0.05, 0.12, 0.2, "wrong key won't budge")
-    place(fx, key_slide(0.3, 30), C["this2"] - 0.3, 0.06, 0.2, "key swapped")
-    place(fx, lock_turn() * 0.7, C["turns2"] - 0.05, 0.2, 0.2, "café key turns")
-    place(fx, thunk() * 0.4, C["turns2"] + 0.5, 0.06, 0.2, "lid pops")
-    place(fx, whoosh(0.3, 400, 1300) * 0.4, sh["giant_shell"][0] - 0.2, 0.08, 0, "cut to the giant lock")
-    place(fx, tick(2200, 0.05), C["plug3"] + 0.05, 0.06, -0.3, "plug tag")
-    place(fx, tick(2000, 0.05), C["shell3"] + 0.05, 0.06, 0.3, "shell tag")
-    place(fx, spring_creak(0.8), C["springs4"], 0.3, -0.2, "springs")
-    place(fx, jam_rattle(0.5) * 0.7, C["across4"] + 0.05, 0.06, 0.1, "pins across the gap")
-    place(fx, tick(2400, 0.05), C["split5"] + 0.05, 0.06, -0.3, "split tag")
-    place(fx, blip(1318.5), C["bottom5"], 0.06, 0.2, "bottom pins")
-    place(fx, key_slide(C["exactly6"] + 0.1 - 15.25, 4.0), 15.25, 0.08, 0.0, "the right key slides in, lifting each stack")
-    place(fx, blip(1567.98), C["gap6"], 0.08, 0.0, "every split at the shear line")
-    place(fx, lock_turn(), C["turn7"] - 0.15, 0.28, 0.0, "the plug turns (cam)")
-    place(fx, key_slide(C["bad8"] - 0.3 - 21.2, 5.0), 21.2, 0.07, 0.0, "the copy slides in")
-    place(fx, jam_rattle(1.8), C["and8"], 0.12, 0.1, "it jams")
+    for i, s0 in enumerate([2.3, 2.75, 3.2, 3.65]):
+        place(fx, pump_stroke(), s0 + 0.05, 0.13, 0.15, "café pump stroke" if i == 0 else None)
+    place(fx, tick(1400, 0.06), C["warms2"] + 0.03, 0.08, 0.15, "fingers touch the warm barrel")
+    place(fx, whoosh(0.3, 400, 1300) * 0.4, sh["giant_air"][0] - 0.2, 0.08, 0, "cut to the giant barrel")
+    for k in range(10):
+        place(fx, ping(2400 + 180 * (k % 4)), 5.6 + k * 0.38, 0.05, (-0.4, 0.3, -0.1, 0.4)[k % 4], "molecules bouncing off the walls" if k == 0 else None)
+    place(fx, tick(2200, 0.05), C["molecules3"] + 0.05, 0.06, -0.3, "molecules tag")
+    place(fx, whoosh(1.0, 200, 600) * 0.25, C["push4"] + 0.1, 0.06, 0.0, "piston moving down")
+    place(fx, blip(1318.5), C["hits4"] + 0.04, 0.1, 0.1, "the molecule hits the piston")
+    place(fx, blip(1975.5), C["hits4"] + 0.18, 0.1, 0.1, "it leaves faster")
+    place(fx, rise_tone(2.6, 200, 360), 14.5, 0.08, 0.0, "air heating as the piston descends")
+    place(fx, tick(2000, 0.05), C["push5"], 0.06, 0.3, "your push tag")
+    place(fx, tick(2400, 0.05), C["heat5"], 0.06, -0.3, "heat tag")
+    place(fx, pump_stroke() * 1.2, C["fast6"] - 0.05, 0.2, 0.0, "fast plunge")
+    place(fx, rise_tone(1.0, 300, 480, 0.3), C["fast6"] + 0.2, 0.07, 0.0, "air flashes hot")
+    place(fx, whoosh(0.5, 300, 900) * 0.3, C["squeeze7"] - 0.1, 0.05, 0.0, "diesel compression stroke")
+    place(fx, bp(RNG.standard_normal(int(SR * 0.4)), 3000, 9000) * np.sin(np.pi * np.linspace(0, 1, int(SR * 0.4))) * 0.4, C["light7"] - 0.12, 0.08, 0.0, "fuel injected")
+    place(fx, ignite(), C["fuel7"] + 0.08, 0.2, 0.0, "fuel ignites")
+    place(fx, tick(1800, 0.05), C["spark7"] - 0.08, 0.06, -0.3, "no spark plug tag")
     place(fx, pop() * 0.6, C["cta"] + 0.3, 0.1, 0, "Recall mark")
     place(fx, ding(1567.98) * 0.6, C["smile2"] + 0.1, 0.1, 0, "smile")
     place(fx, ding(1318.5) * 0.5, C["end"] + 0.15, 0.1, 0, None)

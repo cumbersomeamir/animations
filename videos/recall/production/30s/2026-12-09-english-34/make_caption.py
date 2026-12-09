@@ -1,6 +1,6 @@
 """Write publishing-caption.txt from script.json, so the post copy always matches the final spoken transcript.
 
-Layout: the hook line; the explanation and payoff lines (l02-l08) as one paragraph; the CTA (l09); one illustration note;
+Layout: the hook line; the explanation and payoff lines as one paragraph; the CTA (last line); one illustration note;
 sources; hashtags.
 Usage: python3 make_caption.py
 """
@@ -17,8 +17,8 @@ SOURCES = [
 ]
 text = "\n\n".join([
     L["l01"],
-    " ".join(L[k] for k in ("l02", "l03", "l04", "l05", "l06", "l07", "l08")),
-    L["l09"],
+    " ".join(L[k] for k in sorted(L)[1:-1]),
+    L[sorted(L)[-1]],
     "The lock is a simplified 5-pin cut-away; real locks vary and many add security features.",
     "Sources:\n" + "\n".join(f"{t}: {u}" for t, u in SOURCES),
     "#howitworks #engineering #everydayscience",

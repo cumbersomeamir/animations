@@ -1,0 +1,450 @@
+{
+ "fps": 30,
+ "frames": 900,
+ "duration": 30.0,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l01",
+   "start": 0.05
+  },
+  {
+   "id": "l02",
+   "start": 2.3
+  },
+  {
+   "id": "l03",
+   "start": 5.35
+  },
+  {
+   "id": "l04",
+   "start": 9.62
+  },
+  {
+   "id": "l05",
+   "start": 14.28
+  },
+  {
+   "id": "l06",
+   "start": 18.08
+  },
+  {
+   "id": "l07",
+   "start": 20.82
+  },
+  {
+   "id": "l08",
+   "start": 26.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook_giant",
+   "t0": 0,
+   "t1": 2.15
+  },
+  {
+   "id": "cafe_react",
+   "t0": 2.15,
+   "t1": 5.25
+  },
+  {
+   "id": "giant_air",
+   "t0": 5.25,
+   "t1": 9.52
+  },
+  {
+   "id": "giant_bounce",
+   "t0": 9.52,
+   "t1": 14.18
+  },
+  {
+   "id": "giant_heat",
+   "t0": 14.18,
+   "t1": 17.98
+  },
+  {
+   "id": "giant_fast",
+   "t0": 17.98,
+   "t1": 20.72
+  },
+  {
+   "id": "giant_diesel",
+   "t0": 20.72,
+   "t1": 26.45
+  },
+  {
+   "id": "cafe_cta",
+   "t0": 26.45,
+   "t1": 30.0
+  }
+ ],
+ "cues": {
+  "hot1": 0.37,
+  "bike2": 2.58,
+  "fast2": 3.02,
+  "and2": 3.86,
+  "barrel2": 4.12,
+  "warms2": 4.34,
+  "air3": 6.03,
+  "countless3": 6.35,
+  "molecules3": 7.05,
+  "bouncing3": 8.13,
+  "walls3": 8.87,
+  "push4": 9.62,
+  "piston4": 9.96,
+  "down4": 10.14,
+  "and4": 11.04,
+  "each4": 11.22,
+  "hits4": 12.24,
+  "bounces4": 12.6,
+  "faster4": 13.34,
+  "faster5": 14.28,
+  "hotter5": 15.32,
+  "your5": 16.42,
+  "push5": 16.5,
+  "heat5": 17.34,
+  "pump6": 18.08,
+  "fast6": 18.2,
+  "heat6": 19.12,
+  "escape6": 19.66,
+  "time6": 20.08,
+  "diesel7": 20.82,
+  "squeeze7": 21.42,
+  "until7": 22.34,
+  "hot7": 22.9,
+  "light7": 23.44,
+  "fuel7": 23.62,
+  "with7": 24.48,
+  "spark7": 24.8,
+  "plug7": 25.08,
+  "cta": 26.45,
+  "smile2": 27.0,
+  "end": 29.0
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "lines": [
+    [
+     [
+      "WHY SO",
+      0
+     ]
+    ],
+    [
+     [
+      "HOT?",
+      1
+     ]
+    ]
+   ],
+   "title": true
+  },
+  {
+   "start": 2.3,
+   "end": 3.8,
+   "lines": [
+    [
+     [
+      "Pump a bike tire ",
+      0
+     ],
+     [
+      "fast,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 3.8,
+   "end": 5.25,
+   "lines": [
+    [
+     [
+      "and the barrel ",
+      0
+     ],
+     [
+      "warms up.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 5.35,
+   "end": 8.07,
+   "lines": [
+    [
+     [
+      "Inside, air is countless",
+      0
+     ]
+    ],
+    [
+     [
+      "tiny ",
+      0
+     ],
+     [
+      "molecules,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 8.07,
+   "end": 9.52,
+   "lines": [
+    [
+     [
+      "bouncing off the walls.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 9.62,
+   "end": 10.979999999999999,
+   "lines": [
+    [
+     [
+      "Push the piston ",
+      0
+     ],
+     [
+      "down,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 10.979999999999999,
+   "end": 14.18,
+   "lines": [
+    [
+     [
+      "and each molecule that hits it",
+      0
+     ]
+    ],
+    [
+     [
+      "bounces back ",
+      0
+     ],
+     [
+      "faster.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 14.28,
+   "end": 16.360000000000003,
+   "lines": [
+    [
+     [
+      "Faster molecules",
+      0
+     ]
+    ],
+    [
+     [
+      "mean ",
+      0
+     ],
+     [
+      "hotter air.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 16.360000000000003,
+   "end": 17.98,
+   "lines": [
+    [
+     [
+      "Your push turns into ",
+      0
+     ],
+     [
+      "heat.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 18.08,
+   "end": 20.72,
+   "lines": [
+    [
+     [
+      "Pump fast, and the heat",
+      0
+     ]
+    ],
+    [
+     [
+      "can't escape in time.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 20.82,
+   "end": 22.28,
+   "lines": [
+    [
+     [
+      "Diesel engines ",
+      1
+     ],
+     [
+      "squeeze air",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 22.28,
+   "end": 24.42,
+   "lines": [
+    [
+     [
+      "until it's hot enough",
+      0
+     ]
+    ],
+    [
+     [
+      "to ",
+      0
+     ],
+     [
+      "light fuel,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 24.42,
+   "end": 26.45,
+   "lines": [
+    [
+     [
+      "with ",
+      0
+     ],
+     [
+      "no spark plug.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 26.45,
+   "end": 30.0,
+   "lines": [
+    [
+     [
+      "Download ",
+      0
+     ],
+     [
+      "Recall",
+      1
+     ],
+     [
+      " to turn your",
+      0
+     ]
+    ],
+    [
+     [
+      "study material into lessons.",
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "music_sections": [
+  [
+   0,
+   5.25,
+   [
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   5.25,
+   9.52,
+   [
+    50,
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   9.52,
+   17.98,
+   [
+    48,
+    53,
+    55,
+    58
+   ]
+  ],
+  [
+   17.98,
+   20.72,
+   [
+    46,
+    50,
+    53,
+    57
+   ]
+  ],
+  [
+   20.72,
+   26.45,
+   [
+    45,
+    48,
+    52,
+    57
+   ]
+  ],
+  [
+   26.45,
+   30.0,
+   [
+    46,
+    50,
+    53,
+    55,
+    62
+   ]
+  ]
+ ]
+}

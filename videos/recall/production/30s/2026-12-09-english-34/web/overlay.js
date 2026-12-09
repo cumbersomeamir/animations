@@ -86,13 +86,14 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
   const boxes = [], push = b => b && boxes.push(b);
   const T = (k, text, a, opt = {}) => P[k] && push(tag(g, text, P[k + 'T'].x, P[k + 'T'].y, a, opt));
   const SKY = '#9FD8F0';
-  T('plug', 'plug', o.plugTag, { size: 56 });
-  T('shell', 'shell', o.shellTag, { color: PAPER, size: 56 });
-  T('spring', 'springs', o.springTag, { color: PAPER, size: 56 });
-  T('split', 'split', o.splitTag, { size: 56 });
-  T('shear', 'shear line', o.shearTag, { size: 54 });
-  T('cam', 'cam turns', o.camTag, { size: 52 });
-  T('jam', 'jammed', o.jamTag, { color: '#F06A5B', size: 56 });
+  T('mol', 'air molecules', o.molTag, { color: '#9FD8F0', size: 52 });
+  T('fast', 'faster!', o.fastTag, { color: '#FFC46B', size: 58 });
+  T('push', 'your push', o.pushTag, { size: 54 });
+  T('heat', 'heat', o.heatTag, { color: '#FF9A3C', size: 58 });
+  T('wall', 'heat stays in', o.wallTag, { color: '#FFC46B', size: 54 });
+  T('diesel', 'diesel cylinder', o.dieselTag, { color: PAPER, size: 52 });
+  T('fuel', 'fuel ignites', o.fuelTag, { color: '#FFC46B', size: 54 });
+  T('spark', 'no spark plug', o.sparkTag, { size: 54 });
   if (o.brand > 0.01 && icon) {
     g.save(); g.globalAlpha = o.brand; g.font = `700 36px ${BRAND_FONT}`;
     const tw = g.measureText('Recall').width, w = 14 + 46 + 14 + tw + 26, x = 540 - w / 2, y = 568;
@@ -108,7 +109,7 @@ export function drawOverlay(g, W, H, t, o, P, tl, icon, cache, shot) {
 }
 
 /** The separate vertical thumbnail (1080x1920): the hook's close-up with 2–4 large words. */
-export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant pin-tumbler section: the right key lining up every pin + title words) is already drawn; add the Recall pill
+export function drawThumbnail(g, W, H, icon) {   // frame 0 (the giant pump-barrel cut-away: the piston squeezing hot air + title words) is already drawn; add the Recall pill
   if (!icon) return;
   g.save(); g.scale(W / 1080, H / 1920);
   g.font = `700 36px ${BRAND_FONT}`;

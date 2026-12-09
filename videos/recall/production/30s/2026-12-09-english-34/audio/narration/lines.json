@@ -1,0 +1,71 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why so hot?",
+      "file": "l01.wav",
+      "duration": 0.819,
+      "sr": 24000,
+      "words_per_s": 3.66
+    },
+    {
+      "id": "l02",
+      "text": "Pump a bike tire fast, and the barrel warms up.",
+      "file": "l02.wav",
+      "duration": 2.83,
+      "sr": 24000,
+      "words_per_s": 3.53
+    },
+    {
+      "id": "l03",
+      "text": "Inside, air is countless tiny molecules, bouncing off the walls.",
+      "file": "l03.wav",
+      "duration": 4.057,
+      "sr": 24000,
+      "words_per_s": 2.46
+    },
+    {
+      "id": "l04",
+      "text": "Push the piston down, and each molecule that hits it bounces back faster.",
+      "file": "l04.wav",
+      "duration": 4.436,
+      "sr": 24000,
+      "words_per_s": 2.93
+    },
+    {
+      "id": "l05",
+      "text": "Faster molecules mean hotter air. Your push turns into heat.",
+      "file": "l05.wav",
+      "duration": 3.583,
+      "sr": 24000,
+      "words_per_s": 2.79
+    },
+    {
+      "id": "l06",
+      "text": "Pump fast, and the heat can't escape in time.",
+      "file": "l06.wav",
+      "duration": 2.505,
+      "sr": 24000,
+      "words_per_s": 3.59
+    },
+    {
+      "id": "l07",
+      "text": "Diesel engines squeeze air until it's hot enough to light fuel, with no spark plug.",
+      "file": "l07.wav",
+      "duration": 4.973,
+      "sr": 24000,
+      "words_per_s": 3.02
+    },
+    {
+      "id": "l08",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l08.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}
