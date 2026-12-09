@@ -1,0 +1,391 @@
+{
+ "model": "faster-whisper tiny.en int8",
+ "words": [
+  {
+   "w": "Something",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "w": "was",
+   "start": 0.46,
+   "end": 0.8
+  },
+  {
+   "w": "dissolving",
+   "start": 0.8,
+   "end": 1.14
+  },
+  {
+   "w": "the",
+   "start": 1.14,
+   "end": 1.44
+  },
+  {
+   "w": "germs",
+   "start": 1.44,
+   "end": 1.76
+  },
+  {
+   "w": "on",
+   "start": 1.76,
+   "end": 2.22
+  },
+  {
+   "w": "Alexander",
+   "start": 2.22,
+   "end": 2.78
+  },
+  {
+   "w": "Fleming's",
+   "start": 2.78,
+   "end": 3.32
+  },
+  {
+   "w": "dish.",
+   "start": 3.32,
+   "end": 3.72
+  },
+  {
+   "w": "Right",
+   "start": 4.3,
+   "end": 4.3
+  },
+  {
+   "w": "around",
+   "start": 4.3,
+   "end": 4.54
+  },
+  {
+   "w": "a",
+   "start": 4.54,
+   "end": 4.78
+  },
+  {
+   "w": "stray",
+   "start": 4.78,
+   "end": 5.0
+  },
+  {
+   "w": "mold,",
+   "start": 5.0,
+   "end": 5.42
+  },
+  {
+   "w": "the",
+   "start": 5.72,
+   "end": 5.86
+  },
+  {
+   "w": "colonies",
+   "start": 5.86,
+   "end": 6.14
+  },
+  {
+   "w": "had",
+   "start": 6.14,
+   "end": 6.48
+  },
+  {
+   "w": "turned",
+   "start": 6.48,
+   "end": 6.72
+  },
+  {
+   "w": "see",
+   "start": 6.72,
+   "end": 7.0
+  },
+  {
+   "w": "-through.",
+   "start": 7.0,
+   "end": 7.46
+  },
+  {
+   "w": "Fleming",
+   "start": 7.9,
+   "end": 8.0
+  },
+  {
+   "w": "later",
+   "start": 8.0,
+   "end": 8.44
+  },
+  {
+   "w": "called",
+   "start": 8.44,
+   "end": 8.64
+  },
+  {
+   "w": "it",
+   "start": 8.64,
+   "end": 8.84
+  },
+  {
+   "w": "a",
+   "start": 8.84,
+   "end": 8.9
+  },
+  {
+   "w": "chance",
+   "start": 8.9,
+   "end": 9.2
+  },
+  {
+   "w": "observation,",
+   "start": 9.2,
+   "end": 9.88
+  },
+  {
+   "w": "but",
+   "start": 10.3,
+   "end": 10.5
+  },
+  {
+   "w": "he",
+   "start": 10.5,
+   "end": 10.64
+  },
+  {
+   "w": "didn't",
+   "start": 10.64,
+   "end": 10.88
+  },
+  {
+   "w": "ignore",
+   "start": 10.88,
+   "end": 11.24
+  },
+  {
+   "w": "it.",
+   "start": 11.24,
+   "end": 11.6
+  },
+  {
+   "w": "He",
+   "start": 11.94,
+   "end": 12.08
+  },
+  {
+   "w": "grew",
+   "start": 12.08,
+   "end": 12.26
+  },
+  {
+   "w": "the",
+   "start": 12.26,
+   "end": 12.46
+  },
+  {
+   "w": "mold",
+   "start": 12.46,
+   "end": 12.74
+  },
+  {
+   "w": "in",
+   "start": 12.74,
+   "end": 13.02
+  },
+  {
+   "w": "broth",
+   "start": 13.02,
+   "end": 13.4
+  },
+  {
+   "w": "and",
+   "start": 13.4,
+   "end": 13.9
+  },
+  {
+   "w": "tested",
+   "start": 13.9,
+   "end": 13.96
+  },
+  {
+   "w": "its",
+   "start": 13.96,
+   "end": 14.3
+  },
+  {
+   "w": "juice",
+   "start": 14.3,
+   "end": 14.56
+  },
+  {
+   "w": "on",
+   "start": 14.56,
+   "end": 14.82
+  },
+  {
+   "w": "many",
+   "start": 14.82,
+   "end": 15.08
+  },
+  {
+   "w": "germs.",
+   "start": 15.08,
+   "end": 15.56
+  },
+  {
+   "w": "He",
+   "start": 16.08,
+   "end": 16.18
+  },
+  {
+   "w": "named",
+   "start": 16.18,
+   "end": 16.42
+  },
+  {
+   "w": "it",
+   "start": 16.42,
+   "end": 16.7
+  },
+  {
+   "w": "penicillin.",
+   "start": 16.7,
+   "end": 17.2
+  },
+  {
+   "w": "In",
+   "start": 17.64,
+   "end": 17.82
+  },
+  {
+   "w": "1940,",
+   "start": 17.82,
+   "end": 18.52
+  },
+  {
+   "w": "an",
+   "start": 19.02,
+   "end": 19.16
+  },
+  {
+   "w": "Oxford",
+   "start": 19.16,
+   "end": 19.5
+  },
+  {
+   "w": "team",
+   "start": 19.5,
+   "end": 20.02
+  },
+  {
+   "w": "concentrated",
+   "start": 20.02,
+   "end": 20.6
+  },
+  {
+   "w": "it",
+   "start": 20.6,
+   "end": 20.92
+  },
+  {
+   "w": "into",
+   "start": 20.92,
+   "end": 21.1
+  },
+  {
+   "w": "a",
+   "start": 21.1,
+   "end": 21.34
+  },
+  {
+   "w": "medicine.",
+   "start": 21.34,
+   "end": 21.64
+  },
+  {
+   "w": "Lesson,",
+   "start": 22.22,
+   "end": 22.62
+  },
+  {
+   "w": "when",
+   "start": 22.8,
+   "end": 22.86
+  },
+  {
+   "w": "something",
+   "start": 22.86,
+   "end": 23.24
+  },
+  {
+   "w": "odd",
+   "start": 23.24,
+   "end": 23.48
+  },
+  {
+   "w": "happens",
+   "start": 23.48,
+   "end": 23.8
+  },
+  {
+   "w": "at",
+   "start": 23.8,
+   "end": 23.98
+  },
+  {
+   "w": "work,",
+   "start": 23.98,
+   "end": 24.34
+  },
+  {
+   "w": "don't",
+   "start": 24.36,
+   "end": 24.56
+  },
+  {
+   "w": "ignore",
+   "start": 24.56,
+   "end": 24.9
+  },
+  {
+   "w": "it.",
+   "start": 24.9,
+   "end": 25.28
+  },
+  {
+   "w": "Test",
+   "start": 25.66,
+   "end": 25.76
+  },
+  {
+   "w": "it.",
+   "start": 25.76,
+   "end": 26.84
+  },
+  {
+   "w": "Download",
+   "start": 26.84,
+   "end": 27.58
+  },
+  {
+   "w": "RM",
+   "start": 27.58,
+   "end": 28.02
+  },
+  {
+   "w": "to",
+   "start": 28.02,
+   "end": 28.5
+  },
+  {
+   "w": "support",
+   "start": 28.5,
+   "end": 28.88
+  },
+  {
+   "w": "livelihood",
+   "start": 28.88,
+   "end": 29.24
+  },
+  {
+   "w": "tools.",
+   "start": 29.24,
+   "end": 29.7
+  }
+ ],
+ "text": "Something was dissolving the germs on Alexander Fleming's dish. Right around a stray mold, the colonies had turned see -through. Fleming later called it a chance observation, but he didn't ignore it. He grew the mold in broth and tested its juice on many germs. He named it penicillin. In 1940, an Oxford team concentrated it into a medicine. Lesson, when something odd happens at work, don't ignore it. Test it. Download RM to support livelihood tools."
+}

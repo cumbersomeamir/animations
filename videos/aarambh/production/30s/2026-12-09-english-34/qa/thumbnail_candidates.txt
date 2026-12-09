@@ -1,0 +1,21 @@
+Frame-0 / thumbnail candidates, english-34 #01 (Alexander Fleming and the mould that dissolved his germs). Both rendered by `node src/render.mjs --candidates`
+(build/cand, not committed); compared at phone-grid size (160 px wide) beside the last four episodes' covers: qa/thumbnail_phone_grid.png (grid34.py in the
+session scratchpad).
+
+A — "WHAT KILLED / THE GERMS?": an original illustration of the dish his 1929 paper describes, lit on deep green: golden staphylococcus colonies, a white,
+    fluffy mould (dark green at the centre), and the colonies nearest it already fading to transparent rings.
+B — "MOULD / VS GERMS": his own 1929 photograph of the culture-plate (Fig. 1), warm duotone, clipped to the plate, the mould lit.
+Both truthful: his paper says that around a large colony of a contaminating mould the staphylococcus colonies "became transparent and were obviously
+undergoing lysis" (Fig. 1); the mould's juice was "bactericidal and bacteriolytic" (it killed and dissolved them).
+
+Round 1: A's cleared zone was subtle at 160 px. Revision: a larger mould and zone, a darker zone, brighter ghost rings, more colonies already faded at frame 0.
+Final at 160 px (subject-region luminance, x 20..140, y 60..200): A mean 76.4 sd 44.5; B mean 53.0 sd 42.4.
+
+Decision: A.
+- One strong focal point: one lit dish with a bright mould at its upper left; the ring of fading colonies around it is the tension.
+- B is dark at 160 px, its colonies are specks, and the figure's printed leader lines cross the plate.
+- Spare large text: three words in two colours ("WHAT KILLED" cream / "THE GERMS?" gold), a question the story answers within 7 s; nothing in the caption
+  zone (y 300..460); his portrait arrives at 2.1 s with his name, so frame 0 has one subject.
+- Distinct from the last four covers (bag, stone, cane, arm): a round, glowing top-down object.
+The hook animates the same dish: the fading spreads outward from the mould while S1 plays; the real Fig. 1 photograph follows at 5.66 s as proof.
+Exported thumbnail = frame 0 = candidate A (the thumbnail render vs the candidate render: 0.41 / 255, signature and grain only).

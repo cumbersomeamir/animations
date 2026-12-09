@@ -286,3 +286,13 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; derived graphics via `python tools/cutouts.py`.
 - **Open:** a human listen ("patent" voiced PAT-nt; tiny.en hears "pattern", small.en "patent").
 - **Read first next time:** 25 (incl. both addenda), then 11 and 47.
+
+## 2026-12-09: english-34 #01 (English; fifteenth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 33 was complete and pushed (`c42a402`; record 47); no batch-34 folder existed; 57 GB free disk; the environment survived (CTA md5 unchanged).
+- **Topic replacement:** Percy Spencer and microwave cooking (briefed, with the candy-bar check) is episode 11's subject and was already replaced once (episode 30), so, per the brief, the episode uses a fresh verified subject in the same genre with the same "famous accident vs the record" angle: Alexander Fleming's 1928 observation as reported in his 1929 paper. Reasoning and claim map in 48.
+- **Thumbnail:** two frame-0 candidates (A an illustrated lit dish "WHAT KILLED THE GERMS?", B his real Fig. 1 photo "MOULD VS GERMS") were compared at phone-grid size beside the last four episodes; A won and only A was exported (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`). The hook animates the same dish.
+- `videos/aarambh/production/30s/2026-12-09-english-34/aarambh-30s-english34-01.mp4` (sha256 `54875a5f7e0312c876e45da2ac4224fc7cfba7f1e2b2d19772018991670047b0`) and thumbnail = frame 0 (sha256 `557befe6c5e0d9d3e235bc3de06b0b8abc8ed0bc74c0bd334384e0fc84765e10`).
+  - Story: the lit dish, WHAT KILLED THE GERMS?, colonies fading around the mould, his portrait → dive onto the mould, the cleared ring, his real Fig. 1 photo ("Staphylococci undergoing lysis.") → at his bench, "a chance observation", his 1929 paper lands → the mould grows on broth, a drop into his Fig. 2, germ streaks swept toward the strip, 'name "penicillin" will be used.' → 1940 / OXFORD, broth into a glowing vial → lesson "don't ignore it" → "test it" → Aarambh CTA.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; archival crops via `python tools/cutouts.py <bjep-1929-06.pdf>`.
+- **Open:** a human listen ("mould" voiced /moʊld/).
+- **Read first next time:** 25 (incl. both addenda), then 11 and 48.

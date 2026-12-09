@@ -1,0 +1,49 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {},
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Something was dissolving the germs on Alexander Fleming's dish.",
+   "tts": "Something was dissolving the germs on Alexander Fleming's dish."
+  },
+  {
+   "id": "S2",
+   "start": 3.95,
+   "text": "Right around a stray mould, the colonies had turned see-through.",
+   "tts": "Right around a stray mould, the colonies had turned see-through."
+  },
+  {
+   "id": "S3",
+   "start": 7.6,
+   "text": "Fleming later called it a chance observation, but he didn't ignore it.",
+   "tts": "Fleming later called it a chance observation, but he didn't ignore it."
+  },
+  {
+   "id": "S4",
+   "start": 11.85,
+   "text": "He grew the mould in broth and tested its juice on many germs. He named it penicillin.",
+   "tts": "He grew the mould in broth, and tested its juice on many germs. He named it penicillin."
+  },
+  {
+   "id": "S5",
+   "start": 17.6,
+   "text": "In 1940, an Oxford team concentrated it into a medicine.",
+   "tts": "In nineteen forty, an Oxford team concentrated it into a medicine."
+  },
+  {
+   "id": "S6",
+   "start": 22.0,
+   "text": "Lesson: when something odd happens at work, don't ignore it. Test it.",
+   "tts": "Lesson: when something odd happens at work, don't ignore it. Test it."
+  },
+  {
+   "id": "S7",
+   "start": 27.05,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}
