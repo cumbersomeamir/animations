@@ -11,15 +11,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 S = json.load(open(os.path.join(HERE, "script.json")))
 L = {l["id"]: l["text"] for l in S["lines"]}
 SOURCES = [
-    ("M. Dolev, US Patent 8,950,226, Cylinder lock assembly", "https://patents.google.com/patent/US8950226B2/en"),
-    ("L. Yale Jr., US Patent 48,475, Improvement in Locks (1865)", "https://patents.google.com/patent/US48475A/en"),
-    ("Newfrey, US Patent 7,104,098, Front loading lock assembly", "https://patents.google.com/patent/US7104098B2/en"),
+    ("UCSB Physics Lecture Demonstrations, 52.24 Fire syringe", "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/52.24.html"),
+    ("M. Fowler, University of Virginia, 1D One-Atom Gas", "https://galileoandeinstein.phys.virginia.edu/more_stuff/Applets/OneDGas/oneDGas.html"),
+    ("US DOE Alternative Fuels Data Center, How Do Diesel Vehicles Work?", "https://afdc.energy.gov/vehicles/how-do-diesel-cars-work"),
 ]
 text = "\n\n".join([
     L["l01"],
     " ".join(L[k] for k in sorted(L)[1:-1]),
     L[sorted(L)[-1]],
-    "The lock is a simplified 5-pin cut-away; real locks vary and many add security features.",
+    "Molecules are drawn far fewer and far slower than real air; the diesel cylinder is a simplified stand-in.",
     "Sources:\n" + "\n".join(f"{t}: {u}" for t, u in SOURCES),
     "#howitworks #engineering #everydayscience",
 ]) + "\n"
