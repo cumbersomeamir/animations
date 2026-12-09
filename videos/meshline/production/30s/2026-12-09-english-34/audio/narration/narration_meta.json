@@ -1,0 +1,77 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "Your friend's faint call can reach your radio and still make no sound.",
+   "file": "l1.wav",
+   "sr": 24000,
+   "duration": 3.743,
+   "end": 3.993
+  },
+  {
+   "id": "l2",
+   "start": 4.633,
+   "text": "Squelch keeps the speaker muted until a signal is strong enough to cross its threshold.",
+   "file": "l2.wav",
+   "sr": 24000,
+   "duration": 4.796,
+   "end": 9.429
+  },
+  {
+   "id": "l3",
+   "start": 10.069,
+   "text": "That way, you don't hear the steady hiss between calls.",
+   "file": "l3.wav",
+   "sr": 24000,
+   "duration": 2.599,
+   "end": 12.668
+  },
+  {
+   "id": "l4",
+   "start": 13.309,
+   "text": "But set it too high, and weak calls vanish along with the hiss.",
+   "file": "l4.wav",
+   "sr": 24000,
+   "duration": 3.349,
+   "end": 16.657
+  },
+  {
+   "id": "l5",
+   "start": 17.297,
+   "text": "Lower it below the faint call, and your friend's call breaks through.",
+   "file": "l5.wav",
+   "sr": 24000,
+   "duration": 3.394,
+   "end": 20.691
+  },
+  {
+   "id": "l6",
+   "start": 21.331,
+   "text": "So turn it down until you hear hiss, then up just until it stops.",
+   "file": "l6.wav",
+   "sr": 24000,
+   "duration": 3.679,
+   "end": 25.01
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline.",
+   "file": "l7.wav",
+   "sr": 24000,
+   "duration": 3.936,
+   "end": 29.55
+  }
+ ]
+}

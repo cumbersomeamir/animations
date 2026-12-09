@@ -1,0 +1,42 @@
+{
+ "reference": "Your friend's faint call can reach your radio and still make no sound. Squelch keeps the speaker muted until a signal is strong enough to cross its threshold. That way, you don't hear the steady hiss between calls. But set it too high, and weak calls vanish along with the hiss. Lower it below the faint call, and your friend's call breaks through. So turn it down until you hear hiss, then up just until it stops. Download Meshline for private nearby messages, even offline.",
+ "asr": "Your friend's faint call can reach your radio and still make no sound. Squelch keeps the speaker muted until a signal is strong enough to cross its threshold. That way, you don't hear the steady hiss between calls. But set it too high, and weak calls vanish along with the hiss. Lower it below the faint call, and your friend's call breaks through. So turn it down until you hear hiss, then up just until it stops. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.0,
+ "segments": [
+  [
+   0.0,
+   4.6,
+   "Your friend's faint call can reach your radio and still make no sound."
+  ],
+  [
+   4.6,
+   10.0,
+   "Squelch keeps the speaker muted until a signal is strong enough to cross its threshold."
+  ],
+  [
+   10.0,
+   13.2,
+   "That way, you don't hear the steady hiss between calls."
+  ],
+  [
+   13.2,
+   17.2,
+   "But set it too high, and weak calls vanish along with the hiss."
+  ],
+  [
+   17.2,
+   21.2,
+   "Lower it below the faint call, and your friend's call breaks through."
+  ],
+  [
+   21.2,
+   25.5,
+   "So turn it down until you hear hiss, then up just until it stops."
+  ],
+  [
+   25.5,
+   29.9,
+   "Download Meshline for private nearby messages, even offline."
+  ]
+ ]
+}

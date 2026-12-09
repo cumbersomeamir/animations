@@ -1,0 +1,12 @@
+# Licence notes: batch 2026-12-09-english-34
+- **Visuals:** original Canvas2D code (`src/squelch.mjs`). Art direction comes from the Transit Map STYLE.md (lemomo-ai/lemo-opuscar), which was read only; nothing from it was copied or executed.
+  - A generic street map with faint transit lines, three unbranded code-drawn handheld radios ("you", "near friend", "far friend"), dashed call routes with voice tokens, a speaker icon with voice arcs, jagged hiss arcs or a coral ×, a signal-strength meter with a dashed squelch line and knob, tags and a two-row readout are code-drawn shapes. No real radio, brand, dial or manual artwork was copied.
+- **Palette and signature icon:** `videos/meshline/assets/icon.png` (an approved app asset).
+- **Fonts:** Inter / Inter Display (OFL-1.1), from `videos/meshline/project/fonts`.
+- **Voice:** Kokoro-82M ONNX (Apache-2.0), approved Meshline English blend 0.7 af_bella + 0.3 am_puck, speed 0.98, en-us, run locally. It imitates no person.
+- **Music and SFX:** synthesised from scratch (`audio/mix_e34.py` plus `education/pilot-01/audio/mix.py` helpers). No samples. The hiss and receive tail are filtered synthetic noise; no real radio's sound is imitated.
+- **ASR check:** faster-whisper 1.1.1 (MIT) with Systran faster-whisper-base.en and faster-whisper-small (MIT), local, QA only.
+- **Tools:** `@napi-rs/canvas` 1.0.11 (MIT), FFmpeg 6.1, numpy, scipy, Pillow (grid comparison and RGB export only).
+- **Research documents:** ATIS Telecom Glossary (definition credited to NTIA) and Garmin owner's manuals (Rino 750, VHF 315, VHF 115/215, Signal VHF). Only short attributed quotes appear in `research/claims.md`; no manual images or text are shown on screen.
+- **Thumbnail:** `meshline-30s-english34-01-thumbnail.png` (1080x1920) is rendered by the same scene code (`node src/render.mjs --thumb <file>`) with the official icon. No stock art. The losing frame-zero candidate A was not exported; it appears only as a 160 px tile in `qa/frame0-candidates-phone-grid.png` (which also shows earlier Meshline thumbnails as feed neighbours).
+- **CTA button:** "Download free · Android" is plain text on a code-drawn blue pill (listing facts: price 0, Android). No store badge or third-party logo.

@@ -1,0 +1,6 @@
+{
+ "model": "whisper-small",
+ "asr": "Your friend's faint call can reach your radio and still make no sound. Squelch keeps the speaker muted until a signal is strong enough to cross its threshold. That way, you don't hear the steady hiss between calls. But set it too high and weak calls vanish along with the hiss. Lower it below the faint call and your friend's call breaks through. So turn it down until you hear hiss, then up just until it stops. Download MeshLine for private nearby messages, even offline.",
+ "wer_normalized": 0.0,
+ "audio_pcm_sha256_prefix": "98b5ce839e5ec463"
+}

@@ -124,3 +124,6 @@
 
 ## Production 2026-12-06-english-33 (English, cell broadcast emergency alerts: a text goes to one number, an alert to an area; UK test ~80%; requested polarization topic replaced as a repeat of english-26)
 - Done. Output `production/30s/2026-12-06-english-33/meshline-30s-english33-01.mp4`, sha256 `b561da5a…c982`, plus a thumbnail equal to frame zero (candidate B "NO NUMBER NEEDED", chosen at 160 px over A, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `46-production-30s-english33-01.md`.
+
+## Production 2026-12-09-english-34 (English, squelch: the speaker stays muted until a signal crosses the threshold; too high hides weak calls; set just above hiss; kept, never covered)
+- Done. Output `production/30s/2026-12-09-english-34/meshline-30s-english34-01.mp4`, sha256 `3f78e8eb…cf76`, plus a thumbnail equal to frame zero (candidate B "HEARD NOTHING?", chosen at 160 px over A, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `47-production-30s-english34-01.md`.

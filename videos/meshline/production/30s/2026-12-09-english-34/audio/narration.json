@@ -1,0 +1,49 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "Your friend's faint call can reach your radio and still make no sound."
+  },
+  {
+   "id": "l2",
+   "start": 4.633,
+   "text": "Squelch keeps the speaker muted until a signal is strong enough to cross its threshold."
+  },
+  {
+   "id": "l3",
+   "start": 10.069,
+   "text": "That way, you don't hear the steady hiss between calls."
+  },
+  {
+   "id": "l4",
+   "start": 13.309,
+   "text": "But set it too high, and weak calls vanish along with the hiss."
+  },
+  {
+   "id": "l5",
+   "start": 17.297,
+   "text": "Lower it below the faint call, and your friend's call breaks through."
+  },
+  {
+   "id": "l6",
+   "start": 21.331,
+   "text": "So turn it down until you hear hiss, then up just until it stops."
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline."
+  }
+ ]
+}

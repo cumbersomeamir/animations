@@ -161,3 +161,6 @@
 
 ## Production 2026-12-06-english-33 (English, why one alert reaches every phone at once): complete
 - See `46-production-30s-english33-01.md`; output sha256 `b561da5a39e1deab22b0130b6ab5988ad807538d607558e91f422ed9ae22c982`; thumbnail = frame-zero composition (candidate B of two).
+
+## Production 2026-12-09-english-34 (English, why squelch makes weak calls disappear): complete
+- See `47-production-30s-english34-01.md`; output sha256 `3f78e8eb37ca03892de0aa527fa49dc231612bb22b60ed5c93ed9a4dfc79cf76`; thumbnail = frame-zero composition (candidate B of two).
