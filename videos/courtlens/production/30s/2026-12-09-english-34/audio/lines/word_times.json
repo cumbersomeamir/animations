@@ -1,0 +1,393 @@
+{
+ "l1": {
+  "script": "Stuck at discharge?",
+  "heard": "Stuck at discharge.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Stuck",
+    0.0,
+    0.3
+   ],
+   [
+    "at",
+    0.3,
+    0.5
+   ],
+   [
+    "discharge.",
+    0.5,
+    0.94
+   ]
+  ]
+ },
+ "l2": {
+  "script": "The doctor says go home, but the insurer hasn't approved your bill.",
+  "heard": "The doctor says go home, but the insurer hasn't approved your bill.",
+  "wer": 0.0,
+  "words": [
+   [
+    "The",
+    0.0,
+    0.2
+   ],
+   [
+    "doctor",
+    0.2,
+    0.54
+   ],
+   [
+    "says",
+    0.54,
+    0.82
+   ],
+   [
+    "go",
+    0.82,
+    1.08
+   ],
+   [
+    "home,",
+    1.08,
+    1.4
+   ],
+   [
+    "but",
+    1.68,
+    1.9
+   ],
+   [
+    "the",
+    1.9,
+    2.14
+   ],
+   [
+    "insurer",
+    2.14,
+    2.54
+   ],
+   [
+    "hasn't",
+    2.54,
+    2.94
+   ],
+   [
+    "approved",
+    2.94,
+    3.24
+   ],
+   [
+    "your",
+    3.24,
+    3.48
+   ],
+   [
+    "bill.",
+    3.48,
+    3.64
+   ]
+  ]
+ },
+ "l3": {
+  "script": "India's insurance regulator says:",
+  "heard": "India's insurance regulator says.",
+  "wer": 0.0,
+  "words": [
+   [
+    "India's",
+    0.0,
+    0.72
+   ],
+   [
+    "insurance",
+    0.72,
+    1.14
+   ],
+   [
+    "regulator",
+    1.14,
+    1.52
+   ],
+   [
+    "says.",
+    1.52,
+    1.82
+   ]
+  ]
+ },
+ "l4": {
+  "script": "insurers must decide a cashless request within one hour,",
+  "heard": "Insurers must decide a cashless request within one hour.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Insurers",
+    0.0,
+    0.7
+   ],
+   [
+    "must",
+    0.7,
+    1.08
+   ],
+   [
+    "decide",
+    1.08,
+    1.4
+   ],
+   [
+    "a",
+    1.4,
+    1.7
+   ],
+   [
+    "cashless",
+    1.7,
+    2.08
+   ],
+   [
+    "request",
+    2.08,
+    2.54
+   ],
+   [
+    "within",
+    2.54,
+    2.82
+   ],
+   [
+    "one",
+    2.82,
+    3.12
+   ],
+   [
+    "hour.",
+    3.12,
+    3.36
+   ]
+  ]
+ },
+ "l5": {
+  "script": "and give final approval within three hours of the hospital's discharge request.",
+  "heard": "and give final approval within three hours of the hospital's discharge request.",
+  "wer": 0.0,
+  "words": [
+   [
+    "and",
+    0.0,
+    0.22
+   ],
+   [
+    "give",
+    0.22,
+    0.44
+   ],
+   [
+    "final",
+    0.44,
+    0.82
+   ],
+   [
+    "approval",
+    0.82,
+    1.36
+   ],
+   [
+    "within",
+    1.36,
+    1.68
+   ],
+   [
+    "three",
+    1.68,
+    2.02
+   ],
+   [
+    "hours",
+    2.02,
+    2.42
+   ],
+   [
+    "of",
+    2.42,
+    2.64
+   ],
+   [
+    "the",
+    2.64,
+    2.78
+   ],
+   [
+    "hospital's",
+    2.78,
+    3.44
+   ],
+   [
+    "discharge",
+    3.44,
+    3.96
+   ],
+   [
+    "request.",
+    3.96,
+    4.46
+   ]
+  ]
+ },
+ "l6": {
+  "script": "After that, delay charges are the insurer's, not yours.",
+  "heard": "After that, delay charges are the insurers, not yours.",
+  "wer": 0.0,
+  "words": [
+   [
+    "After",
+    0.0,
+    0.32
+   ],
+   [
+    "that,",
+    0.32,
+    0.58
+   ],
+   [
+    "delay",
+    0.86,
+    0.98
+   ],
+   [
+    "charges",
+    0.98,
+    1.44
+   ],
+   [
+    "are",
+    1.44,
+    1.68
+   ],
+   [
+    "the",
+    1.68,
+    1.94
+   ],
+   [
+    "insurers,",
+    1.94,
+    2.42
+   ],
+   [
+    "not",
+    2.8,
+    2.96
+   ],
+   [
+    "yours.",
+    2.96,
+    3.28
+   ]
+  ]
+ },
+ "l7": {
+  "script": "Waiting? Ask when the request went in, and watch the clock.",
+  "heard": "Waiting, ask when the request went in and watch the clock.",
+  "wer": 0.0,
+  "words": [
+   [
+    "Waiting,",
+    0.0,
+    0.6
+   ],
+   [
+    "ask",
+    0.76,
+    0.98
+   ],
+   [
+    "when",
+    0.98,
+    1.1
+   ],
+   [
+    "the",
+    1.1,
+    1.32
+   ],
+   [
+    "request",
+    1.32,
+    1.54
+   ],
+   [
+    "went",
+    1.54,
+    1.74
+   ],
+   [
+    "in",
+    1.74,
+    2.0
+   ],
+   [
+    "and",
+    2.0,
+    2.2
+   ],
+   [
+    "watch",
+    2.2,
+    2.42
+   ],
+   [
+    "the",
+    2.42,
+    2.66
+   ],
+   [
+    "clock.",
+    2.66,
+    2.82
+   ]
+  ]
+ },
+ "l8": {
+  "script": "Follow Courtlens for everyday Indian law explained.",
+  "heard": "Follow Courtlands for everyday Indian law explained.",
+  "wer": 0.143,
+  "words": [
+   [
+    "Follow",
+    0.0,
+    0.44
+   ],
+   [
+    "Courtlands",
+    0.44,
+    0.92
+   ],
+   [
+    "for",
+    0.92,
+    1.24
+   ],
+   [
+    "everyday",
+    1.24,
+    1.68
+   ],
+   [
+    "Indian",
+    1.68,
+    2.04
+   ],
+   [
+    "law",
+    2.04,
+    2.32
+   ],
+   [
+    "explained.",
+    2.32,
+    2.92
+   ]
+  ]
+ }
+}

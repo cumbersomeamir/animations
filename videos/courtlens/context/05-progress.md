@@ -4,6 +4,72 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-09 (english-34, batch 34): "Stuck at discharge?": the insurer's 1-hour and 3-hour clocks
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at 4201697
+  - **no batch-34 folder or file locally or remotely**; no render active
+- **Topic:** the proposed packaged-water-above-MRP question repeats **episode 02** (Legal Metrology r.18(2); MRP
+  repeats were already replaced at batches 07 and 27). Replaced with a verified, unrelated topic in the same genre:
+  IRDAI Master Circular on Health Insurance Business (29.05.2024) paras 15(b), 16(a), 16(b). Record:
+  `context/episodes/2026-12-09-english34-discharge-insurance-3-hours.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail are committed.
+
+### Verified facts (details: `production/30s/2026-12-09-english-34/notes/LEGAL-SOURCES.md`)
+- **Para 15(b):** "Insurer shall decide on the request for cashless authorization immediately but not more than one
+  hour of receipt of request." (systems by 31 Jul 2024)
+- **Para 16(a):** "Insurer shall grant final authorization within three hours of the receipt of discharge authorization
+  request from the hospital. In no case, the policyholder shall be made to wait to be discharged from the Hospital."
+- **Para 16(b):** "If there is any delay beyond three hours, the additional amount if any charged by the hospital shall
+  be borne by the insurer from shareholder's fund."
+- **Sources:** the official English PDF linked from irdai.gov.in document-detail 4942918 (sha256 fdc70264…9134) and the
+  IRDAI Health Department FAQ 24 (sha256 5d9b9fb4…c0c), both fetched 2026-12-10. IRDAI was reachable this time
+  (it was not in batch 29).
+- **Currency:** no superseding circular found (search-level); 2024 press coverage and a May 2026 Mint article treat
+  the rule as current.
+
+### Creative decisions
+- **Thumbnail A/B:**
+  - **A won:** a navy hospital exit with a cyan cross, a red-and-white barrier, a hanging hourglass tag and a packed
+    suitcase (subject RMS contrast 0.534 vs 0.253; dark silhouette 6893 vs 2604; headline 0.85 vs 0.85).
+  - B (a wall clock with a red waiting arc over a HOSPITAL BILL stamped PENDING) split attention between two objects.
+  - The hourglass tag was enlarged 1.3× before the decision. Only A is exported. The grid is in scratch at
+    `/tmp/claude-0/-home-user-animations/26c71293-3026-5150-a819-735137bad454/scratchpad/cand34/grid.png`.
+- **Opening payoff:** a DISCHARGE note ✓ pops in, a BILL slides in, PENDING stamps, the barrier rattles.
+- **Beats:**
+  - INDIA · IRDAI / HEALTH INSURANCE stamp
+  - 1h / CASHLESS ring fills ✓ → 3h / DISCHARGE ring fills ✓ (1 HOUR → 3 HOURS)
+  - a wall clock fills to a 3h mark, red overtime creeps past; a ₹ coin flies to INSURER; YOU ✓ (INSURER PAYS)
+  - back at the exit: "WHEN WAS IT SENT?" bubble, a running clock, the barrier lifts and the doors open ✓
+    (WATCH THE CLOCK)
+  - unchanged CTA
+- **Narration:** 24.0 s of speech (a 27.7 s first draft was cut). Per-line ASR WER 0 except "Courtlens" →
+  "Courtlands". Mix gain 6.3 dB (test mix −16.0 LUFS).
+- **Stills fixes:**
+  - the DISCHARGE ✓ covered the note's title (moved to the bottom-right corner); both notes enlarged
+  - a "3h" marker added to the delay clock
+  - the payoff bubble became two lines with larger text and moved right; its clock moved left, clear of the lifting
+    barrier
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-09-english-34/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand34 candA.png; VARIANT=B node render.cjs thumb $S/cand34 candB.png
+python3 -I $S/thumbcmp.py $S/cand34/grid.png $S/cand34/candA.png $S/cand34/candB.png <ep33 ep32 ep31 thumbs>
+node render.cjs thumb .. courtlens-30s-english34-01-thumbnail.png      # = A (default); cmp == candA.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build34 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english34-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english34-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english34-01.mp4 ../courtlens-30s-english34-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Next
+- Full render, QA, delivery commit and push.
+
 ## Round 2026-12-06 (english-33, batch 33): "Not our area?": police can't refuse your complaint over jurisdiction
 
 ### Status
