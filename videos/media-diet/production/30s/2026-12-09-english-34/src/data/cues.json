@@ -1,0 +1,75 @@
+[
+ {
+  "line": "V1",
+  "lines": [
+   "912 MILES,",
+   "NO REFILL?"
+  ],
+  "in": 0.0,
+  "out": 2.5,
+  "hook": true
+ },
+ {
+  "line": "V2",
+  "lines": [
+   "Hyundai's hydrogen NEXO",
+   "just set a Guinness record."
+  ],
+  "in": 2.52,
+  "out": 5.85
+ },
+ {
+  "line": "V3",
+  "lines": [
+   "Its fuel cell splits hydrogen",
+   "into protons and electrons."
+  ],
+  "in": 5.87,
+  "out": 9.898
+ },
+ {
+  "line": "V4",
+  "lines": [
+   "Only protons cross the membrane,",
+   "so electrons detour through the motor."
+  ],
+  "in": 9.92,
+  "out": 14.43
+ },
+ {
+  "line": "V5",
+  "lines": [
+   "Then both meet oxygen",
+   "and become water."
+  ],
+  "in": 14.47,
+  "out": 17.32
+ },
+ {
+  "line": "V6",
+  "lines": [
+   "A battery adds bursts of power",
+   "and recaptures braking energy."
+  ],
+  "in": 17.37,
+  "out": 21.54
+ },
+ {
+  "line": "V7",
+  "lines": [
+   "Over twice its certified range,",
+   "beating Toyota's record."
+  ],
+  "in": 21.62,
+  "out": 25.654
+ },
+ {
+  "line": "V8",
+  "lines": [
+   "Follow Media Diet for the",
+   "physics behind the headlines."
+  ],
+  "in": 25.77,
+  "out": 29.273
+ }
+]

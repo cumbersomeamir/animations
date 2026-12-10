@@ -675,3 +675,15 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
 - Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
   Earlier outputs untouched.
 
+
+## Checkpoint 2026-12-10 — english-34 / batch 34 (topic + sources recorded; rendering on disk)
+- Start state: disk intact (checkout at remote tip 3638521; batch 33 complete); nothing rendering. Dependencies symlinked from episode 29.
+- Candidates: Hyundai NEXO Guinness record (Hyundai newsroom, 9 Dec 2026: 1,468.95 km / 912 mi without refueling; > 2× 720 km
+  certified; beats Toyota's 1,360.4 km of 2021) + US DOE/AFDC fuel-cell pages → chosen; Linghang TBM, Haiyan ground-effect craft,
+  100C battery, cold EV charging, exascale record, fusion update rejected. Record context/49; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: A (glowing cutaway SUV) vs B (inside one cell), hook "912 MILES," / "NO REFILL?", 160-px grid → metric tie (hook contrast
+  19.5 vs 19.3; focal 9.4 vs 9.5; edges 0.15 vs 0.14) → A on read-at-a-glance and variety vs the last four diagram thumbnails.
+- Script 68 words / 25.91 s (Whisper-exact bar the braking/breaking homophone). Cuts 2.50 · 5.87 · 9.92 · 14.47 · 17.37 · 21.62 · 25.77.
+- Commands (in production/30s/2026-12-09-english-34): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
+  `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
+  build/render_chunks.sh …` (3 workers). Next: spike scan, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.

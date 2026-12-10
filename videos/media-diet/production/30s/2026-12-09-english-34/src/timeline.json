@@ -1,0 +1,188 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "Nine hundred twelve miles, no refill?",
+   "cues": [
+    [
+     "912 MILES,",
+     "NO REFILL?"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 2.6,
+   "say": "Hyundai's hydrogen Nexo just set a Guinness record.",
+   "cues": [
+    [
+     "Hyundai's hydrogen NEXO",
+     "just set a Guinness record."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 5.95,
+   "say": "Its fuel cell splits hydrogen into protons and electrons.",
+   "cues": [
+    [
+     "Its fuel cell splits hydrogen",
+     "into protons and electrons."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 10.0,
+   "say": "Only protons cross the membrane, so electrons detour through the motor.",
+   "cues": [
+    [
+     "Only protons cross the membrane,",
+     "so electrons detour through the motor."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 14.55,
+   "say": "Then both meet oxygen and become water.",
+   "cues": [
+    [
+     "Then both meet oxygen",
+     "and become water."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 17.45,
+   "say": "A battery adds bursts of power and recaptures braking energy.",
+   "cues": [
+    [
+     "A battery adds bursts of power",
+     "and recaptures braking energy."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 21.7,
+   "say": "Over twice its certified range, beating Toyota's record.",
+   "cues": [
+    [
+     "Over twice its certified range,",
+     "beating Toyota's record."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 25.85,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 2.5,
+   "beat": "frame 0 / thumbnail (winning candidate)"
+  },
+  {
+   "id": "S2",
+   "in": 2.5,
+   "out": 5.87,
+   "beat": "generic paper hydrogen SUV cruising on a road; \"Guinness World Record\" + Hyundai 9 Dec 2026 chip"
+  },
+  {
+   "id": "S3",
+   "in": 5.87,
+   "out": 9.92,
+   "beat": "top view: push from a fuel-cell stack into one cell (anode | membrane | cathode); H2 pairs reach the anode catalyst and split into protons (+) and electrons (-); \"H2 -> 2 H+ + 2 e-\" + DOE chip"
+  },
+  {
+   "id": "S4",
+   "in": 9.92,
+   "out": 14.47,
+   "beat": "protons cross the membrane, electrons bounce off it; a wire lights up and the electrons detour through a motor that spins; \"membrane: protons only\" then \"electrons power the motor\" + DOE chip"
+  },
+  {
+   "id": "S5",
+   "in": 14.47,
+   "out": 17.37,
+   "beat": "closer on the cathode: O2 arrives and splits; protons + electrons + oxygen merge into water droplets that drift out; \"+ oxygen -> water\" + DOE chip"
+  },
+  {
+   "id": "S6",
+   "in": 17.37,
+   "out": 21.62,
+   "beat": "side cutaway of the SUV: fuel cell -> motor steady; battery adds a burst while accelerating; braking sends energy back into the battery; \"battery: bursts of power\" then \"braking energy -> battery\" + AFDC chip"
+  },
+  {
+   "id": "S7",
+   "in": 21.62,
+   "out": 25.77,
+   "beat": "payoff bar chart: 720 km certified, 2x line at 1,440 km, NEXO 1,468.95 km, Toyota 2021 record 1,360.4 km; \"over 2x its certified range\" then \"+108.55 km\" + Hyundai chips"
+  },
+  {
+   "id": "S8",
+   "in": 25.77,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "nexo": 3.6,
+  "guinness": 4.92,
+  "fuelcell": 6.23,
+  "splits": 6.85,
+  "protons": 8.11,
+  "electrons": 9.03,
+  "cross": 10.86,
+  "membrane": 11.42,
+  "electrons2": 12.46,
+  "detour": 13.0,
+  "motor": 13.84,
+  "oxygen": 15.31,
+  "water": 16.55,
+  "battery": 17.73,
+  "bursts": 18.37,
+  "power": 18.93,
+  "recaptures": 19.81,
+  "braking": 20.41,
+  "twice": 22.02,
+  "certified": 22.64,
+  "beating": 24.08,
+  "toyota": 24.36,
+  "sign": 26.0
+ }
+}

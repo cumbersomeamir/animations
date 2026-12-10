@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english34-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: how a hydrogen fuel-cell car drives on hydrogen — the anode catalyst splits H2 into protons and electrons, only protons cross the membrane so electrons power the motor, they meet oxygen as water, and a battery adds bursts and stores braking energy — on Hyundai's NEXO Guinness record of 1,468.95 km (912 miles) without refueling, more than twice its 720 km certified range in Korea (Hyundai, 9 Dec 2026)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}
