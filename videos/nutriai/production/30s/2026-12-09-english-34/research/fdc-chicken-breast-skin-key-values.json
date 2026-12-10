@@ -1,0 +1,176 @@
+{
+ "source": "FoodData_Central_sr_legacy_food_json_2021-10-28.zip (sha256 789240d42d51640b931782310403c415eb4aa03383d8f0a52f6315db80f96bc7), https://fdc.nal.usda.gov/download-datasets",
+ "extracted": "2026-12-10 (bulk file downloaded 2026-11-18)",
+ "note": "SR28 NUT_DATA rows with sample counts and SE: sr28-chicken-breast-skin-rows.txt",
+ "foods": [
+  {
+   "fdcId": 171055,
+   "ndbNumber": 5018,
+   "description": "Chicken, broilers or fryers, skin only, cooked, roasted",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy [268] (kJ)": {
+     "amount": 1900.0,
+     "dataPoints": 0
+    },
+    "Protein [203] (g)": {
+     "amount": 20.4,
+     "dataPoints": 16
+    },
+    "Sodium, Na [307] (mg)": {
+     "amount": 65.0,
+     "dataPoints": 16
+    },
+    "Fatty acids, total saturated [606] (g)": {
+     "amount": 11.4,
+     "dataPoints": 0
+    },
+    "Total lipid (fat) [204] (g)": {
+     "amount": 40.7,
+     "dataPoints": 16
+    },
+    "Energy [208] (kcal)": {
+     "amount": 454,
+     "dataPoints": 0
+    },
+    "Water [255] (g)": {
+     "amount": 40.3,
+     "dataPoints": 16
+    },
+    "Calcium, Ca [301] (mg)": {
+     "amount": 14.0,
+     "dataPoints": 16
+    }
+   },
+   "portions": [
+    {
+     "amount": null,
+     "modifier": "chicken, skin only",
+     "gramWeight": 56.0
+    },
+    {
+     "amount": null,
+     "modifier": "unit (yield from 1 lb ready-to-cook chicken)",
+     "gramWeight": 34.0
+    }
+   ]
+  },
+  {
+   "fdcId": 171075,
+   "ndbNumber": 5060,
+   "description": "Chicken, broilers or fryers, breast, meat and skin, cooked, roasted",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy [268] (kJ)": {
+     "amount": 824,
+     "dataPoints": 0
+    },
+    "Energy [208] (kcal)": {
+     "amount": 197,
+     "dataPoints": 0
+    },
+    "Water [255] (g)": {
+     "amount": 62.4,
+     "dataPoints": 16
+    },
+    "Calcium, Ca [301] (mg)": {
+     "amount": 14.0,
+     "dataPoints": 17
+    },
+    "Total lipid (fat) [204] (g)": {
+     "amount": 7.78,
+     "dataPoints": 16
+    },
+    "Sodium, Na [307] (mg)": {
+     "amount": 71.0,
+     "dataPoints": 17
+    },
+    "Fatty acids, total saturated [606] (g)": {
+     "amount": 2.19,
+     "dataPoints": 0
+    },
+    "Protein [203] (g)": {
+     "amount": 29.8,
+     "dataPoints": 16
+    }
+   },
+   "portions": [
+    {
+     "amount": null,
+     "modifier": "breast, bone removed",
+     "gramWeight": 98.0
+    },
+    {
+     "amount": null,
+     "modifier": "unit (yield from 1 lb ready-to-cook chicken)",
+     "gramWeight": 58.0
+    },
+    {
+     "amount": null,
+     "modifier": "cup, chopped or diced",
+     "gramWeight": 140.0
+    }
+   ]
+  },
+  {
+   "fdcId": 171477,
+   "ndbNumber": 5064,
+   "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+   "dataType": "SR Legacy",
+   "basis": "per 100 g edible portion",
+   "nutrients": {
+    "Energy [268] (kJ)": {
+     "amount": 690,
+     "dataPoints": 0
+    },
+    "Total lipid (fat) [204] (g)": {
+     "amount": 3.57,
+     "dataPoints": 16
+    },
+    "Energy [208] (kcal)": {
+     "amount": 165,
+     "dataPoints": 0
+    },
+    "Water [255] (g)": {
+     "amount": 65.3,
+     "dataPoints": 16
+    },
+    "Calcium, Ca [301] (mg)": {
+     "amount": 15.0,
+     "dataPoints": 16
+    },
+    "Protein [203] (g)": {
+     "amount": 31.0,
+     "dataPoints": 16
+    },
+    "Sodium, Na [307] (mg)": {
+     "amount": 74.0,
+     "dataPoints": 16
+    },
+    "Fatty acids, total saturated [606] (g)": {
+     "amount": 1.01,
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "amount": null,
+     "modifier": "cup, chopped or diced",
+     "gramWeight": 140.0
+    },
+    {
+     "amount": null,
+     "modifier": "unit (yield from 1 lb ready-to-cook chicken)",
+     "gramWeight": 52.0
+    },
+    {
+     "amount": null,
+     "modifier": "breast, bone and skin removed",
+     "gramWeight": 86.0
+    }
+   ]
+  }
+ ]
+}

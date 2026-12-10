@@ -350,3 +350,45 @@ PAUSED (2026-11-02). Status: 30 s campaign source in progress (rig, props, phone
   - Visual: dense review of every 6th frame on the final encode.
   - No human watch/listen.
 - Unresolved: none blocking. Next step: none requested.
+
+## 41. Batch 34 (2026-12-09), english-34 roasted chicken breast, skin on vs skin off, "SKIN ON / OR OFF?" (CalMeter; English)
+- Pre-check: CLAUDE.md and this file reread; batch 33 complete and pushed (`0e556fc3`); no batch-34 folder.
+- Topic (creative decision): the requested fresh grapes vs raisins was **replaced as a repeat** of english-08 (`21`); its water-leaving mechanism also drove english-10 and english-17, and english-26 had already refused the same request. Replacement: roasted chicken breast, skin on vs skin off, per 100 g and per USDA half breast. A search of every context note and production folder found no chicken, poultry or turkey. Partial overlap with english-25 (peel removal, for fibre) disclosed. Details: `context/49-production-30s-english34-chicken-skin.md`.
+- Facts:
+  - USDA SR Legacy FDC 171075 (meat and skin, roasted) and FDC 171477 (meat only, roasted); SR28 rows, household weights (98 g and 86 g per ½ breast) and refuse (19 % bone, 9 % skin). Cross-check FDC 171055 (skin only).
+  - Per 100 g fat 7.78 vs 3.57 g (2.18×); per half breast 193.1 vs 141.9 kcal (−51.2); skin 12 g carrying 4.55 of 7.62 g fat (59.7 %); protein 29.80 vs 31.02 g per 100 g.
+  - MedlinePlus "Facts about saturated fats" (reviewed 4/30/2026), context only. No health claim spoken.
+- Thumbnail: two frame-zero candidates compared at 160 px and in a 3×3 feed of english-26..33.
+  - A won: one breast lifting its skin, "SKIN ON / OR OFF?"; tonal spread 0.303 vs 0.289; burgundy distinct from navy neighbours.
+  - B (side-by-side fat stacks, "WHICH / BREAST?") read as a small bar chart.
+  - Frame 0 equals the thumbnail below the headline (pre-encode rows 900–1920 diff 0.0).
+- Commands, from `production/30s/2026-12-09-english-34/source/`:
+  - `python audio/voice_kokoro.py <onnx> <voices.bin> script.json audio/voice-takes` (T9 = cached CTA take)
+  - `python3 assemble.py`
+  - `python audio/mix.py`
+  - `node render.mjs` (≈ 35 s)
+  - `./master.sh`
+  - `PY=<venv python> ASR=<asr_takes.py> ./qa_run.sh`
+  - `python3 qa_sync.py > ../qa/sync.txt`
+  - `python qa_stem.py "Gram for gram,=3.6" "Protein?=19.0" "Track your nutrition=26.0" > ../qa/sync-stem.txt`
+  - `python qa_audio.py > ../qa/audio-balance.txt`
+  - `node render.mjs --thumb [--candB]`, then `python3 qa_bounds.py textlog-thumb.json`
+  - `python qa_thumbs.py`
+- Fixes:
+  - T2 "Half a breast" → "A half breast" (ASR heard "abreast").
+  - Breast redrawn (it read as a bread bun): teardrop fillet, bumpy glossy skin with fat layer, pick flag, garnish, outward-bent holding arm.
+  - Hook skin lift 250 → 165 px and hero moved down 35 px (skin touched the headline).
+  - Skin scale blank until "twelve grams"; flame counts start on their first visible frame.
+  - Bounds: 156 label runs out → kinetic maxW 680, "OVER ½ THE FAT", scales/characters raised 30–40 px; then "PROTEIN / 100 g" and "≈ SAME" tightened → 0.
+  - Caption "the fat." 5 frames earlier; thumbnail headline lowered (ink y 482–814); `qa_thumbs.py` excludes its own episode.
+- Verification:
+  - Streams and decode: 900 frames / 30.000 s / H.264 High yuv420p / AAC 48 kHz stereo; full decode clean.
+  - Loudness: −15.0 LUFS, −1.5 dBFS true peak, LRA 3.4.
+  - Black/freeze: 0 black; 0 freeze (default and strict).
+  - Bounds: captions 0 of 1 144 runs outside x 100–900 / y 280–460; labels 0 of 2 269 and CTA 0 of 106 outside x 100–940 / y 480–1450.
+  - Sync: 28/28 caption lines within ±0.25 s (25 base.en + 3 voice-stem).
+  - ASR: small.en verbatim (29.2 s cut and full file) apart from "flavor"/"Cal Meter"; base.en verbatim except the brand ("cow meter").
+  - Audio balance: voice-to-background median 20.6 dB; 0 windows under 6 dB; no foley on spoken numbers.
+  - Visual: dense review of every 6th frame on the final encode, plus contact sheet and transition strips.
+  - No human watch/listen.
+- Unresolved: none blocking. Next step: none requested.

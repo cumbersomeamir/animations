@@ -1,0 +1,41 @@
+# USDA SR28 ASCII rows (sr28asc.zip sha256 8308fd1d224ef1e5331093748007180da01a7ac713cbac6a1f5bc2a03e1ee70a), extracted 2026-12-10
+# NUT_DATA columns: NDB^Nutr_No^Nutr_Val(per 100 g)^Num_Data_Pts^Std_Error^Src_Cd ... ; 208 kcal, 255 water g, 203 protein g, 204 fat g, 606 saturated g
+# WEIGHT columns: NDB^Seq^Amount^Msre_Desc^Gm_Wgt^Num_Data_Pts^Std_Dev
+
+## FOOD_DES
+~05060~^~0500~^~Chicken, broilers or fryers, breast, meat and skin, cooked, roasted~^~CHICKEN,BROILERS OR FRYERS,BREAST,MEAT&SKN,CKD,RSTD~^~~^~~^~Y~^~Bone~^19^~~^6.25^4.27^9.02^3.87
+## NUT_DATA
+~05060~^~203~^29.80^16^0.355^~1~
+~05060~^~204~^7.78^16^0.300^~1~
+~05060~^~208~^197^0^^~4~
+~05060~^~255~^62.44^16^0.300^~1~
+~05060~^~606~^2.190^0^^~1~
+## WEIGHT
+~05060~^1^1^~cup, chopped or diced~^140^^
+~05060~^2^1^~unit (yield from 1 lb ready-to-cook chicken)~^58^^
+~05060~^3^.5^~breast, bone removed~^98^^
+
+## FOOD_DES
+~05064~^~0500~^~Chicken, broilers or fryers, breast, meat only, cooked, roasted~^~CHICKEN,BROILERS OR FRYERS,BREAST,MEAT ONLY,CKD,RSTD~^~~^~~^~Y~^~19% bone, 9% skin~^28^~~^6.25^4.27^9.02^3.87
+## NUT_DATA
+~05064~^~203~^31.02^16^0.373^~1~
+~05064~^~204~^3.57^16^0.213^~1~
+~05064~^~208~^165^0^^~4~
+~05064~^~255~^65.26^16^0.335^~1~
+~05064~^~606~^1.010^0^^~1~
+## WEIGHT
+~05064~^1^1^~cup, chopped or diced~^140^^
+~05064~^2^1^~unit (yield from 1 lb ready-to-cook chicken)~^52^^
+~05064~^3^.5^~breast, bone and skin removed~^86^^
+
+## FOOD_DES
+~05018~^~0500~^~Chicken, broilers or fryers, skin only, cooked, roasted~^~CHICKEN,BROILERS OR FRYERS,SKN ONLY,CKD,RSTD~^~~^~~^~Y~^~~^0^~~^6.25^4.27^9.02^3.87
+## NUT_DATA
+~05018~^~203~^20.36^16^0.685^~1~
+~05018~^~204~^40.68^16^1.350^~1~
+~05018~^~208~^454^0^^~4~
+~05018~^~255~^40.29^16^1.705^~1~
+~05018~^~606~^11.420^0^^~1~
+## WEIGHT
+~05018~^1^1^~unit (yield from 1 lb ready-to-cook chicken)~^34^^
+~05018~^2^.5^~chicken, skin only~^56^^

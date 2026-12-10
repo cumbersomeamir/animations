@@ -1,0 +1,485 @@
+{
+ "_doc": "CalMeter English 30 s english-34 (batch 34, 2026-12-09): roasted chicken breast, skin on vs skin off, per 100 g and per half breast. Requested fresh grapes vs raisins replaced as a repeat of english-08 (and the water-loss concentration of english-10/17). USDA SR28/SR Legacy: NDB 05060/FDC 171075 breast meat and skin, roasted (197 kcal, 7.78 g fat, 29.80 g protein per 100 g; half breast, bone removed 98 g) vs NDB 05064/FDC 171477 breast meat only, roasted (165 kcal, 3.57 g fat, 31.02 g protein; half breast, bone and skin removed 86 g); NDB 05018/FDC 171055 skin only, roasted (454 kcal, 40.68 g fat) as a cross-check. 30 fps, 900 frames; captions 80 px in y 280-460; one headline at a time.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 4.2
+  },
+  {
+   "id": "T2",
+   "at": 8.3
+  },
+  {
+   "id": "T3",
+   "at": 12.4
+  },
+  {
+   "id": "T4",
+   "at": 15.2
+  },
+  {
+   "id": "T5",
+   "at": 19.3
+  },
+  {
+   "id": "T6",
+   "at": 21.7
+  },
+  {
+   "id": "T9",
+   "at": 27.3
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 44,
+   "lines": [
+    [
+     "Same chicken",
+     4
+    ],
+    [
+     "breast.",
+     22
+    ]
+   ]
+  },
+  {
+   "in": 49,
+   "out": 100,
+   "lines": [
+    [
+     "Skin on,",
+     51
+    ],
+    [
+     "or skin off?",
+     61
+    ]
+   ]
+  },
+  {
+   "in": 124,
+   "out": 178,
+   "lines": [
+    [
+     "Gram for gram,",
+     126
+    ],
+    [
+     "skin on has",
+     160
+    ]
+   ]
+  },
+  {
+   "in": 180,
+   "out": 228,
+   "lines": [
+    [
+     "more than twice",
+     181
+    ],
+    [
+     "the fat.",
+     199
+    ]
+   ]
+  },
+  {
+   "in": 246,
+   "out": 300,
+   "lines": [
+    [
+     "A half breast,",
+     248
+    ],
+    [
+     "with skin:",
+     272
+    ]
+   ]
+  },
+  {
+   "in": 302,
+   "out": 358,
+   "lines": [
+    [
+     "about 190",
+     303
+    ],
+    [
+     "calories.",
+     327
+    ]
+   ]
+  },
+  {
+   "in": 370,
+   "out": 438,
+   "lines": [
+    [
+     "Skin off:",
+     371
+    ],
+    [
+     "about 140.",
+     396
+    ]
+   ]
+  },
+  {
+   "in": 454,
+   "out": 508,
+   "lines": [
+    [
+     "The skin is just",
+     455
+    ],
+    [
+     "12 grams,",
+     478
+    ]
+   ]
+  },
+  {
+   "in": 510,
+   "out": 566,
+   "lines": [
+    [
+     "but carries over",
+     511
+    ],
+    [
+     "half the fat.",
+     533
+    ]
+   ]
+  },
+  {
+   "in": 577,
+   "out": 634,
+   "lines": [
+    [
+     "Protein?",
+     578
+    ],
+    [
+     "Almost the same.",
+     592
+    ]
+   ]
+  },
+  {
+   "in": 649,
+   "out": 686,
+   "lines": [
+    [
+     "Keep it",
+     650
+    ],
+    [
+     "for flavour,",
+     662
+    ]
+   ]
+  },
+  {
+   "in": 688,
+   "out": 716,
+   "lines": [
+    [
+     "or peel it",
+     688
+    ],
+    [
+     "and save",
+     708
+    ]
+   ]
+  },
+  {
+   "in": 718,
+   "out": 772,
+   "lines": [
+    [
+     "about 50",
+     718
+    ],
+    [
+     "calories.",
+     735
+    ]
+   ]
+  },
+  {
+   "in": 817,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     819
+    ],
+    [
+     "with CalMeter",
+     836
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "settle": 20,
+  "letgo": 44,
+  "lift": 62,
+  "back": 98,
+  "whipAB": 112,
+  "dropL": 124,
+  "dropR": 132,
+  "each": 126,
+  "cubesL": 158,
+  "cubesR": 166,
+  "chipL": 184,
+  "chipR": 188,
+  "x2": 193,
+  "whipBC": 236,
+  "half": 241,
+  "withSkin": 274,
+  "kcalA": 296,
+  "peel": 356,
+  "skinOff": 372,
+  "g86": 384,
+  "kcalB": 392,
+  "whipCD": 440,
+  "skinIn": 446,
+  "theSkin": 456,
+  "g12": 478,
+  "cubesM": 500,
+  "cubesS": 506,
+  "halfFat": 526,
+  "chipsF": 542,
+  "whipDE": 572,
+  "prot": 578,
+  "bars": 582,
+  "same": 614,
+  "whipEF": 640,
+  "pay": 646,
+  "flav": 662,
+  "peelP": 690,
+  "kcal": 700,
+  "save": 726,
+  "cta": 812,
+  "ctaWord": 850,
+  "sPat": 44,
+  "sSwish0": 60,
+  "sThud0": 106,
+  "sThudL": 127,
+  "sThudR": 135,
+  "sPatL": 158,
+  "sPatR": 168,
+  "sPopC": 184,
+  "sThudH": 244,
+  "sPopK": 294,
+  "sTear": 356,
+  "sSwish1": 366,
+  "sThud1": 383,
+  "sPopK2": 391,
+  "sBoing2": 448,
+  "sPatM": 500,
+  "sPatS": 507,
+  "sPopF": 541,
+  "sTicks": 582,
+  "sChime": 622,
+  "sBoing3": 646,
+  "sChime2": 664,
+  "sTear2": 688,
+  "sPopK3": 701,
+  "sBoing4": 772,
+  "sCta": 810,
+  "sBoing5": 866
+ },
+ "sfx": [
+  {
+   "ev": "sPat",
+   "type": "pop",
+   "gain": -35
+  },
+  {
+   "ev": "sSwish0",
+   "type": "swish",
+   "dur": 0.35,
+   "gain": -36
+  },
+  {
+   "ev": "sThud0",
+   "type": "thud",
+   "gain": -33
+  },
+  {
+   "ev": "whipAB",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -27
+  },
+  {
+   "ev": "sThudL",
+   "type": "thud",
+   "gain": -31
+  },
+  {
+   "ev": "sThudR",
+   "type": "thud",
+   "gain": -31
+  },
+  {
+   "ev": "sPatL",
+   "type": "patter",
+   "dur": 0.45,
+   "gain": -35
+  },
+  {
+   "ev": "sPatR",
+   "type": "patter",
+   "dur": 0.25,
+   "gain": -35
+  },
+  {
+   "ev": "sPopC",
+   "type": "pop",
+   "gain": -32
+  },
+  {
+   "ev": "whipBC",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -28
+  },
+  {
+   "ev": "sThudH",
+   "type": "thud",
+   "gain": -31
+  },
+  {
+   "ev": "sPopK",
+   "type": "pop",
+   "gain": -31
+  },
+  {
+   "ev": "sTear",
+   "type": "tear",
+   "dur": 0.4,
+   "gain": -33
+  },
+  {
+   "ev": "sSwish1",
+   "type": "swish",
+   "dur": 0.35,
+   "gain": -35
+  },
+  {
+   "ev": "sThud1",
+   "type": "thud",
+   "gain": -34
+  },
+  {
+   "ev": "sPopK2",
+   "type": "pop",
+   "gain": -32
+  },
+  {
+   "ev": "whipCD",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -28
+  },
+  {
+   "ev": "sBoing2",
+   "type": "boing",
+   "gain": -33
+  },
+  {
+   "ev": "sPatM",
+   "type": "patter",
+   "dur": 0.28,
+   "gain": -35
+  },
+  {
+   "ev": "sPatS",
+   "type": "patter",
+   "dur": 0.36,
+   "gain": -35
+  },
+  {
+   "ev": "sPopF",
+   "type": "pop",
+   "gain": -32
+  },
+  {
+   "ev": "whipDE",
+   "type": "whoosh",
+   "dur": 0.3,
+   "gain": -30
+  },
+  {
+   "ev": "sTicks",
+   "type": "ticks",
+   "dur": 0.5,
+   "gain": -34
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -34
+  },
+  {
+   "ev": "whipEF",
+   "type": "whoosh",
+   "dur": 0.3,
+   "gain": -31
+  },
+  {
+   "ev": "sBoing3",
+   "type": "boing",
+   "gain": -33
+  },
+  {
+   "ev": "sChime2",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "sTear2",
+   "type": "tear",
+   "dur": 0.3,
+   "gain": -35
+  },
+  {
+   "ev": "sPopK3",
+   "type": "pop",
+   "gain": -32
+  },
+  {
+   "ev": "sBoing4",
+   "type": "boing",
+   "gain": -32
+  },
+  {
+   "ev": "sCta",
+   "type": "swish",
+   "dur": 0.5,
+   "gain": -34
+  },
+  {
+   "ev": "sBoing5",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "no foley on a spoken number or fraction: 'twice' f193-199, '190' f310-328, '140' f401-422, 'twelve grams' f479-499, 'over half' f526-539, 'fifty' f727-736 are clear; flame and scale counts run silent"
+}

@@ -1,0 +1,32 @@
+Take pass 2026-12-10 (Kokoro Meshline blend; T9 = cached CTA take). Both models, text only.
+== base.en
+T0.wav Same chicken breast, skin on or skin off.
+T1.wav Gram for gram, skin on has more than twice the fat.
+T2.wav a half breast with skin, about 190 calories.
+T3.wav skin off about 140.
+T4.wav The skin is just 12 grams, but carries over half the fat.
+T5.wav protein almost the same.
+T6.wav Keep it for flavor or peel it and save about 50 calories.
+T9.wav Track your nutrition with calmeter.
+== small.en
+T0.wav Same chicken breast, skin on or skin off.
+T1.wav Gram for gram, skin on has more than twice the fat.
+T2.wav a half-breast with skin, about 190 calories.
+T3.wav Skin off, about 140.
+T4.wav The skin is just 12 grams, but carries over half the fat.
+T5.wav protein almost the same.
+T6.wav Keep it for flavor, or peel it and save about 50 calories.
+T9.wav Track your nutrition with Calmetre.
+
+T2 variants tested (first wording 'Half a breast, with skin: ...' was heard as 'Half abreast' by both models):
+== base.en
+a.wav a half breast with skin, about 190 calories.
+b.wav One half breast with skin, about 190 calories.
+c.wav a typical half-breast with skin, about 190 calories.
+d.wav half a chicken breast with skin, about 190 calories.
+== small.en
+a.wav a half-breast with skin, about 190 calories.
+b.wav one half breast with skin, about 190 calories.
+c.wav A typical half breast with skin, about 190 calories.
+d.wav half a chicken breast with skin, about 190 calories.
+a = 'A half breast, with skin: about one hundred ninety calories.' (chosen), b = 'One half breast, ...', c = 'A typical half breast, ...', d = 'Half a chicken breast, ...'
