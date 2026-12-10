@@ -1,0 +1,83 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  3.45,
+  6.85,
+  8.35,
+  13.1,
+  16.35,
+  21.0,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_burn": [
+   0.0,
+   3.15
+  ],
+  "B_who": [
+   3.15,
+   6.55
+  ],
+  "C_question": [
+   6.55,
+   8.05
+  ],
+  "D_cool": [
+   8.05,
+   12.8
+  ],
+  "E_cover": [
+   12.8,
+   16.05
+  ],
+  "F_urgent": [
+   16.05,
+   20.7
+  ],
+  "G_payoff": [
+   20.7,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "kitchen": 0.18,
+  "burn": 0.57,
+  "toothpaste": 1.2,
+  "oil": 1.89,
+  "ice": 2.28,
+  "world": 3.54,
+  "who": 4.14,
+  "none": 5.43,
+  "helps": 7.2,
+  "small": 8.58,
+  "run": 9.69,
+  "cool": 10.02,
+  "water": 10.35,
+  "twenty": 11.46,
+  "minutes": 11.76,
+  "cover": 13.26,
+  "clean": 13.8,
+  "nonstick": 14.37,
+  "dressing": 15.06,
+  "deep": 16.32,
+  "large": 16.86,
+  "urgent": 18.21,
+  "care": 18.87,
+  "donate": 21.36,
+  "kit": 22.47,
+  "add": 23.1,
+  "nonstick2": 23.67,
+  "dressings": 24.27,
+  "done": 25.4,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Replacement topic (proposal = a charity reusing donated eyeglasses: repeats english-20 / record 33, donated reading glasses matched to the right power after eye tests, 'give the test and the right glasses, not just any pair'): burn first aid (WHO Burns fact sheet, 21 Oct 2026). frame0 = winning thumbnail candidate (see QA.md); 0-3.15 hook (a burned hand and toothpaste, oil, ice: each crossed out at once), 3.15-8.05 superhook + question (WHO: none of them; so what helps?), 8.05-20.7 proof (cool running water ~20 min for a small burn; cover with a clean non-stick dressing; deep or large burns need urgent care), 20.7-26.9 payoff (if you donate a first-aid kit, add clean non-stick dressings), 26.9-30 CTA."
+}

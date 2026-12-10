@@ -466,3 +466,12 @@ icon should be taken from play store or app store"
   contrast first when comparing thumbnail candidates.
 - Spelled acronyms cost seconds in Kokoro ("F S S A I" ≈ 1.2 s each); name the body on screen and say "India's food regulator".
 - Household quick tests are screening: phrase them as "the regulator lists this test", never as proof of safety.
+
+## Update 2026-12-09 (batch 34) — english-34 lessons
+- Topic gate: reuse of donated eyeglasses is english-20 (record 33: donated reading glasses, eye tests, "the right glasses, not just any pair") —
+  replace such proposals. WHO burn first aid (no toothpaste, oil or ice; cool running water ~20 min for small burns; clean non-stick dressing;
+  urgent care for deep or large burns; add dressings to a donated first-aid kit) now covered by english-34.
+- A myth hook ("Toothpaste, oil or ice?") should not answer itself: keep the crosses for the authority's line ("none of them"), not the hook.
+- Health topics: quote the primary source's own limits on screen and in QA ("for smaller burns", "approximately 20 minutes") and say the video is
+  general first-aid information, not medical advice. Plain-English substitutes ("non-stick" for "non-adherent") are recorded as such.
+- A single large object beats a three-object list at 160 px (the tube vs tube + oil + ice).
