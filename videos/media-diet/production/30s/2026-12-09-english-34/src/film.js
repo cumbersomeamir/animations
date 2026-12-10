@@ -216,7 +216,7 @@ const WIREM = [];   // wire + motor materials (own copies) so the circuit can fa
   rot.position.y = 0.115; MOTOR.add(rot); MOTOR.userData.rot = rot;
   const tag = new THREE.Mesh(new THREE.PlaneGeometry(0.46, 0.13), new THREE.MeshStandardMaterial({ map: canvasTex(368, 104, (g, w, h) => { g.fillStyle = '#f3f1ff'; rr(g, 0, 0, w, h, 22); g.fill(); g.fillStyle = '#14163a'; g.font = '700 62px "Space Grotesk"'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('MOTOR', w / 2, h / 2 + 4); }), transparent: true, roughness: 0.9 }));
   tag.rotation.x = -Math.PI / 2; tag.position.set(0.56, 0.012, 0.0); MOTOR.add(tag); }
-WIRE.traverse((o) => { if (o.isMesh && o !== WIRE.userData.glow) { o.material = o.material.clone(); WIREM.push(o.material); o.castShadow = false; } });   // no shadow: a shadow cannot fade with the wire and would pop
+WIRE.traverse((o) => { if (o.isMesh && o !== WIRE.userData.glow) { o.material = o.material.clone(); o.material.transparent = true; o.material.needsUpdate = true; WIREM.push(o.material); o.castShadow = false; } });   // no shadow: a shadow cannot fade with the wire and would pop
 // particles: 6 H2 → 12 protons + 12 electrons; 3 O2 → 6 O; 6 water. One set per cell of the stack (neighbours only seen during the S3 push-in)
 const LZ = [0, 1, 2, 3, 4, 5].map((k) => -0.6 + 0.22 * k);
 const SY = 0.26;
@@ -400,7 +400,7 @@ function update(t) {
     MOTOR.userData.rot.rotation.y = -9 * (spinI(tv, 13.0, 13.5) - spinI(tv, 15.3, 15.9));
     memFlash.material.opacity = 0.65 * hump(tv, E.membrane, E.membrane + 0.15, E.membrane + 0.6);
     memGlow.material.opacity = 0.45 * hump(tv, 10.5, 10.75, 12.3); memTag.visible = true;
-    const wo = id === 'S5' ? 1 - prog(t, 15.55, 16.05) : 1; WIREM.forEach((m) => { m.opacity = wo; m.transparent = wo < 0.999; m.depthWrite = wo > 0.5; }); WIRE.userData.glow.material.opacity *= wo; if (wo < 0.01) WIRE.visible = false; }
+    const wo = id === 'S5' ? 1 - prog(t, 15.35, 15.95) : 1; WIREM.forEach((m) => { m.opacity = wo; }); WIRE.userData.glow.material.opacity *= wo; if (wo < 0.01) WIRE.visible = false; }
   // ---- chart
   if (id === 'S7') { const kc = prog(t, 21.62, 21.95, outC), kn = prog(t, E.twice - 0.05, E.twice + 0.75), kt = prog(t, E.beating - 0.05, E.beating + 0.45), kx = prog(t, E.toyota + 0.05, E.toyota + 0.35);
     setBar(BARS.c, 170, 0, 720 * kc); setBar(BARS.n, 590, 0, 1468.95 * kn); setBar(BARS.t, 380, 0, 1360.4 * kt);
@@ -430,7 +430,7 @@ function drawOverlay(t, shot) {
     small('DOE: fuel cells stack many thin cells', win(t, 6.0, 7.35)); small('DOE: the anode catalyst splits hydrogen', prog(t, 7.4, 7.65)); }
   if (id === 'S4') { big('membrane: protons only', 1370, win(t, E.cross, E.detour - 0.05), C.violet, { size: 66 }); big('electrons power the motor', 1370, prog(t, E.detour, E.detour + 0.25), C.amber, { size: 64 });
     small('DOE: the membrane blocks electrons', prog(t, 10.1, 10.4)); }
-  if (id === 'S5') { big('+ oxygen → water', 1370, prog(t, E.water, E.water + 0.25), C.teal, { size: 72 }); small('DOE: they unite with oxygen to make water and heat', prog(t, 14.6, 14.9)); }
+  if (id === 'S5') { big('+ oxygen → water', 1370, prog(t, E.water, E.water + 0.25), C.teal, { size: 72 }); small('DOE: they unite with oxygen to make water and heat', prog(t, 16.0, 16.3)); }
   if (id === 'S6') { big('battery: bursts of power', 1370, win(t, E.bursts, E.recaptures - 0.05), C.teal, { size: 66 }); big('braking energy → battery', 1370, prog(t, E.recaptures, E.recaptures + 0.25), C.green, { size: 66 });
     small('AFDC: the battery boosts and recaptures braking energy', prog(t, 17.5, 17.8)); }
   if (id === 'S7') { big('over 2× its certified range', 1370, win(t, E.certified, E.toyota - 0.05), C.rose, { size: 64 }); big('+108.55 km on the old record', 1370, prog(t, E.toyota, E.toyota + 0.25), C.amber, { size: 64 });
