@@ -1,0 +1,122 @@
+[
+ {
+  "line": "V1",
+  "text": "912 MILES, / NO REFILL?",
+  "cue": [
+   0.0,
+   2.5
+  ],
+  "speech": [
+   0.071,
+   2.142
+  ],
+  "lead_s": 0.071,
+  "tail_s": 0.358,
+  "ok": true
+ },
+ {
+  "line": "V2",
+  "text": "Hyundai's hydrogen NEXO / just set a Guinness record.",
+  "cue": [
+   2.52,
+   5.85
+  ],
+  "speech": [
+   2.629,
+   5.507
+  ],
+  "lead_s": 0.109,
+  "tail_s": 0.343,
+  "ok": true
+ },
+ {
+  "line": "V3",
+  "text": "Its fuel cell splits hydrogen / into protons and electrons.",
+  "cue": [
+   5.87,
+   9.898
+  ],
+  "speech": [
+   5.97,
+   9.55
+  ],
+  "lead_s": 0.1,
+  "tail_s": 0.348,
+  "ok": true
+ },
+ {
+  "line": "V4",
+  "text": "Only protons cross the membrane, / so electrons detour through the motor.",
+  "cue": [
+   9.92,
+   14.43
+  ],
+  "speech": [
+   10.021,
+   14.083
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.347,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "Then both meet oxygen / and become water.",
+  "cue": [
+   14.47,
+   17.32
+  ],
+  "speech": [
+   14.573,
+   16.964
+  ],
+  "lead_s": 0.103,
+  "tail_s": 0.356,
+  "ok": true
+ },
+ {
+  "line": "V6",
+  "text": "A battery adds bursts of power / and recaptures braking energy.",
+  "cue": [
+   17.37,
+   21.54
+  ],
+  "speech": [
+   17.472,
+   21.193
+  ],
+  "lead_s": 0.102,
+  "tail_s": 0.347,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "Over twice its certified range, / beating Toyota's record.",
+  "cue": [
+   21.62,
+   25.654
+  ],
+  "speech": [
+   21.721,
+   25.308
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.346,
+  "ok": true
+ },
+ {
+  "line": "V8",
+  "text": "Follow Media Diet for the / physics behind the headlines.",
+  "cue": [
+   25.77,
+   29.273
+  ],
+  "speech": [
+   25.903,
+   28.927
+  ],
+  "lead_s": 0.133,
+  "tail_s": 0.346,
+  "ok": true
+ }
+]

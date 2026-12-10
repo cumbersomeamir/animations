@@ -687,3 +687,17 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
 - Commands (in production/30s/2026-12-09-english-34): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
   `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
   build/render_chunks.sh …` (3 workers). Next: spike scan, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.
+
+## Checkpoint 2026-12-10 — english-34 / batch 34 delivered (produced on disk)
+- production/30s/2026-12-09-english-34/media-diet-30s-english34-01.mp4 (SHA-256 32c66d87594c87fe71ef5509a34f4e1d99dca62323179a7ea11ea80ec63e9b24,
+  14.0 MB, CRF 20) + thumbnail-english34-01.jpg (= frame 0 = frame-zero candidate A; B not exported); record context/49; context/11 log
+  row → delivered; QA.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.1 LUFS /
+  −2.0 dBTP; captions y 352–597, x 190–894; labels y 1348–1478; 0 violations; caption↔speech 8/8; Whisper recall 1.0 full + per line;
+  14 chunk starts continuous; full-frame spike scan clean; contact sheets inspected (JPEG previews).
+- Fix during QA: chunk start 480 flagged — the S5 circuit fade had no effect (motor vanished in one frame) and the source chip overlapped
+  the motor → circuit transparent from the start, fade 15.35–15.95 s, no shadow, chip after the fade; chunks 240–539 re-rendered.
+- Commands (in production/30s/2026-12-09-english-34): `TMPDIR=<scratch>/tmp bash build/render_chunks.sh …` (3 workers) →
+  `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english34-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
+- Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
+  Earlier outputs untouched. Earlier records (context/18…47) still contain the session email — left untouched, previously flagged.

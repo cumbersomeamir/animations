@@ -64,5 +64,13 @@ at the 720-px hook width, so V1 became "…no refill?" (record title: "without r
 Dependencies symlinked from episode 29; frames and encode on disk; scratch in the session scratchpad. Hyundai release and DOE/AFDC pages
 saved and read directly.
 
-## QA / limits
-Pending (render in progress at the checkpoint); filled at delivery.
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 32c66d87594c87fe71ef5509a34f4e1d99dca62323179a7ea11ea80ec63e9b24 (14.0 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.1 LUFS / −2.0 dBTP; captions ink y 352–597,
+x 190–894; labels x 190–890, y 1348–1478; 0 violations; caption↔speech 8/8; Whisper word recall 1.0 full pass and per line (912 and
+braking/breaking normalised); music 11.0–17.1 dB under speech; 14 chunk starts continuous; full 900-frame spike scan clean. Thumbnail =
+frame 0 = candidate A as JPEG (SHA-256 a31305b4…91b1), mean abs diff vs encoded frame 0 = 1.88/255. Cuts 2.50 · 5.87 · 9.92 · 14.47 ·
+17.37 · 21.62 · 25.77 s.
+Fixes: script tightened, framing passes, cutaway clarity, and a circuit fade that popped at 16.0 s (chunks 240–539 re-rendered; see QA.md).
+Limits: record drive (Japan) vs certified range (Korea) measured differently (stated on screen); mechanism from US DOE pages, illustrated
+generically; SUV and layout illustrative; not yet watched or listened to by a human.
