@@ -1,0 +1,243 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "Sideways after upload."
+   ],
+   "t0": 0.04,
+   "tEnd": 1.49,
+   "frame": 19,
+   "box": {
+    "x0": 204,
+    "x1": 793,
+    "y0": 344,
+    "y1": 396,
+    "n": 10265
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Upright in your gallery."
+   ],
+   "t0": 1.49,
+   "tEnd": 2.68,
+   "frame": 63,
+   "box": {
+    "x0": 206,
+    "x1": 793,
+    "y0": 343,
+    "y1": 396,
+    "n": 9915
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Why?"
+   ],
+   "t0": 2.68,
+   "tEnd": 3.39,
+   "frame": 97,
+   "box": {
+    "x0": 427,
+    "x1": 571,
+    "y0": 345,
+    "y1": 394,
+    "n": 2716
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "An iPhone camera saves a",
+    "portrait photo sideways,"
+   ],
+   "t0": 3.39,
+   "tEnd": 6.52,
+   "frame": 120,
+   "box": {
+    "x0": 158,
+    "x1": 838,
+    "y0": 312,
+    "y1": 428,
+    "n": 21618
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "plus a tiny tag:",
+    "turn it ninety degrees."
+   ],
+   "t0": 6.52,
+   "tEnd": 9.24,
+   "frame": 214,
+   "box": {
+    "x0": 212,
+    "x1": 783,
+    "y0": 311,
+    "y1": 428,
+    "n": 15531
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Your gallery reads the tag",
+    "and turns it upright."
+   ],
+   "t0": 9.24,
+   "tEnd": 12.04,
+   "frame": 295,
+   "box": {
+    "x0": 166,
+    "x1": 831,
+    "y0": 314,
+    "y1": 428,
+    "n": 19555
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Lose the tag,",
+    "and it’s sideways again."
+   ],
+   "t0": 12.04,
+   "tEnd": 14.5,
+   "frame": 379,
+   "box": {
+    "x0": 192,
+    "x1": 805,
+    "y0": 314,
+    "y1": 428,
+    "n": 15763
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test: a browser",
+    "showed it upright."
+   ],
+   "t0": 14.5,
+   "tEnd": 16.7,
+   "frame": 453,
+   "box": {
+    "x0": 253,
+    "x1": 748,
+    "y0": 314,
+    "y1": 428,
+    "n": 15807
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "We stripped the metadata."
+   ],
+   "t0": 16.7,
+   "tEnd": 18,
+   "frame": 519,
+   "box": {
+    "x0": 156,
+    "x1": 840,
+    "y0": 344,
+    "y1": 396,
+    "n": 11799
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Sideways."
+   ],
+   "t0": 18,
+   "tEnd": 19.16,
+   "frame": 558,
+   "box": {
+    "x0": 368,
+    "x1": 629,
+    "y0": 344,
+    "y1": 396,
+    "n": 4715
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The fix: rotate",
+    "the pixels first,"
+   ],
+   "t0": 19.16,
+   "tEnd": 21.21,
+   "frame": 593,
+   "box": {
+    "x0": 306,
+    "x1": 689,
+    "y0": 312,
+    "y1": 428,
+    "n": 12080
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "then remove the tag."
+   ],
+   "t0": 21.21,
+   "tEnd": 22.67,
+   "frame": 654,
+   "box": {
+    "x0": 231,
+    "x1": 765,
+    "y0": 345,
+    "y1": 395,
+    "n": 8583
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Pillow’s exif_transpose",
+    "does exactly that."
+   ],
+   "t0": 22.67,
+   "tEnd": 26.95,
+   "frame": 698,
+   "box": {
+    "x0": 207,
+    "x1": 794,
+    "y0": 312,
+    "y1": 428,
+    "n": 17537
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

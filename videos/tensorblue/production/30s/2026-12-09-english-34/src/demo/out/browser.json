@@ -1,0 +1,58 @@
+{
+  "browser": "Chromium 157.0.8103.78 (Playwright, headless)",
+  "css": "default (image-orientation initial value)",
+  "images": {
+    "tagged": {
+      "laid_out_px": [
+        600,
+        800
+      ],
+      "natural_px": [
+        600,
+        800
+      ],
+      "lamp_centre_frac": [
+        0.499,
+        0.22
+      ],
+      "lamp_pixels": 5470,
+      "lamp_side": "top",
+      "upright": true
+    },
+    "stripped": {
+      "laid_out_px": [
+        800,
+        600
+      ],
+      "natural_px": [
+        800,
+        600
+      ],
+      "lamp_centre_frac": [
+        0.22,
+        0.499
+      ],
+      "lamp_pixels": 5470,
+      "lamp_side": "left",
+      "upright": false
+    },
+    "fixed": {
+      "laid_out_px": [
+        600,
+        800
+      ],
+      "natural_px": [
+        600,
+        800
+      ],
+      "lamp_centre_frac": [
+        0.499,
+        0.22
+      ],
+      "lamp_pixels": 5468,
+      "lamp_side": "top",
+      "upright": true
+    }
+  },
+  "computed_image_orientation": "from-image"
+}

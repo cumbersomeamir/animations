@@ -1,0 +1,457 @@
+{
+ "model": "small.en",
+ "transcript": "Sideways after upload, upright in your gallery, why? An iPhone camera saves a portrait photo sideways, plus a tiny tag, turn it 90 degrees. Your gallery reads the tag and turns it upright, lose the tag, and it's sideways again. Our test, a browser showed it upright. We stripped the metadata, sideways. The fix, rotate the pixels first, then remove the tag. Pillow's EXIF transpose does exactly that. Follow TensorBlue for software explained simply.",
+ "reference": "Sideways after upload. Upright in your gallery. Why? An iPhone camera saves a portrait photo sideways, plus a tiny tag: turn it ninety degrees. Your gallery reads the tag and turns it upright. Lose the tag, and it's sideways again. Our test: a browser showed it upright. We stripped the metadata. Sideways. The fix: rotate the pixels first, then remove the tag. Pillow's exif transpose does exactly that. Follow Tensorblue for software explained simply.",
+ "wer": 0.0135,
+ "matched_words": 73,
+ "scripted_words": 74,
+ "mean_abs_start_drift_s": 0.056,
+ "max_abs_start_drift_s": 0.207,
+ "low_confidence_words": [],
+ "words": [
+  {
+   "w": "Sideways",
+   "t0": 0.0,
+   "t1": 0.54,
+   "p": 0.831
+  },
+  {
+   "w": "after",
+   "t0": 0.54,
+   "t1": 0.88,
+   "p": 0.981
+  },
+  {
+   "w": "upload,",
+   "t0": 0.88,
+   "t1": 1.28,
+   "p": 0.992
+  },
+  {
+   "w": "upright",
+   "t0": 1.64,
+   "t1": 1.86,
+   "p": 0.985
+  },
+  {
+   "w": "in",
+   "t0": 1.86,
+   "t1": 2.04,
+   "p": 0.997
+  },
+  {
+   "w": "your",
+   "t0": 2.04,
+   "t1": 2.14,
+   "p": 0.998
+  },
+  {
+   "w": "gallery,",
+   "t0": 2.14,
+   "t1": 2.46,
+   "p": 0.963
+  },
+  {
+   "w": "why?",
+   "t0": 2.78,
+   "t1": 3.0,
+   "p": 0.961
+  },
+  {
+   "w": "An",
+   "t0": 3.46,
+   "t1": 3.58,
+   "p": 0.981
+  },
+  {
+   "w": "iPhone",
+   "t0": 3.58,
+   "t1": 3.94,
+   "p": 0.979
+  },
+  {
+   "w": "camera",
+   "t0": 3.94,
+   "t1": 4.44,
+   "p": 0.989
+  },
+  {
+   "w": "saves",
+   "t0": 4.44,
+   "t1": 4.9,
+   "p": 0.907
+  },
+  {
+   "w": "a",
+   "t0": 4.9,
+   "t1": 5.08,
+   "p": 0.997
+  },
+  {
+   "w": "portrait",
+   "t0": 5.08,
+   "t1": 5.32,
+   "p": 0.986
+  },
+  {
+   "w": "photo",
+   "t0": 5.32,
+   "t1": 5.72,
+   "p": 0.99
+  },
+  {
+   "w": "sideways,",
+   "t0": 5.72,
+   "t1": 6.24,
+   "p": 0.987
+  },
+  {
+   "w": "plus",
+   "t0": 6.54,
+   "t1": 6.76,
+   "p": 0.993
+  },
+  {
+   "w": "a",
+   "t0": 6.76,
+   "t1": 6.92,
+   "p": 0.997
+  },
+  {
+   "w": "tiny",
+   "t0": 6.92,
+   "t1": 7.18,
+   "p": 0.999
+  },
+  {
+   "w": "tag,",
+   "t0": 7.18,
+   "t1": 7.54,
+   "p": 0.991
+  },
+  {
+   "w": "turn",
+   "t0": 7.88,
+   "t1": 8.02,
+   "p": 0.968
+  },
+  {
+   "w": "it",
+   "t0": 8.02,
+   "t1": 8.14,
+   "p": 0.934
+  },
+  {
+   "w": "90",
+   "t0": 8.14,
+   "t1": 8.4,
+   "p": 0.943
+  },
+  {
+   "w": "degrees.",
+   "t0": 8.4,
+   "t1": 8.7,
+   "p": 0.957
+  },
+  {
+   "w": "Your",
+   "t0": 9.32,
+   "t1": 9.44,
+   "p": 0.994
+  },
+  {
+   "w": "gallery",
+   "t0": 9.44,
+   "t1": 9.78,
+   "p": 0.996
+  },
+  {
+   "w": "reads",
+   "t0": 9.78,
+   "t1": 10.04,
+   "p": 0.996
+  },
+  {
+   "w": "the",
+   "t0": 10.04,
+   "t1": 10.22,
+   "p": 0.999
+  },
+  {
+   "w": "tag",
+   "t0": 10.22,
+   "t1": 10.56,
+   "p": 0.997
+  },
+  {
+   "w": "and",
+   "t0": 10.56,
+   "t1": 10.9,
+   "p": 0.859
+  },
+  {
+   "w": "turns",
+   "t0": 10.9,
+   "t1": 11.14,
+   "p": 0.998
+  },
+  {
+   "w": "it",
+   "t0": 11.14,
+   "t1": 11.28,
+   "p": 0.999
+  },
+  {
+   "w": "upright,",
+   "t0": 11.28,
+   "t1": 11.62,
+   "p": 0.993
+  },
+  {
+   "w": "lose",
+   "t0": 12.02,
+   "t1": 12.32,
+   "p": 0.946
+  },
+  {
+   "w": "the",
+   "t0": 12.32,
+   "t1": 12.5,
+   "p": 1.0
+  },
+  {
+   "w": "tag,",
+   "t0": 12.5,
+   "t1": 12.86,
+   "p": 0.998
+  },
+  {
+   "w": "and",
+   "t0": 13.12,
+   "t1": 13.22,
+   "p": 0.999
+  },
+  {
+   "w": "it's",
+   "t0": 13.22,
+   "t1": 13.38,
+   "p": 0.961
+  },
+  {
+   "w": "sideways",
+   "t0": 13.38,
+   "t1": 13.66,
+   "p": 0.997
+  },
+  {
+   "w": "again.",
+   "t0": 13.66,
+   "t1": 14.14,
+   "p": 0.994
+  },
+  {
+   "w": "Our",
+   "t0": 14.6,
+   "t1": 14.72,
+   "p": 0.994
+  },
+  {
+   "w": "test,",
+   "t0": 14.72,
+   "t1": 15.06,
+   "p": 0.987
+  },
+  {
+   "w": "a",
+   "t0": 15.24,
+   "t1": 15.3,
+   "p": 0.996
+  },
+  {
+   "w": "browser",
+   "t0": 15.3,
+   "t1": 15.58,
+   "p": 0.998
+  },
+  {
+   "w": "showed",
+   "t0": 15.58,
+   "t1": 15.92,
+   "p": 0.952
+  },
+  {
+   "w": "it",
+   "t0": 15.92,
+   "t1": 16.06,
+   "p": 0.993
+  },
+  {
+   "w": "upright.",
+   "t0": 16.06,
+   "t1": 16.42,
+   "p": 0.995
+  },
+  {
+   "w": "We",
+   "t0": 16.8,
+   "t1": 16.94,
+   "p": 0.998
+  },
+  {
+   "w": "stripped",
+   "t0": 16.94,
+   "t1": 17.16,
+   "p": 0.808
+  },
+  {
+   "w": "the",
+   "t0": 17.16,
+   "t1": 17.36,
+   "p": 0.999
+  },
+  {
+   "w": "metadata,",
+   "t0": 17.36,
+   "t1": 17.76,
+   "p": 0.985
+  },
+  {
+   "w": "sideways.",
+   "t0": 18.06,
+   "t1": 18.54,
+   "p": 0.992
+  },
+  {
+   "w": "The",
+   "t0": 19.2,
+   "t1": 19.34,
+   "p": 0.996
+  },
+  {
+   "w": "fix,",
+   "t0": 19.34,
+   "t1": 19.58,
+   "p": 0.956
+  },
+  {
+   "w": "rotate",
+   "t0": 19.78,
+   "t1": 20.1,
+   "p": 0.986
+  },
+  {
+   "w": "the",
+   "t0": 20.1,
+   "t1": 20.3,
+   "p": 0.999
+  },
+  {
+   "w": "pixels",
+   "t0": 20.3,
+   "t1": 20.54,
+   "p": 0.999
+  },
+  {
+   "w": "first,",
+   "t0": 20.54,
+   "t1": 20.9,
+   "p": 0.998
+  },
+  {
+   "w": "then",
+   "t0": 21.24,
+   "t1": 21.48,
+   "p": 0.997
+  },
+  {
+   "w": "remove",
+   "t0": 21.48,
+   "t1": 21.82,
+   "p": 0.989
+  },
+  {
+   "w": "the",
+   "t0": 21.82,
+   "t1": 22.04,
+   "p": 1.0
+  },
+  {
+   "w": "tag.",
+   "t0": 22.04,
+   "t1": 22.4,
+   "p": 0.999
+  },
+  {
+   "w": "Pillow's",
+   "t0": 22.88,
+   "t1": 23.14,
+   "p": 0.964
+  },
+  {
+   "w": "EXIF",
+   "t0": 23.14,
+   "t1": 23.42,
+   "p": 0.705
+  },
+  {
+   "w": "transpose",
+   "t0": 23.42,
+   "t1": 24.0,
+   "p": 0.87
+  },
+  {
+   "w": "does",
+   "t0": 24.0,
+   "t1": 24.34,
+   "p": 0.977
+  },
+  {
+   "w": "exactly",
+   "t0": 24.34,
+   "t1": 24.68,
+   "p": 0.999
+  },
+  {
+   "w": "that.",
+   "t0": 24.68,
+   "t1": 25.22,
+   "p": 0.999
+  },
+  {
+   "w": "Follow",
+   "t0": 26.92,
+   "t1": 27.26,
+   "p": 0.93
+  },
+  {
+   "w": "TensorBlue",
+   "t0": 27.26,
+   "t1": 27.8,
+   "p": 0.785
+  },
+  {
+   "w": "for",
+   "t0": 27.8,
+   "t1": 28.04,
+   "p": 0.994
+  },
+  {
+   "w": "software",
+   "t0": 28.04,
+   "t1": 28.44,
+   "p": 0.985
+  },
+  {
+   "w": "explained",
+   "t0": 28.44,
+   "t1": 28.98,
+   "p": 0.995
+  },
+  {
+   "w": "simply.",
+   "t0": 28.98,
+   "t1": 29.4,
+   "p": 0.98
+  }
+ ]
+}

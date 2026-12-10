@@ -1,0 +1,13 @@
+{
+  "name": "tensorblue-30s-english34-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Original Blue Receipt Theatre canvas renderer + toy3d depth module for Tensorblue 30s english-34 episode 01 (why a photo turns sideways after upload: EXIF Orientation tag 6 vs stored pixels; real test with Pillow 12.0.0 exif_transpose and Chromium).",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.1.0"
+  }
+}

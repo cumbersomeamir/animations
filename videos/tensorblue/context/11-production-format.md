@@ -361,6 +361,22 @@ Practical system design · useful new GitHub tools · research explained through
     - **A screen-placed card must use the camera it will be seen through.** A card placed with one shot's camera drifted into the headline when the camera pushed in. Either hold the camera or place the card with the final camera.
     - **Draw our own emoji.** Platform emoji art belongs to its vendors. An original pictogram plus the real code points keeps the video truthful and legal; note that real rendering varies by app and font.
   - Notes: `47-production-30s-english33-01.md`.
+- **2026-12-09 brief (batch34) — english-34:**
+  - **Topic replaced** after the history check. The proposal (how a photo gallery recycles offscreen cells) repeats english-14 (a feed of 10,000 posts served by 14 recycled rows: RecyclerView, Compose lazy lists, iOS cell reuse). List virtualisation was already declined as a repeat in english-30. A photo grid uses the same mechanism.
+  - **Replacement, same genre (a photo app):** why a photo that is upright in your gallery can turn sideways after upload. No earlier round mentions EXIF or image orientation.
+  - **Branding re-checked on tensorblue.com (10 Dec):** core palette and tokens unchanged; the logo SVG is byte-identical.
+  - **Test:** our own three steps.
+    - Node + `@napi-rs/canvas` writes a JPEG whose pixels lie on their side (800 × 600) plus our own 36-byte Exif segment, Orientation (274) = 6, and a copy with only that segment removed (image data byte-identical).
+    - Pillow 12.0.0 reads 6 / none, and `ImageOps.exif_transpose` gives 600 × 800 with no tag.
+    - Chromium 157 with default CSS (`image-orientation: from-image`) shows the tagged and fixed files upright and the stripped one sideways.
+    - Apple documents that iOS stores portrait captures in the sensor's landscape orientation with orientation "right" (rotate 90° clockwise to display).
+  - **Frame zero:** **UPLOADED. / SIDEWAYS?** with one large 3D "Uploaded" screen holding the sideways photo and a red ✗. Candidate A (one card) beat B (Gallery + Uploaded side by side: two small cards, illegible labels at 160 px).
+  - **Practices added:**
+    - **A photo topic needs a picture with a known "up".** Our lighthouse has one amber lamp, the only amber in the image, so the test can locate it and report which side is up. That makes "upright / sideways" a measured fact, not a judgement.
+    - **Show the real test output on the proof card.** The card shows Chromium's own screenshots, unedited, and the headline names the browser build from the test's JSON. The narration says "a browser" so as not to overclaim for other browsers.
+    - **One stage object can play two roles.** The phone that takes the photo flips round to become the Gallery, so the viewer follows a single object instead of a cut to a new prop.
+    - **Rotating objects sweep a bigger box.** A print turning 90° briefly reaches up with its diagonal. Shrink it slightly mid-turn (or lift it less) so it stays out of the headline box, and check the turn frame by frame.
+  - Notes: `48-production-30s-english34-01.md`.
 
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/

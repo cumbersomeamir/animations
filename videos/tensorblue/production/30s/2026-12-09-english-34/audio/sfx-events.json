@@ -1,0 +1,233 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 1.432,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 2.102,
+   "type": "pop"
+  },
+  {
+   "t": 2.689,
+   "type": "tap"
+  },
+  {
+   "t": 3.208,
+   "type": "wipe"
+  },
+  {
+   "t": 3.378,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 4.517,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 4.597,
+   "type": "hop"
+  },
+  {
+   "t": 5.235,
+   "type": "tap"
+  },
+  {
+   "t": 6.458,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 7.253,
+   "type": "slot"
+  },
+  {
+   "t": 9.181,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 9.301,
+   "type": "pop"
+  },
+  {
+   "t": 9.773,
+   "type": "tick"
+  },
+  {
+   "t": 10.833,
+   "type": "swish2"
+  },
+  {
+   "t": 11.216,
+   "type": "confirm"
+  },
+  {
+   "t": 11.982,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 12.08,
+   "type": "paper"
+  },
+  {
+   "t": 13.2,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 13.52,
+   "type": "reject"
+  },
+  {
+   "t": 13.62,
+   "type": "drop"
+  },
+  {
+   "t": 14.325,
+   "type": "wipe"
+  },
+  {
+   "t": 14.595,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 16.017,
+   "type": "confirm"
+  },
+  {
+   "t": 16.852,
+   "type": "paper"
+  },
+  {
+   "t": 17.262,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 17.862,
+   "type": "swish2"
+  },
+  {
+   "t": 18.112,
+   "type": "reject"
+  },
+  {
+   "t": 18.976,
+   "type": "wipe"
+  },
+  {
+   "t": 19.146,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 19.719,
+   "type": "swish2"
+  },
+  {
+   "t": 20.194,
+   "type": "tick"
+  },
+  {
+   "t": 20.356,
+   "type": "tick"
+  },
+  {
+   "t": 21.444,
+   "type": "paper"
+  },
+  {
+   "t": 22.044,
+   "type": "confirm"
+  },
+  {
+   "t": 22.647,
+   "type": "pop"
+  },
+  {
+   "t": 24.337,
+   "type": "chime"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.179,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "sideways1": 0.152,
+  "upload": 0.877,
+  "upright1": 1.552,
+  "gallery1": 2.102,
+  "why": 2.739,
+  "iphone": 3.559,
+  "saves": 4.647,
+  "portrait": 5.022,
+  "sideways2": 5.759,
+  "tiny": 6.858,
+  "tag3": 7.183,
+  "turn": 7.833,
+  "ninety": 8.096,
+  "gallery4": 9.398,
+  "reads": 9.823,
+  "tag4": 10.173,
+  "turns": 10.873,
+  "upright4": 11.236,
+  "lose": 12.12,
+  "tag5": 12.445,
+  "sideways5": 13.32,
+  "test": 14.724,
+  "browser": 15.237,
+  "showed": 15.699,
+  "upright6": 16.037,
+  "we": 16.762,
+  "stripped": 16.912,
+  "metadata": 17.312,
+  "sideways6": 18.062,
+  "fix": 19.307,
+  "rotate": 19.769,
+  "pixels": 20.244,
+  "first": 20.644,
+  "then": 21.269,
+  "remove": 21.494,
+  "tag7": 21.994,
+  "pillow": 22.727,
+  "exif": 23.074,
+  "transpose": 23.424,
+  "exactly": 24.337,
+  "follow": 27,
+  "tb": 27.279,
+  "scenes": [
+   0,
+   3.328,
+   6.458,
+   9.181000000000001,
+   11.982000000000001,
+   14.445,
+   19.096,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

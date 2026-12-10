@@ -1,0 +1,29 @@
+{
+  "tool": "Node v22.23.5 + @napi-rs/canvas (JPEG q92); Exif segment written by this script",
+  "intended_display_px": [
+    600,
+    800
+  ],
+  "stored_px": [
+    800,
+    600
+  ],
+  "orientation_tag": {
+    "id": 274,
+    "hex": "0x0112",
+    "type": "SHORT",
+    "value": 6
+  },
+  "app1_bytes": 36,
+  "tagged": {
+    "bytes": 14252,
+    "sha256": "faa03dc464a63899874a1763cf0c6ac1974a6ccf3960c42cc07da322f04f42ba"
+  },
+  "stripped": {
+    "bytes": 14216,
+    "sha256": "abd45ffc972b1971e0b909608668e429081de813f7ca4c38c8eb0f39d6a9fe62",
+    "removed_bytes": 36
+  },
+  "scan_data_identical": true,
+  "scan_sha256": "ba58bee8616c3da81013f41e13853bd414eb498f45705628de6998a58fe09fa4"
+}

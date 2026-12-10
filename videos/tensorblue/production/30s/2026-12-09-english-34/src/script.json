@@ -1,0 +1,23 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [["af_bella", 0.7], ["am_puck", 0.3]],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)",
+  "exif": "ˈɛɡzɪf (misaki stresses the second syllable)"
+ },
+ "lines": [
+  {"id": "L1", "at": 0.1, "text": "Sideways after upload. Upright in your gallery. Why?", "after": 0.3},
+  {"id": "L2", "text": "An iPhone camera saves a portrait photo sideways,", "after": 0.1},
+  {"id": "L3", "text": "plus a tiny tag: turn it ninety degrees.", "after": 0.3},
+  {"id": "L4", "text": "Your gallery reads the tag and turns it upright.", "after": 0.3},
+  {"id": "L5", "text": "Lose the tag, and it's sideways again.", "after": 0.3},
+  {"id": "L6", "text": "Our test: a browser showed it upright. We stripped the metadata. Sideways.", "after": 0.35},
+  {"id": "L7", "text": "The fix: rotate the pixels first, then remove the tag.", "after": 0.25},
+  {"id": "L8", "text": "Pillow's [exif](/ˈɛɡzɪf/) transpose does exactly that.", "after": 0.3},
+  {"id": "L9", "at": 27.0, "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.", "after": 0.0}
+ ]
+}
