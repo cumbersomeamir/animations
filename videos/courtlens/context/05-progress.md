@@ -14,8 +14,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
   repeats were already replaced at batches 07 and 27). Replaced with a verified, unrelated topic in the same genre:
   IRDAI Master Circular on Health Insurance Business (29.05.2024) paras 15(b), 16(a), 16(b). Record:
   `context/episodes/2026-12-09-english34-discharge-insurance-3-hours.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
-  thumbnail are committed.
+- CHECKPOINT (before the full render, commit d59a923, pushed): sources, narration, audio lines, timeline, scene,
+  notes and the winning thumbnail were committed.
+- DELIVERED:
+  - `production/30s/2026-12-09-english-34/courtlens-30s-english34-01.mp4`
+    sha256 `a49fdecb21a5ab293b136c25c9f9896c78db1ba5af97cb7b9bfdd950e1beb0d8`
+  - `courtlens-30s-english34-01-thumbnail.png`
+    sha256 `f6ed9c0e1590a6a737bf5e673c4b0d6c529441d9378e3cc716ea596baef51dd4`
+  - QA: `production/30s/2026-12-09-english-34/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-09-english-34/notes/LEGAL-SOURCES.md`)
 - **Para 15(b):** "Insurer shall decide on the request for cashless authorization immediately but not more than one
@@ -67,8 +73,27 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english34-01.mp4 ../courtlens-30s-english34-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.1 LUFS, true peak −2.4 dBFS; 8/8 lines at +3 ms; CTA 26.95–29.90 s.
+- ASR WER 0.015 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Hook y 316–524 (intended); regular captions y 305–450, with no ink at y 452–470 in any frame; y<280 clear (darkest
+  178).
+- Frame 0 vs thumbnail mean abs diff 1.60/255.
+- Render: 900/900 frames in one pass (144 s). Frame review found no defect needing a re-render.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Currency of the circular:** "reviewed every year"; no superseding circular was found, but the check was
+  search-level (IRDAI's circular list is script-driven).
+- **Scope:** IRDAI-regulated health policies, cashless claims only; government schemes are not covered. Stated in the
+  notes and the publishing caption, not in the narration.
+- **Hook size:** the large hook is kept, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
+
 ### Next
-- Full render, QA, delivery commit and push.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build34/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-06 (english-33, batch 33): "Not our area?": police can't refuse your complaint over jurisdiction
 

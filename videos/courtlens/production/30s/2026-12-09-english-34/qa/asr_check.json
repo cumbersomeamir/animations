@@ -1,0 +1,393 @@
+{
+ "full_wer": 0.015,
+ "heard": "stuck at discharge. The doctor says go home, but the insurer hasn't approved your bill. India's insurance regulator says. Insurers must decide a cashless request within one hour. and give final approval within three hours of the hospital's discharge request. After that, delay charges are the insurer's, not yours. Waiting, ask when the request went in and watch the clock. Follow Courtlands for everyday Indian law explained.",
+ "per_line": [
+  {
+   "id": "l1",
+   "script": "Stuck at discharge?",
+   "heard": "stuck at discharge.",
+   "wer": 0.0
+  },
+  {
+   "id": "l2",
+   "script": "The doctor says go home, but the insurer hasn't approved your bill.",
+   "heard": "The doctor says go home, but the insurer hasn't approved your bill.",
+   "wer": 0.0
+  },
+  {
+   "id": "l3",
+   "script": "India's insurance regulator says:",
+   "heard": "India's insurance regulator says.",
+   "wer": 0.0
+  },
+  {
+   "id": "l4",
+   "script": "insurers must decide a cashless request within one hour,",
+   "heard": "Insurers must decide a cashless request within one hour.",
+   "wer": 0.0
+  },
+  {
+   "id": "l5",
+   "script": "and give final approval within three hours of the hospital's discharge request.",
+   "heard": "and give final approval within three hours of the hospital's discharge request.",
+   "wer": 0.0
+  },
+  {
+   "id": "l6",
+   "script": "After that, delay charges are the insurer's, not yours.",
+   "heard": "After that, delay charges are the insurer's, not yours.",
+   "wer": 0.0
+  },
+  {
+   "id": "l7",
+   "script": "Waiting? Ask when the request went in, and watch the clock.",
+   "heard": "Waiting, ask when the request went in and watch the clock.",
+   "wer": 0.0
+  },
+  {
+   "id": "l8",
+   "script": "Follow Courtlens for everyday Indian law explained.",
+   "heard": "Follow Courtlands for everyday Indian law explained.",
+   "wer": 0.143
+  }
+ ],
+ "words": [
+  [
+   "stuck",
+   0.0,
+   0.32
+  ],
+  [
+   "at",
+   0.32,
+   0.48
+  ],
+  [
+   "discharge.",
+   0.48,
+   1.0
+  ],
+  [
+   "The",
+   1.55,
+   1.93
+  ],
+  [
+   "doctor",
+   1.93,
+   2.29
+  ],
+  [
+   "says",
+   2.29,
+   2.57
+  ],
+  [
+   "go",
+   2.57,
+   2.83
+  ],
+  [
+   "home,",
+   2.83,
+   3.15
+  ],
+  [
+   "but",
+   3.49,
+   3.65
+  ],
+  [
+   "the",
+   3.65,
+   3.89
+  ],
+  [
+   "insurer",
+   3.89,
+   4.29
+  ],
+  [
+   "hasn't",
+   4.29,
+   4.71
+  ],
+  [
+   "approved",
+   4.71,
+   4.99
+  ],
+  [
+   "your",
+   4.99,
+   5.23
+  ],
+  [
+   "bill.",
+   5.23,
+   5.43
+  ],
+  [
+   "India's",
+   5.7,
+   6.62
+  ],
+  [
+   "insurance",
+   6.62,
+   7.06
+  ],
+  [
+   "regulator",
+   7.06,
+   7.42
+  ],
+  [
+   "says.",
+   7.42,
+   7.76
+  ],
+  [
+   "Insurers",
+   7.95,
+   8.85
+  ],
+  [
+   "must",
+   8.85,
+   9.23
+  ],
+  [
+   "decide",
+   9.23,
+   9.55
+  ],
+  [
+   "a",
+   9.55,
+   9.83
+  ],
+  [
+   "cashless",
+   9.83,
+   10.23
+  ],
+  [
+   "request",
+   10.23,
+   10.71
+  ],
+  [
+   "within",
+   10.71,
+   10.99
+  ],
+  [
+   "one",
+   10.99,
+   11.29
+  ],
+  [
+   "hour.",
+   11.29,
+   11.51
+  ],
+  [
+   "and",
+   11.65,
+   12.01
+  ],
+  [
+   "give",
+   12.01,
+   12.27
+  ],
+  [
+   "final",
+   12.27,
+   12.69
+  ],
+  [
+   "approval",
+   12.69,
+   13.19
+  ],
+  [
+   "within",
+   13.19,
+   13.55
+  ],
+  [
+   "three",
+   13.55,
+   13.87
+  ],
+  [
+   "hours",
+   13.87,
+   14.27
+  ],
+  [
+   "of",
+   14.27,
+   14.49
+  ],
+  [
+   "the",
+   14.49,
+   14.65
+  ],
+  [
+   "hospital's",
+   14.65,
+   15.41
+  ],
+  [
+   "discharge",
+   15.41,
+   15.83
+  ],
+  [
+   "request.",
+   15.83,
+   16.35
+  ],
+  [
+   "After",
+   16.65,
+   17.17
+  ],
+  [
+   "that,",
+   17.17,
+   17.43
+  ],
+  [
+   "delay",
+   17.71,
+   17.83
+  ],
+  [
+   "charges",
+   17.83,
+   18.29
+  ],
+  [
+   "are",
+   18.29,
+   18.53
+  ],
+  [
+   "the",
+   18.53,
+   18.75
+  ],
+  [
+   "insurer's,",
+   18.75,
+   19.47
+  ],
+  [
+   "not",
+   19.61,
+   19.83
+  ],
+  [
+   "yours.",
+   19.83,
+   20.19
+  ],
+  [
+   "Waiting,",
+   21.3,
+   22.0
+  ],
+  [
+   "ask",
+   22.22,
+   22.48
+  ],
+  [
+   "when",
+   22.48,
+   22.6
+  ],
+  [
+   "the",
+   22.6,
+   22.82
+  ],
+  [
+   "request",
+   22.82,
+   23.06
+  ],
+  [
+   "went",
+   23.06,
+   23.24
+  ],
+  [
+   "in",
+   23.24,
+   23.5
+  ],
+  [
+   "and",
+   23.5,
+   23.7
+  ],
+  [
+   "watch",
+   23.7,
+   23.92
+  ],
+  [
+   "the",
+   23.92,
+   24.16
+  ],
+  [
+   "clock.",
+   24.16,
+   24.42
+  ],
+  [
+   "Follow",
+   26.75,
+   27.35
+  ],
+  [
+   "Courtlands",
+   27.35,
+   27.87
+  ],
+  [
+   "for",
+   27.87,
+   28.19
+  ],
+  [
+   "everyday",
+   28.19,
+   28.63
+  ],
+  [
+   "Indian",
+   28.63,
+   29.01
+  ],
+  [
+   "law",
+   29.01,
+   29.27
+  ],
+  [
+   "explained.",
+   29.27,
+   29.85
+  ]
+ ],
+ "words_outside_captions": [],
+ "caption_alignment_pass": true
+}
