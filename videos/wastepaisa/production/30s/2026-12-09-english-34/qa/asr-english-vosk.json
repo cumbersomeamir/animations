@@ -1,0 +1,119 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english34-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.932,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Can a fallen palm leaf become a plate that sells?",
+   "heard": "can have fallen palm leaf become a plate that sells",
+   "word_acc": 0.9,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 2.66,
+   "heard_off": 2.64,
+   "missed": [
+    [
+     "a"
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "ref": "Areca palms drop leaf sheaths, and farmers sell them for one rupee twenty each.",
+   "heard": "erica palms drop leaf sheaths and farmers sell them for one rupee twenty each",
+   "word_acc": 0.929,
+   "plan_on": 3.03,
+   "heard_on": 3.06,
+   "plan_off": 7.709,
+   "heard_off": 7.71,
+   "missed": [
+    [
+     "areca"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "Workers wash, dry and grade them by size,",
+   "heard": "workers wash dry and grade them by size",
+   "word_acc": 1.0,
+   "plan_on": 8.08,
+   "heard_on": 8.05,
+   "plan_off": 10.672,
+   "heard_off": 10.66,
+   "missed": []
+  },
+  {
+   "id": "L4",
+   "ref": "then a gas-heated hand press molds each plate.",
+   "heard": "then a gas heated hand press molds each plate",
+   "word_acc": 1.0,
+   "plan_on": 11.04,
+   "heard_on": 11.01,
+   "plan_off": 13.442,
+   "heard_off": 13.44,
+   "missed": []
+  },
+  {
+   "id": "L5",
+   "ref": "Wholesalers buy the plates, and shops resell them.",
+   "heard": "wholesalers by the plates and shops resell them",
+   "word_acc": 0.875,
+   "plan_on": 13.81,
+   "heard_on": 13.81,
+   "plan_off": 16.576,
+   "heard_off": 16.54,
+   "missed": [
+    [
+     "buy"
+    ]
+   ]
+  },
+  {
+   "id": "L6",
+   "ref": "A small unit in Karnataka sold thirty point nine lakh rupees a year.",
+   "heard": "a small unit in karnataka sold thirty point nine lakh rupees a year",
+   "word_acc": 1.0,
+   "plan_on": 16.95,
+   "heard_on": 16.98,
+   "plan_off": 21.42,
+   "heard_off": 21.42,
+   "missed": []
+  },
+  {
+   "id": "L7",
+   "ref": "Costs took twenty-four point three lakh, so about six point five lakh was profit.",
+   "heard": "costs took twenty four point three lock so about six point five lock was profit",
+   "word_acc": 0.867,
+   "plan_on": 21.79,
+   "heard_on": 21.79,
+   "plan_off": 26.849,
+   "heard_off": 26.83,
+   "missed": [
+    [
+     "lakh"
+    ],
+    [
+     "lakh"
+    ]
+   ]
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

@@ -969,6 +969,37 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
     failed TLS and was not bypassed), so the rule is dated 2016 and spoken in the past tense.
   - Episode record: `context/46-english-33-01.md`. No automation.
 
+## english-34 (2026-12-09-english-34) episode 01: COMPLETE (English)
+- **Topic (repeat replaced):** the brief proposed discarded pallet wood as shop display risers, which repeats the hindi-04 pallet lesson
+  (collect, grade, repair) and the pallet-cut briefs already replaced in english-20 and english-28 (de-nail, cut, assemble). Replaced
+  with a same-genre, fresh, verified topic: areca palm leaf sheaths moulded into plates (no earlier episode mentions areca or leaf plates).
+  - Spine: can a fallen palm leaf become a plate that sells? Areca palms drop leaf sheaths, and farmers sell them for ₹1.20 each. Workers
+    wash, dry and grade them by size, then a gas-heated hand press moulds each plate. Wholesalers buy the plates, and shops resell them.
+  - Grounded money (Chinnappa et al. 2020, small unit in Shivamogga district, one year): ₹30.9 lakh sales; costs ₹24.3 lakh (leaf sheaths
+    ₹12.4 L + wages ₹6.6 L + gas, packing, interest and other ₹5.3 L); about ₹6.5 lakh profit (about 21% of sales).
+- **Start state:** english-33 pushed (84a7331); no active render; scratchpad toolchain still present; 57 GB free.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates: A, a gas-heated press die glowing over a leaf sheath on the dark stage; B, a fallen leaf sheath on a vivid
+    orange disc with a bold dashed plate circle marked on it. Hook "PALM LEAF / PLATES?".
+  - Compared at 160 px in a phone grid with e30–e33. B won: one focal point (the sheath on orange), immediate tension (the "cut here"
+    circle), three words; at 160 px A became a busy press with small flames.
+  - Only B was exported. The opening shot pays it off: the plate lifts out of the sheath and lands on a stack of five plates.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-09-english-34/wastepaisa-30s-english34-01.mp4`,
+  SHA-256 `79a21575dd26bae79f4312d4f3509b4312e5b67d5c2ff2ccc0358adb8f35b771`; thumbnail `wastepaisa-30s-english34-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −14.9 LUFS / −1.5 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 110.4–889.6, y 310–440; hook caption at frame 0; frame 0 matches the thumbnail (subject-region diff ≈ 1.6/255).
+  - Vosk mean 0.932 (misses: "have" for an unstressed "a", "erica", "by" for "buy", "lock" for the Indian "lakh", the brand; same on clean
+    WAVs); Whisper matches the script apart from "Erika", "lock", "molds", numerals and the brand spelling.
+  - 48 decoded frames across every cut. Every figure pops at its final value (no counting up; english-33's counter did count up).
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:** Chinnappa, Patil, Manjunatha and Soumya, "Economic Utilisation of Areca Leaf Sheaths for Rural Livelihood", Indian
+  Journal of Agricultural Economics 75(1), 2020 (survey of 25 units, 60 growers, Shivamogga district): ₹1.2 per sheath; women wash, dry,
+  grade and pack; small units run about 14 gas-heated hand presses; Table 7 small-unit returns, costs and net returns; Table 11 value
+  chain. An NCDC sample report was checked and not used (template errors).
+  - Episode record: `context/47-english-34-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

@@ -194,6 +194,10 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     Coal power-plant fly ash mixed, hydraulically pressed and cured into bricks for builders near power plants (english-33; replaced the
     brief's seat-belt tote handles, a repeat of english-30; Development Alternatives Supaul unit capacity, CSE 2018 process and MoEF
     300 km rule, Govt of UP MSME project model for year-1 sales vs costs vs profit).
+    Areca palm leaf sheaths bought from growers, washed, sun-dried, graded and moulded into plates in gas-heated hand presses, sold
+    through wholesalers and shops (english-34; replaced the brief's pallet-wood shop display risers, a repeat of the hindi-04 pallet
+    lesson and of the pallet-cut briefs already replaced in english-20 and english-28; Chinnappa et al. 2020, Indian J. Agri. Economics:
+    ₹1.2 per sheath, process, value chain and a surveyed small unit's one-year sales vs costs vs profit).
   - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
     recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
     palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.

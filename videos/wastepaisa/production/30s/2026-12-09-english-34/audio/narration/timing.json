@@ -1,0 +1,94 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 27.013,
+  "words": 74,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Can a fallen palm leaf become a plate that sells?",
+      "start": 0.1,
+      "phonemes": "kæn ɐ fˈɔːlən pˈɑːm lˈiːf bɪkˌʌm ɐ plˈeɪt ðæt sˈɛlz?",
+      "duration": 2.56,
+      "end": 2.66
+    },
+    {
+      "id": "L2",
+      "text": "Areca palms drop leaf sheaths, and farmers sell them for ₹1.20 each.",
+      "tts": "Areca palms drop leaf sheaths, and farmers sell them for one rupee twenty each.",
+      "start": 3.03,
+      "phonemes": "ˈæɹɛkə pˈɑːmz dɹˈɑːp lˈiːf ʃˈiːθs, ænd fˈɑːɹmɚz sˈɛl ðˌɛm fɔːɹ wˈʌn ɹˈuːpiː twˈɛnti ˈiːtʃ.",
+      "duration": 4.679,
+      "end": 7.709
+    },
+    {
+      "id": "L3",
+      "text": "Workers wash, dry and grade them by size,",
+      "start": 8.08,
+      "phonemes": "wˈɜːkɚz wˈɑːʃ, dɹˈaɪ ænd ɡɹˈeɪd ðˌɛm baɪ sˈaɪz,",
+      "duration": 2.592,
+      "end": 10.672
+    },
+    {
+      "id": "L4",
+      "text": "then a gas-heated hand press moulds each plate.",
+      "tts": "then a gas-heated hand press molds each plate.",
+      "start": 11.04,
+      "phonemes": "ðˈɛn ɐ ɡˈæshˈiːɾᵻd hˈænd pɹˈɛs mˈoʊldz ˈiːtʃ plˈeɪt.",
+      "duration": 2.402,
+      "end": 13.442
+    },
+    {
+      "id": "L5",
+      "text": "Wholesalers buy the plates, and shops resell them.",
+      "start": 13.81,
+      "phonemes": "hˈoʊlseɪlɚz bˈaɪ ðə plˈeɪts, ænd ʃˈɑːps ɹiːsˈɛl ðˌɛm.",
+      "duration": 2.766,
+      "end": 16.576
+    },
+    {
+      "id": "L6",
+      "text": "A small unit in Karnataka sold ₹30.9 lakh a year.",
+      "tts": "A small unit in Karnataka sold thirty point nine lakh rupees a year.",
+      "ph_sub": [
+        [
+          "lˈæk",
+          "lˈɑːk"
+        ],
+        [
+          "kɚnˈɑːɾəkə",
+          "kɑːɹnˈɑːtəkə"
+        ]
+      ],
+      "start": 16.95,
+      "phonemes": "ɐ smˈɔːl jˈuːnɪt ɪn kɑːɹnˈɑːtəkə sˈoʊld θˈɜːɾi pˈɔɪnt nˈaɪn lˈɑːk ɹˈuːpiːz ɐ jˈɪɹ.",
+      "duration": 4.47,
+      "end": 21.42
+    },
+    {
+      "id": "L7",
+      "text": "Costs took ₹24.3 lakh, so about ₹6.5 lakh was profit.",
+      "tts": "Costs took twenty-four point three lakh, so about six point five lakh was profit.",
+      "ph_sub": [
+        [
+          "lˈæk",
+          "lˈɑːk"
+        ]
+      ],
+      "start": 21.79,
+      "phonemes": "kˈɔsts tˈʊk twˈɛntifˈɔːɹ pˈɔɪnt θɹˈiː lˈɑːk, sˌoʊ ɐbˌaʊt sˈɪks pˈɔɪnt fˈaɪv lˈɑːk wʌz pɹˈɑːfɪt.",
+      "duration": 5.059,
+      "end": 26.849
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

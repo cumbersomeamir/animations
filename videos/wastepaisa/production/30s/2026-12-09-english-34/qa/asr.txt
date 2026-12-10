@@ -1,0 +1,29 @@
+English intelligibility and timing evidence: wastepaisa-30s-english34-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 0.90 | onset plan 0.10 heard 0.09 | offset plan 2.66 heard 2.64 | heard: can have fallen palm leaf become a plate that sells
+   L2 word acc 0.93 | onset plan 3.03 heard 3.06 | offset plan 7.71 heard 7.71 | heard: erica palms drop leaf sheaths and farmers sell them for one rupee twenty each
+   L3 word acc 1.00 | onset plan 8.08 heard 8.05 | offset plan 10.67 heard 10.66 | heard: workers wash dry and grade them by size
+   L4 word acc 1.00 | onset plan 11.04 heard 11.01 | offset plan 13.44 heard 13.44 | heard: then a gas heated hand press molds each plate
+   L5 word acc 0.88 | onset plan 13.81 heard 13.81 | offset plan 16.58 heard 16.54 | heard: wholesalers by the plates and shops resell them
+   L6 word acc 1.00 | onset plan 16.95 heard 16.98 | offset plan 21.42 heard 21.42 | heard: a small unit in karnataka sold thirty point nine lakh rupees a year
+   L7 word acc 0.87 | onset plan 21.79 heard 21.79 | offset plan 26.85 heard 26.83 | heard: costs took twenty four point three lock so about six point five lock was profit
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.932; every onset and offset within 0.04 s of plan. Full record in qa/asr-english-vosk.json.
+   Misses: the unstressed "a" in "can a fallen" is written "have" (L1); "Areca" is out of vocabulary and written "erica" (L2); "buy" is
+   written as its homophone "by" (L5); "lakh" is said the Indian way (/lˈɑːk/, "laakh"), which a US model writes as "lock" in L7 (in L6
+   Vosk wrote "lakh"); the brand is out of vocabulary. The same misses appear when Vosk reads the clean narration WAVs, so they come
+   from the model, not the mix. The low knock as the hook plate lands (1.55 s) does not mask "plate": L1 hears "a plate that sells".
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   Can a fallen palm leaf become a plate that sells? Erika palms drop leaf sheaths, and farmers sell them for 1 rupee 20 each. Workers wash, dry and grade them by size. Then a gas-heated hand-press molds each plate. Wholesalers buy the plates, and shops resell them. A small unit in Karnataka sold 30.9 lock rupees a year. Costs took 24.3 lock, so about 6.5 lock was profit. Join Waste Pisa and put your scrap to use.
+   Differences: "Areca" written "Erika" (a proper noun outside its vocabulary), "lakh" written as its US homophone "lock" (the captions
+   show "lakh"), "molds" (the US spelling the voice was given; the caption reads "moulds"), numerals for spoken numbers, punctuation and
+   the brand spelling. Every other word matches the script, including "a fallen" and "buy".
+
+3) Draft-stage checks on the narration WAVs:
+   the first timing fit left 0.62 s gaps and the second 0.26 s; dropping "typical" from L6 settled them at 0.37 s;
+   "lakh" uses /lˈɑːk/ (Indian "laakh") instead of the G2P's /lˈæk/ ("lack"), and "Karnataka" uses /kɑːɹnˈɑːtəkə/;
+   "₹1.20" is spoken "one rupee twenty" (on the clean WAVs Whisper wrote it as "$1.20"; on the export it wrote "1 rupee 20").

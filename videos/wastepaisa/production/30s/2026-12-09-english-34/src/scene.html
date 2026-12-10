@@ -1,0 +1,422 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-800-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+html,body{margin:0;background:#000} canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// WastePaisa english-34 episode 01 "Can a fallen palm leaf become a plate that sells?" (areca palm leaf sheaths shed on farms -> bought from growers -> washed, sun-dried, graded -> moulded in a gas-heated hand-operated press -> wholesalers buy, shops resell; revenue vs costs vs profit from a surveyed small unit in Karnataka; English).
+// Accepted 'Scrap Shop X-ray' renderer copied from 2026-12-06-english-33/src/scene.html (round-02 lineage, with the english-27 caption auto-shrink),
+// kept as-is (point-cloud shop, camera grammar, mascot, caption panel and CTA layout). Captions centred at x 500 in y ~290-460.
+// New: two frame-zero candidates (A dark stage: a gas-heated press die glowing over a palm leaf sheath; B orange disc: a fallen sheath with a dashed plate circle marked on it; the winner is HERO_PICK),
+// leaf sheath, leaf plate, plate stack, plate bundle, areca palm, sun, steam, hand press with gas flames and cylinder, wholesale godown, segmented cost bar.
+// Every frame is a pure function of t.
+const W = 1080, H = 1920, BASE = '/production/30s/2026-12-09-english-34';
+const cv = document.getElementById('c'); const g = cv.getContext('2d');
+const C = { bg: '#07090b', dot: '233,241,242', cyan: '143,211,224', warm: '#f46d12', warmRGB: '244,109,18', cream: '#fef7ee', green: '#1a6535', ink: '#1d130e',
+  tin: '#c4c9cf', tinLight: '#dde1e5', tinDark: '#959ca4', copper: '#d9822b', copperDark: '#a85a1c', alu: '#cfd4da', aluDark: '#8f969e', glove: '#ee7a1e',
+  sheath: '#3a4048', panel: 'rgba(8,10,12,0.74)' };
+const timing = await (await fetch(`${BASE}/audio/narration/timing.json`)).json();
+const icon = new Image(); icon.src = '/assets/icon.png'; await icon.decode();
+await document.fonts.load('800 58px "Baloo 2"'); await document.fonts.load('700 30px "Baloo 2"');
+await document.fonts.load('800 62px "Baloo 2"', 'कबाड़ ₹'); await document.fonts.load('700 40px "Baloo 2"', 'कबाड़ ₹');
+if (!document.fonts.check('800 62px "Baloo 2"', 'कबाड़') || !document.fonts.check('700 40px "Baloo 2"', 'कबाड़')) throw new Error('Devanagari Baloo 2 face not loaded');
+
+// ---------- helpers ----------
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let r = Math.imul(a ^ (a >>> 15), 1 | a); r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r; return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; }
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const ease = (k) => k * k * (3 - 2 * k);
+const easeOut = (k) => 1 - Math.pow(1 - k, 3);
+const back = (k) => { const s = 1.6; return 1 + (s + 1) * Math.pow(k - 1, 3) + s * Math.pow(k - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function textC(s, x, y, size, col, weight = 800) { g.font = `${weight} ${size}px "Baloo 2"`; g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y); }
+function label(s, x, y, a, o = {}) { // short readable label on a dark chip, optional leader line to a point
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.font = `700 ${o.size || 32}px "Baloo 2"`; const w = g.measureText(s).width + 36, h = (o.size || 32) + 20;
+  if (o.to) { g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y); g.lineTo(o.to[0], o.to[1]); g.stroke(); g.beginPath(); g.arc(o.to[0], o.to[1], 7, 0, 7); g.fillStyle = o.warm ? C.warm : C.cream; g.fill(); }
+  rr(x - w / 2, y - h / 2, w, h, h / 2); g.fillStyle = o.warm ? C.warm : 'rgba(18,22,26,0.92)'; g.fill(); g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.35)'; g.lineWidth = 2; g.stroke();
+  g.fillStyle = o.warm ? '#1d130e' : C.cream; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y + 2); g.restore();
+}
+
+// ---------- point-cloud scrap shop (world space, seeded once, never re-randomised) ----------
+const PTS = [];
+function line3(a, b, step, warm = false, cyan = false) { const d = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]); const n = Math.max(2, Math.round(d / step));
+  for (let i = 0; i <= n; i++) { const u = i / n; PTS.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, warm ? 2 : cyan ? 1 : 0]); } }
+function box3(x0, y0, z0, x1, y1, z1, step, warm, cyan) { const P = [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]];
+  [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(([i, j]) => line3(P[i], P[j], step, warm, cyan)); }
+function coil3(cx, cy, z, r, step) { const n = Math.round(2 * Math.PI * r / step); for (let k = 0; k < 2; k++) for (let i = 0; i < n; i++) { const a = i / n * 6.283; PTS.push([cx + Math.cos(a) * (r - k * 0.05), cy + Math.sin(a) * (r - k * 0.05), z, 1]); } }
+(() => {
+  const S = 0.075;
+  for (let x = -4.5; x <= 4.5; x += 1.0) line3([x, 0, -1.5], [x, 0, -9], S * 1.4); // floor plan grid
+  for (let z = -1.5; z >= -9; z -= 1.0) line3([-4.5, 0, z], [4.5, 0, z], S * 1.4);
+  box3(-4.5, 0, -9, 4.5, 3.4, -9, S); // back wall outline
+  for (const side of [-1, 1]) { const xa = side * 1.7, xb = side * 4.2; // shelving units with scrap on them
+    for (const y of [0.05, 0.75, 1.45, 2.15, 2.85]) line3([Math.min(xa, xb), y, -7.6], [Math.max(xa, xb), y, -7.6], S), line3([Math.min(xa, xb), y, -6.9], [Math.max(xa, xb), y, -6.9], S);
+    for (const x of [xa, (xa + xb) / 2, xb]) line3([x, 0, -7.6], [x, 2.85, -7.6], S), line3([x, 0, -6.9], [x, 2.85, -6.9], S);
+    const r = rng(side > 0 ? 7 : 9);
+    for (const y of [0.05, 0.75, 1.45, 2.15]) for (let i = 0; i < 3; i++) { const x = Math.min(xa, xb) + 0.4 + i * 0.8 + r() * 0.2;
+      if (r() < 0.5) coil3(x, y + 0.28, -7.25, 0.24, S * 0.8); else box3(x - 0.25, y, -7.5, x + 0.25, y + 0.45, -7.0, S); } }
+  box3(-2.3, 0, -3.6, 2.3, 1.0, -2.6, S * 0.9); // the X-ray counter (warm top edge = the small accent)
+  line3([-2.3, 1.0, -2.6], [2.3, 1.0, -2.6], S * 0.5, true); line3([-2.3, 1.0, -3.6], [2.3, 1.0, -3.6], S * 0.5, true);
+  box3(-0.4, 3.0, -4.6, 0.4, 3.1, -4.2, S * 0.6, true); // hanging scan lamp
+})();
+const CAM = [[0, [0, 1.95, 3.6]], [2.87, [0, 1.6, 2.4]], [7.92, [0.2, 1.7, 2.6]], [10.88, [-0.25, 1.5, 2.0]], [13.65, [0.2, 1.85, 3.1]], [16.79, [0, 2.35, 3.7]], [21.62, [0.15, 2.0, 3.2]], [27.0, [0, 2.05, 5.0]], [30, [0, 2.05, 5.5]]]; // same moves, re-timed to this episode
+function camAt(t) { for (let i = 1; i < CAM.length; i++) if (t <= CAM[i][0]) { const [ta, a] = CAM[i - 1], [tb, b] = CAM[i]; const k = ease(clamp((t - ta) / (tb - ta))); return a.map((v, j) => lerp(v, b[j], k)); } return CAM[CAM.length - 1][1]; }
+function pointCloud(t, dim) {
+  const [cx, cy, cz] = camAt(t), f = 1050;
+  g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const vg = g.createRadialGradient(W / 2, H * 0.55, 100, W / 2, H * 0.55, 1200); vg.addColorStop(0, 'rgba(30,40,46,0.55)'); vg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  for (const [x, y, z, k] of PTS) {
+    const d = cz - z; if (d < 0.4) continue;
+    const sx = W / 2 + f * (x - cx) / d, sy = H * 0.56 - f * (y - cy) / d;
+    if (sx < -10 || sx > W + 10 || sy < -10 || sy > H + 10) continue;
+    const a = clamp(3.4 / d, 0.24, 0.85) * dim, r = clamp(4.2 / d + 0.9, 1.2, 2.7);
+    g.fillStyle = k === 2 ? `rgba(${C.warmRGB},${Math.min(1, a * 1.6)})` : k === 1 ? `rgba(${C.cyan},${a})` : `rgba(${C.dot},${a * 0.8})`;
+    g.beginPath(); g.arc(sx, sy, r, 0, 6.283); g.fill();
+  }
+}
+
+// ---------- the accepted simplified open-lid can mascot (cylinder, lid, two eyes, two arms) ----------
+function mascot(x, base, s, p) {
+  const bw = 170 * s, bh = 215 * s, X = x, Y = base - (p.hop || 0), top = Y - bh;
+  const shoulder = (side) => [X + side * bw / 2, top + bh * 0.56];
+  const hand = (side, a) => { const [sx, sy] = shoulder(side); return [sx + Math.cos(a[0]) * a[1] * s * side, sy + Math.sin(a[0]) * a[1] * s]; };
+  const arm = (side, a, white) => { const [sx, sy] = shoulder(side), [hx, hy] = hand(side, a); g.beginPath(); g.moveTo(sx, sy);
+    g.quadraticCurveTo(sx + side * 40 * s, (sy + hy) / 2 + 30 * s, hx, hy); g.strokeStyle = white ? '#fff6e8' : '#c47a42'; g.lineWidth = (white ? 24 : 11) * s; g.lineCap = 'round'; g.stroke();
+    g.beginPath(); g.arc(hx, hy, (white ? 25 : 17) * s, 0, 7); g.fillStyle = white ? '#fff6e8' : C.glove; g.fill(); };
+  const lidA = p.lid ?? -0.5;
+  const drawLid = (white) => { g.save(); g.translate(X - bw * 0.06, top - 4 * s); g.rotate(lidA); g.beginPath(); g.ellipse(0, -bw * 0.42, bw * 0.47 + (white ? 10 : 0), bw * 0.47 + (white ? 10 : 0), 0, 0, 7); g.fillStyle = white ? '#fff6e8' : C.tinLight; g.fill();
+    if (!white) { g.strokeStyle = C.tinDark; g.lineWidth = 6 * s; g.stroke(); } g.restore(); };
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 14 * s; g.shadowBlur = 24 * s;
+  drawLid(true); arm(-1, p.armR, true); arm(1, p.armL, true); rr(X - bw / 2 - 10 * s, top - 14 * s, bw + 20 * s, bh + 24 * s, 26 * s); g.fillStyle = '#fff6e8'; g.fill();
+  g.shadowColor = 'transparent'; drawLid(false);
+  rr(X - bw / 2, top, bw, bh, 18 * s); g.fillStyle = C.tin; g.fill();
+  g.fillStyle = C.tinLight; g.fillRect(X - bw / 2 + 12 * s, top + 6 * s, 22 * s, bh - 12 * s); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(X + bw / 2 - 30 * s, top + 6 * s, 22 * s, bh - 12 * s);
+  g.beginPath(); g.ellipse(X, top + 3 * s, bw / 2 - 4 * s, 13 * s, 0, 0, 7); g.fillStyle = C.tinDark; g.fill(); g.beginPath(); g.ellipse(X, top + 5 * s, bw / 2 - 16 * s, 8 * s, 0, 0, 7); g.fillStyle = '#5c6168'; g.fill();
+  const ly = top + bh * 0.52; g.fillStyle = C.cream; g.fillRect(X - bw / 2, ly, bw, bh * 0.34); g.fillStyle = C.warm; g.fillRect(X - bw / 2, ly, bw, 10 * s); g.fillStyle = C.green; g.fillRect(X - bw / 2, ly + bh * 0.34 - 7 * s, bw, 7 * s);
+  for (const side of [-1, 1]) { const ex = X + side * bw * 0.22, ey = top + bh * 0.3; g.beginPath(); g.ellipse(ex, ey, 27 * s, 30 * s, 0, 0, 7); g.fillStyle = '#fffaf0'; g.fill();
+    const [lx, lyy] = p.look || [0, 0]; g.beginPath(); g.arc(ex + lx * 9 * s, ey + lyy * 9 * s, 12 * s, 0, 7); g.fillStyle = C.ink; g.fill(); g.beginPath(); g.arc(ex + lx * 9 * s + 4 * s, ey + lyy * 9 * s - 5 * s, 3.5 * s, 0, 7); g.fillStyle = '#fff'; g.fill();
+    if (p.blink) { g.fillStyle = C.tin; g.fillRect(ex - 30 * s, ey - 32 * s, 60 * s, 62 * s * p.blink); }
+    if (p.stern) { g.strokeStyle = C.ink; g.lineWidth = 6 * s; g.beginPath(); g.moveTo(ex - 22 * s, ey - 38 * s - side * 6 * s); g.lineTo(ex + 22 * s, ey - 38 * s + side * 6 * s); g.stroke(); } }
+  arm(-1, p.armR, false); arm(1, p.armL, false);
+  g.restore();
+  return { hand: (side) => hand(side, side > 0 ? p.armL : p.armR) };
+}
+
+// ---------- shared props ----------
+function xrayClip(x0, y0, x1, y1, reveal, draw) { // draw() inside the part of the box the scan has passed, plus scan bar
+  if (reveal <= 0) return; const rx = x0 + (x1 - x0) * reveal; g.save(); g.beginPath(); g.rect(x0, y0, rx - x0, y1 - y0); g.clip(); draw(); g.restore();
+  if (reveal < 1) { g.fillStyle = 'rgba(143,211,224,0.35)'; g.fillRect(rx - 10, y0, 20, y1 - y0); g.fillStyle = 'rgba(200,240,250,0.95)'; g.fillRect(rx - 2, y0, 4, y1 - y0); }
+}
+function ticket(x, y, rot, title, value, a, w = 320) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(rot); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  rr(-w / 2, -96, w, 192, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -72, 9, 0, 7); g.fillStyle = '#07090b'; g.fill();
+  textC(title, 0, -26, 38, C.ink, 800); textC(value, 0, 40, 62, C.warm, 800); g.restore(); }
+function priceTag(x, y, line1, line2, a, sway = 0) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(sway); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; rr(-120, -60, 240, 120, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; textC(line1, 0, -20, 32, C.ink, 800); textC(line2, 0, 28, 50, C.warm, 800); g.restore(); }
+function stamp(x, y, text, k, rot = -0.12, size = 48) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 44;
+  rr(-w / 2, -size * 0.75, w, size * 1.5, 14); g.fillStyle = 'rgba(18,22,26,0.85)'; g.fill(); g.strokeStyle = C.warm; g.lineWidth = 5; g.stroke(); textC(text, 0, 4, size, C.warm, 800); g.restore(); }
+const fly = (x0, y0, x1, y1, k, arc = 120) => [lerp(x0, x1, k), lerp(y0, y1, k) - Math.sin(Math.PI * k) * arc];
+// ---------- areca leaf-plate props (solid foreground objects): fallen areca palm leaf sheath (boat-shaped, pale inner face, fibre streaks, frond stalk), moulded leaf plate with rim and grain, plate stack, shrink-wrapped plate bundle, areca palm, sun, steam, gas-heated hand-operated plate press with gas cylinder, wholesale godown, sales and cost bars ----------
+const TB = { body: '#141619', rub: '#1f2226', rubMid: '#2c3036', strip: ['#25282d', '#1d2024', '#2a2e33'], chrome: '#d9dee3', chromeLo: '#737b84', chromeHi: '#f7f9fb', brass: '#c9a24a', patch: '#e2562b', thread: '#f46d12', note: '#dfe6cf', card: '#f46d12', wood: '#7a5129', woodHi: '#9a6a3a' };
+function spot(x, y, r, a = 1) { // soft key light pooling behind the subject (depth + lighting)
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; const gr = g.createRadialGradient(x, y, 10, x, y, r); gr.addColorStop(0, 'rgba(255,236,214,0.16)'); gr.addColorStop(0.55, 'rgba(255,236,214,0.06)'); gr.addColorStop(1, 'rgba(255,236,214,0)');
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function shade(c, k) { const p = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return `rgb(${p.map((v) => Math.round(Math.min(255, v * k))).join(',')})`; }
+function mixc(a, b, k) { const p = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), q = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16)); return '#' + p.map((v, i) => Math.round(lerp(v, q[i], k)).toString(16).padStart(2, '0')).join(''); }
+function bez3(p0, p1, p2, p3, n = 48) { const P = []; for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u; P.push([v * v * v * p0[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * p3[0], v * v * v * p0[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * p3[1]]); } return P; }
+function dense(P, s = 4) { const O = [P[0]]; for (let i = 1; i < P.length; i++) { const [ax, ay] = P[i - 1], [bx, by] = P[i], d = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.round(d / s)); for (let j = 1; j <= n; j++) O.push([ax + (bx - ax) * j / n, ay + (by - ay) * j / n]); } return O; }
+function pathOf(P, close) { g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); if (close) g.closePath(); }
+function burst(x, y, k, r0 = 50) { if (k <= 0 || k >= 1) return; g.save(); g.globalAlpha *= 1 - k; g.strokeStyle = C.warm; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, r0 + k * 130, 0, 7); g.stroke();
+  for (let i = 0; i < 8; i++) { const an = i / 8 * 6.283 + 0.2, a0 = r0 + 30 + k * 70, a1 = a0 + 44; g.beginPath(); g.moveTo(x + Math.cos(an) * a0, y + Math.sin(an) * a0); g.lineTo(x + Math.cos(an) * a1, y + Math.sin(an) * a1); g.stroke(); } g.restore(); }
+function shopFront(x, base, s, o = {}) { /* small shop front: wall, sign, striped awning, window, door */
+  g.save(); g.globalAlpha *= o.a ?? 1; g.translate(x, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; rr(-170, -300, 340, 300, 10); g.fillStyle = o.col || '#34475a'; g.fill(); g.restore();
+  rr(-170, -300, 340, 46, 8); g.fillStyle = '#1f2b36'; g.fill(); if (o.sign) textC(o.sign, 0, -275, 30, C.cream, 800);
+  for (let i = 0; i < 7; i++) { const x0 = -185 + i * 52.86; g.beginPath(); g.moveTo(x0, -254); g.lineTo(x0 + 52.86, -254); g.lineTo(x0 + 52.86, -200); g.quadraticCurveTo(x0 + 26.4, -184, x0, -200); g.closePath(); g.fillStyle = i % 2 ? C.cream : C.warm; g.fill(); }
+  rr(-148, -172, 176, 132, 8); g.fillStyle = 'rgba(143,211,224,0.22)'; g.fill(); g.strokeStyle = 'rgba(254,247,238,0.5)'; g.lineWidth = 3; g.stroke();
+  if (o.bike) { g.strokeStyle = C.cream; g.lineWidth = 5; g.lineCap = 'round'; for (const cx of [-110, -22]) { g.beginPath(); g.arc(cx, -78, 25, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-110, -78); g.lineTo(-78, -118); g.lineTo(-36, -118); g.lineTo(-22, -78); g.moveTo(-78, -118); g.lineTo(-64, -78); g.lineTo(-36, -118); g.stroke(); }
+  rr(52, -172, 92, 172, 6); g.fillStyle = '#1a222b'; g.fill(); g.beginPath(); g.arc(126, -86, 5, 0, 7); g.fillStyle = TB.brass; g.fill();
+  g.restore(); }
+function scissors(x, y, s, open, ang) { /* blades point to local -x from the pivot; warm loop handles to +x */
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 6; g.shadowBlur = 10;
+  for (const sd of [-1, 1]) { g.save(); g.rotate(sd * open * 0.42); g.fillStyle = sd > 0 ? TB.chrome : TB.chromeHi; g.beginPath(); g.moveTo(8, -7); g.lineTo(-120, -1); g.lineTo(-120, 3); g.lineTo(8, 9); g.closePath(); g.fill(); g.strokeStyle = C.warm; g.lineWidth = 11; g.beginPath(); g.ellipse(44, sd * 20, 26, 15, 0, 0, 7); g.stroke(); g.restore(); }
+  g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, 0, 7, 0, 7); g.fillStyle = TB.chromeLo; g.fill(); g.restore(); }
+function washTub(TX, TY, k, t, inside) { if (k <= 0) return; g.save(); g.globalAlpha *= k;
+  g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, 7); g.fillStyle = '#2b3d4a'; g.fill();
+  if (inside) { g.save(); g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.clip(); inside(); g.restore(); }
+  g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.fillStyle = 'rgba(143,211,224,0.42)'; g.fill();
+  const R = rng(21), nb = inside ? 26 : 8; for (let i = 0; i < nb; i++) { const bx = TX + (R() - 0.5) * 320, by = TY - 6 - R() * 40 - ((t * 30 + R() * 40) % 30), br = 7 + R() * 12; g.beginPath(); g.arc(bx, by, br, 0, 7); g.fillStyle = 'rgba(250,252,255,0.75)'; g.fill(); g.strokeStyle = 'rgba(143,211,224,0.9)'; g.lineWidth = 2; g.stroke(); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 18; g.beginPath(); g.moveTo(TX - 190, TY); g.lineTo(TX + 190, TY); g.lineTo(TX + 148, TY + 175); g.lineTo(TX - 148, TY + 175); g.closePath();
+  const gr = g.createLinearGradient(TX - 190, 0, TX + 190, 0); gr.addColorStop(0, '#34495a'); gr.addColorStop(0.4, '#6b8ea8'); gr.addColorStop(1, '#2e4252'); g.fillStyle = gr; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 4; g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, Math.PI); g.stroke(); g.restore(); }
+function assumedTag(t, t0) { const k = back(prog(t, t0, t0 + 0.3)); if (k <= 0) return; g.save(); g.translate(260, 640); g.scale(k, k); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+function pill(text, x, y, k, size = 46, col = C.warm, ink = '#1d130e') { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 64; rr(-w / 2, -size, w, size * 2, size); g.fillStyle = col; g.fill(); textC(text, 0, 4, size, ink, 800); g.restore(); }
+function vignette(x, y) { g.save(); const vg = g.createRadialGradient(x, y, 220, x, y, 1150); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); g.restore(); }
+function halo(x, y, r, a = 0.32) { g.save(); const h = g.createRadialGradient(x, y, 40, x, y, r); h.addColorStop(0, `rgba(255,190,140,${a})`); h.addColorStop(0.6, `rgba(255,190,140,${a * 0.3})`); h.addColorStop(1, 'rgba(255,190,140,0)'); g.fillStyle = h; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function fitC(s, x, y, size, col, maxW = 990) { g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(s).width; textC(s, x, y, w > maxW ? Math.floor(size * maxW / w) : size, col, 800); }
+const AR = { in0: '#f3e2bd', in1: '#e6c995', in2: '#d2a868', edge: '#9a6a36', out: '#7d5a2c', stalk: '#6f7a3a', pl0: '#e8cf9d', pl1: '#c99a5c', pl2: '#9b6b38', rim: '#f6e7c6', stHi: '#5a646e', stMid: '#3b434b', stLo: '#1a1f24', flame: '#5fb4ff', gas: '#c8442a' };
+function steel(x, y, w, h, r = 6) { rr(x, y, w, h, r); const sg = g.createLinearGradient(x, 0, x + w, 0); sg.addColorStop(0, AR.stHi); sg.addColorStop(0.5, AR.stMid); sg.addColorStop(1, AR.stLo); g.fillStyle = sg; g.fill(); }
+function sheathPath(L, Wd) { /* boat-shaped areca leaf sheath in local space: broad rounded clasping base at -x, tapering to the frond stalk at +x */
+  const h = Wd / 2; return bez3([L * 0.5, -h * 0.16], [L * 0.2, -h * 0.5], [-L * 0.1, -h * 1.12], [-L * 0.42, -h * 0.92]).concat(bez3([-L * 0.42, -h * 0.92], [-L * 0.56, -h * 0.6], [-L * 0.56, h * 0.6], [-L * 0.42, h * 0.92]), bez3([-L * 0.42, h * 0.92], [-L * 0.1, h * 1.12], [L * 0.2, h * 0.5], [L * 0.5, h * 0.16])); }
+function sheath(cx, cy, L, o = {}) { /* fallen areca palm leaf sheath; o.ang, o.dry (0 fresh greenish .. 1 sun-dried pale tan), o.hole [x, y, r] in local space = the plate already cut out, o.a, o.shadow */
+  const Wd = L * 0.46, P = sheathPath(L, Wd), dry = o.dry ?? 1, inner = P.map(([x, y]) => [x * 0.94 - L * 0.01, y * 0.84]);
+  g.save(); g.translate(cx, cy); if (o.ang) g.rotate(o.ang); if (o.a != null) g.globalAlpha *= o.a;
+  if (o.hole) { g.beginPath(); g.rect(-L, -L, 2 * L, 2 * L); g.moveTo(o.hole[0] + o.hole[2], o.hole[1]); g.ellipse(o.hole[0], o.hole[1], o.hole[2], o.hole[2] * (o.hole[3] ?? 1), 0, 0, 7); g.clip('evenodd'); }
+  if (o.shadow !== false) { g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = L * 0.05; g.shadowOffsetY = L * 0.025; pathOf(P, true); g.fillStyle = AR.out; g.fill(); g.restore(); }
+  pathOf(P, true); const og = g.createLinearGradient(0, -Wd / 2, 0, Wd / 2); og.addColorStop(0, mixc('#5f7a34', AR.edge, dry)); og.addColorStop(1, mixc('#3f5a24', AR.out, dry)); g.fillStyle = og; g.fill();
+  pathOf(inner, true); const ig = g.createLinearGradient(-L * 0.4, -Wd * 0.3, L * 0.3, Wd * 0.3); ig.addColorStop(0, mixc('#dfe6b8', AR.in0, dry)); ig.addColorStop(0.55, mixc('#c9d39a', AR.in1, dry)); ig.addColorStop(1, mixc('#a8b878', AR.in2, dry)); g.fillStyle = ig; g.fill();
+  g.save(); pathOf(inner, true); g.clip(); const r = rng(o.seed || 13); g.lineCap = 'round';
+  for (let i = 0; i < 26; i++) { const y = (r() - 0.5) * Wd * 0.8, x0 = -L * 0.5 + r() * L * 0.25, x1 = x0 + L * (0.35 + r() * 0.5); g.strokeStyle = r() < 0.5 ? 'rgba(140,96,48,0.22)' : 'rgba(255,248,230,0.35)'; g.lineWidth = 1 + r() * Math.max(1.5, L * 0.004); g.beginPath(); g.moveTo(x0, y); g.quadraticCurveTo((x0 + x1) / 2, y * 0.8, x1, y * 0.55); g.stroke(); }
+  for (let i = 0; i < 9; i++) { const x = (r() - 0.5) * L * 0.7, y = (r() - 0.5) * Wd * 0.6, s = L * (0.02 + r() * 0.04); g.fillStyle = 'rgba(150,104,52,0.14)'; g.beginPath(); g.ellipse(x, y, s * 2, s, 0.1, 0, 7); g.fill(); }
+  g.restore();
+  g.strokeStyle = 'rgba(255,246,222,0.55)'; g.lineWidth = Math.max(1.5, L * 0.006); g.beginPath(); inner.slice(2, 40).forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.stroke();
+  g.strokeStyle = mixc('#4a6a2a', AR.stalk, dry); g.lineWidth = L * 0.035; g.lineCap = 'round'; g.beginPath(); g.moveTo(L * 0.47, 0); g.quadraticCurveTo(L * 0.56, -L * 0.01, L * 0.62, -L * 0.04); g.stroke();
+  g.restore(); }
+function plate(cx, cy, r, o = {}) { /* moulded areca leaf plate: round, raised rim, mottled tan grain; o.tilt flattens it (0 = face-on), o.seed, o.a, o.glow */
+  const ry = r * (1 - (o.tilt ?? 0.45)); g.save(); g.translate(cx, cy); if (o.ang) g.rotate(o.ang); if (o.a != null) g.globalAlpha *= o.a;
+  if (o.shadow !== false) { g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = r * 0.18; g.shadowOffsetY = r * 0.1; g.beginPath(); g.ellipse(0, 0, r, ry, 0, 0, 7); g.fillStyle = AR.pl1; g.fill(); g.restore(); }
+  g.beginPath(); g.ellipse(0, r * 0.03, r, ry, 0, 0, 7); g.fillStyle = AR.pl2; g.fill();
+  g.beginPath(); g.ellipse(0, 0, r, ry, 0, 0, 7); const rg = g.createLinearGradient(-r, -ry, r, ry); rg.addColorStop(0, AR.rim); rg.addColorStop(1, AR.pl1); g.fillStyle = rg; g.fill();
+  g.beginPath(); g.ellipse(0, ry * 0.06, r * 0.8, ry * 0.8, 0, 0, 7); const wg = g.createRadialGradient(-r * 0.25, -ry * 0.2, r * 0.05, 0, 0, r * 0.85); wg.addColorStop(0, AR.pl0); wg.addColorStop(0.7, AR.pl1); wg.addColorStop(1, AR.pl2); g.fillStyle = wg; g.fill();
+  g.save(); g.beginPath(); g.ellipse(0, 0, r * 0.98, ry * 0.98, 0, 0, 7); g.clip(); const R = rng(o.seed || 3); g.lineCap = 'round';
+  for (let i = 0; i < 22; i++) { const y = (R() - 0.5) * ry * 1.9, x0 = -r + R() * r * 0.5, x1 = x0 + r * (0.6 + R()); g.strokeStyle = R() < 0.55 ? 'rgba(120,78,36,0.28)' : 'rgba(255,244,220,0.32)'; g.lineWidth = 1 + R() * Math.max(1.4, r * 0.012); g.beginPath(); g.moveTo(x0, y); g.quadraticCurveTo((x0 + x1) / 2, y + ry * 0.08, x1, y - ry * 0.05); g.stroke(); }
+  for (let i = 0; i < 6; i++) { g.fillStyle = 'rgba(120,80,40,0.15)'; g.beginPath(); g.ellipse((R() - 0.5) * r * 1.4, (R() - 0.5) * ry * 1.4, r * (0.1 + R() * 0.15), ry * (0.06 + R() * 0.1), 0.2, 0, 7); g.fill(); }
+  g.restore();
+  g.strokeStyle = 'rgba(255,250,236,0.6)'; g.lineWidth = Math.max(1.5, r * 0.025); g.beginPath(); g.ellipse(0, 0, r * 0.97, ry * 0.97, 0, Math.PI * 1.05, Math.PI * 1.75); g.stroke();
+  if (o.glow) { g.globalAlpha *= o.glow; g.strokeStyle = C.warm; g.lineWidth = Math.max(4, r * 0.05); g.beginPath(); g.ellipse(0, 0, r * 1.04, ry * 1.04, 0, 0, 7); g.stroke(); }
+  g.restore(); }
+function plateStack(cx, base, r, n, o = {}) { /* plates nested in a stack seen from the front-top */ const ry = r * (1 - (o.tilt ?? 0.62)), step = r * 0.07;
+  for (let i = 0; i < n; i++) plate(cx, base - ry - i * step, r, { tilt: o.tilt ?? 0.62, seed: (o.seed || 40) + i, shadow: i === 0, a: o.a }); return base - ry - (n - 1) * step; }
+function bundle(cx, base, s, o = {}) { /* shrink-wrapped column of plates on its side (a trade pack) */
+  g.save(); g.translate(cx, base); g.scale(s, s); if (o.a != null) g.globalAlpha *= o.a;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 16; g.shadowOffsetY = 8; rr(-110, -150, 220, 150, 24); g.fillStyle = AR.pl2; g.fill(); g.restore();
+  for (let i = 0; i < 9; i++) { const x = -96 + i * 24; rr(x, -146, 22, 142, 10); g.fillStyle = i % 2 ? AR.pl1 : AR.pl0; g.fill(); g.fillStyle = 'rgba(255,248,230,0.4)'; g.fillRect(x + 3, -140, 4, 130); }
+  rr(-110, -150, 220, 150, 24); g.fillStyle = 'rgba(220,236,245,0.18)'; g.fill(); g.strokeStyle = 'rgba(240,250,255,0.55)'; g.lineWidth = 3; g.stroke();
+  g.fillStyle = C.warm; g.fillRect(-110, -88, 220, 22); g.restore(); }
+function palm(x, base, s, t, o = {}) { /* areca palm: slim ringed trunk and a feathery crown; returns the crown point in screen space */
+  g.save(); if (o.a != null) g.globalAlpha *= o.a; g.translate(x, base); g.scale(s, s); const sway = Math.sin(t * 1.3 + (o.ph || 0)) * 0.03;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowBlur = 16; g.beginPath(); g.moveTo(-18, 0); g.quadraticCurveTo(-14, -400, -9 + sway * 300, -760); g.lineTo(9 + sway * 300, -760); g.quadraticCurveTo(14, -400, 18, 0); g.closePath();
+  const tg = g.createLinearGradient(-18, 0, 18, 0); tg.addColorStop(0, '#8d8a7a'); tg.addColorStop(0.45, '#c9c3ae'); tg.addColorStop(1, '#6a685c'); g.fillStyle = tg; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(60,58,50,0.55)'; g.lineWidth = 3; for (let y = -30; y > -740; y -= 34) { const w = 17 - (-y) * 0.009; g.beginPath(); g.moveTo(-w + sway * (-y) * 0.4, y); g.lineTo(w + sway * (-y) * 0.4, y); g.stroke(); }
+  g.fillStyle = '#5f7a34'; g.beginPath(); g.ellipse(sway * 300, -790, 24, 40, 0, 0, 7); g.fill();
+  const cx = sway * 300, cy = -800; for (let i = 0; i < 9; i++) { const an = -Math.PI / 2 + (i - 4) * 0.36 + Math.sin(t * 1.1 + i) * 0.03, len = 250 - Math.abs(i - 4) * 12, ex = cx + Math.cos(an) * len, ey = cy + Math.sin(an) * len * 0.75 + Math.abs(i - 4) * 18;
+    g.strokeStyle = '#4f6e2c'; g.lineWidth = 6; g.beginPath(); g.moveTo(cx, cy); g.quadraticCurveTo((cx + ex) / 2, Math.min(cy, ey) - 40, ex, ey); g.stroke();
+    for (let j = 1; j < 12; j++) { const u = j / 12, px = lerp(cx, ex, u), py = lerp(cy, ey, u) - Math.sin(Math.PI * u) * 40, ll = 60 * (1 - u * 0.5); for (const sd of [-1, 1]) { g.strokeStyle = j % 2 ? '#6f9a3a' : '#5a8530'; g.lineWidth = 4; g.beginPath(); g.moveTo(px, py); g.lineTo(px + Math.cos(an + sd * 1.25) * ll, py + Math.sin(an + sd * 1.25) * ll * 0.7 + 18); g.stroke(); } } }
+  g.restore(); return [x + cx * s, base + cy * s]; }
+function sun(x, y, k, t) { if (k <= 0) return; g.save(); g.globalAlpha *= k; const sg = g.createRadialGradient(x, y, 10, x, y, 170); sg.addColorStop(0, 'rgba(255,220,140,0.5)'); sg.addColorStop(1, 'rgba(255,200,120,0)'); g.fillStyle = sg; g.fillRect(x - 170, y - 170, 340, 340);
+  g.strokeStyle = '#ffc861'; g.lineWidth = 8; g.lineCap = 'round'; for (let i = 0; i < 10; i++) { const an = i / 10 * 6.283 + t * 0.4; g.beginPath(); g.moveTo(x + Math.cos(an) * 74, y + Math.sin(an) * 74); g.lineTo(x + Math.cos(an) * 104, y + Math.sin(an) * 104); g.stroke(); }
+  g.beginPath(); g.arc(x, y, 58, 0, 7); g.fillStyle = '#ffd166'; g.fill(); g.restore(); }
+function steam(x, y, k, n = 8, w = 160, seed = 5) { if (k <= 0 || k >= 1) return; const R = rng(seed); g.save(); for (let i = 0; i < n; i++) { const ox = (R() - 0.5) * w, rise = 60 + R() * 160, rad = 14 + R() * 20, e = easeOut(k); g.beginPath(); g.arc(x + ox + Math.sin(i + k * 4) * 12, y - rise * e, rad * (0.6 + e), 0, 7); g.fillStyle = `rgba(240,244,247,${0.55 * (1 - k)})`; g.fill(); } g.restore(); }
+function wisps(x, y, t, a, w = 140) { if (a <= 0) return; g.save(); for (let i = 0; i < 5; i++) { const ph = (t * 0.6 + i / 5) % 1; g.beginPath(); g.arc(x + (i - 2) * w / 5 + Math.sin(t * 2 + i) * 10, y - ph * 120, 10 + ph * 18, 0, 7); g.fillStyle = `rgba(240,244,247,${0.35 * a * (1 - ph)})`; g.fill(); } g.restore(); }
+const HP = { tw: 440, colX: 190, beamY: -640, dieW: 330, dieH: 46, gap: 40 };
+function handPress(cx, base, s, t, o = {}) { /* gas-heated hand-operated hydraulic plate press: base table, round lower die (plate-shaped well), two columns, top beam with a hand pump lever, upper die heated by a row of blue gas flames, hose from a gas cylinder at the left. o.ram 0 up .. 1 closed; o.heat 0..1; o.lever 0..1; o.load (sheath on lower die) 0..1; o.plate 0..1 (moulded plate in the well); o.cyl show the gas cylinder */
+  const ram = clamp(o.ram ?? 0), heat = clamp(o.heat ?? 0), lt = -70 - 40, dT = lerp(lt - 300, lt - 4, ram), dTop = dT - HP.dieH, mY = dTop - HP.gap - 36;
+  g.save(); g.translate(cx, base); g.scale(s, s); if (o.a != null) g.globalAlpha *= o.a;
+  if (o.cyl !== false) { const X0 = -HP.tw / 2 - 160; g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 20; rr(X0, -260, 110, 260, 40); const cg = g.createLinearGradient(X0, 0, X0 + 110, 0); cg.addColorStop(0, '#e05a3a'); cg.addColorStop(0.45, '#c8442a'); cg.addColorStop(1, '#7a2414'); g.fillStyle = cg; g.fill(); g.restore();
+    steel(X0 + 35, -300, 40, 44, 8); g.strokeStyle = '#2a2f35'; g.lineWidth = 10; g.lineCap = 'round'; g.beginPath(); g.moveTo(X0 + 55, -296); g.bezierCurveTo(X0 + 60, -420, -HP.dieW / 2 - 90, dTop + 40, -HP.dieW / 2 + 30, dTop - 6); g.stroke();
+    textC('GAS', X0 + 55, -150, 34, C.cream, 800); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 40; g.shadowOffsetY = 16; steel(-HP.tw / 2, -70, HP.tw, 70, 8); g.restore();
+  for (const sx of [-1, 1]) { const x = sx * HP.colX, cg = g.createLinearGradient(x - 15, 0, x + 15, 0); cg.addColorStop(0, '#e6ebef'); cg.addColorStop(0.5, '#9ca4ac'); cg.addColorStop(1, '#58606a'); g.fillStyle = cg; g.fillRect(x - 15, HP.beamY, 30, -70 - HP.beamY); }
+  steel(-HP.tw / 2 - 10, HP.beamY, HP.tw + 20, 70, 10); steel(-60, HP.beamY - 100, 120, 104, 12);
+  const la = lerp(-0.35, 0.45, clamp(o.lever ?? 0)); g.save(); g.translate(60, HP.beamY - 60); g.rotate(la); g.strokeStyle = '#c9ced3'; g.lineWidth = 16; g.lineCap = 'round'; g.beginPath(); g.moveTo(0, 0); g.lineTo(300, 0); g.stroke(); rr(250, -16, 90, 32, 16); g.fillStyle = C.warm; g.fill(); g.restore();
+  const rg = g.createLinearGradient(-18, 0, 18, 0); rg.addColorStop(0, '#f3f6f8'); rg.addColorStop(0.5, '#aab2b9'); rg.addColorStop(1, '#69717a'); g.fillStyle = rg; g.fillRect(-18, HP.beamY + 70, 36, mY - (HP.beamY + 70));
+  steel(-HP.dieW / 2 - 20, mY, HP.dieW + 40, 36, 6); steel(-HP.dieW / 2 - 4, mY + 30, 18, HP.gap + 8, 3); steel(HP.dieW / 2 - 14, mY + 30, 18, HP.gap + 8, 3);
+  if (heat > 0) { g.save(); g.globalAlpha *= heat; const hg = g.createRadialGradient(0, dT - HP.dieH / 2, 20, 0, dT - HP.dieH / 2, 300); hg.addColorStop(0, 'rgba(255,140,60,0.5)'); hg.addColorStop(1, 'rgba(255,120,40,0)'); g.fillStyle = hg; g.fillRect(-300, dT - 340, 600, 600); g.restore(); }
+  rr(-HP.dieW / 2, dTop, HP.dieW, HP.dieH, [6, 6, 22, 22]); const dg = g.createLinearGradient(0, dTop, 0, dT); dg.addColorStop(0, mixc('#8a939b', '#ffb36b', heat * 0.6)); dg.addColorStop(1, mixc('#4a525a', '#f46d12', heat)); g.fillStyle = dg; g.fill();
+  g.fillStyle = '#2a3036'; g.fillRect(-HP.dieW / 2 + 16, dTop - 10, HP.dieW - 32, 8);
+  if (heat > 0) { g.save(); g.globalAlpha *= heat; for (let i = 0; i < 9; i++) { const fx = -HP.dieW / 2 + 28 + i * (HP.dieW - 56) / 8, fy = dTop - 10, fh = 24 + Math.sin(t * 19 + i * 1.7) * 6; g.beginPath(); g.moveTo(fx - 9, fy); g.quadraticCurveTo(fx - 7, fy - fh * 0.6, fx, fy - fh); g.quadraticCurveTo(fx + 7, fy - fh * 0.6, fx + 9, fy); g.closePath(); g.fillStyle = 'rgba(95,180,255,0.92)'; g.fill(); g.beginPath(); g.moveTo(fx - 4, fy); g.quadraticCurveTo(fx, fy - fh * 0.7, fx + 4, fy); g.fillStyle = 'rgba(230,245,255,0.95)'; g.fill(); } g.restore(); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.4)'; g.shadowBlur = 14; steel(-HP.dieW / 2 - 24, lt, HP.dieW + 48, 40, 6); g.restore();
+  g.beginPath(); g.ellipse(0, lt + 2, HP.dieW / 2, 26, 0, 0, 7); g.fillStyle = '#20262c'; g.fill(); g.beginPath(); g.ellipse(0, lt + 6, HP.dieW / 2 - 26, 18, 0, 0, 7); g.fillStyle = '#323a42'; g.fill();
+  if (o.plate > 0) plate(0, lt - 4, HP.dieW / 2 - 10, { tilt: 0.86, seed: o.seed || 9, shadow: false, a: o.plate });
+  if (o.load > 0 && ram < 0.98) sheath(0, lt - 20, HP.dieW * 1.3, { ang: -0.06, a: o.load, shadow: false, seed: 27 });
+  g.restore();
+  return { lowerY: base + (lt - 4) * s, dieY: base + dT * s }; }
+function godown(x, base, s, o = {}) { /* wholesale warehouse: curved roof, rolling shutter, sign board */
+  g.save(); g.translate(x, base); g.scale(s, s); if (o.a != null) g.globalAlpha *= o.a;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; g.beginPath(); g.moveTo(-210, 0); g.lineTo(-210, -230); g.quadraticCurveTo(0, -330, 210, -230); g.lineTo(210, 0); g.closePath(); g.fillStyle = '#4a5866'; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(255,255,255,0.12)'; g.lineWidth = 4; for (let i = -180; i <= 180; i += 40) { g.beginPath(); g.moveTo(i, -230 - (1 - (i / 210) ** 2) * 100 * 0.95 + 10); g.lineTo(i, 0); g.stroke(); }
+  rr(-150, -270, 300, 56, 10); g.fillStyle = '#1f2b36'; g.fill(); textC(o.sign || 'WHOLESALE', 0, -241, 36, C.cream, 800);
+  const sh = clamp(o.open ?? 0.6); rr(-120, -190, 240, 190, 6); g.fillStyle = '#121820'; g.fill();
+  g.save(); rr(-120, -190, 240, 190, 6); g.clip(); g.fillStyle = '#7c8995'; g.fillRect(-120, -190, 240, 190 * (1 - sh)); g.strokeStyle = 'rgba(0,0,0,0.25)'; g.lineWidth = 3; for (let y = -190 + 14; y < -190 + 190 * (1 - sh); y += 16) { g.beginPath(); g.moveTo(-120, y); g.lineTo(120, y); g.stroke(); } g.restore();
+  g.restore(); }
+function sumBar(x, w, bot, val, px, rise, col) { const hh = val * px * rise; if (hh <= 0) return; g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(x, bot - hh, w, hh, 10); g.fillStyle = col; g.fill(); g.restore(); }
+function card(x, y, k, w, h, l1, l2, s1 = 56, s2 = 30, l3 = null) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-w / 2, -h / 2, w, h, 26); g.fillStyle = C.cream; g.fill(); g.restore();
+  if (l3) { textC(l1, 0, -h / 2 + 40, s2, C.green, 800); textC(l2, 0, 4, s1, C.ink, 800); textC(l3, 0, h / 2 - 38, s2 - 2, C.ink, 700); } else { textC(l1, 0, -20, s1, C.ink, 800); textC(l2, 0, 38, s2, C.green, 800); } g.restore(); }
+function source(s, y, a) { textC(s, 540, y, 28, `rgba(254,247,238,${0.8 * a})`, 700); }
+function bob(t, t0) { const dt = t - t0; return dt > 0 ? -16 * Math.abs(Math.sin(Math.min(Math.PI, dt * 10))) * Math.exp(-dt * 5) : 0; }
+
+// ---------- frame-zero worlds (two visually distinct candidates; the winner is HERO_PICK) ----------
+const HZ = { slam: 0.3 };
+function heroA(t) { /* CANDIDATE A (dark stage, heat on): a gas-heated press die glowing over a pale palm leaf sheath; it slams shut in steam, lifts, and a round leaf plate pops forward */
+  const sh = t > HZ.slam && t < HZ.slam + 0.2 ? Math.sin((t - HZ.slam) * 90) * 8 * (1 - (t - HZ.slam) / 0.2) : 0;
+  g.save(); g.translate(sh, 0); vignette(540, 1250); halo(540, 1250, 760, 0.42);
+  const ram = t < HZ.slam ? lerp(0.25, 1, Math.pow(prog(t, 0, HZ.slam), 2)) : t < 0.62 ? 1 : 1 - ease(prog(t, 0.62, 0.95)), pop = prog(t, 1.0, 1.4), cx = 540, base = 1700, s = 1.2;
+  const P = handPress(cx, base, s, t, { ram, heat: 1, lever: ram, load: t < HZ.slam ? 1 : 0, plate: t >= HZ.slam && pop <= 0 ? 1 : 0, cyl: false });
+  steam(cx, P.lowerY - 40, prog(t, HZ.slam, HZ.slam + 0.9), 12, 360, 4); wisps(cx, P.dieY - 120, t, 1 - prog(t, 0.2, 0.4));
+  if (pop > 0) { const k = easeOut(pop), [x, y] = fly(cx, P.lowerY, 540, 1180, k, 160); plate(x, y + bob(t, 1.4), lerp((HP.dieW / 2 - 10) * s, 300, k), { tilt: lerp(0.86, 0.35, k), seed: 9, glow: prog(t, 1.4, 1.55) * (1 - prog(t, 1.75, 1.95)) }); }
+  g.restore(); }
+function heroB(t) { /* CANDIDATE B (bold orange-disc macro): a big fallen palm leaf sheath with a dashed plate circle marked on it; the circle is pressed out, the round plate lifts free and lands on a stack of plates */
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 70; const dg = g.createRadialGradient(470, 1120, 60, 540, 1220, 480); dg.addColorStop(0, '#ff9a4d'); dg.addColorStop(0.7, '#f46d12'); dg.addColorStop(1, '#d8550a'); g.beginPath(); g.arc(540, 1220, 480, 0, 7); g.fillStyle = dg; g.fill(); g.restore();
+  const SX = 545, SY = 1215, SA = -0.42, L = 900, HX = -L * 0.12, HY = 0, HR = 150, cut = prog(t, 0.32, 0.5), lift = ease(prog(t, 0.45, 0.95)), away = ease(prog(t, 0.95, 1.35)), land = prog(t, 1.25, 1.55);
+  const hx = SX + Math.cos(SA) * HX - Math.sin(SA) * HY, hy = SY + Math.sin(SA) * HX + Math.cos(SA) * HY, base = 1500;
+  if (away < 1) sheath(SX + away * 520, SY + away * 140, L, { ang: SA + away * 0.3, a: 1 - away, hole: cut >= 1 ? [HX, HY, HR, 1] : null, seed: 5 });
+  if (cut < 1) { g.save(); g.translate(hx, hy); g.rotate(SA); g.setLineDash([34, 20]); g.lineDashOffset = -t * 60; g.lineWidth = 14; g.strokeStyle = '#1d130e'; g.beginPath(); g.arc(0, 0, HR, 0, 7); g.stroke(); g.setLineDash([]); if (cut > 0) { g.strokeStyle = C.cream; g.lineWidth = 12; g.beginPath(); g.arc(0, 0, HR, -Math.PI / 2, -Math.PI / 2 + cut * 6.283); g.stroke(); } g.restore(); }
+  const stackN = 5, sr = 290; if (land > 0 || lift > 0) { g.save(); g.globalAlpha *= clamp(away * 1.5); plateStack(540, base, sr, stackN, { seed: 60 }); g.restore(); }
+  if (cut >= 1) { const top = base - sr * 0.38 - (stackN) * sr * 0.07, x = land > 0 ? 540 : lerp(hx, 540, lift), y = land > 0 ? lerp(lerp(hy, 980, 1), top, land * land) + (land >= 1 ? bob(t, 1.55) : 0) : lerp(hy, 980, lift), r = land > 0 ? lerp(300, sr, land) : lerp(HR, 300, lift), tl = land > 0 ? lerp(0.25, 0.62, land) : lerp(0, 0.25, lift);
+    plate(x, y, r, { tilt: tl, seed: 7, ang: land > 0 ? 0 : SA * (1 - lift), glow: prog(t, 1.55, 1.65) * (1 - prog(t, 1.8, 2.0)) }); }
+  burst(hx, hy, prog(t, 0.48, 0.85), HR * 0.7); burst(540, base - 200, prog(t, 1.55, 1.95), 90);
+  g.restore(); }
+const HEROES = { A: heroA, B: heroB }; let HERO_PICK = 'B';
+function hero(t) { (HEROES[window.__heroPick || HERO_PICK])(t); }
+
+// ---------- scenes ----------
+function sHook(t, a) { g.save(); g.globalAlpha = a; hero(t); g.restore(); } // 0 - 2.87: thumbnail promise paid off (see HERO_PICK)
+function sSource(t, a) { // 2.87 - 7.92: areca palms shed their leaf sheaths; growers sell them for about ₹1.20 each (Chinnappa et al. 2020, Table 3: 'price per sheath' ₹1.2; 640 palms and 6,400 sheaths per acre a year)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const pk = easeOut(prog(t, 2.9, 3.25)); g.save(); g.globalAlpha *= pk; g.translate(0, 80 * (1 - pk));
+  palm(170, 1720, 1.0, t, { ph: 1 }); const crown = palm(520, 1720, 1.12, t, { ph: 0 }); palm(900, 1720, 0.92, t, { ph: 2 }); g.restore();
+  label('ARECA PALMS', 340, 1180, prog(t, 3.2, 3.4) * (1 - prog(t, 4.2, 4.35)), { size: 36, warm: t > 3.2 && t < 4.1 });
+  const T0 = 3.8, f = prog(t, T0, T0 + 0.75), gx = 470, gy = 1610; if (t >= T0) { const k = f * f, x = lerp(crown[0] + 30, gx, f) + Math.sin(f * 9) * 60 * (1 - f), y = lerp(crown[1] + 60, gy, k), ang = lerp(-1.3, -0.12, f) + Math.sin(f * 11) * 0.3 * (1 - f); sheath(x, y + (f >= 1 ? bob(t, T0 + 0.75) * 0.5 : 0), lerp(300, 420, f), { ang, seed: 31 }); }
+  label('LEAF SHEATH', 760, 1450, prog(t, 4.4, 4.58) * (1 - prog(t, 5.15, 5.3)), { size: 36, warm: t > 4.4 && t < 5.1, to: [560, 1600] });
+  const BX = 790, BB = 1715; for (let i = 0; i < 6; i++) { const t0 = 5.2 + i * 0.1, k = prog(t, t0, t0 + 0.35); if (k <= 0) continue; const [x, y] = fly(i % 2 ? 1100 : -60, 1300 + i * 30, BX, BB - 40 - i * 22, easeOut(k), 120); sheath(x, y, 330, { ang: -0.05 + (i % 3 - 1) * 0.04, seed: 50 + i, shadow: i === 0 }); }
+  if (t > 5.75) { g.save(); g.globalAlpha *= prog(t, 5.75, 5.9); g.strokeStyle = '#5a3a1a'; g.lineWidth = 7; for (const dx of [-60, 60]) { g.beginPath(); g.moveTo(BX + dx, BB - 180); g.lineTo(BX + dx, BB - 20); g.stroke(); } g.restore(); }
+  label('FARMERS SELL', BX, 1430, prog(t, 5.35, 5.55), { size: 34, warm: t > 5.35 && t < 6.2 });
+  const tk = back(prog(t, 6.3, 6.6)); if (tk > 0) { g.save(); g.translate(BX, 1290); g.scale(tk, tk); priceTag(0, 0, 'PER SHEATH', '₹1.20', 1, Math.sin(t * 3) * 0.04); g.restore(); }
+  source('Chinnappa et al. · Indian J. Agri. Economics, 2020', 1790, prog(t, 6.6, 6.85));
+  g.restore(); }
+function sPrep(t, a) { // 7.92 - 10.88: women wash, dry and grade the sheaths (Chinnappa et al. 2020: cleaning, washing, drying, grading, packing and labelling done mostly by women)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const TX = 290, TY = 1150, tk = easeOut(prog(t, 7.95, 8.3)), dip = prog(t, 8.4, 8.75), out = prog(t, 8.85, 9.1);
+  if (tk > 0) { g.save(); g.translate(TX, TY); g.scale(0.95 * tk, 0.95 * tk); g.translate(-TX, -TY); washTub(TX, TY, 1, t, () => { if (dip > 0 && t < 8.93) sheath(TX, TY + 10, 330, { ang: 0.1, dry: 0, seed: 61, shadow: false }); }); g.restore(); }
+  label('WASH', TX, 930, prog(t, 8.4, 8.58) * (1 - prog(t, 9.0, 9.1)), { size: 38, warm: t > 8.4 && t < 9.0 });
+  if (dip <= 0 && t > 8.1) sheath(TX + 40, lerp(860, TY - 30, ease(prog(t, 8.1, 8.4))), 330, { ang: 0.1, dry: 0, seed: 61 });
+  const MX = 770, MY = 1190; sun(880, 700 + 0 * t, easeOut(prog(t, 8.9, 9.2)), t);
+  const mk = easeOut(prog(t, 8.6, 8.9)); if (mk > 0) { g.save(); g.globalAlpha *= mk; g.beginPath(); g.ellipse(MX, MY + 60, 250, 52, 0, 0, 7); g.fillStyle = 'rgba(200,170,120,0.22)'; g.fill(); g.restore(); }
+  const dry = prog(t, 9.1, 9.7);
+  if (out > 0) { const grade = prog(t, 9.5, 10.4); for (let i = 0; i < 3; i++) { const sx = MX + (i - 1) * 150, sy = MY + (i % 2) * 18; const k = easeOut(prog(t, 8.85 + i * 0.08, 9.15 + i * 0.08)); if (k <= 0) continue;
+      const [x0, y0] = i === 1 ? fly(TX, TY - 20, sx, sy, k, 160) : [sx, lerp(760, sy, k)]; const gt = prog(t, 9.6 + i * 0.12, 9.95 + i * 0.12); if (gt <= 0) sheath(x0, y0, 310, { ang: -1.3 + i * 0.05, dry, seed: 70 + i }); } }
+  label('SUN-DRY', MX, 930, prog(t, 9.04, 9.2) * (1 - prog(t, 9.5, 9.6)), { size: 38, warm: t > 9.04 && t < 9.6 });
+  const PILES = [['SMALL', 270, 0.72], ['MEDIUM', 540, 0.86], ['LARGE', 810, 1.0]];
+  PILES.forEach(([n, px, sc], i) => { const pk = back(prog(t, 9.45 + i * 0.06, 9.75 + i * 0.06)); if (pk <= 0) return; const base = 1690;
+    for (let j = 0; j < 3; j++) { const t0 = 9.6 + i * 0.12 + (j === 0 ? 0 : 0.2 + j * 0.15), k = prog(t, t0, t0 + 0.35); if (k <= 0) continue; const ty = base - 30 - j * 22, [sx, sy] = j === 0 ? [MX + (i - 1) * 150, MY] : [i % 2 ? 1150 : -120, 1500]; const [x, y] = fly(sx, sy, px, ty, easeOut(k), 120);
+      sheath(x, y, lerp(310, 300 * sc, k), { ang: lerp(-1.2, -0.04 + (j - 1) * 0.04, k), dry: 1, seed: 80 + i * 3 + j, shadow: j === 0 }); }
+    g.save(); g.translate(px, 1748); g.scale(pk, pk); textC(n, 0, 0, 36, C.cream, 800); g.restore(); });
+  label('GRADE BY SIZE', 540, 1470, prog(t, 9.55, 9.72), { size: 38, warm: t > 9.55 && t < 10.5 });
+  g.restore(); }
+function sPress(t, a) { // 10.88 - 13.65: a gas-heated hand-operated hydraulic press moulds each plate (Chinnappa et al. 2020: small units run hand-operated hydraulic machines heated with gas cylinders; men do the pressing)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const PX = 470, PB = 1700, PS = 1.0, pk = easeOut(prog(t, 10.9, 11.2)), heat = prog(t, 11.25, 11.6), press = 12.15;
+  const pumps = prog(t, 11.85, press), lever = t < 11.85 ? 0 : t < press ? Math.abs(Math.sin(pumps * Math.PI * 2)) : t < 12.75 ? 1 - prog(t, 12.55, 12.75) : 0;
+  const ram = t < 11.85 ? 0 : t < press ? pumps * 0.3 : t < press + 0.12 ? lerp(0.3, 1, prog(t, press, press + 0.12)) : t < 12.55 ? 1 : 1 - ease(prog(t, 12.55, 12.8));
+  const done = t >= press + 0.1, popK = prog(t, 12.85, 13.2);
+  const sh = t > press + 0.1 && t < press + 0.28 ? Math.sin((t - press) * 90) * 6 * (1 - (t - press - 0.1) / 0.18) : 0;
+  g.save(); g.translate(sh, 0); g.translate(PX, PB); g.scale(pk, pk); g.translate(-PX, -PB);
+  const P = handPress(PX, PB, PS, t, { ram, heat, lever, load: done ? 0 : t >= 11.35 ? 1 : 0, plate: done && popK <= 0 ? 1 : 0 }); g.restore();
+  if (t < 11.35 && t > 10.95) { const k = ease(prog(t, 10.95, 11.35)); sheath(lerp(-80, PX, k), lerp(1300, P.lowerY - 20, k), HP.dieW * 1.3, { ang: lerp(-0.6, -0.06, k), seed: 27 }); }
+  steam(PX, P.lowerY - 30, prog(t, press + 0.1, press + 1.0), 12, 320, 6); wisps(PX, P.dieY - 110, t, heat * (1 - prog(t, press, press + 0.2)));
+  label('GAS-HEATED', PX, 760, prog(t, 11.3, 11.48) * (1 - prog(t, 11.8, 11.9)), { size: 38, warm: true });
+  label('HAND PRESS', PX, 760, prog(t, 11.9, 12.05) * (1 - prog(t, 12.75, 12.85)), { size: 38, warm: true });
+  const SX = 860, SB = 1720; const sk = easeOut(prog(t, 12.6, 12.9)); let topY = SB; if (sk > 0) { g.save(); g.globalAlpha *= sk; topY = plateStack(SX, SB, 150, 6 + (popK >= 1 ? 1 : 0), { seed: 90 }); g.restore(); }
+  if (popK > 0 && popK < 1) { const k = easeOut(popK), [x, y] = fly(PX, P.lowerY - 4, SX, topY - 8, k, 200); plate(x, y, lerp(HP.dieW / 2 - 10, 150, k), { tilt: lerp(0.86, 0.62, k), seed: 9 }); }
+  label('MOULDED PLATE', SX, 1400, prog(t, 13.0, 13.15), { size: 36, warm: t > 13.0 && t < 13.6, to: [SX, topY - 30] });
+  g.restore(); }
+function sBuyer(t, a) { // 13.65 - 16.79: wholesalers buy the plates and retailers (shops) resell them (Chinnappa et al. 2020, Table 11: value chain farmers -> manufacturers -> wholesalers -> retailers)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const CH = [['FARMER', 13.7], ['MAKER', 13.78], ['WHOLESALER', 13.9], ['SHOP', 15.5]]; let cx = 108; g.font = '700 30px "Baloo 2"'; const widths = CH.map(([n]) => g.measureText(n).width + 36), gap = 40, total = widths.reduce((s, w) => s + w, 0) + gap * 3; cx = 540 - total / 2;
+  CH.forEach(([n, t0], i) => { const w = widths[i], x = cx + w / 2, k = prog(t, t0, t0 + 0.2); label(n, x, 690, k, { size: 30, warm: (i === 2 && t > 13.9 && t < 15.4) || (i === 3 && t > 15.5) }); if (i < 3) { const ak = prog(t, CH[i + 1][1], CH[i + 1][1] + 0.2); if (ak > 0) { g.save(); g.globalAlpha *= ak; g.fillStyle = C.cream; const ax = cx + w + gap / 2; g.beginPath(); g.moveTo(ax - 8, 680); g.lineTo(ax + 8, 690); g.lineTo(ax - 8, 700); g.closePath(); g.fill(); g.restore(); } } cx += w + gap; });
+  const MX = 240, MB = 1320, BP = [[MX, MB - 118], [MX - 89, MB], [MX + 89, MB]], mk = easeOut(prog(t, 13.68, 13.95)); if (mk > 0) { g.save(); g.globalAlpha *= mk; for (const i of [1, 2, 0]) if (t < 14.45 + i * 0.12) bundle(BP[i][0], BP[i][1], 0.78); g.restore(); textC('MAKER', MX, MB + 50, 32, `rgba(254,247,238,${0.85 * mk})`, 800); }
+  const WX = 700, WB = 1230, wk = back(prog(t, 13.85, 14.15)); if (wk > 0) { g.save(); g.translate(WX, WB); g.scale(wk, wk); godown(0, 0, 0.95, { open: 0.55 }); g.restore(); }
+  for (let i = 0; i < 3; i++) { const t0 = 14.45 + i * 0.12, k = prog(t, t0, t0 + 0.45); if (k <= 0 || k >= 1) continue; const [x, y] = fly(BP[i][0], BP[i][1] - 40, WX, WB - 80, easeOut(k), 160); bundle(x, y, lerp(0.78, 0.4, k)); }
+  if (t > 14.95) { g.save(); g.globalAlpha *= prog(t, 14.95, 15.1); for (let i = 0; i < 3; i++) if (t < 15.85 + i * 0.12) bundle(WX - 66 + i * 66, WB - 4, 0.36); g.restore(); }
+  const SHOPS = [[300, 1760, 15.5], [790, 1760, 15.6]]; SHOPS.forEach(([x, y, ts], i) => { const k = back(prog(t, ts, ts + 0.3)); if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); shopFront(0, 0, 0.78, { sign: 'SHOP', col: i ? '#3a4f43' : '#34475a' }); g.restore();
+    const sold = prog(t, 16.0 + i * 0.15, 16.15 + i * 0.15); if (sold > 0) { for (let j = 0; j < 3; j++) plate(x - 75 + j * 34, y - 95 - j * 4, 34, { tilt: 0.2, seed: 120 + j + i * 3, a: sold }); } });
+  for (let i = 0; i < 3; i++) { const t0 = 15.85 + i * 0.12, k = prog(t, t0, t0 + 0.4); if (k <= 0 || k >= 1) continue; const [tx, ty] = i < 2 ? [300, 1660] : [790, 1660], [x, y] = fly(WX - 66 + i * 66, WB - 40, tx, ty, easeOut(k), 140); bundle(x, y, 0.4); }
+  const cheer = t > 16.1; mascot(965, 1480, 0.55, { armL: cheer ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.9, 60], armR: cheer ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [-0.4, 80], look: cheer ? [-0.3, -0.8] : [-0.9, -0.2], lid: cheer ? -0.9 : -0.5, hop: cheer ? Math.max(0, Math.sin((t - 16.1) * 9)) * 10 : 0 });
+  source('Value chain: Chinnappa et al. 2020, Table 11', 1800, prog(t, 14.6, 14.85));
+  g.restore(); }
+function sMoney(t, a) { // 16.79 - 27.0: a surveyed small unit (2,000 sheaths a day, hand-operated hydraulics, gas fuel) in Shivamogga district, Karnataka; one year, Chinnappa et al. 2020 Table 7: total returns ₹30,85,710; total cost ₹24,31,531 (sheaths ₹12,40,999 + labour ₹6,57,000 + gas, packing, interest, depreciation and other ₹5,33,532); net returns ₹6,54,179 (21.2 % of sales)
+  g.save(); g.globalAlpha = a; spot(560, 1250, 860);
+  card(540, 700, back(prog(t, 17.0, 17.3)), 780, 200, 'INDIAN J. OF AGRI. ECONOMICS · 2020', 'SMALL UNIT · KARNATAKA', 54, 28, 'survey · 2,000 sheaths a day · one year');
+  const px = 23.6, bot = 1700, SXb = 150, CXb = 390, BW = 170, sales = 30.86, mat = 12.41, wag = 6.57, oth = 5.34, cost = mat + wag + oth, sTop = bot - sales * px, cTop = bot - cost * px;
+  const PL = 800, PB = 1700, sold = (i) => 18.75 + i * 0.1, pk = easeOut(prog(t, 17.3, 17.6));
+  if (pk > 0) { g.save(); g.globalAlpha *= pk; for (let i = 0; i < 9; i++) if (t < sold(8 - i)) { const c = i % 3, r = Math.floor(i / 3); bundle(PL + (c - 1) * 150, PB - r * 110, 0.6); } g.restore(); }
+  for (let i = 0; i < 9; i++) { const k = prog(t, sold(8 - i), sold(8 - i) + 0.38); if (k <= 0 || k >= 1) continue; const c = i % 3, r = Math.floor(i / 3), [x, y] = fly(PL + (c - 1) * 150, PB - r * 110 - 40, SXb + BW / 2, bot - sales * px * clamp(prog(t, 18.75, 19.9)), easeOut(k), 140); bundle(x, y, lerp(0.6, 0.32, k), { a: 1 - k * 0.3 }); }
+  const sr = easeOut(prog(t, 18.75, 19.95)); sumBar(SXb, BW, bot, sales, px, sr, C.cream);
+  const vk = back(prog(t, 20.2, 20.45)); if (vk > 0) { g.save(); g.translate(SXb + BW / 2, sTop - 50); g.scale(vk, vk); textC('₹30.9 L', 0, 0, 50, C.cream, 800); g.restore(); }
+  textC('SALES', SXb + BW / 2, bot + 40, 32, `rgba(254,247,238,${0.85 * prog(t, 18.8, 19.1)})`, 800);
+  pill('PER YEAR', 700, 1180, prog(t, 20.95, 21.15) * (1 - prog(t, 21.65, 21.8)), 40);
+  const SEG = [[mat, '#6b737b', 21.9, 22.4, 'LEAF SHEATHS ₹12.4 L', 1540], [wag, '#868e96', 22.45, 22.9, 'WAGES ₹6.6 L', 1330], [oth, '#a3aab1', 22.95, 23.4, 'GAS, PACKING & MORE ₹5.3 L', 1150]]; let acc = 0;
+  SEG.forEach(([v, col, t0, t1, lab, ly], i) => { const k = easeOut(prog(t, t0, t1)); if (k > 0) { g.save(); if (i === 0) { g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; } rr(CXb, bot - (acc + v * k) * px, BW, v * k * px, i === 0 ? [0, 0, 10, 10] : i === 2 ? [10, 10, 0, 0] : 0); g.fillStyle = col; g.fill(); g.restore(); if (i > 0) { g.strokeStyle = 'rgba(0,0,0,0.3)'; g.lineWidth = 2; g.beginPath(); g.moveTo(CXb, bot - acc * px); g.lineTo(CXb + BW, bot - acc * px); g.stroke(); } }
+    label(lab, 800, ly, prog(t, t0 + 0.1, t0 + 0.28), { size: 30, warm: t > t0 + 0.1 && t < t1 + 0.2, to: [CXb + BW - 6, bot - (acc + v / 2) * px] }); acc += v; });
+  textC('COSTS', CXb + BW / 2, bot + 40, 32, `rgba(254,247,238,${0.85 * prog(t, 21.9, 22.2)})`, 800);
+  const ck = back(prog(t, 23.45, 23.7)); if (ck > 0) { g.save(); g.translate(CXb + BW / 2, cTop + 36); g.scale(ck, ck); textC('₹24.3 L', 0, 0, 42, C.ink, 800); g.restore(); }
+  const gk = prog(t, 24.2, 24.6); if (gk > 0) { g.save(); g.setLineDash([12, 8]); g.strokeStyle = `rgba(244,109,18,${gk})`; g.lineWidth = 4; g.beginPath(); g.moveTo(SXb + BW, sTop); g.lineTo(SXb + BW + (CXb + BW + 40 - SXb - BW) * gk, sTop); g.stroke(); g.restore();
+    g.save(); g.globalAlpha *= gk; rr(CXb, sTop, BW, cTop - sTop - 4, 4); g.fillStyle = C.warm; g.fill(); g.restore(); }
+  const pp = back(prog(t, 25.35, 25.65)); if (pp > 0) { g.save(); g.translate(820, 930); g.scale(pp, pp); rr(-215, -48, 430, 96, 48); g.fillStyle = C.warm; g.fill(); textC('PROFIT ≈ ₹6.5 L', 0, 4, 48, '#1d130e', 800); g.restore();
+    g.save(); g.globalAlpha *= clamp(pp); g.strokeStyle = C.warm; g.lineWidth = 4; g.beginPath(); g.moveTo(640, 966); g.lineTo(CXb + BW + 6, (sTop + cTop) / 2); g.stroke(); g.restore(); }
+  textC('about 21% of sales · one year', 820, 1020, 30, `rgba(254,247,238,${0.9 * prog(t, 25.9, 26.15)})`, 800);
+  g.restore(); }
+// ---------- thumbnail (separate vertical image = the frame-zero composition + a short hook sized for a 160 px-wide feed tile) ----------
+window.__thumbFor = (v) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent'; g.filter = 'none'; pointCloud(0, 1); HEROES[v](0);
+  g.save(); const tg = g.createLinearGradient(0, 140, 0, 660); tg.addColorStop(0, 'rgba(7,9,11,0.88)'); tg.addColorStop(1, 'rgba(7,9,11,0)'); g.fillStyle = tg; g.fillRect(0, 140, W, 520); g.restore();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.75)'; g.shadowBlur = 26; g.shadowOffsetY = 6; fitC('PALM LEAF', 540, 300, 168, C.cream); fitC('PLATES?', 540, 486, 210, C.warm); g.restore();
+};
+window.renderThumb = () => window.__thumbFor(HERO_PICK);
+function sCTA(t, a) { // 27.0 - 30: accepted English CTA card
+  g.save(); g.globalAlpha = a;
+  const k = back(prog(t, 27.05, 27.5));
+  g.save(); g.translate(540, 900); g.scale(k, k); g.shadowColor = 'rgba(244,109,18,0.45)'; g.shadowBlur = 60; rr(-130, -130, 260, 260, 56); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent';
+  g.save(); rr(-120, -120, 240, 240, 50); g.clip(); g.drawImage(icon, -120, -120, 240, 240); g.restore(); g.restore();
+  textC('WastePaisa', 540, 1110, 80, C.cream, 800);
+  textC('Put your scrap to use', 540, 1190, 46, C.warm, 700);
+  mascot(895, 1465, 0.85, { armL: [-1.15 + Math.sin(t * 6) * 0.22, 95], armR: [1.2, 65], look: [-0.5, -0.3], lid: -0.5, hop: Math.max(0, Math.sin((t - 27) * 5)) * 8 * (t > 27 && t < 28.3 ? 1 : 0) });
+  g.restore();
+}
+const SCENES = [[sHook, 0, 2.87], [sSource, 2.87, 7.92], [sPrep, 7.92, 10.88], [sPress, 10.88, 13.65], [sBuyer, 13.65, 16.79], [sMoney, 16.79, 27.0], [sCTA, 27.0, 30.1]];
+const XF = 0.35; // dissolve plus a depth push between scenes (incoming grows from 94 %, outgoing grows past 100 %), camera travel carries the move
+
+// ---------- captions (English): centred at x 500 so ink stays inside x 100-900 (clear of the right-side action rail), y ~350-520, max 2 lines ----------
+// A group is 'text' (onset by character share) or ['text', onset-in-seconds-from-line-start] taken from English ASR word times.
+const GROUPS = {
+  L1: ['Can a fallen [palm leaf]|become a [plate that sells?]'],
+  L2: ['[Areca palms] drop|[leaf sheaths,]', ['and farmers sell them|for [₹1.20 each.]', 2.13]],
+  L3: ['Workers [wash,] [dry]|and [grade] them by size,'],
+  L4: ['then a [gas-heated hand press]|moulds each [plate.]'],
+  L5: ['[Wholesalers]|buy the plates,', ['and [shops]|[resell] them.', 1.53]],
+  L6: ['A [small unit]|in [Karnataka]', ['sold [₹30.9 lakh]|a year.', 1.80]],
+  L7: ['[Costs] took|[₹24.3 lakh,]', ['so about [₹6.5 lakh]|was [profit.]', 2.37]],
+  L8: ['Join [WastePaisa]|and put your scrap to use.'],
+};
+const plain = (s) => s.replace(/[\[\]|]/g, ' ').replace(/\s+/g, ' ').trim();
+const CAPS = [];
+timing.lines.forEach((L) => { const gs = GROUPS[L.id].map((e) => (Array.isArray(e) ? e : [e, null])), tot = gs.reduce((a, [s]) => a + plain(s).length, 0); let acc = 0;
+  gs.forEach(([s, at], gi) => { const a = gi === 0 ? L.start - 0.1 : at != null ? L.start + at - 0.06 : L.start + L.duration * (acc / tot) - 0.06; acc += plain(s).length; CAPS.push({ id: `${L.id}.${gi}`, text: s, a, L }); }); });
+CAPS.forEach((c, i) => { const n = CAPS[i + 1]; c.b = n ? (n.L.id === c.L.id ? n.a : Math.min(n.a - 0.08, c.L.end + 0.9)) : 29.85; });
+CAPS[0].a = -0.2; // english-15..18: the hook words are fully visible at frame 0
+function caption(c, t) {
+  const big = c.L.id === 'L1', CX = 500, lines = c.text.split('|'); let fs = big ? 86 : 62; g.font = `800 ${fs}px "Baloo 2"`; const w0 = Math.max(...lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')).width)); if (w0 > 790) { fs = Math.floor(fs * 790 / w0); g.font = `800 ${fs}px "Baloo 2"`; } /* english-27: auto-shrink keeps ink inside x 100-900 */
+  const lh = Math.round((big ? 94 : 70) * fs / (big ? 86 : 62)), ms = lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')));
+  const asc = Math.max(...ms.map((m) => m.actualBoundingBoxAscent)), desc = Math.max(...ms.map((m) => m.actualBoundingBoxDescent));
+  const inkH = asc + desc + (lines.length - 1) * lh, top = 375 - inkH / 2, wMax = Math.max(...ms.map((m) => m.width));
+  const a = Math.min(clamp((t - c.a) / 0.12), clamp((c.b - t) / 0.1));
+  g.save(); g.globalAlpha = a; rr(CX - wMax / 2 - 30, top - 20, wMax + 60, inkH + 40, 26); g.fillStyle = C.panel; g.fill();
+  lines.forEach((l, i) => { const parts = l.split(/(\[[^\]]+\])/).filter(Boolean); let x = CX - ms[i].width / 2; const y = top + asc + i * lh; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    for (const p of parts) { const hl = p.startsWith('['); const s = p.replace(/[\[\]]/g, ''); g.fillStyle = hl ? C.warm : C.cream; g.fillText(s, x, y); x += g.measureText(s).width; } });
+  g.restore();
+  return { id: c.id, inkTop: +top.toFixed(1), inkBottom: +(top + inkH).toFixed(1), x0: +(CX - wMax / 2).toFixed(1), x1: +(CX + wMax / 2).toFixed(1), lines: lines.length };
+}
+
+window.renderAt = (t) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent';
+  const dim = t < 26.9 ? 1 : lerp(1, 0.5, prog(t, 26.9, 27.6));
+  pointCloud(t, dim);
+  const active = [];
+  for (const [f, a, b] of SCENES) { const fadeIn = a === 0 ? 1 : clamp((t - a) / XF), fadeOut = clamp((b + XF - t) / XF); const al = Math.min(fadeIn, fadeOut); if (t >= a - 0.001 && t < b + XF && al > 0) { const sc = fadeIn < 1 ? lerp(0.94, 1, ease(fadeIn)) : fadeOut < 1 ? lerp(1.06, 1, ease(fadeOut)) : 1; g.save(); g.translate(540, 1100); g.scale(sc, sc); g.translate(-540, -1100); f(t, al); g.restore(); active.push(f.name); } }
+  let cap = null; for (const c of CAPS) if (t >= c.a && t < c.b) cap = caption(c, t);
+  return { cap, scenes: active };
+};
+window.__ready = true;
+</script></body></html>

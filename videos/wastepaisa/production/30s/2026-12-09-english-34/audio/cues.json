@@ -1,0 +1,49 @@
+{
+ "sfx_cues": [
+  [
+   1.55,
+   "plate lands on the stack (short and low: it lands inside line 1 on \"plate\"; checked with ASR on the export)"
+  ],
+  [
+   2.75,
+   "to the areca palms (after \"sells?\", before \"Areca\")"
+  ],
+  [
+   7.8,
+   "to washing and drying (between lines)"
+  ],
+  [
+   10.76,
+   "press scene lands (between lines)"
+  ],
+  [
+   13.52,
+   "to the buyer chain (between lines)"
+  ],
+  [
+   16.68,
+   "survey card scene (between lines)"
+  ],
+  [
+   21.5,
+   "cost bar starts (between lines)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-16.89",
+  "input_tp": "-3.08",
+  "input_lra": "3.90",
+  "input_thresh": "-27.42",
+  "output_i": "-14.52",
+  "output_tp": "-1.50",
+  "output_lra": "2.70",
+  "output_thresh": "-24.97",
+  "normalization_type": "dynamic",
+  "target_offset": "-0.48"
+ }
+}
