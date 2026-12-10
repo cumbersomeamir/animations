@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        2.54
+      ],
+      "script": "Why would a brewery publish a book of records?",
+      "heard": "Why would a brewery publish a book of records?",
+      "words": "9/9"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        2.5,
+        7.04
+      ],
+      "script": "Guinness's managing director argued about Europe's fastest game bird.",
+      "heard": "Guinness's managing director argued about Europe's fastest game bird.",
+      "words": "9/9"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7,
+        9.06
+      ],
+      "script": "No reference book had the answer.",
+      "heard": "No reference book had the answer.",
+      "words": "6/6"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        9,
+        14.54
+      ],
+      "script": "In 1954, he had a promotion idea: a book to settle pub arguments.",
+      "heard": "In 1954, he had a promotion idea, a book to settle pub arguments.",
+      "words": "12/12"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        14.5,
+        18.35
+      ],
+      "script": "Fact-finding twins Norris and Ross McWhirter compiled it.",
+      "heard": "Fact-finding twins Norris and Ross McWhorter compiled it.",
+      "words": "8/9"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        18.3,
+        23.04
+      ],
+      "script": "By 1974, it had sold nearly 24 million copies.",
+      "heard": "By 1974, it had sold nearly 24 million copies.",
+      "words": "7/7"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        23,
+        26.68
+      ],
+      "script": "Find what your customers argue about. Publish the answer.",
+      "heard": "Find what your customers argue about. Publish the answer.",
+      "words": "9/9"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Why would a brewery publish a book of records? Guinness's managing director argued about Europe's fastest game bird. No reference book had the answer. In 1954, he had a promotion idea, a book to settle pub arguments. Fact-finding twins Norris and Ross McWhorter compiled it. By 1974, it had sold nearly 24 million copies. Find what your customers argue about, publish the answer. Follow Wurbans to decode how brands sell."
+}

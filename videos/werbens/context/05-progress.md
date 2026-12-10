@@ -213,3 +213,27 @@
   props that only appear on a late word leave the crane shot empty before it — start them on the lead-in word; re-check every source
   sentence a line paraphrases (the 2017 "307 million" is cumulative and covers Amazon's packaging innovations overall).
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
+- English-34 (batch34 2026-12-09-english-34) DELIVERED `production/30s/2026-12-09-english-34/werbens-30s-english34-01.mp4`
+  + thumbnail (how the Guinness Book of Records began as a brewery promotion to settle pub arguments; "WHO'S RIGHT?"). Topic check:
+  the brief's Michelin Guide ("encouraged motorists to travel farther") repeats #28 English-26 "WHY GIVE IT AWAY?" (same angle), so it
+  was replaced by this same-genre brand-made-book topic, not covered before. Facts (guinnessworldrecords.com "Our story" + timeline,
+  read 2026-12-10, verbatim; context/50 §4): Sir Hugh Beaver, Managing Director of the Guinness Brewery, "argued about the fastest
+  game bird in Europe and failed to find an answer in any reference book" (early 1950s); 1954 "the idea for a Guinness promotion
+  based on the idea of settling pub arguments"; the McWhirter twins, "fact-finding researchers from Fleet Street", compiled it; first
+  edition 27 August 1955; 1974 "sales totalling 23,950,000" (said as "nearly 24 million", BY 1974 chip).
+  Facts vs. decisions: no beer-sales or other marketing-result claim (none in the sources); no bird species, page count or giveaway;
+  all props generic (no Guinness harp, label, wordmark or cover; no person depicted). Frame 0 = A (frontal pints whose speech
+  bubbles clash over a spark) over B (3/4; bubbles overlapped, logo row over the right pint) at 160 px (`qa/thumbnail-phone-grid.png`).
+  New camera grammar "the pub table". Render 4 is the delivered file (render 1: superseded after the frame review; render 2: stopped
+  for two caption groups that dropped a word; render 3: questions from the tables behind passed under the caption pill at
+  13.30–13.53 s, now routed round the sides); sha256 91e1a899; 0 decode errors, −15.0 LUFS / −1.9 dBFS, DOM every frame 0 issues,
+  caption coverage complete, ASR L1–L4/L6/L7 exact, L5 "McWhorter", L8 "Warbins" (known). Frame review: transition, contact and
+  dense cut sheets (`qa/cuts*.png`, incl. every frame of the zip), no empty frames, nothing behind the caption pill. All 36 earlier
+  MP4s match their committed blobs.
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `node src/render.mjs --thumb --stills 0 --out build/thumb`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_caption_cover.mjs`, `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english34-01.mp4` (see build.sh).
+  Lessons: check every caption group against the line's word count (`src/qa_caption_cover.mjs` now fails the build on a gap); props
+  flying in from behind the subject in a high shot cross the caption band on screen — route them round the sides and check every
+  frame of the move, not one frame per 0.2 s; mid-line `//` comments still bite (the pre-render grep and `--check` caught one).
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
