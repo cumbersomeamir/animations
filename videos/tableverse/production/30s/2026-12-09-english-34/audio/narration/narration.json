@@ -1,0 +1,98 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "Too dark to cross!",
+      "seconds": 1.035,
+      "frames": 31.1
+    },
+    "v02": {
+      "text": "Fourteen metres of bridge, with a post every two metres.",
+      "seconds": 3.259,
+      "frames": 97.8
+    },
+    "v03": {
+      "text": "Four wagons, two lanterns each: eight lanterns!",
+      "seconds": 2.852,
+      "frames": 85.5
+    },
+    "v04": {
+      "text": "Hang one every two metres:",
+      "seconds": 1.48,
+      "frames": 44.4
+    },
+    "c2": {
+      "text": "Two!",
+      "seconds": 0.466,
+      "frames": 14.0
+    },
+    "c4": {
+      "text": "Four!",
+      "seconds": 0.493,
+      "frames": 14.8
+    },
+    "c6": {
+      "text": "Six!",
+      "seconds": 0.524,
+      "frames": 15.7
+    },
+    "c8": {
+      "text": "Eight!",
+      "seconds": 0.47,
+      "frames": 14.1
+    },
+    "c10": {
+      "text": "Ten!",
+      "seconds": 0.474,
+      "frames": 14.2
+    },
+    "c12": {
+      "text": "Twelve!",
+      "seconds": 0.536,
+      "frames": 16.1
+    },
+    "c14": {
+      "text": "Fourteen!",
+      "seconds": 0.661,
+      "frames": 19.8
+    },
+    "v05": {
+      "text": "Seven jumps of two. Done!",
+      "seconds": 1.786,
+      "frames": 53.6
+    },
+    "v06": {
+      "text": "Uh-oh! One lantern left, and the start is still dark!",
+      "seconds": 2.927,
+      "frames": 87.8
+    },
+    "v07": {
+      "text": "Count the posts:",
+      "seconds": 0.903,
+      "frames": 27.1
+    },
+    "v07b": {
+      "text": "Eight!",
+      "seconds": 0.47,
+      "frames": 14.1
+    },
+    "v08": {
+      "text": "Seven jumps, but eight posts: always one more post!",
+      "seconds": 3.016,
+      "frames": 90.5
+    },
+    "v09": {
+      "text": "Eight lanterns: just right!",
+      "seconds": 1.536,
+      "frames": 46.1
+    },
+    "v10": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}

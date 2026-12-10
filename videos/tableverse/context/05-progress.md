@@ -583,9 +583,51 @@ Brief (verbatim), start checks, topic decision, cover comparison, history table,
   (PSNR 38.0 dB); bow colours (1–6, predicted blues at 3…18, 19 orange, 20 purple, 13–20 tied in order, blue 21) and the
   sign checked on contact sheet + 66 frames + stills. Machine-only listening; frame-based viewing; no OCR in this session.
 
+## 2026-12-09 batch english-34 — "Light the Bridge!" (delivered)
+Brief (verbatim), start checks, topic decision, cover comparison, history table, script, sources:
+32-episode-light-the-bridge.md.
+- Session check first: no job active; batch 33 complete on the remote (65af45c = local HEAD = origin; tree clean); no
+  2026-12-09-english-34 path locally or remotely; disk 25 GB free; context 00–04 unchanged since 30eac74. Delivery
+  history verified on the branch: 22 tracked MP4s (feedback-01, english13-01 … english33-01).
+- Topic decision: proposal "a fox lights four wagons with two lanterns each" = 4 × 2 = 8 equal groups (feedback-01's
+  model; batch 27's replaced brief "four caves, three lanterns each"; 4 × 2 inside batch 20's regrouping; lanterns in
+  batches 26–27) → substantially different verified same-genre topic: counting in steps of 2 on a number line and jumps
+  vs posts (posts = jumps + 1 on an open line; England NC Y2 statutory "count in steps of 2, 3, and 5 from 0…", "…including
+  the number line", 2 times table, problems in contexts, length in m; CCSS 2.MD.B.6): a 14 m bridge with a post every
+  2 m = 7 jumps of 2 m (7 × 2 = 14) but 8 posts (0 … 14); the 4 wagons × 2 lanterns = 8 lanterns are exactly enough.
+  Kept: fox, four wagons, two lanterns each, dark bridge, lighting it to cross. Never taught before (batch 24 counted hops
+  on a closed square, stones = hops; no episode counted posts vs gaps).
+- Cover: A (close, frightened fox at the dark bridge, glowing owl eyes, "TOO DARK!", fitted 159 px) vs B (wide bridge at
+  the uh-oh, "1 LANTERN / LEFT?", 156 px) on a 160 px grid with english-30…33 + measured (subject 4.9 % vs 0.6 %; Δ luma
+  79 vs 71; ΔE76 52.3 vs 45.7; cap 16.3 vs 16.1 px) → A only. Opening shot pays it off: blink + hoot on "cross", fright
+  jump, owl reveal, pull back.
+- Creative: new cut-paper fox with lantern stick + kits (src/fox.mjs); lanterns, posts, tags, wagons, owl
+  (src/bridge.mjs); night gorge page with plank bridge; per-frame darkness layer with light holes per lit lantern; 7
+  hops with dashed arcs; "1" tag; dashed "?" lantern on post 0; post counters 1–8, jump counters 1–7, "+1"; wagons
+  crossing. A minor → C major score at 100 bpm (rests on "Uh-oh!"), crickets, hoot, creak, glow, clink, chime foley.
+  All 18 narration clips matched at the first take (no rewording).
+- Fixes during the batch: cover framing (z 3.0), darker bridge + owl on post 1, stick halos, stick slots from the far
+  end, "?" ghost lantern, punch-in at f666 (cut ratio 5.8 → 66.2), page-clamp camera snap at f775 removed, boing under
+  "Uh-oh" removed + music rest + cricket silence.
+- Commands: see production/30s/2026-12-09-english-34/README.md (run_qa.sh, cut_check.py with cuts
+  54,162,252,288,432,486,522,576,666,720,756,810 and beat 18, asr_windows.py, stems_check.py).
+- Paths: production/30s/2026-12-09-english-34/ — tableverse-30s-english34-01.mp4 (sha256 a95c11462087638d94a3f426bcb015452d45c9cc449ad538fc1b31a19b8939fa, 17 264 815 bytes) +
+  tableverse-30s-english34-01-thumbnail.png (= frame 0, candidate A; sha256 6700aa78…c1a4); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p (BT.709 tags), AAC 48 kHz stereo, full decode of the final file 0
+  errors, −16.1 LUFS, −2.2 dBTP; stems VO −17.0 / SFX −27.8 / music −30.7 LUFS, VO 13.8–24.1 dB above the music in every
+  line; whole-file ASR matches the script word for word except "Two" (homophone of "Too") and "oh" for "Uh-oh" (clip,
+  VO stem and every stem pair give "Uh-oh"; beds 24–34 dB below); all 18 clips + VO stem match; VO-stem onsets 0.03–0.04 s
+  after plan for all 18 clips; VO stem silent in all 19 gaps; captions x 147–853 / y 294–450; all 12 cuts hard on the
+  18-frame grid (13.4–453.1×); thumbnail = decoded frame 0 (PSNR 38.5 dB); 8 posts / tags 0–14 / 7 arcs / counters 1–8 /
+  8 lanterns checked on contact sheet + 70 frames + stills. Machine-only listening; frame-based viewing; no OCR.
+
 ## Unresolved / next
-- Await user review of english20-01 … english33-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–33 each repeated covered maths; replacements are documented in context/18–31. Any next brief must also differ
-  from batch 33's repeating-pattern / 3-times-table kite-and-squirrel meadow subject, batch 32's fair-sharing /
-  fractions-of-a-set croc subject and batch 31's primes (core question, setting, mechanism) and from earlier topics.
-- Start the next episode from english-33's src/render.mjs (carries english-32's BT.709 colour-matrix fix).
+- Await user review of english20-01 … english34-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–34 each repeated covered maths; replacements are documented in context/18–32. Any next brief must also differ
+  from batch 34's jumps-vs-posts number line (fox, lantern bridge, night), batch 33's repeating-pattern / 3-times-table
+  kite-and-squirrel meadow subject, batch 32's fair-sharing / fractions-of-a-set croc subject and batch 31's primes (core
+  question, setting, mechanism) and from earlier topics.
+- "Uh-oh" transcribes as "Oh" in the english-34 full mix (clean in stems); if a human listen finds it unclear, re-time
+  or re-voice v06 and remux (picture unaffected).
+- Start the next episode from english-34's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
+  a shot whose z crosses 1.06 must keep fx at 540, or the page clamp snaps the camera (fixed in english-34).
