@@ -216,7 +216,7 @@ const WIREM = [];   // wire + motor materials (own copies) so the circuit can fa
   rot.position.y = 0.115; MOTOR.add(rot); MOTOR.userData.rot = rot;
   const tag = new THREE.Mesh(new THREE.PlaneGeometry(0.46, 0.13), new THREE.MeshStandardMaterial({ map: canvasTex(368, 104, (g, w, h) => { g.fillStyle = '#f3f1ff'; rr(g, 0, 0, w, h, 22); g.fill(); g.fillStyle = '#14163a'; g.font = '700 62px "Space Grotesk"'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('MOTOR', w / 2, h / 2 + 4); }), transparent: true, roughness: 0.9 }));
   tag.rotation.x = -Math.PI / 2; tag.position.set(0.56, 0.012, 0.0); MOTOR.add(tag); }
-WIRE.traverse((o) => { if (o.isMesh && o !== WIRE.userData.glow) { o.material = o.material.clone(); WIREM.push(o.material); } });
+WIRE.traverse((o) => { if (o.isMesh && o !== WIRE.userData.glow) { o.material = o.material.clone(); WIREM.push(o.material); o.castShadow = false; } });   // no shadow: a shadow cannot fade with the wire and would pop
 // particles: 6 H2 → 12 protons + 12 electrons; 3 O2 → 6 O; 6 water. One set per cell of the stack (neighbours only seen during the S3 push-in)
 const LZ = [0, 1, 2, 3, 4, 5].map((k) => -0.6 + 0.22 * k);
 const SY = 0.26;
