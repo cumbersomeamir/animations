@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        2.1
+      ],
+      "script": "Why would a charity want your moustache?",
+      "heard": "Why would a charity want your mustache?",
+      "words": "6/7"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        2.05,
+        7.28
+      ],
+      "script": "Movember's rule: on November first, start clean-shaven. Then grow it all month.",
+      "heard": "On November 1st, start Clean Shaven, then grow it all month.",
+      "words": "10/13"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7.21,
+        9.18
+      ],
+      "script": "A new moustache gets questions.",
+      "heard": "A new moustache gets questions.",
+      "words": "5/5"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        9.12,
+        13.26
+      ],
+      "script": "Each answer is a talk about men's health, and a reason to donate.",
+      "heard": "Each answer is a talk about men's health and a reason to donate.",
+      "words": "13/13"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        13.19,
+        18.89
+      ],
+      "script": "Movember's report on 2006: growers had to explain it about twice a day.",
+      "heard": "Movember's report on 2006. Growers had to explain it about twice a day.",
+      "words": "12/12"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        18.83,
+        23.01
+      ],
+      "script": "By its count, over 3 million people heard the message first hand.",
+      "heard": "By its count, over 3 million people heard the message first-hand.",
+      "words": "11/11"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        22.97,
+        26.65
+      ],
+      "script": "Make taking part visible. Give people a reason to ask.",
+      "heard": "Make taking part visible. Give people a reason to ask.",
+      "words": "10/10"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.85,
+        29.62
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Why would a charity want your moustache? Movember's rule, on November 1st, start clean shaven, then grow it all month. A new moustache gets questions. Each answer is a talk about men's health and a reason to donate. Movember's report on 2006, growers had to explain it about twice a day. By its count, over 3 million people heard the message firsthand. Make taking part visible. Give people a reason to ask. Follow Wurbans to decode how brands sell."
+}

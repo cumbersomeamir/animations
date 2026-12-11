@@ -237,3 +237,34 @@
   flying in from behind the subject in a high shot cross the caption band on screen — route them round the sides and check every
   frame of the move, not one frame per 0.2 s; mid-line `//` comments still bite (the pre-render grep and `--check` caught one).
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
+
+- English-35 (batch35 2026-12-11-english-35) DELIVERED `production/30s/2026-12-11-english-35/werbens-30s-english35-01.mp4`
+  + thumbnail (Movember: the moustache as a month-long conversation starter; "WHY GROW THIS?"). Topic check: the brief's ALS Ice
+  Bucket Challenge nomination mechanism repeats #31 English-29 "WHO'S NEXT?" (2026-12-02, context/45: each person named who was next,
+  24 hours to take the bucket or donate), so it was replaced by this same-genre charity participation topic, not covered before (no
+  Movember or moustache record in any context file or delivered episode). Facts (read 2026-12-11, verbatim in context/51 §4):
+  us.movember.com/faq ("On Movember 1st all participants should start completely clean shaven"; "Movember is for one month only";
+  "Then regrow your moustache throughout the month"; "each Mo is a conversation starter for men's health"); movember.com/articles/
+  raise-funds-save-lives ("Start clean-shaven on 1 November and grow a mustache"); movember.com/about/history ("grow moustaches, raise
+  some money, and get people talking about men's health"); Movember Annual Report FY2006-2007 (cdn.movember.com), 2006 campaign
+  awareness outcome 02: "Each Mo Bro is a walking billboard having to explain their new look on average twice per day throughout the
+  month, resulting in the Movember male health messages being given first hand to over 3 million people" (Movember's own figure, no
+  method stated; said as "Movember's report on 2006" and "By its count", with 2006 REPORT / MOVEMBER'S COUNT chips).
+  Facts vs. decisions: no money-raised, participant-count or causal donation claim (the report's 2006 table — 56,966
+  registrations in all, 45,102 in Australia — was not needed); L4 ("a talk about men's health, and a reason to donate") paraphrases the documented
+  mechanism; all props generic (no Movember logo, wordmark or campaign art; no real person). Brand re-check 2026-12-11: app.werbens.com
+  unchanged (appweb-dl-1211 = 1210, logo sha256 816c1761 identical). Frame 0 = B (close three-quarter on the bust's handlebar
+  moustache) over A (frontal bust + jar; moustache half the size) at 160 px (`qa/thumbnail-phone-grid.png`). New camera grammar "the
+  walking billboard". Render 2 is the delivered file (render 1 superseded after the frame review: the far crowd filled the caption
+  band and sat behind the pill and 3,000,000+ — the crane shot now fogs from just behind the bust; the payoff asker was cut by the left
+  edge — moved in, camera panned); sha256 d3d85a0c; 0 decode errors, −15.0 LUFS / −1.9 dBFS, DOM every frame 0 issues, caption coverage
+  complete, ASR full-mix pass hears every word (spelling "mustache", "1st", "firsthand"; L8 "Wurbans"/"Warbins", known). Frame review:
+  transition, contact and dense cut sheets (`qa/cuts*.png`), no empty frames, nothing behind the caption pill. All 37 earlier MP4s
+  match their committed blobs.
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `node src/render.mjs --thumb --stills 0 --out build/thumb`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_caption_cover.mjs`, `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english35-01.mp4` (see build.sh).
+  Lessons: a crane shot over a large field fills the caption band from behind — fog from just behind the subject (scaled to the
+  camera's distance) fades it before the pill; check side figures at the payoff camera's push-in key, not only its first key; the
+  per-line ASR window can clip a line's first words — read the full-mix pass too.
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
