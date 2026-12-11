@@ -4,6 +4,92 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-11 (english-35, batch 35): "Is a refund enough?": product liability for harm from a defective product
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at b982df6
+  - **no batch-35 folder or file locally or remotely**; no render active
+- **Topic:** the proposed "online seller refuses returns for a defective product" question repeats **episode 01**
+  (E-Commerce Rules 2020 r.6(3)/r.7(4); related: the Hindi episode of 4 Nov; no-returns repeats already replaced at
+  batches 21 and 23). Replaced with a fresh angle in the same genre (defective products): CPA 2019 Chapter VI product
+  liability, ss.83, 84(1), 2(22), 2(35), 69(1). Record:
+  `context/episodes/2026-12-11-english35-product-liability-refund-not-enough.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail.
+
+### Verified facts (details: `production/30s/2026-12-11-english-35/notes/LEGAL-SOURCES.md`)
+- **s.84(1):** a product manufacturer is liable in a product liability action if (a) the product contains a
+  manufacturing defect, (b) it is defective in design, (c) it deviates from manufacturing specifications, (d) it does
+  not conform to the express warranty, or (e) it lacks adequate instructions or any warning regarding improper or
+  incorrect usage. Under s.84(2) the maker is liable even if not negligent or fraudulent in making the express warranty.
+- **s.2(22) "harm":** damage to any property other than the product itself; personal injury, illness or death; mental
+  agony attendant to these; consequential loss of consortium. It excludes harm to the product itself, damage from
+  breach of warranty conditions, and commercial or economic loss.
+- **s.2(35):** a product liability action is a complaint before a District, State or National Commission for
+  compensation for the harm. **s.69(1):** two years from the cause of action; s.69(2) allows condonation.
+- **Exceptions (notes only):**
+  - s.87(1): no action against the seller if the product was misused, altered or modified
+  - s.87(2): warning-based exceptions (employer, component, expert-only, alcohol or unprescribed drug)
+  - s.87(3): obvious or commonly known dangers
+  - s.86: a non-manufacturing seller is liable only in limited cases
+- **Sources** (fetched 2026-12-11; sha256 in the notes):
+  - the official DoCA PDF of the Act (Gazette No. 54, 9 Aug 2019) and its corrigendum (24 Apr 2020; s.38 only)
+  - S.O. 2351(E), 15 Jul 2020: Chapter VI, ss.28–73 and s.2 in force from 20 Jul 2020
+  - S.O. 2421(E): the rest from 24 Jul 2020
+  - PIB, 20 Jul 2020
+  - the DoCA acts page (no amending Act listed)
+- **Not checked:** India Code timed out. The amendment check is search-level plus the DoCA page.
+
+### Creative decisions
+- **Thumbnail A/B:**
+  - **A won:** a big swollen power bank glowing red-orange with smoke on a scorched cushion, a bandaged hand and a small
+    ₹ refund coin, under "IS A REFUND ENOUGH?" (subject RMS contrast 0.280 vs 0.196; heat pixels 1786 vs 110; headline
+    0.85 vs 0.85).
+  - B (a balance weighing the ₹ coin against the injury) shrank the harm to an unreadable detail at 160 px.
+  - The hand was enlarged 0.85 → 1.0 before the decision. Only A is exported. The grid is in scratch at
+    `/tmp/claude-0/-home-user-animations/26c71293-3026-5150-a819-735137bad454/scratchpad/cand35/grid.png`.
+- **Opening payoff:** a rewind to a cool power bank charging, then it heats, swells and smokes; a hand touches it, a burn
+  flash, a recoil and a bandage; the ₹ refund coin slides in.
+- **Beats:**
+  - INDIA · CPA 2019 / PRODUCT LIABILITY stamp
+  - a factory with three defect tiles (cracked gear, flawed blueprint, crossed-out warning sign): MAKER IS LIABLE
+  - the product and its refund coin sit apart; the bandaged hand and the scorched cushion pop in; a cyan "harm" bracket
+    with a ₹ coin; the product dims: COVERS THE HARM
+  - the product in a zip bag, a photo, both into a folder, which flies to the consumer commission; a "2" calendar ✓:
+    WITHIN 2 YEARS
+  - unchanged CTA
+- **Narration:** 26.1 s of speech. Per-line ASR WER 0 except "Courtlens" → "Courtlands". Mix gain 5.8 dB (test mix
+  −16.0 LUFS, peak −2.4).
+- **Legal-precision fix:** line 5 "…not just the product" → "…beyond the product itself" (s.2(22) excludes the product
+  itself). All lines were re-synthesised and l5/l6 retimed.
+- **Stills fixes:**
+  - the smoke was blurred (it looked like grey balls)
+  - the stamp moved earlier, to 7.25 s (the stage was empty)
+  - the harm and payoff props were enlarged
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-11-english-35/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand35 candA.png; VARIANT=B node render.cjs thumb $S/cand35 candB.png
+python3 -I $S/thumbcmp.py $S/cand35/grid.png $S/cand35/candA.png $S/cand35/candB.png <ep34 ep33 ep32 thumbs>
+node render.cjs thumb .. courtlens-30s-english35-01-thumbnail.png      # = A (default); cmp == candA.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build35 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english35-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english35-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english35-01.mp4 ../courtlens-30s-english35-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Unresolved (pending the render)
+- Listening will be ASR-only.
+- **Scope:** the video names the maker; seller liability (s.86) and the s.87 exceptions are in the notes and the
+  publishing caption only.
+
+### Next
+- Full render, QA, delivery commit and push.
+
 ## Round 2026-12-09 (english-34, batch 34): "Stuck at discharge?": the insurer's 1-hour and 3-hour clocks
 
 ### Status
