@@ -1,0 +1,9 @@
+Caption text vs spoken script (case/punctuation ignored; hyphens split)
+l1 MATCH | spoken: Behind these hills your radio goes quiet. Step sideways and your friend is back. | caption: Behind these hills your radio goes quiet. Step sideways and your friend is back.
+l2 MATCH | spoken: Their signal travels in straight lines, so a hill casts a shadow. | caption: Their signal travels in straight lines, so a hill casts a shadow.
+l3 MATCH | spoken: That's terrain shielding: the hill blocks the direct path. | caption: That's terrain shielding: the hill blocks the direct path.
+l4 MATCH | spoken: But a gap between two hills lets a strip of signal through. | caption: But a gap between two hills lets a strip of signal through.
+l5 MATCH | spoken: Inside the strip, you hear your friend. Step out, and they're gone. | caption: Inside the strip, you hear your friend. Step out, and they're gone.
+l6 MATCH | spoken: So when hills block you, move until the gap lines up with your friend. | caption: So when hills block you, move until the gap lines up with your friend.
+l7 MATCH | spoken: Download Meshline for private nearby messages, even offline. | caption: Download Meshline for private nearby messages, even offline.
+ALL MATCH

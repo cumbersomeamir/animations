@@ -46,3 +46,4 @@
 | Production 30s batch 2026-12-05-english-32 (English, how a mountain repeater hears and talks at once) + thumbnail | Original code in `production/30s/2026-12-05-english-32/`; see its `LICENSE-NOTES.md` | Original work / Apache-2.0 voice model |
 | Production 30s batch 2026-12-06-english-33 (English, why one alert reaches every phone at once) + thumbnail | Original code in `production/30s/2026-12-06-english-33/`; see its `LICENSE-NOTES.md` | Original work / Apache-2.0 voice model |
 | Production 30s batch 2026-12-09-english-34 (English, why squelch makes weak calls disappear) + thumbnail | Original code in `production/30s/2026-12-09-english-34/`; see its `LICENSE-NOTES.md` | Original work / Apache-2.0 voice model |
+| Production 30s batch 2026-12-11-english-35 (English, how a gap between hills brings a radio call back) + thumbnail | Original code in `production/30s/2026-12-11-english-35/`; see its `LICENSE-NOTES.md` | Original work / Apache-2.0 voice model |

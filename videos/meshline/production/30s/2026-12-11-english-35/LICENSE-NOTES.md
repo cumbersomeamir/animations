@@ -1,0 +1,12 @@
+# Licence notes: batch 2026-12-11-english-35
+- **Visuals:** original Canvas2D code (`src/gap.mjs`). Art direction comes from the Transit Map STYLE.md (lemomo-ai/lemo-opuscar), which was read only; nothing from it was copied or executed.
+  - A generic top-down map with faint transit lines, two code-drawn hills with contour rings and peak marks, hatched radio-shadow areas, a lit strip through the gap, straight rays and ripples from the friend's radio, two unbranded code-drawn handheld radios, a speaker icon, a walk trail, tags and a two-row readout are code-drawn shapes. No real map, terrain data, radio, brand or manual artwork was copied.
+- **Palette and signature icon:** `videos/meshline/assets/icon.png` (an approved app asset).
+- **Fonts:** Inter / Inter Display (OFL-1.1), from `videos/meshline/project/fonts`.
+- **Voice:** Kokoro-82M ONNX (Apache-2.0), approved Meshline English blend 0.7 af_bella + 0.3 am_puck, speed 0.98, en-us, run locally. It imitates no person.
+- **Music and SFX:** synthesised from scratch (`audio/mix_e35.py` plus `education/pilot-01/audio/mix.py` helpers). No samples. No real radio's sound is imitated.
+- **ASR check:** faster-whisper 1.1.1 (MIT) with Systran faster-whisper-base.en and faster-whisper-small (MIT), local, QA only.
+- **Tools:** `@napi-rs/canvas` 1.0.11 (MIT), FFmpeg 6.1, numpy, scipy, Pillow (grid comparison and RGB export only).
+- **Research documents:** Garmin Rino 120 Owner's Manual, NTIA Report 86-200 (US government work), ATIS Telecom Glossary. Only short attributed quotes appear in `research/claims.md`; no document images or text are shown on screen beyond the source names in the readout.
+- **Thumbnail:** `meshline-30s-english35-01-thumbnail.png` (1080x1920) is rendered by the same scene code (`node src/render.mjs --thumb <file>`) with the official icon. No stock art. The losing frame-zero candidate A was not exported; it appears only as a 160 px tile in `qa/frame0-candidates-phone-grid.png` (which also shows earlier Meshline thumbnails as feed neighbours).
+- **CTA button:** "Download free · Android" is plain text on a code-drawn blue pill (listing facts: price 0, Android). No store badge or third-party logo.

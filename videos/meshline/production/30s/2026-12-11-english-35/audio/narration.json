@@ -1,0 +1,49 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "Behind these hills your radio goes quiet. Step sideways and your friend is back."
+  },
+  {
+   "id": "l2",
+   "start": 5.633,
+   "text": "Their signal travels in straight lines, so a hill casts a shadow."
+  },
+  {
+   "id": "l3",
+   "start": 9.933,
+   "text": "That's terrain shielding: the hill blocks the direct path."
+  },
+  {
+   "id": "l4",
+   "start": 13.642,
+   "text": "But a gap between two hills lets a strip of signal through."
+  },
+  {
+   "id": "l5",
+   "start": 17.319,
+   "text": "Inside the strip, you hear your friend. Step out, and they're gone."
+  },
+  {
+   "id": "l6",
+   "start": 21.211,
+   "text": "So when hills block you, move until the gap lines up with your friend."
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline."
+  }
+ ]
+}

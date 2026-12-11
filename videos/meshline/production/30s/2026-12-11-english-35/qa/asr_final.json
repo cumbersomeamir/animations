@@ -1,0 +1,57 @@
+{
+ "reference": "Behind these hills your radio goes quiet. Step sideways and your friend is back. Their signal travels in straight lines, so a hill casts a shadow. That's terrain shielding: the hill blocks the direct path. But a gap between two hills lets a strip of signal through. Inside the strip, you hear your friend. Step out, and they're gone. So when hills block you, move until the gap lines up with your friend. Download Meshline for private nearby messages, even offline.",
+ "asr": "Behind these hills, your radio goes quiet. Step sideways and your friend is back. Their signal travels in straight lines, so a hill casts a shadow. That's terrain shielding. The hill blocks the direct path. But a gap between two hills lets a strip of signal through. Inside the strip, you hear your friend. Step out and they're gone. So when hills block you, move until the gap lines up with your friend. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.0,
+ "segments": [
+  [
+   0.0,
+   2.88,
+   "Behind these hills, your radio goes quiet."
+  ],
+  [
+   2.88,
+   5.44,
+   "Step sideways and your friend is back."
+  ],
+  [
+   5.44,
+   9.76,
+   "Their signal travels in straight lines, so a hill casts a shadow."
+  ],
+  [
+   9.76,
+   11.28,
+   "That's terrain shielding."
+  ],
+  [
+   11.28,
+   13.44,
+   "The hill blocks the direct path."
+  ],
+  [
+   13.44,
+   17.2,
+   "But a gap between two hills lets a strip of signal through."
+  ],
+  [
+   17.2,
+   19.2,
+   "Inside the strip, you hear your friend."
+  ],
+  [
+   19.2,
+   21.04,
+   "Step out and they're gone."
+  ],
+  [
+   21.04,
+   25.44,
+   "So when hills block you, move until the gap lines up with your friend."
+  ],
+  [
+   25.44,
+   29.84,
+   "Download Meshline for private nearby messages, even offline."
+  ]
+ ]
+}

@@ -127,3 +127,6 @@
 
 ## Production 2026-12-09-english-34 (English, squelch: the speaker stays muted until a signal crosses the threshold; too high hides weak calls; set just above hiss; kept, never covered)
 - Done. Output `production/30s/2026-12-09-english-34/meshline-30s-english34-01.mp4`, sha256 `3f78e8eb…cf76`, plus a thumbnail equal to frame zero (candidate B "HEARD NOTHING?", chosen at 160 px over A, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `47-production-30s-english34-01.md`.
+
+## Production 2026-12-11-english-35 (English, terrain shielding: a hill's radio shadow and the strip of direct signal through a gap; move sideways to line the gap up; kept, never a core topic)
+- Done. Output `production/30s/2026-12-11-english-35/meshline-30s-english35-01.mp4`, sha256 `e2e05850…2057`, plus a thumbnail equal to frame zero (candidate B "FIND THE GAP", chosen at 160 px over A, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `48-production-30s-english35-01.md`.

@@ -164,3 +164,6 @@
 
 ## Production 2026-12-09-english-34 (English, why squelch makes weak calls disappear): complete
 - See `47-production-30s-english34-01.md`; output sha256 `3f78e8eb37ca03892de0aa527fa49dc231612bb22b60ed5c93ed9a4dfc79cf76`; thumbnail = frame-zero composition (candidate B of two).
+
+## Production 2026-12-11-english-35 (English, how a gap between hills brings a radio call back): complete
+- See `48-production-30s-english35-01.md`; output sha256 `e2e058501fa063fd9c3389d4665fd55f6114211ad0be1ce284453baa1af82057`; thumbnail = frame-zero composition (candidate B of two).
