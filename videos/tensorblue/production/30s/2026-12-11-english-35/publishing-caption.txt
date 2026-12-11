@@ -1,0 +1,18 @@
+SAME PAGE. NO CARD? Why a shared link shows a plain gray bubble instead of a preview card, and the fix.
+
+Same page, two links. Only one gets a preview card. Why? Apple's Messages builds it from tags in the HTML, like og:image. But link previews don't run JavaScript. This app adds its tags with JavaScript. The preview never sees them.
+
+Our test: same pixels in a browser. A preview library: six tags here, zero there. The fix: put the tags in the HTML your server sends. Then the card shows up.
+
+Our test: one note served two ways from a local server. Page A has 6 Open Graph meta tags in the HTML it sends. Page B sends a bare page plus app.js, which adds the same tags and content in the browser. Chromium 157 renders both pages pixel-identical, and once page B's script has run, both pages hold the same 6 og: tags. Our preview fetcher only downloads the HTML (it never fetched app.js), and open-graph-scraper 6.13.0 finds 6 Open Graph fields in page A and 0 in page B.
+
+Note: the phone, chat bubbles and "notes.example" are illustrations, not Messages' real interface or a real site. We did not run Messages itself; its behaviour comes from Apple's technote. We make no claim about how other apps build link previews.
+
+Sources:
+- Apple Developer, TN3156: Create rich previews for Messages ("The Messages app on iOS and macOS by default shows inline previews for links as gray bubbles with the page title, domain, and small icon belonging to the linked web page"; "You can display images and meaningful captions in these link previews by adding Open Graph metadata on your website pages."; "Link previews do not follow meta redirects, nor run JavaScript; metadata must be available directly on the linked page."): https://developer.apple.com/documentation/technotes/tn3156-create-rich-previews-for-messages
+- The Open Graph protocol ("you'll place additional <meta> tags in the <head> of your web page. The four required properties for every page are: og:title … og:type … og:image … og:url"): https://ogp.me/
+- open-graph-scraper (npm, MIT), the HTML parser used in our test ("You can pass in an HTML string to run ogs on it."): https://www.npmjs.com/package/open-graph-scraper
+
+Follow Tensorblue for software explained simply.
+
+#AppDevelopment #WebDevelopment #SoftwareExplained

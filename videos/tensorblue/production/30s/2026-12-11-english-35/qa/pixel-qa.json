@@ -1,0 +1,228 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "Same page, two links."
+   ],
+   "t0": 0.04,
+   "tEnd": 1.38,
+   "frame": 19,
+   "box": {
+    "x0": 216,
+    "x1": 781,
+    "y0": 343,
+    "y1": 396,
+    "n": 9364
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Only one gets",
+    "a preview card."
+   ],
+   "t0": 1.38,
+   "tEnd": 3.09,
+   "frame": 59,
+   "box": {
+    "x0": 302,
+    "x1": 695,
+    "y0": 314,
+    "y1": 427,
+    "n": 12149
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Why?"
+   ],
+   "t0": 3.09,
+   "tEnd": 3.76,
+   "frame": 108,
+   "box": {
+    "x0": 427,
+    "x1": 571,
+    "y0": 345,
+    "y1": 394,
+    "n": 2716
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Apple’s Messages builds it",
+    "from tags in the HTML,"
+   ],
+   "t0": 3.76,
+   "tEnd": 7.01,
+   "frame": 131,
+   "box": {
+    "x0": 154,
+    "x1": 845,
+    "y0": 311,
+    "y1": 428,
+    "n": 21987
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "like og:image."
+   ],
+   "t0": 7.01,
+   "tEnd": 8.55,
+   "frame": 228,
+   "box": {
+    "x0": 321,
+    "x1": 677,
+    "y0": 343,
+    "y1": 396,
+    "n": 6367
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "But link previews",
+    "don’t run JavaScript."
+   ],
+   "t0": 8.55,
+   "tEnd": 10.88,
+   "frame": 275,
+   "box": {
+    "x0": 229,
+    "x1": 768,
+    "y0": 312,
+    "y1": 428,
+    "n": 16115
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "This app adds its tags",
+    "with JavaScript."
+   ],
+   "t0": 10.88,
+   "tEnd": 13.43,
+   "frame": 344,
+   "box": {
+    "x0": 217,
+    "x1": 782,
+    "y0": 311,
+    "y1": 427,
+    "n": 16723
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The preview",
+    "never sees them."
+   ],
+   "t0": 13.43,
+   "tEnd": 15.18,
+   "frame": 421,
+   "box": {
+    "x0": 279,
+    "x1": 719,
+    "y0": 312,
+    "y1": 417,
+    "n": 12125
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test: same pixels",
+    "in a browser."
+   ],
+   "t0": 15.18,
+   "tEnd": 17.62,
+   "frame": 473,
+   "box": {
+    "x0": 228,
+    "x1": 771,
+    "y0": 312,
+    "y1": 417,
+    "n": 13957
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "A preview library:",
+    "six tags here, zero there."
+   ],
+   "t0": 17.62,
+   "tEnd": 20.78,
+   "frame": 547,
+   "box": {
+    "x0": 179,
+    "x1": 818,
+    "y0": 311,
+    "y1": 428,
+    "n": 17541
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The fix: put the tags in",
+    "the HTML your server sends."
+   ],
+   "t0": 20.78,
+   "tEnd": 24.39,
+   "frame": 641,
+   "box": {
+    "x0": 122,
+    "x1": 873,
+    "y0": 311,
+    "y1": 427,
+    "n": 20912
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Then the card shows up."
+   ],
+   "t0": 24.39,
+   "tEnd": 26.95,
+   "frame": 750,
+   "box": {
+    "x0": 180,
+    "x1": 817,
+    "y0": 345,
+    "y1": 394,
+    "n": 9861
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

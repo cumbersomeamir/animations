@@ -377,6 +377,23 @@ Practical system design · useful new GitHub tools · research explained through
     - **One stage object can play two roles.** The phone that takes the photo flips round to become the Gallery, so the viewer follows a single object instead of a cut to a new prop.
     - **Rotating objects sweep a bigger box.** A print turning 90° briefly reaches up with its diagonal. Shrink it slightly mid-turn (or lift it less) so it stays out of the headline box, and check the turn frame by frame.
   - Notes: `48-production-30s-english34-01.md`.
+- **2026-12-11 brief (batch35) — english-35:**
+  - **Topic replaced** after the history check. The proposal (how offline notes queue edits and reconcile on reconnection) repeats english-12 ("why an app keeps working offline": local copy → queue → reconnect sync → conflict rule, with a real Automerge demo). A local-cache variant was already declined as a repeat of english-12 in english-28, and the neighbours (episode 02, english-17, english-20, episode 14) are delivered too.
+  - **Replacement, same genre (the same notes app, now sharing a link):** why a shared link shows a gray bubble instead of a preview card. Apple's Messages builds the card from Open Graph tags; its link previews don't run JavaScript, so tags added by JavaScript are never seen. Fix: put them in the HTML the server sends. No earlier round mentions Open Graph or link previews.
+  - **Branding re-checked on tensorblue.com (11 Dec):** the homepage, all three stylesheets and the logo are byte-identical to the 10 Dec fetch.
+  - **Test:** one note served two ways from a local server.
+    - Page A has 6 `og:` tags in its HTML; page B adds the same tags with `app.js`.
+    - Chromium 157 renders both pixel-identical (6 tags in the DOM after scripts).
+    - Our fetcher never downloads `app.js`, and open-graph-scraper 6.13.0 finds 6 fields vs 0 in the HTML as sent.
+    - The library refuses loopback URLs (SSRF protection), so it parses the fetched HTML through its `html` option.
+  - **Frame zero:** **SAME PAGE. / NO CARD?** with one 3D phone holding a rich card (✓) above a gray bubble (✗). Candidate A beat B (a browser window plus a gray bubble: illegible list text and a smaller headline at 160 px).
+  - **Practices added:**
+    - **Match the platform's own words.** Apple calls the default gray bubble an inline preview, so "NO PREVIEW?" would have been wrong. The story became card vs gray bubble.
+    - **A library's safety rule can shape the test.** open-graph-scraper blocks private and loopback addresses. Instead of weakening that, fetch the HTML yourself (logged as the preview fetcher) and pass it in; the request log then proves which files a fetcher actually downloaded.
+    - **Normalise volatile values in committed test output.** Replacing the random port with `http://test-server` made reruns byte-identical, so a reviewer can diff them.
+    - **Push-ins: let the aim lead the dolly.** A straight eye-and-aim mix raised the back props into the headline box. Turning toward the subject first (aim at 1.7× the dolly's pace) pans them out sideways; the headline check went from 792 prop pixels to 0.
+    - **Check the cover's lowest edge, not just its text.** The hook bubble's outline dipped to y 1565 while its text stayed above 1525. A 42 px lift fixed it, and the 160 px comparison was rerun because frame zero changed.
+  - Notes: `49-production-30s-english35-01.md`.
 
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/

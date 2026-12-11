@@ -1,0 +1,142 @@
+{
+  "note": {
+    "title": "Weekend hike: packing list",
+    "description": "A shared note with 8 items.",
+    "site": "Notes"
+  },
+  "pages": {
+    "a": "/a/note",
+    "b": "/b/note"
+  },
+  "raw": {
+    "a": {
+      "bytes": 815,
+      "og_tags_in_html": 6,
+      "title_tag": "Weekend hike: packing list",
+      "has_script": false
+    },
+    "b": {
+      "bytes": 284,
+      "og_tags_in_html": 0,
+      "title_tag": "Notes",
+      "has_script": true
+    }
+  },
+  "scraper": {
+    "a": {
+      "only_open_graph": {
+        "error": false,
+        "ogTitle": "Weekend hike: packing list",
+        "ogImage": "http://test-server/og.png",
+        "ogDescription": "A shared note with 8 items.",
+        "ogSiteName": "Notes",
+        "errorDetails": null,
+        "og_fields": [
+          "ogDescription",
+          "ogImage",
+          "ogSiteName",
+          "ogTitle",
+          "ogType",
+          "ogUrl"
+        ]
+      },
+      "with_fallbacks": {
+        "error": false,
+        "ogTitle": "Weekend hike: packing list",
+        "ogImage": "http://test-server/og.png",
+        "ogDescription": "A shared note with 8 items.",
+        "ogSiteName": "Notes",
+        "errorDetails": null,
+        "og_fields": [
+          "ogDescription",
+          "ogImage",
+          "ogSiteName",
+          "ogTitle",
+          "ogType",
+          "ogUrl"
+        ]
+      }
+    },
+    "b": {
+      "only_open_graph": {
+        "error": false,
+        "ogTitle": null,
+        "ogImage": null,
+        "ogDescription": null,
+        "ogSiteName": null,
+        "errorDetails": null,
+        "og_fields": []
+      },
+      "with_fallbacks": {
+        "error": false,
+        "ogTitle": "Notes",
+        "ogImage": null,
+        "ogDescription": null,
+        "ogSiteName": null,
+        "errorDetails": null,
+        "og_fields": [
+          "ogTitle"
+        ]
+      }
+    },
+    "version": "open-graph-scraper 6.13.0"
+  },
+  "browser": {
+    "a": {
+      "title": "Weekend hike: packing list",
+      "og": {
+        "og:title": "Weekend hike: packing list",
+        "og:type": "article",
+        "og:url": "http://test-server/a/note",
+        "og:image": "http://test-server/og.png",
+        "og:description": "A shared note with 8 items.",
+        "og:site_name": "Notes"
+      },
+      "image_loaded": true,
+      "og_tags_in_dom": 6,
+      "screenshot_sha256": "83cfe4c1a0b7ee1ec61d192e7f58f26f8299d47de18a3feb18a5e20b2cd29762"
+    },
+    "b": {
+      "title": "Weekend hike: packing list",
+      "og": {
+        "og:title": "Weekend hike: packing list",
+        "og:type": "article",
+        "og:url": "http://test-server/b/note",
+        "og:image": "http://test-server/og.png",
+        "og:description": "A shared note with 8 items.",
+        "og:site_name": "Notes"
+      },
+      "image_loaded": true,
+      "og_tags_in_dom": 6,
+      "screenshot_sha256": "83cfe4c1a0b7ee1ec61d192e7f58f26f8299d47de18a3feb18a5e20b2cd29762"
+    },
+    "screenshots_identical": true,
+    "version": "Chromium 157.0.8103.78 (Playwright, headless)"
+  },
+  "requests": {
+    "scraper": {
+      "paths": [
+        "/a/note",
+        "/b/note"
+      ],
+      "app_js_downloads": 0,
+      "og_png_downloads": 0,
+      "user_agents": [
+        "preview-fetcher"
+      ]
+    },
+    "browser": {
+      "paths": [
+        "/a/note",
+        "/b/app.js",
+        "/b/note",
+        "/og.png"
+      ],
+      "app_js_downloads": 1,
+      "og_png_downloads": 2,
+      "user_agents": [
+        "Mozilla/5.0"
+      ]
+    }
+  }
+}

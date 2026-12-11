@@ -1,0 +1,65 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)",
+  "OG": "ˌOʤˈi (letters O-G, as in og:image)"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "at": 0.1,
+   "text": "Same page, two links. Only one gets a preview card. Why?",
+   "after": 0.25
+  },
+  {
+   "id": "L2",
+   "text": "Apple's Messages builds it from tags in the HTML, like [OG](/ˌOʤˈi/) image.",
+   "after": 0.25
+  },
+  {
+   "id": "L3",
+   "text": "But link previews don't run JavaScript.",
+   "after": 0.25
+  },
+  {
+   "id": "L4",
+   "text": "This app adds its tags with JavaScript. The preview never sees them.",
+   "after": 0.3
+  },
+  {
+   "id": "L5",
+   "text": "Our test: same pixels in a browser. A preview library: six tags here, zero there.",
+   "after": 0.3
+  },
+  {
+   "id": "L6",
+   "text": "The fix: put the tags in the HTML your server sends.",
+   "after": 0.2
+  },
+  {
+   "id": "L7",
+   "text": "Then the card shows up.",
+   "after": 0.3
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.",
+   "after": 0.0
+  }
+ ]
+}
