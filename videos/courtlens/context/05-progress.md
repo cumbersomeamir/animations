@@ -15,8 +15,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
   batches 21 and 23). Replaced with a fresh angle in the same genre (defective products): CPA 2019 Chapter VI product
   liability, ss.83, 84(1), 2(22), 2(35), 69(1). Record:
   `context/episodes/2026-12-11-english35-product-liability-refund-not-enough.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
-  thumbnail.
+- CHECKPOINT (before the full render, commit 4293d4c, pushed): sources, narration, audio lines, timeline, scene,
+  notes and the winning thumbnail.
+- DELIVERED:
+  - `production/30s/2026-12-11-english-35/courtlens-30s-english35-01.mp4`
+    sha256 `ae446342704d9cc1c7fb4df066c54f55c00bd403c79c1940cb1b4babd682402e`
+  - `courtlens-30s-english35-01-thumbnail.png`
+    sha256 `68d1c4abf577b595673485f730a2483dfbd3da5042091e16c2e7303bc7c3d0ac`
+  - QA: `production/30s/2026-12-11-english-35/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-11-english-35/notes/LEGAL-SOURCES.md`)
 - **s.84(1):** a product manufacturer is liable in a product liability action if (a) the product contains a
@@ -82,13 +88,28 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english35-01.mp4 ../courtlens-30s-english35-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
-### Unresolved (pending the render)
-- Listening will be ASR-only.
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.0 LUFS, true peak −2.5 dBFS; music bed present from frame 0 and in the narration gaps; 7/7 lines at +3 ms; CTA
+  26.95–29.90 s.
+- ASR WER 0.013 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Hook y 310–532 (intended); regular captions y 305–450, with no ink at y 452–470 in any frame; y<280 clear (darkest
+  178).
+- Frame 0 vs thumbnail mean abs diff 1.57/255; the thumbnail was re-exported after the retiming, byte-identical to A.
+- Render: 900/900 frames in one pass (129 s). Frame review found no defect needing a re-render; the brief breath cuts
+  at 6.95–7.2 s and 9.0–9.3 s are recorded in QA.md.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
 - **Scope:** the video names the maker; seller liability (s.86) and the s.87 exceptions are in the notes and the
   publishing caption only.
+- **Not checked:** India Code was unreachable; the no-amendment check is search-level plus the DoCA acts page.
+- **Hook size:** the large hook is kept, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
 
 ### Next
-- Full render, QA, delivery commit and push.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build35/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-09 (english-34, batch 34): "Stuck at discharge?": the insurer's 1-hour and 3-hour clocks
 
