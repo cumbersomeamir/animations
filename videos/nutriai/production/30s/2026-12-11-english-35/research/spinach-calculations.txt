@@ -1,0 +1,27 @@
+english-35 spinach, raw vs cooked: calculations (USDA SR28 / SR Legacy; see sr28-spinach-rows.txt and fdc-spinach-raw-cooked-key-values.json)
+
+Inputs (per 100 g unless stated)
+  Raw       NDB 11457 / FDC 168462 "Spinach, raw":                                   energy 23 kcal (calculated, n 0); water 91.40 g (n 1); 1 cup = 30 g
+  Cooked    NDB 11458 / FDC 168463 "Spinach, cooked, boiled, drained, without salt":  energy 23 kcal (calculated, n 0); water 91.21 g (n 19); 1 cup = 180 g
+
+Same weight
+  6 cups raw  = 6 x 30 g = 180 g
+  1 cup cooked = 180 g                                  -> "Six cups of raw spinach weigh the same as one cup cooked" (household measures; cups of leaves vary with packing)
+  grams per cup: 180 / 30 = 6.0                         -> "Six times the spinach in the same cup" / "6x THE SPINACH"
+
+Per gram
+  energy 23 vs 23 kcal per 100 g                        -> "Per gram, the calories don't change: twenty-three per hundred grams, raw or cooked"
+  water 91.40 vs 91.21 g per 100 g (cross-check only, not spoken: the cooked leaf is not a dried leaf)
+
+Per cup
+  raw    30 g x 23/100  = 6.9 kcal   -> "about seven" (flame 7)
+  cooked 180 g x 23/100 = 41.4 kcal  -> "about forty" (flame 41)
+  ratio 41.4 / 6.9 = 6.0
+
+Per 100 g weighed portions in the per-gram scene: both scales read 100 g; both flames 23.
+
+Not used / limits
+  - Other nutrients do change per 100 g with boiling (e.g. vitamin C 28.1 -> 9.8 mg; potassium 558 -> 466 mg; iron 2.71 -> 3.57 mg; independent samples). The video claims only energy per gram.
+  - SR28 gives no cooking yield (how much raw spinach makes one cup boiled), and boiling can lose some weight to the cooking water.
+    So the video never says that six raw cups cook down to exactly one cup; it compares equal weights and equal cups only.
+  - Energy values are calculated by USDA (n 0), not analysed.

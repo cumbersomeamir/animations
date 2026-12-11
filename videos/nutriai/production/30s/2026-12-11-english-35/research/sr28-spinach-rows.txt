@@ -1,0 +1,37 @@
+USDA National Nutrient Database for Standard Reference, Release 28 (ASCII files from sr28asc.zip; sha256 of the zip recorded in english-34 SOURCES.md). Rows retrieved 2026-12-11 from the local copy.
+
+FOOD_DES.txt
+~11457~^~1100~^~Spinach, raw~^~SPINACH,RAW~^~~^~~^~Y~^~Large stems and roots~^28^~Spinacia oleracea~^6.25^2.44^8.37^3.57
+~11458~^~1100~^~Spinach, cooked, boiled, drained, without salt~^~SPINACH,CKD,BLD,DRND,WO/ SALT~^~~^~~^~Y~^~~^0^~~^6.25^2.44^8.37^3.57
+
+WEIGHT.txt (NDB^Seq^Amount^Msre_Desc^Gm_Wgt)
+~11457~^1^1^~cup~^30^^
+~11457~^2^1^~bunch~^340^^
+~11457~^3^1^~leaf~^10.0^^
+~11457~^4^1^~package (10 oz)~^284^^
+~11458~^1^1^~cup~^180^^
+
+NUT_DATA.txt (NDB^Nutr_No^Nutr_Val^Num_Data_Pts^...) for 208 energy, 255 water, 203 protein, 204 fat, 205 carbohydrate, 291 fibre, 401 vitamin C
+~11457~^~203~^2.86^9^0.112^~1~^~~^~~^~~^^^^^^^~~^08/1984^
+~11457~^~204~^0.39^7^0.032^~1~^~~^~~^~~^2^0.25^0.50^6^0.311^0.466^~4~^10/2008^
+~11457~^~205~^3.63^0^^~4~^~NC~^~~^~~^^^^^^^~~^10/2008^
+~11457~^~208~^23^0^^~4~^~NC~^~~^~~^^^^^^^~~^10/2008^
+~11457~^~255~^91.40^1^^~11~^~JO~^~~^~~^7^87.75^94.16^15^^^~~^09/2002^
+~11457~^~291~^2.2^1^^~1~^~~^~~^~~^^^^^^^~~^09/2002^
+~11457~^~401~^28.1^7^4.129^~1~^~~^~~^~~^^^^^^^~~^08/1984^
+~11458~^~203~^2.97^16^0.158^~1~^~~^~~^~~^^^^^^^~~^12/2002^
+~11458~^~204~^0.26^16^0.045^~1~^~~^~~^~~^^^^^^^~~^12/2002^
+~11458~^~205~^3.75^0^^~4~^~NC~^~~^~~^^^^^^^~~^02/2006^
+~11458~^~208~^23^0^^~4~^~NC~^~~^~~^^^^^^^~~^12/2006^
+~11458~^~255~^91.21^19^0.222^~1~^~~^~~^~~^^^^^^^~~^12/2002^
+~11458~^~291~^2.4^0^^~1~^~~^~~^~~^^^^^^^~~^12/2002^
+~11458~^~401~^9.8^12^1.545^~1~^~~^~~^~~^^^^^^^~~^12/2002^
+
+NUTR_DEF.txt
+~203~^~g~^~PROCNT~^~Protein~^~2~^~600~
+~204~^~g~^~FAT~^~Total lipid (fat)~^~2~^~800~
+~205~^~g~^~CHOCDF~^~Carbohydrate, by difference~^~2~^~1100~
+~208~^~kcal~^~ENERC_KCAL~^~Energy~^~0~^~300~
+~255~^~g~^~WATER~^~Water~^~2~^~100~
+~291~^~g~^~FIBTG~^~Fiber, total dietary~^~1~^~1200~
+~401~^~mg~^~VITC~^~Vitamin C, total ascorbic acid~^~1~^~6300~

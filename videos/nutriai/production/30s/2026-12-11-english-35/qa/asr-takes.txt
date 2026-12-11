@@ -1,0 +1,21 @@
+Take check (faster-whisper, --text) on each voice take; T6 final = variant 'a' of four tested.
+== base.en
+T0.wav 6 cups of raw spinach, way the same as 1 cup cooked.
+T1.wav How does cooking pack it so tight?
+T2.wav Heat damages the leaf cells. They lose their firm pressure, trapped air escapes, and the leaves go limp.
+T3.wav per gram the calories don't change 23 per hundred grams raw or cooked
+T4.wav But per cup, raw about 7 calories, cooked about 40.
+T5.wav six times the spinach in the same cup.
+T6.wav For leafy greens, a cup is not a cup.
+T9.wav Track your nutrition with calmeter.
+== small.en
+T0.wav 6 cups of raw spinach. Weigh the same as 1 cup cooked.
+T1.wav How does cooking pack it so tight?
+T2.wav Heat damages the leaf cells. They lose their firm pressure, trapped air escapes, and the leaves go limp.
+T3.wav Per gram, the calories don't change. 23 per 100 grams, raw or cooked.
+T4.wav But per cup, raw about 7 calories, cooked about 40.
+T5.wav six times the spinach in the same cup.
+T6.wav For leafy greens, a cup is not a cup.
+T9.wav Track your nutrition with Calmetre.
+== T6 variants (base.en / small.en), scratch takes
+a 'a cup is not a cup.' -> both verbatim (chosen); b 'a cup isn't just a cup.' -> both verbatim; c 'one cup isn't one cup.' -> both verbatim; d 'a cup, isn't a cup.' -> both verbatim; original 'a cup isn't a cup.' -> both 'a cup is in a cup'

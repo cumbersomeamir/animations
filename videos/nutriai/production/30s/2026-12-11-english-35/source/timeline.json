@@ -1,0 +1,431 @@
+{
+ "_doc": "CalMeter English 30 s english-35 (batch 35, 2026-12-11): spinach, raw vs cooked, volume per gram. Requested popcorn volume per gram replaced as a repeat of english-12 (popcorn, kernel to bowl, rejected again in batch 23). USDA SR28/SR Legacy: NDB 11457/FDC 168462 'Spinach, raw' (23 kcal, water 91.40 g per 100 g; 1 cup = 30 g) vs NDB 11458/FDC 168463 'Spinach, cooked, boiled, drained, without salt' (23 kcal, water 91.21 g; 1 cup = 180 g): 6 cups raw = 1 cup cooked by weight; per cup 6.9 vs 41.4 kcal. Mechanism: Gonzalez & Barrett 2010, J Food Sci 75(7):R121-R130 (heating softens plant tissue by loss of turgor pressure and purging of occluded air; membranes altered by heat). 30 fps, 900 frames; captions 80 px in y 280-460; one headline at a time.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 3.7
+  },
+  {
+   "id": "T2",
+   "at": 5.8
+  },
+  {
+   "id": "T3",
+   "at": 12.2
+  },
+  {
+   "id": "T4",
+   "at": 17.5
+  },
+  {
+   "id": "T5",
+   "at": 21.65
+  },
+  {
+   "id": "T6",
+   "at": 23.95
+  },
+  {
+   "id": "T9",
+   "at": 27.3
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 50,
+   "lines": [
+    [
+     "Six cups of",
+     4
+    ],
+    [
+     "raw spinach",
+     25
+    ]
+   ]
+  },
+  {
+   "in": 53,
+   "out": 100,
+   "lines": [
+    [
+     "weigh the same as",
+     54
+    ],
+    [
+     "one cup cooked.",
+     71
+    ]
+   ]
+  },
+  {
+   "in": 110,
+   "out": 160,
+   "lines": [
+    [
+     "How does cooking",
+     111
+    ],
+    [
+     "pack it so tight?",
+     129
+    ]
+   ]
+  },
+  {
+   "in": 173,
+   "out": 232,
+   "lines": [
+    [
+     "Heat damages",
+     174
+    ],
+    [
+     "the leaf cells.",
+     197
+    ]
+   ]
+  },
+  {
+   "in": 236,
+   "out": 286,
+   "lines": [
+    [
+     "They lose their",
+     237
+    ],
+    [
+     "firm pressure,",
+     255
+    ]
+   ]
+  },
+  {
+   "in": 289,
+   "out": 316,
+   "lines": [
+    [
+     "trapped air",
+     290
+    ],
+    [
+     "escapes,",
+     298
+    ]
+   ]
+  },
+  {
+   "in": 318,
+   "out": 356,
+   "lines": [
+    [
+     "and the leaves",
+     319
+    ],
+    [
+     "go limp.",
+     332
+    ]
+   ]
+  },
+  {
+   "in": 365,
+   "out": 432,
+   "lines": [
+    [
+     "Per gram, the",
+     366
+    ],
+    [
+     "calories don't change:",
+     386
+    ]
+   ]
+  },
+  {
+   "in": 436,
+   "out": 476,
+   "lines": [
+    [
+     "23 per",
+     437
+    ],
+    [
+     "100 grams,",
+     453
+    ]
+   ]
+  },
+  {
+   "in": 478,
+   "out": 512,
+   "lines": [
+    [
+     "raw or cooked.",
+     479
+    ]
+   ]
+  },
+  {
+   "in": 524,
+   "out": 597,
+   "lines": [
+    [
+     "But per cup:",
+     525
+    ],
+    [
+     "raw, about 7 calories.",
+     553
+    ]
+   ]
+  },
+  {
+   "in": 599,
+   "out": 642,
+   "lines": [
+    [
+     "Cooked,",
+     600
+    ],
+    [
+     "about 40.",
+     608
+    ]
+   ]
+  },
+  {
+   "in": 648,
+   "out": 708,
+   "lines": [
+    [
+     "Six times the spinach",
+     649
+    ],
+    [
+     "in the same cup.",
+     678
+    ]
+   ]
+  },
+  {
+   "in": 717,
+   "out": 800,
+   "lines": [
+    [
+     "For leafy greens,",
+     718
+    ],
+    [
+     "a cup is not a cup.",
+     755
+    ]
+   ]
+  },
+  {
+   "in": 817,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     819
+    ],
+    [
+     "with CalMeter",
+     836
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "wob": 36,
+  "same": 56,
+  "hw0": 48,
+  "tag": 64,
+  "whipAB": 100,
+  "drop": 112,
+  "q": 146,
+  "heat": 172,
+  "dive": 196,
+  "whipBC": 204,
+  "sag": 240,
+  "sagL": 246,
+  "air": 290,
+  "airL": 296,
+  "limp": 322,
+  "limpL": 334,
+  "whipCD": 354,
+  "dropL": 360,
+  "dropR": 366,
+  "perG": 368,
+  "k23": 436,
+  "same2": 482,
+  "whipDE": 510,
+  "cupL": 518,
+  "cupR": 524,
+  "perC": 530,
+  "k7": 561,
+  "k41": 615,
+  "six": 650,
+  "whipEF": 708,
+  "pop0": 714,
+  "cupne": 756,
+  "cta": 812,
+  "ctaWord": 850,
+  "sCreak": 38,
+  "sTick": 60,
+  "sPat": 118,
+  "sBoing": 148,
+  "sSwish0": 170,
+  "sDive": 198,
+  "sBoing2": 244,
+  "sPops": 292,
+  "sSwish1": 326,
+  "sThudL": 363,
+  "sThudR": 369,
+  "sChime": 486,
+  "sClinkL": 521,
+  "sClinkR": 527,
+  "sBoing3": 672,
+  "sTicks": 716,
+  "sChime2": 790,
+  "sCta": 810,
+  "sBoing5": 858
+ },
+ "sfx": [
+  {
+   "ev": "sCreak",
+   "type": "creak",
+   "gain": -36
+  },
+  {
+   "ev": "sTick",
+   "type": "tick",
+   "gain": -34
+  },
+  {
+   "ev": "whipAB",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -28
+  },
+  {
+   "ev": "sPat",
+   "type": "patter",
+   "dur": 0.45,
+   "gain": -35
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -33
+  },
+  {
+   "ev": "sSwish0",
+   "type": "swish",
+   "dur": 0.35,
+   "gain": -36
+  },
+  {
+   "ev": "sDive",
+   "type": "whoosh",
+   "dur": 0.35,
+   "gain": -30
+  },
+  {
+   "ev": "sBoing2",
+   "type": "boing",
+   "gain": -36
+  },
+  {
+   "ev": "sPops",
+   "type": "popping",
+   "dur": 0.6,
+   "gain": -37
+  },
+  {
+   "ev": "sSwish1",
+   "type": "swish",
+   "dur": 0.35,
+   "gain": -36
+  },
+  {
+   "ev": "whipCD",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -28
+  },
+  {
+   "ev": "sThudL",
+   "type": "thud",
+   "gain": -31
+  },
+  {
+   "ev": "sThudR",
+   "type": "thud",
+   "gain": -31
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "whipDE",
+   "type": "whoosh",
+   "dur": 0.35,
+   "gain": -29
+  },
+  {
+   "ev": "sClinkL",
+   "type": "clink",
+   "gain": -32
+  },
+  {
+   "ev": "sClinkR",
+   "type": "clink",
+   "gain": -32
+  },
+  {
+   "ev": "sBoing3",
+   "type": "boing",
+   "gain": -34
+  },
+  {
+   "ev": "whipEF",
+   "type": "whoosh",
+   "dur": 0.3,
+   "gain": -30
+  },
+  {
+   "ev": "sTicks",
+   "type": "ticks",
+   "dur": 0.9,
+   "gain": -34
+  },
+  {
+   "ev": "sChime2",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "sCta",
+   "type": "swish",
+   "dur": 0.5,
+   "gain": -34
+  },
+  {
+   "ev": "sBoing5",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "no foley on a spoken number: 'six' f4-12, 'one cup' f71-83, '23' f437-452, '100' f453-462, 'seven' f563-573, 'forty' f617-627, 'six times' f649-667 are clear; scale and flame counts run silent"
+}

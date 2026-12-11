@@ -392,3 +392,50 @@ PAUSED (2026-11-02). Status: 30 s campaign source in progress (rig, props, phone
   - Visual: dense review of every 6th frame on the final encode, plus contact sheet and transition strips.
   - No human watch/listen.
 - Unresolved: none blocking. Next step: none requested.
+
+## 42. Batch 35 (2026-12-11), english-35 spinach raw vs cooked, volume per gram, "6 CUPS / = 1 CUP?" (CalMeter; English)
+- Pre-check: CLAUDE.md and this file reread; batch 34 complete and pushed (`ea685873`); no batch-35 folder.
+- Topic (creative decision):
+  - The requested popcorn volume per gram was **replaced as a repeat** of english-12 (`26`: kernel to bowl, steam and starch foam, "count the grams, not the size"). Batch 23 (`38`) had already refused a popcorn request.
+  - Replacement: spinach, raw vs cooked (boiled, drained), volume per gram. Same genre with the opposite direction (shrinking) and a new mechanism (turgor loss and trapped air).
+  - Spinach was only idea 8 in `08`, never produced. Overlaps disclosed: english-12's lesson, english-30 (lettuce, a leafy green), english-13 (rice, cooked vs dry).
+  - Details: `context/50-production-30s-english35-spinach-volume.md`.
+- Facts:
+  - USDA SR Legacy FDC 168462 (raw, 1 cup = 30 g) and FDC 168463 (cooked, boiled, drained, 1 cup = 180 g). SR28 rows saved.
+  - 23 kcal per 100 g for both; per cup 6.9 vs 41.4 kcal (6.0×); 6 × 30 g = 180 g.
+  - Mechanism: Gonzalez & Barrett 2010 (PMC2995313): heat alters cell membranes, tissue softens through loss of turgor pressure and purging of occluded air. General plant tissue.
+  - Not claimed: a cooking yield, vitamin/mineral changes, health effects.
+- Thumbnail: two frame-zero candidates compared at 160 px and in a 3×3 feed of english-27..34.
+  - A won: level balance, six raw cups vs one cooked cup, "6 CUPS / = 1 CUP?"; tonal spread 0.249 vs 0.242, subject band 0.253 vs 0.241.
+  - B (two cups with flames 7/41, "SAME / CUP?") gave the answer away.
+  - A top vignette took the headline background from 0.444 to 0.268. Frame 0 equals the thumbnail below the headline (pre-encode rows 900–1920 diff 0.0).
+- Commands, from `production/30s/2026-12-11-english-35/source/`:
+  - `python audio/voice_kokoro.py <onnx> <voices.bin> script.json audio/voice-takes` (T9 = cached CTA take)
+  - `python3 assemble.py`
+  - `python audio/mix.py`
+  - `node render.mjs` (≈ 45 s)
+  - `./master.sh`
+  - `PY=<venv python> ASR=<asr_takes.py> ./qa_run.sh`
+  - `python3 qa_sync.py > ../qa/sync.txt`
+  - `python qa_stem.py "weigh the same as=1.6" "raw or cooked.=15.95" "Track your nutrition=27.0"`
+  - `python qa_audio.py > ../qa/audio-balance.txt`
+  - `node render.mjs --thumb [--candB]`, then `python3 qa_bounds.py textlog-thumb.json`
+  - `python qa_thumbs.py`
+- Fixes:
+  - T6 "a cup isn't a cup" → "a cup is not a cup" (both ASR models heard "is in"; 4 variants tested).
+  - Bounds: 65 runs out ("?" at y 450) → "?" at y 705; then 43 runs out (HEAT / AIR OUT / LIMP! under pops) → labels at y 650/655; after the 6 % hero scale the "180 g" chip reached x 957 → chips moved inward → 0.
+  - Hook chips moved from y 1460 onto the balance base.
+  - Dive transition: HEAT fades before the zoom, centred on the leaves, lilac fill instead of a dark border.
+  - Air bubbles enlarged; CTA leaf raised off the seal; per-gram raw mound 300 → 250.
+  - SOURCES/calculations: an unverified cooking-yield remark removed.
+- Verification:
+  - Streams and decode: 900 frames / 30.000 s / H.264 High yuv420p / AAC 48 kHz stereo; full decode clean.
+  - Loudness: −15.0 LUFS, −1.5 dBFS true peak, LRA 2.6.
+  - Black/freeze: 0 black; 0 freeze (default and strict).
+  - Bounds: captions 0 of 1 235 runs outside x 100–900 / y 280–460; labels 0 of 1 577 and CTA 0 of 106 outside x 100–940 / y 480–1450; thumbnail candidates 0 out.
+  - Sync: 29/29 caption lines within ±0.25 s (25 base.en + 4 voice-stem).
+  - ASR: small.en verbatim on the 29.2 s cut apart from "cal meter"; base.en verbatim except "calmetre". small.en on the full file appends an invented closing phrase over the silent tail (voice stem silent there).
+  - Audio balance: voice-to-background median 19.7 dB; tightest window 4.7 dB at 14.5 s (onset of "twenty-three"); no clipping.
+  - Visual: dense review of every 6th frame on the final encode, plus contact sheet and transition strips.
+  - No human watch/listen.
+- Unresolved: none blocking. Next step: none requested.

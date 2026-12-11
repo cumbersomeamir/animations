@@ -1,0 +1,64 @@
+{
+ "source": "FoodData_Central_sr_legacy_food_json_2021-10-28.zip (USDA ARS), local copy; retrieved 2026-12-11",
+ "foods": [
+  {
+   "fdcId": 168462,
+   "ndbNumber": 11457,
+   "description": "Spinach, raw",
+   "publicationDate": "4/1/2019",
+   "portions": [
+    {
+     "amount": null,
+     "modifier": "bunch",
+     "gramWeight": 340.0
+    },
+    {
+     "amount": null,
+     "modifier": "leaf",
+     "gramWeight": 10.0
+    },
+    {
+     "amount": null,
+     "modifier": "cup",
+     "gramWeight": 30.0
+    },
+    {
+     "amount": null,
+     "modifier": "package (10 oz)",
+     "gramWeight": 284.0
+    }
+   ],
+   "nutrients_per_100g": {
+    "203 Protein (g)": 2.86,
+    "401 Vitamin C, total ascorbic acid (mg)": 28.1,
+    "291 Fiber, total dietary (g)": 2.2,
+    "255 Water (g)": 91.4,
+    "204 Total lipid (fat) (g)": 0.39,
+    "205 Carbohydrate, by difference (g)": 3.63,
+    "208 Energy (kcal)": 23.0
+   }
+  },
+  {
+   "fdcId": 168463,
+   "ndbNumber": 11458,
+   "description": "Spinach, cooked, boiled, drained, without salt",
+   "publicationDate": "4/1/2019",
+   "portions": [
+    {
+     "amount": null,
+     "modifier": "cup",
+     "gramWeight": 180.0
+    }
+   ],
+   "nutrients_per_100g": {
+    "205 Carbohydrate, by difference (g)": 3.75,
+    "204 Total lipid (fat) (g)": 0.26,
+    "255 Water (g)": 91.2,
+    "203 Protein (g)": 2.97,
+    "401 Vitamin C, total ascorbic acid (mg)": 9.8,
+    "291 Fiber, total dietary (g)": 2.4,
+    "208 Energy (kcal)": 23.0
+   }
+  }
+ ]
+}

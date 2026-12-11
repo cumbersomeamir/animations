@@ -1,0 +1,6 @@
+Voice-stem check (build/voice.wav, 10 ms RMS, speech = above -40 dBFS):
+  weigh the same as        caption  1.80s  stem onset  1.80s (silence 1.60-1.80s)  diff +0.00
+  raw or cooked.           caption 15.97s  stem onset 15.99s (silence 15.95-15.99s)  diff -0.02
+  Track your nutrition     caption 27.30s  stem onset 27.34s (silence 27.00-27.34s)  diff -0.04
+  the leaf cells.          caption  6.57s  no silence before 'the' (it follows 'damages' directly); the 20 ms RMS profile of build/voice.wav dips to -30 dBFS at 6.42 s and rises from 6.44 s (onset of 'the'), diff +0.13
+Result: the four lines that base.en placed outside ±0.25 s start within ±0.13 s of the voice-stem onset, so 29 of 29 caption lines are within ±0.25 s.
