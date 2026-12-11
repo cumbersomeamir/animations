@@ -1,0 +1,49 @@
+{
+ "sfx_cues": [
+  [
+   1.75,
+   "seedling pops up on the swollen pith (short and low: it lands inside line 1; checked with ASR on the export)"
+  ],
+  [
+   3.0,
+   "into the fibre mill (between lines 1 and 2)"
+  ],
+  [
+   7.05,
+   "into the wash (between lines 2 and 3)"
+  ],
+  [
+   10.08,
+   "press arrives (between lines 3 and 4)"
+  ],
+  [
+   13.47,
+   "to the greenhouse (between lines 4 and 5)"
+  ],
+  [
+   18.18,
+   "study card lands (between lines 5 and 6)"
+  ],
+  [
+   22.44,
+   "cost bar starts (between lines 6 and 7)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-16.82",
+  "input_tp": "-3.08",
+  "input_lra": "3.70",
+  "input_thresh": "-27.34",
+  "output_i": "-14.98",
+  "output_tp": "-1.50",
+  "output_lra": "3.50",
+  "output_thresh": "-25.49",
+  "normalization_type": "dynamic",
+  "target_offset": "-0.02"
+ }
+}

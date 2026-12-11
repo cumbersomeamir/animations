@@ -1,0 +1,101 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 27.045,
+  "words": 77,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Can coconut husk dust become a block that sells?",
+      "start": 0.1,
+      "phonemes": "kæn kˈoʊkənˌʌt hˈʌsk dˈʌst bɪkˌʌm ɐ blˈɑːk ðæt sˈɛlz?",
+      "duration": 2.731,
+      "end": 2.831
+    },
+    {
+      "id": "L2",
+      "text": "Fibre mills leave over twice as much dust as fibre: coir pith.",
+      "tts": "Fiber mills leave over twice as much dust as fiber: coir pith.",
+      "ph_sub": [
+        [
+          "kwˈɑːɹ",
+          "kˈɔɪɚ"
+        ]
+      ],
+      "start": 3.2,
+      "phonemes": "fˈaɪbɚ mˈɪlz lˈiːv ˌoʊvɚ twˈaɪs æz mˈʌtʃ dˈʌst æz fˈaɪbɚ: kˈɔɪɚ pˈɪθ.",
+      "duration": 3.757,
+      "end": 6.957
+    },
+    {
+      "id": "L3",
+      "text": "Workers wash out its salt, dry and sieve it,",
+      "start": 7.32,
+      "phonemes": "wˈɜːkɚz wˈɑːʃ ˈaʊt ɪts sˈɔlt, dɹˈaɪ ænd sˈɪv ɪt,",
+      "duration": 2.638,
+      "end": 9.958
+    },
+    {
+      "id": "L4",
+      "text": "and a hydraulic press packs it into five-kilo blocks.",
+      "start": 10.32,
+      "phonemes": "ænd ɐ haɪdɹˈɔːlɪk pɹˈɛs pˈæks ɪɾ ˌɪntʊ fˈaɪvkˈiːloʊ blˈɑːks.",
+      "duration": 3.029,
+      "end": 13.349
+    },
+    {
+      "id": "L5",
+      "text": "Greenhouses buy them; pith was nearly half of India's coir exports.",
+      "ph_sub": [
+        [
+          "kwˈɑːɹ",
+          "kˈɔɪɚ"
+        ]
+      ],
+      "start": 13.71,
+      "phonemes": "ɡɹˈiːnhaʊzᵻz bˈaɪ ðˌɛm; pˈɪθ wʌz nˌɪɹli hˈæf ʌv ˈɪndiəz kˈɔɪɚ ˈɛkspɔːɹts.",
+      "duration": 4.373,
+      "end": 18.083
+    },
+    {
+      "id": "L6",
+      "text": "A surveyed Tamil Nadu unit sold ₹13.1 lakh a year.",
+      "tts": "A surveyed Tamil Nadu unit sold thirteen point one lakh a year.",
+      "ph_sub": [
+        [
+          "lˈæk",
+          "lˈɑːk"
+        ]
+      ],
+      "start": 18.45,
+      "phonemes": "ɐ sɚvˈeɪd tˈæmɪl nˈɑːduː jˈuːnɪt sˈoʊld θˈɜːtiːn pˈɔɪnt wˈʌn lˈɑːk ɐ jˈɪɹ.",
+      "duration": 3.861,
+      "end": 22.311
+    },
+    {
+      "id": "L7",
+      "text": "Costs took ₹9.7 lakh; profit was about ₹3.4 lakh.",
+      "tts": "Costs took nine point seven lakh; profit was about three point four.",
+      "ph_sub": [
+        [
+          "lˈæk",
+          "lˈɑːk"
+        ]
+      ],
+      "start": 22.68,
+      "phonemes": "kˈɔsts tˈʊk nˈaɪn pˈɔɪnt sˈɛvən lˈɑːk; pɹˈɑːfɪt wʌz ɐbˌaʊt θɹˈiː pˈɔɪnt fˈɔːɹ.",
+      "duration": 4.171,
+      "end": 26.851
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

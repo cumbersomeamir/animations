@@ -1000,6 +1000,40 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   chain. An NCDC sample report was checked and not used (template errors).
   - Episode record: `context/47-english-34-01.md`. No automation.
 
+## english-35 (2026-12-11-english-35) episode 01: COMPLETE (English)
+- **Topic (repeat replaced):** the brief proposed retired advertising banners turned into market bags, which repeats english-18 (old flex
+  banners cut and stitched into tote bags); english-25 had already replaced a billboard-to-bag brief for the same reason, and bags are
+  also covered by english-19 and english-30. Replaced with a same-genre, fresh, verified topic: coir pith (coconut husk dust) washed,
+  dried, sieved and pressed into 5 kg blocks for greenhouse growers. No delivered episode covers coir; it was set aside in english-13 for
+  lacking verifiable economics, which a TNAU survey now supplies. Coconut shells (english-06, english-22) are a different part and product.
+  - Spine: can coconut husk dust become a block that sells? Fibre mills leave over twice as much dust as fibre: coir pith. Workers wash out
+    its salt, dry and sieve it, and a hydraulic press packs it into five-kilo blocks. Greenhouses buy them; pith was nearly half of India's
+    coir exports (49%, 2019-20).
+  - Grounded money (Amarnath & Brindha 2015, TNAU survey of Pollachi coir units, coir pith block line, one year): ₹13.1 lakh sales; costs
+    ₹9.7 lakh (variable ₹8.3 L + fixed ₹1.4 L); about ₹3.4 lakh profit (about 26% of sales).
+- **Start state:** english-34 pushed (f0fcd0f); no active render; scratchpad toolchain still present; 56 GB free.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates: A, a coconut husk torn into fibre over a larger dust heap on the dark stage; B, a compressed "5 KG" pith
+    block on a vivid orange disc. Hook "COCONUT DUST / FOR SALE?".
+  - Compared at 160 px in a phone grid with e31–e34. B won: one dark focal shape with a readable label on orange; at 160 px A's husk
+    became an unrecognisable brown oval.
+  - Only B was exported. The opening shot pays it off: water rains on the block, it swells into loose pith and seedlings sprout.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-11-english-35/wastepaisa-30s-english35-01.mp4`,
+  SHA-256 `9366aea2e62827daada4c6c732bbdaccd76402ef7f8b75d237b352331c137141`; thumbnail `wastepaisa-30s-english35-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.4 dBTP (0.1 dB over the target after AAC) · no clipping.
+- **Checks:**
+  - Caption ink x 105.2–894.8, y 311.5–438.5; hook caption at frame 0; frame 0 matches the thumbnail (subject-region diff ≈ 1.5/255).
+  - Vosk mean 0.892 (misses: "call your" for "coir", "at" for "its", "save" for "sieve", "in" for "and", "by" for "buy", "lock" for the
+    Indian "lakh", the brand; same on clean WAVs); Whisper matches the script apart from "Coyer" (the intended sound), "lock", "fiber",
+    numerals and the brand spelling.
+  - 48 decoded frames across every cut. Every figure pops at its final value (no counting up).
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:** Amarnath & Brindha, IJTRD 2(3), 2015 (Table 1 coir pith block costs and returns); PIB, Ministry of MSME, 15 Jul 2020
+  (coir pith ₹1,349.63 crore = 49% of coir exports 2019-20); van Dam, CFC Technical Paper 6 / FAO (1 kg fibre → over 2 kg pith; peat
+  substitute; EC standards); UP MSME project profile and an IIFL guide (process, EC meter, 5 kg blocks, greenhouse use; supporting only).
+  - Episode record: `context/48-english-35-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

@@ -1,0 +1,130 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english35-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.892,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Can coconut husk dust become a block that sells?",
+   "heard": "can coconut husk dust become a block that sells",
+   "word_acc": 1.0,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 2.831,
+   "heard_off": 2.82,
+   "missed": []
+  },
+  {
+   "id": "L2",
+   "ref": "Fiber mills leave over twice as much dust as fiber: coir pith.",
+   "heard": "fiber mills leave over twice as much dust as fiber call your pith",
+   "word_acc": 0.917,
+   "plan_on": 3.2,
+   "heard_on": 3.2,
+   "plan_off": 6.957,
+   "heard_off": 6.98,
+   "missed": [
+    [
+     "coir"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "Workers wash out its salt, dry and sieve it,",
+   "heard": "workers wash out at salt dry and save it",
+   "word_acc": 0.778,
+   "plan_on": 7.32,
+   "heard_on": 7.29,
+   "plan_off": 9.958,
+   "heard_off": 9.96,
+   "missed": [
+    [
+     "its"
+    ],
+    [
+     "sieve"
+    ]
+   ]
+  },
+  {
+   "id": "L4",
+   "ref": "and a hydraulic press packs it into five-kilo blocks.",
+   "heard": "in a hydraulic press packs it into five kilo blocks",
+   "word_acc": 0.9,
+   "plan_on": 10.32,
+   "heard_on": 10.32,
+   "plan_off": 13.349,
+   "heard_off": 13.35,
+   "missed": [
+    [
+     "and"
+    ]
+   ]
+  },
+  {
+   "id": "L5",
+   "ref": "Greenhouses buy them; pith was nearly half of India's coir exports.",
+   "heard": "greenhouses by them pith was nearly half of india's call your exports",
+   "word_acc": 0.818,
+   "plan_on": 13.71,
+   "heard_on": 13.68,
+   "plan_off": 18.083,
+   "heard_off": 18.09,
+   "missed": [
+    [
+     "buy"
+    ],
+    [
+     "coir"
+    ]
+   ]
+  },
+  {
+   "id": "L6",
+   "ref": "A surveyed Tamil Nadu unit sold thirteen point one lakh a year.",
+   "heard": "a surveyed tamil nadu unit sold thirteen point one lock a year",
+   "word_acc": 0.917,
+   "plan_on": 18.45,
+   "heard_on": 18.48,
+   "plan_off": 22.311,
+   "heard_off": 22.32,
+   "missed": [
+    [
+     "lakh"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "Costs took nine point seven lakh; profit was about three point four.",
+   "heard": "costs took nine point seven lock profit was about three point four",
+   "word_acc": 0.917,
+   "plan_on": 22.68,
+   "heard_on": 22.68,
+   "plan_off": 26.851,
+   "heard_off": 26.85,
+   "missed": [
+    [
+     "lakh"
+    ]
+   ]
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

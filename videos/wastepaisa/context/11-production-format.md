@@ -198,6 +198,10 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     through wholesalers and shops (english-34; replaced the brief's pallet-wood shop display risers, a repeat of the hindi-04 pallet
     lesson and of the pallet-cut briefs already replaced in english-20 and english-28; Chinnappa et al. 2020, Indian J. Agri. Economics:
     ₹1.2 per sheath, process, value chain and a surveyed small unit's one-year sales vs costs vs profit).
+    Coir pith (coconut husk dust left by fibre mills) washed to cut its salt, sun-dried, sieved and pressed into 5 kg blocks bought by
+    greenhouse growers (english-35; replaced the brief's retired advertising banners into market bags, a repeat of english-18's flex
+    banner totes that english-25 had already rejected as a billboard-to-bag brief; IJTRD 2015 TNAU survey for one year's sales vs costs vs
+    profit, PIB 2020 export share, CFC/FAO technical paper for the fibre-to-pith ratio).
   - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
     recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
     palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.

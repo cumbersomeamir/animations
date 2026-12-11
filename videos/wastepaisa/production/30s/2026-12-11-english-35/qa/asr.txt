@@ -1,0 +1,31 @@
+English intelligibility and timing evidence: wastepaisa-30s-english35-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 1.00 | onset plan 0.10 heard 0.09 | offset plan 2.83 heard 2.82 | heard: can coconut husk dust become a block that sells
+   L2 word acc 0.92 | onset plan 3.20 heard 3.20 | offset plan 6.96 heard 6.98 | heard: fiber mills leave over twice as much dust as fiber call your pith
+   L3 word acc 0.78 | onset plan 7.32 heard 7.29 | offset plan 9.96 heard 9.96 | heard: workers wash out at salt dry and save it
+   L4 word acc 0.90 | onset plan 10.32 heard 10.32 | offset plan 13.35 heard 13.35 | heard: in a hydraulic press packs it into five kilo blocks
+   L5 word acc 0.82 | onset plan 13.71 heard 13.68 | offset plan 18.08 heard 18.09 | heard: greenhouses by them pith was nearly half of india's call your exports
+   L6 word acc 0.92 | onset plan 18.45 heard 18.48 | offset plan 22.31 heard 22.32 | heard: a surveyed tamil nadu unit sold thirteen point one lock a year
+   L7 word acc 0.92 | onset plan 22.68 heard 22.68 | offset plan 26.85 heard 26.85 | heard: costs took nine point seven lock profit was about three point four
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.892; every onset and offset within 0.03 s of plan. Full record in qa/asr-english-vosk.json.
+   Misses: "coir" (said /kˈɔɪɚ/, "KOY-er") is written "call your" twice (L2, L5); in L3 the unstressed "its" is written "at" and
+   "sieve" is written "save"; the unstressed "and" opening L4 is written "in"; "buy" is written as its homophone "by" (L5); "lakh" is said
+   the Indian way (/lˈɑːk/, "laakh"), which a US model writes "lock"; the brand is out of vocabulary. "coir", "sieve" and "lakh" are in
+   Vosk's vocabulary but rare in its language model. The same misses appear when Vosk reads the clean narration WAVs ("at salt",
+   "save it", "call your"), so they come from the model, not the mix.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   Can coconut husk dust become a block that sells? Fiber mills leave over twice as much dust as fiber. Coyer Pith. Workers wash out its salt, dry and sieve it. And a hydraulic press packs it into five kilo blocks. Greenhouses buy them. Pith was nearly half of India's coyer exports. A surveyed Tamil Nadu unit sold 13.1 lock a year. Costs took 9.7 lock. Profit was about 3.4. Join Waste Pisa and put your scrap to use.
+   Differences: "coir" written phonetically as "Coyer"/"coyer" (the intended KOY-er sound; the captions show "coir"), "lakh" written as
+   its US homophone "lock" (the captions show "lakh"), "fiber" (the US spelling the voice was given; the captions read "fibre"),
+   numerals for spoken numbers, punctuation and the brand spelling. Every other word matches the script, including "its salt",
+   "sieve" and "buy". The low knock as the hook seedling pops (1.75 s) does not mask line 1: both engines hear it in full.
+
+3) Draft-stage checks on the narration WAVs:
+   the first draft left 0.16 s gaps (too tight); shortening L2, L5 and L7 settled them at 0.36 s;
+   "coir" uses /kˈɔɪɚ/ instead of the G2P's /kwˈɑːɹ/ ("kwar"); after the change Whisper hears "Coyer" on the clean WAVs;
+   "lakh" uses /lˈɑːk/ (Indian "laakh") instead of the G2P's /lˈæk/ ("lack").
