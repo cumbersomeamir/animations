@@ -1,0 +1,71 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why does this peel?",
+      "file": "l01.wav",
+      "duration": 0.959,
+      "sr": 24000,
+      "words_per_s": 4.17
+    },
+    {
+      "id": "l02",
+      "text": "Tug it sideways, and it holds. Peel the edge, and it rips open.",
+      "file": "l02.wav",
+      "duration": 3.631,
+      "sr": 24000,
+      "words_per_s": 3.58
+    },
+    {
+      "id": "l03",
+      "text": "One strip has tiny tough hooks. The other has soft loops.",
+      "file": "l03.wav",
+      "duration": 3.38,
+      "sr": 24000,
+      "words_per_s": 3.25
+    },
+    {
+      "id": "l04",
+      "text": "Press them together, and the hooks catch the loops.",
+      "file": "l04.wav",
+      "duration": 2.401,
+      "sr": 24000,
+      "words_per_s": 3.75
+    },
+    {
+      "id": "l05",
+      "text": "Pull hard on one hook, and it bends open until the loop slips off.",
+      "file": "l05.wav",
+      "duration": 3.735,
+      "sr": 24000,
+      "words_per_s": 3.75
+    },
+    {
+      "id": "l06",
+      "text": "Tug sideways, and every hook shares the pull at once.",
+      "file": "l06.wav",
+      "duration": 2.961,
+      "sr": 24000,
+      "words_per_s": 3.38
+    },
+    {
+      "id": "l07",
+      "text": "Peel, and only the front row takes the pull, so they let go row by row.",
+      "file": "l07.wav",
+      "duration": 4.342,
+      "sr": 24000,
+      "words_per_s": 3.68
+    },
+    {
+      "id": "l08",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l08.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}
