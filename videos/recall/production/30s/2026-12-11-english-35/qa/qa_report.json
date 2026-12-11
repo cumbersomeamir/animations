@@ -1,0 +1,437 @@
+{
+  "file": "production/30s/2026-12-11-english-35/recall-30s-english35-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "2722696"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "194152"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 10972782,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 2.8,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8420549631118774,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "Why does this peel? Tug it sideways and it holds. Peel the edge and it rips open. One strip has tiny tough hooks. The other has soft loops. Press them together, and the hooks catch the loops. Pull hard on one hook, and it bends open until the loop slips off. Tug sideways and every hook shares the pull at once. Peel and only the front row takes the pull, so they let go row by row. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "Why",
+        "t": 0.0
+      },
+      {
+        "w": "does",
+        "t": 0.22
+      },
+      {
+        "w": "this",
+        "t": 0.34
+      },
+      {
+        "w": "peel?",
+        "t": 0.52
+      },
+      {
+        "w": "Tug",
+        "t": 2.2
+      },
+      {
+        "w": "it",
+        "t": 2.4
+      },
+      {
+        "w": "sideways",
+        "t": 2.5
+      },
+      {
+        "w": "and",
+        "t": 2.78
+      },
+      {
+        "w": "it",
+        "t": 3.2
+      },
+      {
+        "w": "holds.",
+        "t": 3.28
+      },
+      {
+        "w": "Peel",
+        "t": 4.32
+      },
+      {
+        "w": "the",
+        "t": 4.32
+      },
+      {
+        "w": "edge",
+        "t": 4.52
+      },
+      {
+        "w": "and",
+        "t": 4.8
+      },
+      {
+        "w": "it",
+        "t": 5.04
+      },
+      {
+        "w": "rips",
+        "t": 5.14
+      },
+      {
+        "w": "open.",
+        "t": 5.32
+      },
+      {
+        "w": "One",
+        "t": 6.2
+      },
+      {
+        "w": "strip",
+        "t": 6.3
+      },
+      {
+        "w": "has",
+        "t": 6.58
+      },
+      {
+        "w": "tiny",
+        "t": 6.82
+      },
+      {
+        "w": "tough",
+        "t": 7.08
+      },
+      {
+        "w": "hooks.",
+        "t": 7.44
+      },
+      {
+        "w": "The",
+        "t": 8.18
+      },
+      {
+        "w": "other",
+        "t": 8.28
+      },
+      {
+        "w": "has",
+        "t": 8.48
+      },
+      {
+        "w": "soft",
+        "t": 8.68
+      },
+      {
+        "w": "loops.",
+        "t": 8.9
+      },
+      {
+        "w": "Press",
+        "t": 9.86
+      },
+      {
+        "w": "them",
+        "t": 9.9
+      },
+      {
+        "w": "together,",
+        "t": 10.12
+      },
+      {
+        "w": "and",
+        "t": 10.9
+      },
+      {
+        "w": "the",
+        "t": 10.94
+      },
+      {
+        "w": "hooks",
+        "t": 11.04
+      },
+      {
+        "w": "catch",
+        "t": 11.18
+      },
+      {
+        "w": "the",
+        "t": 11.48
+      },
+      {
+        "w": "loops.",
+        "t": 11.74
+      },
+      {
+        "w": "Pull",
+        "t": 12.68
+      },
+      {
+        "w": "hard",
+        "t": 12.68
+      },
+      {
+        "w": "on",
+        "t": 13.0
+      },
+      {
+        "w": "one",
+        "t": 13.18
+      },
+      {
+        "w": "hook,",
+        "t": 13.36
+      },
+      {
+        "w": "and",
+        "t": 14.0
+      },
+      {
+        "w": "it",
+        "t": 14.12
+      },
+      {
+        "w": "bends",
+        "t": 14.22
+      },
+      {
+        "w": "open",
+        "t": 14.36
+      },
+      {
+        "w": "until",
+        "t": 14.86
+      },
+      {
+        "w": "the",
+        "t": 15.18
+      },
+      {
+        "w": "loop",
+        "t": 15.3
+      },
+      {
+        "w": "slips",
+        "t": 15.5
+      },
+      {
+        "w": "off.",
+        "t": 15.66
+      },
+      {
+        "w": "Tug",
+        "t": 16.82
+      },
+      {
+        "w": "sideways",
+        "t": 16.9
+      },
+      {
+        "w": "and",
+        "t": 17.22
+      },
+      {
+        "w": "every",
+        "t": 17.94
+      },
+      {
+        "w": "hook",
+        "t": 18.18
+      },
+      {
+        "w": "shares",
+        "t": 18.42
+      },
+      {
+        "w": "the",
+        "t": 18.68
+      },
+      {
+        "w": "pull",
+        "t": 18.88
+      },
+      {
+        "w": "at",
+        "t": 19.04
+      },
+      {
+        "w": "once.",
+        "t": 19.2
+      },
+      {
+        "w": "Peel",
+        "t": 20.34
+      },
+      {
+        "w": "and",
+        "t": 20.34
+      },
+      {
+        "w": "only",
+        "t": 20.72
+      },
+      {
+        "w": "the",
+        "t": 20.94
+      },
+      {
+        "w": "front",
+        "t": 21.14
+      },
+      {
+        "w": "row",
+        "t": 21.36
+      },
+      {
+        "w": "takes",
+        "t": 21.56
+      },
+      {
+        "w": "the",
+        "t": 21.88
+      },
+      {
+        "w": "pull,",
+        "t": 22.12
+      },
+      {
+        "w": "so",
+        "t": 22.64
+      },
+      {
+        "w": "they",
+        "t": 22.96
+      },
+      {
+        "w": "let",
+        "t": 23.08
+      },
+      {
+        "w": "go",
+        "t": 23.3
+      },
+      {
+        "w": "row",
+        "t": 23.48
+      },
+      {
+        "w": "by",
+        "t": 23.68
+      },
+      {
+        "w": "row.",
+        "t": 24.0
+      },
+      {
+        "w": "Download",
+        "t": 25.84
+      },
+      {
+        "w": "Recall",
+        "t": 26.64
+      },
+      {
+        "w": "to",
+        "t": 27.08
+      },
+      {
+        "w": "turn",
+        "t": 27.7
+      },
+      {
+        "w": "your",
+        "t": 27.92
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.24
+      },
+      {
+        "w": "into",
+        "t": 28.76
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 210.27197265625,
+    "right": 869.72802734375,
+    "top": 341.5,
+    "bottom": 590.58
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 3.448,
+    "min_frame_diff": 0.0,
+    "longest_static_run_frames": 19,
+    "max_frame_diff": 89.47,
+    "max_diff_at_s": 6.067
+  },
+  "luma_min_mean_max": [
+    39.3,
+    63.8,
+    122.0
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}

@@ -71,10 +71,19 @@ Same verified wording as E13–E34: "Download Recall to turn your study material
 
 ## Progress
 - 2026-12-11: topic replaced (E25 repeat); sources verified; narration (ASR rewordings); cut-away + choreography; two frame-0 candidates (A
-  chosen); preview passes; mix −14.6 LUFS; checkpoint pushed; full render; QA_PENDING
+  chosen); preview passes; mix −14.6 LUFS; checkpoint pushed; full render (all checks passed); one visual fix via partial re-render; final QA
+  passed; committed and pushed.
 
 ## QA summary (verification results; details in the output folder's qa/QA.md)
-QA_SUMMARY_PENDING
+- Final MP4 sha256 `5b045cf4…48b6`, 10,972,782 bytes; thumbnail sha256 `0d3b95c1…923b`.
+- 25/25 automated checks pass; narration sync (all 8 lines within 0.2 ms) and caption sync (14 groups, 0.00–0.06 s) pass.
+- H.264 High 1080x1920 yuv420p 30 fps, 900 decoded frames, video/audio/container 30.000000 s, full decode clean; AAC-LC 48 kHz stereo.
+- −14.6 LUFS, −1.5 dBTP, LRA 2.8, 0 clipped samples; ASR WER 0.0; voice +16.1…+20.2 dB; pill captions y 342–465, frame-0 hook up to y 591;
+  longest static run 19 frames.
+- Thumbnail: two candidates compared at 160 px; A exported; frame 0 = thumbnail (pill rows excluded: mean abs diff 1.44/255); final
+  thumbnail re-checked at 160 px beside E34/E33.
+- Visual-review fix: the peel shot opened on flat tape for ~0.7 s → camera clamp widened so it opens on the peel; partial re-render of
+  frames 602–793 (neighbouring frame files not rewritten), re-mux, QA re-run.
 
 ## Publishing caption
 `production/30s/2026-12-11-english-35/publishing-caption.txt` (from `script.json`; exact transcript + illustration note + 3 sources +

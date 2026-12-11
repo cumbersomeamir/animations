@@ -131,7 +131,7 @@ export function makeChoreo(tl) {
       case 'giant_one': { const F = FOCUS; const fx = F ? F.x + F.dir * 0.15 : 0, fz = F ? F.z : 0.62;
         const A = orbit(fx, 1.1, 6.0, 0.34, 0.18), B = orbit(fx, 1.62, 4.3, 0.3, 0.14); A.target.z += fz; A.pos.z += fz; B.target.z += fz; B.pos.z += fz; return mixC(A, B, seg(t, sh.t0, sh.t0 + 1.4)); }
       case 'giant_shear': return mixC(orbit(0.1, 1.2, 8.6, 0.34, 0.14), orbit(0.1, 1.15, 8.1, 0.32, 0.14), ee);
-      case 'giant_peel': { const f = FRONT.giant_peel(t), cx = clamp(f + 0.35, -2.6, 3.4); return orbit(cx, 1.7, 7.6, 0.32, 0.15); }
+      case 'giant_peel': { const f = FRONT.giant_peel(t), cx = clamp(f + 0.35, -2.6, 5.6); return orbit(cx, 1.7, 7.6, 0.32, 0.15); }
       case 'cafe_cta': return { pos: V(0.0, 1.72, 2.4).lerp(V(0.02, 1.82, 2.8), ee), target: V(-0.02, 1.36, -0.35).lerp(V(0.0, 1.4, -0.42), ee), fov: 46 };
       default: return { pos: V(0, 1.5, 1.5), target: V(0, 1.2, 0), fov: 35 };
     }

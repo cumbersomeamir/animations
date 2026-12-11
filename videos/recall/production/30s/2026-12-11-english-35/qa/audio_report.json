@@ -1,0 +1,219 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.6,
+  "true_peak_dbtp_est": -1.59,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.009,
+      "text": "Why does this peel?",
+      "words": 4,
+      "words_per_s": 4.17,
+      "voice_over_bed_db": 20.2
+    },
+    {
+      "id": "l02",
+      "start": 2.25,
+      "end": 5.881,
+      "text": "Tug it sideways, and it holds. Peel the edge, and it rips open.",
+      "words": 13,
+      "words_per_s": 3.58,
+      "voice_over_bed_db": 16.6
+    },
+    {
+      "id": "l03",
+      "start": 6.15,
+      "end": 9.53,
+      "text": "One strip has tiny tough hooks. The other has soft loops.",
+      "words": 11,
+      "words_per_s": 3.25,
+      "voice_over_bed_db": 17.7
+    },
+    {
+      "id": "l04",
+      "start": 9.8,
+      "end": 12.201,
+      "text": "Press them together, and the hooks catch the loops.",
+      "words": 9,
+      "words_per_s": 3.75,
+      "voice_over_bed_db": 17.0
+    },
+    {
+      "id": "l05",
+      "start": 12.55,
+      "end": 16.285,
+      "text": "Pull hard on one hook, and it bends open until the loop slips off.",
+      "words": 14,
+      "words_per_s": 3.75,
+      "voice_over_bed_db": 16.9
+    },
+    {
+      "id": "l06",
+      "start": 16.75,
+      "end": 19.711,
+      "text": "Tug sideways, and every hook shares the pull at once.",
+      "words": 10,
+      "words_per_s": 3.38,
+      "voice_over_bed_db": 16.7
+    },
+    {
+      "id": "l07",
+      "start": 20.15,
+      "end": 24.492,
+      "text": "Peel, and only the front row takes the pull, so they let go row by row.",
+      "words": 16,
+      "words_per_s": 3.68,
+      "voice_over_bed_db": 16.1
+    },
+    {
+      "id": "l08",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 86,
+  "speech_s": 24.69,
+  "overall_words_per_s": 2.87,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "beat": 0.0,
+      "sfx": "peel crackle (frame-0 hook)"
+    },
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.236,
+      "beat": 0.47,
+      "sfx": "a hook lets go (hook)"
+    },
+    {
+      "t": 1.95,
+      "beat": 3.9,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.35,
+      "beat": 4.7,
+      "sfx": "caf\u00e9: strap tugged sideways, under strain"
+    },
+    {
+      "t": 3.34,
+      "beat": 6.68,
+      "sfx": "it holds"
+    },
+    {
+      "t": 4.35,
+      "beat": 8.7,
+      "sfx": "caf\u00e9: peeled from the edge, it rips open"
+    },
+    {
+      "t": 5.85,
+      "beat": 11.7,
+      "sfx": "cut to the giant cut-away"
+    },
+    {
+      "t": 7.47,
+      "beat": 14.94,
+      "sfx": "hooks tag"
+    },
+    {
+      "t": 8.97,
+      "beat": 17.94,
+      "sfx": "loops tag"
+    },
+    {
+      "t": 9.85,
+      "beat": 19.7,
+      "sfx": "loop tape pressed down"
+    },
+    {
+      "t": 10.834,
+      "beat": 21.67,
+      "sfx": "hooks catch loops"
+    },
+    {
+      "t": 11.28,
+      "beat": 22.56,
+      "sfx": "caught tag"
+    },
+    {
+      "t": 13.15,
+      "beat": 26.3,
+      "sfx": "one hook pulled hard"
+    },
+    {
+      "t": 13.2,
+      "beat": 26.4,
+      "sfx": "the hook bending open"
+    },
+    {
+      "t": 15.54,
+      "beat": 31.08,
+      "sfx": "the loop slips off"
+    },
+    {
+      "t": 15.57,
+      "beat": 31.14,
+      "sfx": "the hook springs back"
+    },
+    {
+      "t": 16.8,
+      "beat": 33.6,
+      "sfx": "tugged sideways: every hook under strain"
+    },
+    {
+      "t": 17.35,
+      "beat": 34.7,
+      "sfx": "it holds"
+    },
+    {
+      "t": 17.97,
+      "beat": 35.94,
+      "sfx": "every hook tag"
+    },
+    {
+      "t": 19.9,
+      "beat": 39.8,
+      "sfx": "cut to the peel"
+    },
+    {
+      "t": 20.1,
+      "beat": 40.2,
+      "sfx": "peel crackle"
+    },
+    {
+      "t": 20.109,
+      "beat": 40.22,
+      "sfx": "hooks let go, row by row"
+    },
+    {
+      "t": 21.07,
+      "beat": 42.14,
+      "sfx": "front row tag"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.503,
+  "voice_gain": 1.0
+}
