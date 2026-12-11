@@ -1,0 +1,128 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "Who can pay forty?",
+      "seconds": 0.978,
+      "frames": 29.3
+    },
+    "v02": {
+      "text": "Three tiny dragons need a glowstone for their float.",
+      "seconds": 2.923,
+      "frames": 87.7
+    },
+    "v03": {
+      "text": "They have four coins each. Easy!",
+      "seconds": 1.934,
+      "frames": 58.0
+    },
+    "v04": {
+      "text": "Moss has the biggest coins!",
+      "seconds": 1.44,
+      "frames": 43.2
+    },
+    "m2": {
+      "text": "Two!",
+      "seconds": 0.466,
+      "frames": 14.0
+    },
+    "m4": {
+      "text": "Four!",
+      "seconds": 0.493,
+      "frames": 14.8
+    },
+    "m6": {
+      "text": "Six!",
+      "seconds": 0.524,
+      "frames": 15.7
+    },
+    "m8": {
+      "text": "Eight!",
+      "seconds": 0.47,
+      "frames": 14.1
+    },
+    "v05": {
+      "text": "Only eight!",
+      "seconds": 0.725,
+      "frames": 21.8
+    },
+    "v06": {
+      "text": "Sky's turn!",
+      "seconds": 0.789,
+      "frames": 23.7
+    },
+    "s5": {
+      "text": "Five!",
+      "seconds": 0.5,
+      "frames": 15.0
+    },
+    "s10": {
+      "text": "Ten!",
+      "seconds": 0.474,
+      "frames": 14.2
+    },
+    "s15": {
+      "text": "Fifteen!",
+      "seconds": 0.636,
+      "frames": 19.1
+    },
+    "s20": {
+      "text": "Twenty!",
+      "seconds": 0.633,
+      "frames": 19.0
+    },
+    "v07": {
+      "text": "Only twenty!",
+      "seconds": 0.754,
+      "frames": 22.6
+    },
+    "v08": {
+      "text": "Ruby's coins are the tiniest.",
+      "seconds": 1.587,
+      "frames": 47.6
+    },
+    "r10": {
+      "text": "Ten!",
+      "seconds": 0.474,
+      "frames": 14.2
+    },
+    "r20": {
+      "text": "Twenty!",
+      "seconds": 0.633,
+      "frames": 19.0
+    },
+    "r30": {
+      "text": "Thirty!",
+      "seconds": 0.516,
+      "frames": 15.5
+    },
+    "r40": {
+      "text": "Forty!",
+      "seconds": 0.547,
+      "frames": 16.4
+    },
+    "v09": {
+      "text": "Lift off!",
+      "seconds": 0.659,
+      "frames": 19.8
+    },
+    "v10": {
+      "text": "Four coins each, but not the same money!",
+      "seconds": 2.16,
+      "frames": 64.8
+    },
+    "v11": {
+      "text": "Count what each coin is worth!",
+      "seconds": 1.363,
+      "frames": 40.9
+    },
+    "v12": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}

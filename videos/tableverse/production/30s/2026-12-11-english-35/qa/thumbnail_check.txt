@@ -1,0 +1,5 @@
+thumbnail: tableverse-30s-english35-01-thumbnail.png = node src/render.mjs --thumb (= drawFrame(0), cover candidate A, the default)
+sha256 735770de1258adc1283bc483a18b9d7b38f7e8d92cd1b297c7a59c5c845cfa09, 2426897 bytes, 1080,1920
+identical bytes to the candidate-A frame-0 still (cmp)
+vs decoded frame 0 of the MP4 (rgb24): PSNR average:36.982082 dB (difference = H.264 + 4:2:0 chroma only)
+cover comparison (final code): A subject 17.9 %, luma delta 1/255, dE76 24.6; B subject 6.1 %, luma delta 19/255, dE76 15.4 -> A

@@ -1,0 +1,899 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1-hook",
+      "from": 0,
+      "to": 54,
+      "name": "Close: three tiny dragons hold up four coins each under the glowstone machine's \"40\" — \"WHO CAN PAY 40?\""
+    },
+    {
+      "id": "S2-wide",
+      "from": 54,
+      "to": 126,
+      "name": "Wide: the sunset parade meadow — the dark float with its empty glass socket, the glowstone machine"
+    },
+    {
+      "id": "S3-coins",
+      "from": 126,
+      "to": 216,
+      "name": "The queue: four coins each (\"Easy!\"); Moss puffs up: the biggest coins"
+    },
+    {
+      "id": "S4-moss",
+      "from": 216,
+      "to": 360,
+      "name": "Moss flies to the slot: 2, 4, 6, 8 — BZZT, only 8; the coins spit back and bonk him"
+    },
+    {
+      "id": "S5-sky",
+      "from": 360,
+      "to": 486,
+      "name": "Sky's turn: 5, 10, 15, 20 — BZZT, only 20; Sky dodges, the coins bonk Moss again"
+    },
+    {
+      "id": "S6-ruby",
+      "from": 486,
+      "to": 630,
+      "name": "Ruby's tiny coins (giggles): 10, 20, 30, 40 — the bar fills, jackpot!"
+    },
+    {
+      "id": "S7-stone",
+      "from": 630,
+      "to": 666,
+      "name": "Wide: the glowstone flies from the machine into the float; the dragons hop aboard"
+    },
+    {
+      "id": "S8-liftoff",
+      "from": 666,
+      "to": 702,
+      "name": "Close: the float glows and lifts off"
+    },
+    {
+      "id": "S9-card",
+      "from": 702,
+      "to": 810,
+      "name": "Full page: the float in the sky; summary card 4 × 2 = 8, 4 × 5 = 20, 4 × 10 = 40"
+    },
+    {
+      "id": "S10-cta",
+      "from": 810,
+      "to": 900,
+      "name": "Page turns to the TableVerse card"
+    }
+  ],
+  "vo": {
+    "v01": 2,
+    "v02": 36,
+    "v03": 128,
+    "v04": 190,
+    "m2": 252,
+    "m4": 270,
+    "m6": 288,
+    "m8": 306,
+    "v05": 321,
+    "v06": 362,
+    "s5": 396,
+    "s10": 414,
+    "s15": 432,
+    "s20": 452,
+    "v07": 472,
+    "v08": 496,
+    "r10": 558,
+    "r20": 576,
+    "r30": 596,
+    "r40": 612,
+    "v09": 662,
+    "v10": 690,
+    "v11": 762,
+    "v12": 838
+  },
+  "vo_clip": {},
+  "captions": [
+    [
+      [
+        "3 tiny dragons need a",
+        "glowstone for their float."
+      ],
+      40,
+      126
+    ],
+    [
+      [
+        "4 coins each.",
+        ""
+      ],
+      128,
+      168
+    ],
+    [
+      [
+        "4 coins each.",
+        "Easy!"
+      ],
+      168,
+      188
+    ],
+    [
+      [
+        "Moss has the",
+        "biggest coins!"
+      ],
+      190,
+      248
+    ],
+    [
+      [
+        "2"
+      ],
+      252,
+      270
+    ],
+    [
+      [
+        "2, 4"
+      ],
+      270,
+      288
+    ],
+    [
+      [
+        "2, 4, 6"
+      ],
+      288,
+      306
+    ],
+    [
+      [
+        "2, 4, 6, 8"
+      ],
+      306,
+      316
+    ],
+    [
+      [
+        "Only 8!"
+      ],
+      320,
+      358
+    ],
+    [
+      [
+        "Sky's turn!"
+      ],
+      362,
+      394
+    ],
+    [
+      [
+        "5"
+      ],
+      396,
+      414
+    ],
+    [
+      [
+        "5, 10"
+      ],
+      414,
+      432
+    ],
+    [
+      [
+        "5, 10, 15"
+      ],
+      432,
+      450
+    ],
+    [
+      [
+        "5, 10, 15, 20"
+      ],
+      450,
+      460
+    ],
+    [
+      [
+        "Only 20!"
+      ],
+      470,
+      494
+    ],
+    [
+      [
+        "Ruby's coins are",
+        "the tiniest."
+      ],
+      496,
+      556
+    ],
+    [
+      [
+        "10"
+      ],
+      558,
+      576
+    ],
+    [
+      [
+        "10, 20"
+      ],
+      576,
+      594
+    ],
+    [
+      [
+        "10, 20, 30"
+      ],
+      594,
+      612
+    ],
+    [
+      [
+        "10, 20, 30, 40!"
+      ],
+      612,
+      640
+    ],
+    [
+      [
+        "Lift off!"
+      ],
+      662,
+      688
+    ],
+    [
+      [
+        "4 coins each,",
+        ""
+      ],
+      690,
+      722
+    ],
+    [
+      [
+        "4 coins each,",
+        "but not the same money!"
+      ],
+      722,
+      760
+    ],
+    [
+      [
+        "Count what each",
+        "coin is worth!"
+      ],
+      762,
+      808
+    ],
+    [
+      [
+        "Play and learn tables",
+        "with TableVerse."
+      ],
+      838,
+      900
+    ]
+  ],
+  "sfx": [
+    [
+      "birds",
+      0,
+      {
+        "dur": 806
+      }
+    ],
+    [
+      "pop",
+      14,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "flap",
+      26,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "whoosh",
+      54,
+      {}
+    ],
+    [
+      "pop",
+      104,
+      {
+        "pitch": 1.2,
+        "quiet": true
+      }
+    ],
+    [
+      "glint",
+      108,
+      {}
+    ],
+    [
+      "clink",
+      135,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "clink",
+      139,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "clink",
+      143,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "blip",
+      146,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "blip",
+      150,
+      {
+        "pitch": 1.08
+      }
+    ],
+    [
+      "blip",
+      154,
+      {
+        "pitch": 1.16
+      }
+    ],
+    [
+      "hop",
+      170,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "hop",
+      173,
+      {
+        "pitch": 1.25
+      }
+    ],
+    [
+      "hop",
+      176,
+      {
+        "pitch": 1.4
+      }
+    ],
+    [
+      "puff",
+      202,
+      {}
+    ],
+    [
+      "horn",
+      206,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "flutter",
+      226,
+      {
+        "dur": 26
+      }
+    ],
+    [
+      "coin",
+      252,
+      {
+        "value": 2,
+        "k": 0
+      }
+    ],
+    [
+      "blip",
+      253,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "coin",
+      270,
+      {
+        "value": 2,
+        "k": 1
+      }
+    ],
+    [
+      "blip",
+      271,
+      {
+        "pitch": 1.02
+      }
+    ],
+    [
+      "coin",
+      288,
+      {
+        "value": 2,
+        "k": 2
+      }
+    ],
+    [
+      "blip",
+      289,
+      {
+        "pitch": 1.1400000000000001
+      }
+    ],
+    [
+      "coin",
+      306,
+      {
+        "value": 2,
+        "k": 3
+      }
+    ],
+    [
+      "blip",
+      307,
+      {
+        "pitch": 1.26
+      }
+    ],
+    [
+      "flutter",
+      362,
+      {
+        "dur": 32
+      }
+    ],
+    [
+      "coin",
+      396,
+      {
+        "value": 5,
+        "k": 0
+      }
+    ],
+    [
+      "blip",
+      397,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "coin",
+      414,
+      {
+        "value": 5,
+        "k": 1
+      }
+    ],
+    [
+      "blip",
+      415,
+      {
+        "pitch": 1.02
+      }
+    ],
+    [
+      "coin",
+      432,
+      {
+        "value": 5,
+        "k": 2
+      }
+    ],
+    [
+      "blip",
+      433,
+      {
+        "pitch": 1.1400000000000001
+      }
+    ],
+    [
+      "coin",
+      450,
+      {
+        "value": 5,
+        "k": 3
+      }
+    ],
+    [
+      "blip",
+      451,
+      {
+        "pitch": 1.26
+      }
+    ],
+    [
+      "flutter",
+      526,
+      {
+        "dur": 32
+      }
+    ],
+    [
+      "coin",
+      558,
+      {
+        "value": 10,
+        "k": 0
+      }
+    ],
+    [
+      "blip",
+      559,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "coin",
+      576,
+      {
+        "value": 10,
+        "k": 1
+      }
+    ],
+    [
+      "blip",
+      577,
+      {
+        "pitch": 1.32
+      }
+    ],
+    [
+      "coin",
+      594,
+      {
+        "value": 10,
+        "k": 2
+      }
+    ],
+    [
+      "blip",
+      595,
+      {
+        "pitch": 1.4400000000000002
+      }
+    ],
+    [
+      "coin",
+      612,
+      {
+        "value": 10,
+        "k": 3
+      }
+    ],
+    [
+      "blip",
+      613,
+      {
+        "pitch": 1.56
+      }
+    ],
+    [
+      "buzz",
+      310,
+      {
+        "short": true
+      }
+    ],
+    [
+      "spit",
+      320,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "bonk",
+      328,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "spit",
+      323,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "bonk",
+      331,
+      {
+        "pitch": 1.15
+      }
+    ],
+    [
+      "spit",
+      326,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "bonk",
+      334,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "spit",
+      329,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "bonk",
+      337,
+      {
+        "pitch": 1.45
+      }
+    ],
+    [
+      "buzz",
+      454,
+      {
+        "short": true
+      }
+    ],
+    [
+      "spit",
+      464,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "bonk",
+      472,
+      {
+        "pitch": 1.6,
+        "quiet": true
+      }
+    ],
+    [
+      "spit",
+      467,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "bonk",
+      475,
+      {
+        "pitch": 1.7000000000000002,
+        "quiet": true
+      }
+    ],
+    [
+      "spit",
+      470,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "bonk",
+      478,
+      {
+        "pitch": 1.8,
+        "quiet": true
+      }
+    ],
+    [
+      "spit",
+      473,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "bonk",
+      481,
+      {
+        "pitch": 1.9000000000000001,
+        "quiet": true
+      }
+    ],
+    [
+      "wahwah",
+      343,
+      {}
+    ],
+    [
+      "slidedown",
+      338,
+      {}
+    ],
+    [
+      "thud",
+      350,
+      {}
+    ],
+    [
+      "zip",
+      462,
+      {}
+    ],
+    [
+      "flutter",
+      470,
+      {
+        "dur": 16
+      }
+    ],
+    [
+      "giggle",
+      522,
+      {}
+    ],
+    [
+      "jackpot",
+      614,
+      {}
+    ],
+    [
+      "sparkle",
+      618,
+      {}
+    ],
+    [
+      "slide",
+      630,
+      {}
+    ],
+    [
+      "whoosh",
+      636,
+      {
+        "long": true
+      }
+    ],
+    [
+      "clink",
+      662,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "glow",
+      663,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "flutter",
+      640,
+      {
+        "dur": 24
+      }
+    ],
+    [
+      "rise",
+      662,
+      {}
+    ],
+    [
+      "firework",
+      684,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "firework",
+      700,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "firework",
+      716,
+      {
+        "pitch": 0.85
+      }
+    ],
+    [
+      "firework",
+      744,
+      {
+        "pitch": 1.15
+      }
+    ],
+    [
+      "pop",
+      704,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "tick",
+      710,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "tick",
+      716,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "tick",
+      722,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "ding",
+      726,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "sparkle",
+      790,
+      {}
+    ],
+    [
+      "page",
+      810,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      822,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "sparkle",
+      826,
+      {}
+    ]
+  ],
+  "pause": [
+    0,
+    0
+  ]
+}

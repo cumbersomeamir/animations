@@ -621,13 +621,58 @@ Brief (verbatim), start checks, topic decision, cover comparison, history table,
   18-frame grid (13.4–453.1×); thumbnail = decoded frame 0 (PSNR 38.5 dB); 8 posts / tags 0–14 / 7 arcs / counters 1–8 /
   8 lanterns checked on contact sheet + 70 frames + stills. Machine-only listening; frame-based viewing; no OCR.
 
+## 2026-12-11 batch english-35 — "Who Can Pay 40?" (delivered)
+Brief (verbatim), checks, topic decision, cover comparison, history table, script, sources:
+33-episode-who-can-pay-40.md.
+- Checks: batch 34 complete on the remote (85b25af = local HEAD = origin after a fetch); no 2026-12-11-english-35 path on
+  the remote. Delivery history verified on the branch: 23 tracked episode MP4s (feedback-01, english13-01 …
+  english34-01) + the unrelated first test output/tableverse-30s.mp4.
+- Topic decision: proposal "three tiny dragons find four glowstones each" = 3 × 4 = 12 equal groups (feedback-01's
+  model; batch 22's fact; the replaced proposal of batches 17, 22, 24, 25, 27, 31) → substantially different verified
+  same-genre topic: coin value with skip counting — four coins each are not the same money (4 × 2 = 8, 4 × 5 = 20,
+  4 × 10 = 40; England NC Y1 statutory "recognise and know the value of different denominations of coins and notes",
+  "count in multiples of twos, fives and tens"; Y2 combining amounts, 2/5/10 tables; CCSS 2.MD.C.8, 2.NBT.A.2). Kept:
+  three tiny dragons, four each, the glowstone, launching the parade float. Never taught before (no money episode;
+  nearest: batch 29 pictogram key, batch 20 same total / different groupings). Coins are currency-neutral (2/5/10).
+- Cover: A (the three dragons with their coin fans under the price, "WHO CAN / PAY 40?") vs B (Moss bonked at the slot,
+  red 8, "ONLY 8?!") on a 160 px grid with english-31…34 + measured (subject 17.9 % vs 6.1 %; ΔE76 24.6 vs 15.4; luma
+  Δ 1 vs 19 — A separates by hue) → A only. Re-measured on the final code; same decision.
+- Creative: new cut-paper baby dragons in three colourways + currency-neutral coins (src/dragon.mjs); GLOWSTONE vending
+  machine with price medallion, slot, display and 0–40 fill bar, parade balloon float, glowstone (src/props.mjs);
+  sunset parade meadow page. Gags: smug brag, BZZT + coins spat back onto Moss (twice; Sky backflips), dizzy slide,
+  wah-wah, giggles at the "tiniest" coins, JACKPOT, glowstone flight, boarding, lift-off with fireworks; payoff card
+  4 × 2 = 8 / 4 × 5 = 20 / 4 × 10 = 40 with glowing coins. D-major score at 100 bpm; coin clinks tuned per value.
+  All 24 narration clips matched at the first take (no rewording).
+- Fixes during the batch: dragon/coin scale; slot read as "1" (brass disc + horizontal slot); bar labels; display held
+  red through "Only eight/twenty"; BZZT placement; queue overlap; close-shot framing (ground near screen 1650); card vs
+  float; deck spacing; "4" tags above heads; close lift-off shot; wider S6a + punch-in; Moss's frame-0 blink; VO tail
+  overlaps (v05 f321, s20 f452, v07 f472, r30 f596); short buzz, wah-wah moved clear of speech, lighter bonks under
+  "Only twenty!"; punch-in cut moved from f552 to the beat (f540); card-coin glow washed the faces white (halo now
+  behind + pop); mid-story equation pills removed (batch-22 rule: equation only at the payoff); punch-in camera lowered
+  so the caption clears the GLOWSTONE sign.
+- Commands: see production/30s/2026-12-11-english-35/README.md (run_qa.sh, cut_check.py with cuts
+  54,126,216,360,486,540,630,666,702,810 and beat 18, asr_windows.py, stems_check.py). Render ≈ 76 s (4 workers).
+- Paths: production/30s/2026-12-11-english-35/ — tableverse-30s-english35-01.mp4 (sha256 2cba89117d1974ca243c3d8fd9db9fa8040155e756dcde98d1a4c6938dc4e6f2, 22 540 813 bytes) +
+  tableverse-30s-english35-01-thumbnail.png (= frame 0, candidate A; sha256 735770de…fa09); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p (BT.709 tags), AAC 48 kHz stereo, full decode of the final file 0
+  errors, −16.1 LUFS, −2.3 dBTP, LRA 2.1 LU; stems VO −16.9 / SFX −28.3 / music −30.1 LUFS, VO 14.9–25.1 dB above the
+  music in every clip; whole-file ASR matches the script word for word; all 24 clips + VO stem match; VO-stem onsets
+  0.009–0.035 s after plan; no clip overlaps; VO stem silent in every gap; captions x 159–841 / y 294–450; 9 hard cuts
+  on the 18-frame grid (10.4–208.4×) + the soft page turn at f810; thumbnail = decoded frame 0 (PSNR 37.0 dB); display
+  totals 8 / 20 / 40, 4 coins per fan and the card rows checked on contact sheet + 70 frames + stills. Machine-only
+  listening; frame-based viewing; no OCR.
+
 ## Unresolved / next
-- Await user review of english20-01 … english34-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–34 each repeated covered maths; replacements are documented in context/18–32. Any next brief must also differ
-  from batch 34's jumps-vs-posts number line (fox, lantern bridge, night), batch 33's repeating-pattern / 3-times-table
-  kite-and-squirrel meadow subject, batch 32's fair-sharing / fractions-of-a-set croc subject and batch 31's primes (core
+- Await user review of english20-01 … english35-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–35 each repeated covered maths; replacements are documented in context/18–33. Any next brief must also differ
+  from batch 35's coin-value subject (three tiny dragons, glowstone vending machine, parade float, 4 × 2 / 4 × 5 /
+  4 × 10), batch 34's jumps-vs-posts number line (fox, lantern bridge, night), batch 33's repeating-pattern /
+  3-times-table kite-and-squirrel meadow subject and batch 32's fair-sharing / fractions-of-a-set croc subject (core
   question, setting, mechanism) and from earlier topics.
+- Format reminder (batch 22 rule, re-applied in batch 35): at most one frame-0 headline + the current caption; no
+  equation text before the payoff.
 - "Uh-oh" transcribes as "Oh" in the english-34 full mix (clean in stems); if a human listen finds it unclear, re-time
   or re-voice v06 and remux (picture unaffected).
-- Start the next episode from english-34's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
-  a shot whose z crosses 1.06 must keep fx at 540, or the page clamp snaps the camera (fixed in english-34).
+- Start the next episode from english-35's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
+  a shot whose z crosses 1.06 must keep fx at 540, or the page clamp snaps the camera. Run QA cut_check with the actual
+  SHOTS list; every hard cut must be a multiple of the beat.

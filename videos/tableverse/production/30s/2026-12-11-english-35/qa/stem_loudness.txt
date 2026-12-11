@@ -1,0 +1,28 @@
+vo:  I:         -16.9 LUFS  true Peak:       -1.9 dBFS
+sfx:  I:         -28.3 LUFS  true Peak:       -6.3 dBFS
+music:  I:         -30.1 LUFS  true Peak:      -11.9 dBFS
+VO RMS above music RMS inside each spoken line (stems as mixed):
+  v01    0.07-  1.04 s  VO  -18.7 dBFS  music  -35.5 dBFS  margin  16.7 dB
+  v02    1.20-  4.12 s  VO  -18.9 dBFS  music  -36.2 dBFS  margin  17.3 dB
+  v03    4.27-  6.20 s  VO  -19.3 dBFS  music  -35.3 dBFS  margin  15.9 dB
+  v04    6.33-  7.77 s  VO  -20.2 dBFS  music  -36.6 dBFS  margin  16.4 dB
+  m2     8.40-  8.87 s  VO  -18.3 dBFS  music  -37.2 dBFS  margin  18.9 dB
+  m4     9.00-  9.49 s  VO  -18.6 dBFS  music  -43.3 dBFS  margin  24.6 dB
+  m6     9.60- 10.12 s  VO  -19.4 dBFS  music  -34.4 dBFS  margin  14.9 dB
+  m8    10.20- 10.67 s  VO  -19.0 dBFS  music  -38.9 dBFS  margin  19.9 dB
+  v05   10.70- 11.43 s  VO  -18.7 dBFS  music  -39.0 dBFS  margin  20.3 dB
+  v06   12.07- 12.86 s  VO  -19.5 dBFS  music  -35.7 dBFS  margin  16.2 dB
+  s5    13.20- 13.70 s  VO  -20.5 dBFS  music  -37.2 dBFS  margin  16.7 dB
+  s10   13.80- 14.27 s  VO  -18.2 dBFS  music  -43.3 dBFS  margin  25.1 dB
+  s15   14.40- 15.04 s  VO  -18.9 dBFS  music  -34.7 dBFS  margin  15.8 dB
+  s20   15.07- 15.70 s  VO  -19.6 dBFS  music  -39.4 dBFS  margin  19.8 dB
+  v07   15.73- 16.49 s  VO  -18.9 dBFS  music  -40.4 dBFS  margin  21.6 dB
+  v08   16.53- 18.12 s  VO  -18.6 dBFS  music  -36.5 dBFS  margin  17.9 dB
+  r10   18.60- 19.07 s  VO  -18.2 dBFS  music  -39.4 dBFS  margin  21.1 dB
+  r20   19.20- 19.83 s  VO  -19.6 dBFS  music  -34.6 dBFS  margin  15.0 dB
+  r30   19.87- 20.38 s  VO  -18.5 dBFS  music  -38.5 dBFS  margin  20.0 dB
+  r40   20.40- 20.95 s  VO  -18.5 dBFS  music  -36.4 dBFS  margin  17.9 dB
+  v09   22.07- 22.73 s  VO  -18.9 dBFS  music  -36.0 dBFS  margin  17.1 dB
+  v10   23.00- 25.16 s  VO  -18.9 dBFS  music  -36.3 dBFS  margin  17.4 dB
+  v11   25.40- 26.76 s  VO  -19.4 dBFS  music  -34.7 dBFS  margin  15.3 dB
+  v12   27.93- 29.93 s  VO  -19.4 dBFS  music  -37.9 dBFS  margin  18.5 dB
