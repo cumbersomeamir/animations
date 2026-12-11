@@ -296,3 +296,15 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; archival crops via `python tools/cutouts.py <bjep-1929-06.pdf>`.
 - **Open:** a human listen ("mould" voiced /moʊld/).
 - **Read first next time:** 25 (incl. both addenda), then 11 and 48.
+
+## 2026-12-11: english-35 #01 (English; sixteenth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 34 was complete and pushed (`ef5abe1`; record 48); no batch-35 folder existed; 57 GB free disk; the environment survived (CTA md5 unchanged).
+- **Topic replacement:** Florence Nightingale's polar-area chart (briefed) is episode 18's subject, so, per the brief, the episode uses a fresh angle in the same genre: Charles Booth's street-by-street London poverty survey (1886–1903), his maps and his 1891 count. Minard was set aside (no cleared portrait). Reasoning and claim map in 49.
+- **Accuracy decision:** the 1885 "up to 25% in extreme poverty" claim and Booth's "30·7 per cent in poverty" are not comparable; the episode states only his figure.
+- **Thumbnail:** two frame-0 candidates (A his map as hero "HE DOUBTED. / HE COUNTED.", B his portrait as hero "1 IN 3 / POOR?") were compared at phone-grid size beside the last four episodes; B won and only B was exported (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`). The hook animates the same composition.
+- `videos/aarambh/production/30s/2026-12-11-english-35/aarambh-30s-english35-01.mp4` (sha256 `4f9aca9b5db711844db8824adc4aea044c40f5a144d4ba25de7fbf013149680c`) and thumbnail = frame 0 (sha256 `496110492db2da1dd08386de979035dea3867dc9759691358925db2aff8c2f93`).
+  - Story: his portrait and map, 1 IN 3 POOR?, a question mark drawn, the map turns grey → dive into the map, its colours return street by street → sheet 7, camera onto the black streets ("Lowest class") then yellow Belgravia ("Wealthy") → his 1891 p. 21, push onto "In poverty, 30·7 per cent", bars fill, NEARLY 1 IN 3 → his 1892 "Endowment of Old Age", 1908 / PENSION LAW → lesson: a doubting speech bubble gives way to tally marks, COUNT IT → Aarambh CTA.
+- **QA:** 30.000 s, 900/900 frames decoded, no decode errors, −15.1 LUFS / −2.0 dBTP, frame 0 = thumbnail (1.80/255); tiny.en and small.en word for word apart from "colored" and the app name without a prompt; sync table: 24 events, cues 0.05–0.20 s before their words, transitions 0.27–0.40 s ahead of sentence onsets.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; archival crops via `python -I tools/cutouts.py <download dir>`.
+- **Open:** a human listen.
+- **Read first next time:** 25 (incl. both addenda), then 11 and 49.

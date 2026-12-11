@@ -1,0 +1,386 @@
+{
+ "model": "faster-whisper tiny.en int8",
+ "words": [
+  {
+   "w": "Charles",
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "w": "Booth,",
+   "start": 0.48,
+   "end": 0.9
+  },
+  {
+   "w": "a",
+   "start": 1.08,
+   "end": 1.18
+  },
+  {
+   "w": "rich",
+   "start": 1.18,
+   "end": 1.42
+  },
+  {
+   "w": "ship",
+   "start": 1.42,
+   "end": 1.64
+  },
+  {
+   "w": "-owner,",
+   "start": 1.64,
+   "end": 1.94
+  },
+  {
+   "w": "doubted",
+   "start": 2.22,
+   "end": 2.48
+  },
+  {
+   "w": "London's",
+   "start": 2.48,
+   "end": 3.36
+  },
+  {
+   "w": "poverty",
+   "start": 3.36,
+   "end": 3.36
+  },
+  {
+   "w": "claims.",
+   "start": 3.36,
+   "end": 3.86
+  },
+  {
+   "w": "So",
+   "start": 4.42,
+   "end": 4.56
+  },
+  {
+   "w": "he",
+   "start": 4.56,
+   "end": 4.66
+  },
+  {
+   "w": "paid",
+   "start": 4.66,
+   "end": 4.96
+  },
+  {
+   "w": "for",
+   "start": 4.96,
+   "end": 5.1
+  },
+  {
+   "w": "his",
+   "start": 5.1,
+   "end": 5.2
+  },
+  {
+   "w": "own",
+   "start": 5.2,
+   "end": 5.48
+  },
+  {
+   "w": "survey,",
+   "start": 5.48,
+   "end": 5.9
+  },
+  {
+   "w": "Street",
+   "start": 6.14,
+   "end": 6.36
+  },
+  {
+   "w": "by",
+   "start": 6.36,
+   "end": 6.62
+  },
+  {
+   "w": "Street.",
+   "start": 6.62,
+   "end": 6.96
+  },
+  {
+   "w": "His",
+   "start": 7.38,
+   "end": 7.54
+  },
+  {
+   "w": "teams",
+   "start": 7.54,
+   "end": 7.92
+  },
+  {
+   "w": "colored",
+   "start": 7.92,
+   "end": 8.16
+  },
+  {
+   "w": "each",
+   "start": 8.16,
+   "end": 8.54
+  },
+  {
+   "w": "street,",
+   "start": 8.54,
+   "end": 8.94
+  },
+  {
+   "w": "black",
+   "start": 9.12,
+   "end": 9.42
+  },
+  {
+   "w": "for",
+   "start": 9.42,
+   "end": 9.6
+  },
+  {
+   "w": "the",
+   "start": 9.6,
+   "end": 9.74
+  },
+  {
+   "w": "lowest",
+   "start": 9.74,
+   "end": 9.96
+  },
+  {
+   "w": "class,",
+   "start": 9.96,
+   "end": 10.52
+  },
+  {
+   "w": "yellow",
+   "start": 10.74,
+   "end": 11.0
+  },
+  {
+   "w": "for",
+   "start": 11.0,
+   "end": 11.18
+  },
+  {
+   "w": "the",
+   "start": 11.18,
+   "end": 11.34
+  },
+  {
+   "w": "wealthy.",
+   "start": 11.34,
+   "end": 11.64
+  },
+  {
+   "w": "His",
+   "start": 12.16,
+   "end": 12.36
+  },
+  {
+   "w": "count",
+   "start": 12.36,
+   "end": 12.78
+  },
+  {
+   "w": "30",
+   "start": 12.78,
+   "end": 13.2
+  },
+  {
+   "w": ".7",
+   "start": 13.2,
+   "end": 13.82
+  },
+  {
+   "w": "%",
+   "start": 13.82,
+   "end": 14.3
+  },
+  {
+   "w": "lived",
+   "start": 14.3,
+   "end": 14.48
+  },
+  {
+   "w": "in",
+   "start": 14.48,
+   "end": 14.74
+  },
+  {
+   "w": "poverty,",
+   "start": 14.74,
+   "end": 15.08
+  },
+  {
+   "w": "nearly",
+   "start": 15.62,
+   "end": 15.86
+  },
+  {
+   "w": "one",
+   "start": 15.86,
+   "end": 16.12
+  },
+  {
+   "w": "in",
+   "start": 16.12,
+   "end": 16.32
+  },
+  {
+   "w": "three.",
+   "start": 16.32,
+   "end": 16.8
+  },
+  {
+   "w": "He",
+   "start": 17.38,
+   "end": 17.54
+  },
+  {
+   "w": "used",
+   "start": 17.54,
+   "end": 17.72
+  },
+  {
+   "w": "his",
+   "start": 17.72,
+   "end": 18.0
+  },
+  {
+   "w": "data",
+   "start": 18.0,
+   "end": 18.16
+  },
+  {
+   "w": "to",
+   "start": 18.16,
+   "end": 18.44
+  },
+  {
+   "w": "argue",
+   "start": 18.44,
+   "end": 18.7
+  },
+  {
+   "w": "for",
+   "start": 18.7,
+   "end": 19.02
+  },
+  {
+   "w": "old",
+   "start": 19.02,
+   "end": 19.28
+  },
+  {
+   "w": "-age",
+   "start": 19.28,
+   "end": 19.54
+  },
+  {
+   "w": "pensions,",
+   "start": 19.54,
+   "end": 20.08
+  },
+  {
+   "w": "made",
+   "start": 20.64,
+   "end": 20.76
+  },
+  {
+   "w": "law",
+   "start": 20.76,
+   "end": 21.06
+  },
+  {
+   "w": "in",
+   "start": 21.06,
+   "end": 21.48
+  },
+  {
+   "w": "1908.",
+   "start": 21.48,
+   "end": 21.94
+  },
+  {
+   "w": "Lesson",
+   "start": 22.84,
+   "end": 23.2
+  },
+  {
+   "w": "doubt",
+   "start": 23.2,
+   "end": 23.42
+  },
+  {
+   "w": "a",
+   "start": 23.42,
+   "end": 23.56
+  },
+  {
+   "w": "number,",
+   "start": 23.56,
+   "end": 23.82
+  },
+  {
+   "w": "don't",
+   "start": 24.08,
+   "end": 24.3
+  },
+  {
+   "w": "just",
+   "start": 24.3,
+   "end": 24.56
+  },
+  {
+   "w": "argue",
+   "start": 24.56,
+   "end": 24.96
+  },
+  {
+   "w": "count",
+   "start": 24.96,
+   "end": 25.2
+  },
+  {
+   "w": "it",
+   "start": 25.2,
+   "end": 25.32
+  },
+  {
+   "w": "yourself.",
+   "start": 25.32,
+   "end": 26.02
+  },
+  {
+   "w": "Download",
+   "start": 26.02,
+   "end": 27.48
+  },
+  {
+   "w": "RM",
+   "start": 27.48,
+   "end": 28.02
+  },
+  {
+   "w": "to",
+   "start": 28.02,
+   "end": 28.5
+  },
+  {
+   "w": "support",
+   "start": 28.5,
+   "end": 28.88
+  },
+  {
+   "w": "livelihood",
+   "start": 28.88,
+   "end": 29.26
+  },
+  {
+   "w": "tools.",
+   "start": 29.26,
+   "end": 29.74
+  }
+ ],
+ "text": "Charles Booth, a rich ship -owner, doubted London's poverty claims. So he paid for his own survey, Street by Street. His teams colored each street, black for the lowest class, yellow for the wealthy. His count 30 .7 % lived in poverty, nearly one in three. He used his data to argue for old -age pensions, made law in 1908. Lesson doubt a number, don't just argue count it yourself. Download RM to support livelihood tools."
+}

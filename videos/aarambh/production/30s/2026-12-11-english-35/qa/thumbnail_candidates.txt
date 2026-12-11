@@ -1,0 +1,22 @@
+Frame-0 / thumbnail candidates, english-35 #01 (Charles Booth: he doubted London's poverty claims, so he counted). Both rendered by
+`node src/render.mjs --candidates` (build/cand, not committed); compared at phone-grid size (160 px wide) beside the last four episodes' covers:
+qa/thumbnail_phone_grid.png (grid35.py in the session scratchpad).
+
+A — "HE DOUBTED. / HE COUNTED.": his hand-coloured 1898-9 poverty map (sheet 1, Stepney to Limehouse) as the hero print, lit, the black Limehouse
+    streets ringed in gold; his portrait in a small circle at the lower left.
+B — "1 IN 3 / POOR?": his portrait (Russell & Sons, Wellcome M0013547) as the hero print, the same coloured map print behind it at the right, a soft
+    glow on the black Limehouse streets.
+Both truthful: he did doubt the claims and then counted (Hyndman's recollection, LSE); his 1891 table gives "In poverty, 30·7 per cent" for all London
+(nearly one in three; B asks it as a question and the video answers it at 15.5 s).
+
+Measured at 160 px (subject-region luminance, x 20..140, y 60..200): A mean 169.4 sd 48.5; B mean 118.3 sd 61.9.
+
+Decision: B.
+- At 160 px A's map becomes a busy, bright mid-tone texture; the ring and the small portrait do not hold a single focal point.
+- B has one clear focal point, a real face with strong contrast, and the coloured map still reads as "a map" beside it.
+- Spare large text: four characters plus one word ("1 IN 3" cream / "POOR?" gold), larger than A's two eleven-character lines; nothing in the caption
+  zone (y 300..460).
+- Distinct from the last four covers (dish, paper bag, stone, cane): a portrait-led cover with an archival document.
+The hook animates the same composition: on "doubted" a gold question mark is drawn over the map and the map fades to grey; the dive then enters that map
+and its colours come back street by street.
+Exported thumbnail = frame 0 = candidate B (the thumbnail render vs the candidate render: 0.79 / 255, signature and grain only).

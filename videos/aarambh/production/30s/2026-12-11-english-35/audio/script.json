@@ -1,0 +1,49 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {},
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Charles Booth, a rich shipowner, doubted London's poverty claims.",
+   "tts": "Charles Booth, a rich shipowner, doubted London's poverty claims."
+  },
+  {
+   "id": "S2",
+   "start": 4.35,
+   "text": "So he paid for his own survey, street by street.",
+   "tts": "So he paid for his own survey, street by street."
+  },
+  {
+   "id": "S3",
+   "start": 7.3,
+   "text": "His teams coloured each street, black for the lowest class, yellow for the wealthy.",
+   "tts": "His teams coloured each street, black for the lowest class, yellow for the wealthy."
+  },
+  {
+   "id": "S4",
+   "start": 12.1,
+   "text": "His count: 30.7 percent lived in poverty. Nearly one in three.",
+   "tts": "His count: thirty point seven percent lived in poverty. Nearly one in three."
+  },
+  {
+   "id": "S5",
+   "start": 17.3,
+   "text": "He used his data to argue for old-age pensions, made law in 1908.",
+   "tts": "He used his data to argue for old-age pensions, made law in nineteen-oh-eight."
+  },
+  {
+   "id": "S6",
+   "start": 22.65,
+   "text": "Lesson: doubt a number? Don't just argue. Count it yourself.",
+   "tts": "Lesson: doubt a number? Don't just argue. Count it yourself."
+  },
+  {
+   "id": "S7",
+   "start": 27.05,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}
