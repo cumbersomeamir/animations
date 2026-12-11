@@ -1,0 +1,79 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  3.6,
+  9.85,
+  13.0,
+  15.0,
+  20.4,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_laptop": [
+   0.0,
+   3.3
+  ],
+  "B_who": [
+   3.3,
+   9.55
+  ],
+  "C_risk": [
+   9.55,
+   12.75
+  ],
+  "D_question": [
+   12.75,
+   14.7
+  ],
+  "E_rule": [
+   14.7,
+   19.95
+  ],
+  "G_payoff": [
+   19.95,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "laptop": 0.48,
+  "start": 1.41,
+  "where": 2.1,
+  "go": 2.46,
+  "world": 3.69,
+  "who": 4.29,
+  "burned": 6.03,
+  "dumped": 6.78,
+  "electronic": 7.2,
+  "waste": 7.77,
+  "lead": 8.73,
+  "children": 9.84,
+  "pregnant": 10.47,
+  "women": 10.86,
+  "risk": 11.88,
+  "where2": 13.17,
+  "go2": 13.53,
+  "india": 15.15,
+  "only": 15.87,
+  "registered": 16.23,
+  "firms": 16.8,
+  "collect": 17.25,
+  "process": 17.82,
+  "donate": 20.37,
+  "works": 21.33,
+  "give": 22.14,
+  "dead": 22.56,
+  "registered2": 23.1,
+  "recycler": 23.67,
+  "done": 24.6,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Replacement angle (proposal = a verified charity refurbishing donated laptops for students: repeats feedback-05 / record 18, an old device donated to a student for online classes, checked for apps, battery and data erasure): where a dead laptop should go - WHO e-waste fact sheet (1 Oct 2024) + MoEFCC/PIB 14 Dec 2023 (E-Waste (Management) Rules 2022: only registered producers, recyclers and refurbishers may collect and process e-waste). frame0 = winning thumbnail candidate (see QA.md); 0-3.3 hook (a dead laptop: where does it go?), 3.3-12.75 superhook (WHO: burned or dumped e-waste can release lead; children and pregnant women most at risk), 12.75-19.95 question + proof (so where should it go? in India only registered firms may collect and process it), 19.95-26.9 payoff (donate what still works; give what's dead to a registered recycler), 26.9-30 CTA."
+}

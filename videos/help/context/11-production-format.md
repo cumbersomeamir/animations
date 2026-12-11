@@ -475,3 +475,12 @@ icon should be taken from play store or app store"
 - Health topics: quote the primary source's own limits on screen and in QA ("for smaller burns", "approximately 20 minutes") and say the video is
   general first-aid information, not medical advice. Plain-English substitutes ("non-stick" for "non-adherent") are recorded as such.
 - A single large object beats a three-object list at 160 px (the tube vs tube + oil + ice).
+
+## Update 2026-12-11 (batch 35) — english-35 lessons
+- Topic gate: donated devices for students (phones in feedback-05 / record 18; refurbished laptops proposed in batch 35) share one donor question
+  and mechanism (test, battery, wipe data, pass it on) — replace such proposals or change the mechanism. Where a dead device should go (WHO e-waste;
+  India's E-Waste Rules 2022: only registered producers, recyclers and refurbishers may collect and process e-waste) now covered by english-35.
+- Kokoro "e-waste" is heard as "you waste" by ASR; say "electronic waste" and keep "E-waste" on screen.
+- Thin soft smoke disappears at 160 px; use a denser radial-gradient plume and check it in the phone grid before judging the candidate.
+- When a rule binds businesses, not households (the 2022 Rules regulate producers, recyclers, refurbishers and bulk consumers), phrase the payoff
+  as advice and say so in QA.
