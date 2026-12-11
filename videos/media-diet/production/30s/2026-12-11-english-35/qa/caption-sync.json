@@ -1,0 +1,122 @@
+[
+ {
+  "line": "V1",
+  "text": "A BATTERY / OF AIR?",
+  "cue": [
+   0.0,
+   1.5
+  ],
+  "speech": [
+   0.071,
+   0.956
+  ],
+  "lead_s": 0.071,
+  "tail_s": 0.544,
+  "ok": true
+ },
+ {
+  "line": "V2",
+  "text": "China just connected a / 350-megawatt one to the grid.",
+  "cue": [
+   1.52,
+   5.563
+  ],
+  "speech": [
+   1.628,
+   5.161
+  ],
+  "lead_s": 0.108,
+  "tail_s": 0.402,
+  "ok": true
+ },
+ {
+  "line": "V3",
+  "text": "Spare power pumps air into / a salt cavern about 1 km down.",
+  "cue": [
+   5.63,
+   9.764
+  ],
+  "speech": [
+   5.737,
+   9.418
+  ],
+  "lead_s": 0.107,
+  "tail_s": 0.346,
+  "ok": true
+ },
+ {
+  "line": "V4",
+  "text": "Squeezing heats the air. / Hot-water tanks keep that heat.",
+  "cue": [
+   9.83,
+   13.495
+  ],
+  "speech": [
+   9.933,
+   13.146
+  ],
+  "lead_s": 0.103,
+  "tail_s": 0.349,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "At peak hours, / reheated air spins a turbine.",
+  "cue": [
+   13.57,
+   16.653
+  ],
+  "speech": [
+   13.673,
+   16.306
+  ],
+  "lead_s": 0.103,
+  "tail_s": 0.347,
+  "ok": true
+ },
+ {
+  "line": "V6",
+  "text": "8 hours in, 4 hours out: / 1.4 million kilowatt-hours.",
+  "cue": [
+   16.72,
+   21.571
+  ],
+  "speech": [
+   16.82,
+   21.225
+  ],
+  "lead_s": 0.1,
+  "tail_s": 0.346,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "It burns no fuel, and over / 70 percent comes back.",
+  "cue": [
+   21.64,
+   25.305
+  ],
+  "speech": [
+   21.741,
+   24.951
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.354,
+  "ok": true
+ },
+ {
+  "line": "V8",
+  "text": "Follow Media Diet for the / physics behind the headlines.",
+  "cue": [
+   25.38,
+   28.883
+  ],
+  "speech": [
+   25.515,
+   28.536
+  ],
+  "lead_s": 0.135,
+  "tail_s": 0.347,
+  "ok": true
+ }
+]

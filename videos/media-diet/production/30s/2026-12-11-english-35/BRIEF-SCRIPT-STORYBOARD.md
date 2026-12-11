@@ -67,5 +67,13 @@ shrunk to 109 px at the 720-px hook width (now 141 px).
 Dependencies symlinked from episode 29; frames and encode on disk; scratch in the session scratchpad. Science and Technology Daily,
 Qianlong (CCTV video page), IT Home and PNNL pages saved and read directly; CEEC home page and news columns checked.
 
-## QA / limits
-Pending final export (see QA.md once written).
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 922831ad226d84c3279e33faf7d353db32ad053dfa8ba997208ca00aea5abfa6 (15.3 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.1 LUFS / −1.9 dBTP; captions ink y 351–601,
+x 184–897; labels x 201–879, y 1344–1476; 0 violations; caption↔speech 8/8; Whisper word recall 1.0 full pass and per line (spoken
+numbers ↔ digits normalised); music 10.0–19.8 dB under speech; 14 chunk starts continuous; full 900-frame spike scan clean. Thumbnail =
+frame 0 = candidate A as JPEG (SHA-256 9e2a6e29…b526), mean abs diff vs encoded frame 0 = 1.95/255. Cuts 1.50 · 5.63 · 9.83 · 13.57 ·
+16.72 · 21.64 · 25.38 s.
+Fixes: hook shortened for size, framing passes, darker salt layer for cavern contrast (see QA.md). No re-render needed.
+Limits: figures are CEEC's as reported (no CEEC release on its site at fetch time; "world's first" not spoken); "over 70%" drawn as a
+lower bound; plant, tanks and cavern illustrative; not yet watched or listened to by a human.

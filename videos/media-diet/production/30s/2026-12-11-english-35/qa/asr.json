@@ -1,0 +1,89 @@
+{
+ "engine": "faster-whisper 1.1.1, model Systran/faster-whisper-medium (int8, CPU), language=en",
+ "transcript_full_pass": "A battery of air. China just connected a 350-megawatt one to the grid. Spare power pumps air into a salt cavern about a kilometer down. Squeezing heats the air. Hot water tanks keep that heat. At peak hours, reheated air spins a turbine. Eight hours in, four hours out. 1.4 million kilowatt hours. It burns no fuel, and over 70% comes back. Follow Media Diet for the physics behind the headlines. You",
+ "recall_full_pass": 1.0,
+ "lines": [
+  {
+   "id": "V1",
+   "window": [
+    0.05,
+    1.0
+   ],
+   "transcript": "A battery of air.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V2",
+   "window": [
+    1.6,
+    5.26
+   ],
+   "transcript": "China just connected a 350 megawatt one to the grid.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V3",
+   "window": [
+    5.71,
+    9.46
+   ],
+   "transcript": "Spare power pumps air into a salt cavern about a kilometer down.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V4",
+   "window": [
+    9.91,
+    13.2
+   ],
+   "transcript": "Squeezing heats the air. Hot water tanks keep that heat.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V5",
+   "window": [
+    13.65,
+    16.35
+   ],
+   "transcript": "At peak hours, reheated air spins a turbine.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V6",
+   "window": [
+    16.8,
+    21.27
+   ],
+   "transcript": "8 hours in, 4 hours out. 1.4 million kilowatt hours.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V7",
+   "window": [
+    21.72,
+    25.0
+   ],
+   "transcript": "It burns no fuel, and over 70% comes back.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V8",
+   "window": [
+    25.46,
+    28.58
+   ],
+   "transcript": "Follow Media Diet for the physics behind the headlines.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  }
+ ],
+ "transcript": "A battery of air. China just connected a 350 megawatt one to the grid. Spare power pumps air into a salt cavern about a kilometer down. Squeezing heats the air. Hot water tanks keep that heat. At peak hours, reheated air spins a turbine. 8 hours in, 4 hours out. 1.4 million kilowatt hours. It burns no fuel, and over 70% comes back. Follow Media Diet for the physics behind the headlines.",
+ "recall_overall": 1.0
+}

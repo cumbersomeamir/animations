@@ -714,3 +714,15 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
 - Commands (in production/30s/2026-12-11-english-35): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
   `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
   build/render_chunks.sh …` (3 workers). Next: continuity/spike scans, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.
+
+## Checkpoint 2026-12-11 — english-35 / batch 35 delivered (produced on disk)
+- production/30s/2026-12-11-english-35/media-diet-30s-english35-01.mp4 (SHA-256 922831ad226d84c3279e33faf7d353db32ad053dfa8ba997208ca00aea5abfa6,
+  15.3 MB, CRF 20) + thumbnail-english35-01.jpg (= frame 0 = frame-zero candidate A; B not exported); record context/50; context/11 log
+  row → delivered; QA.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.1 LUFS /
+  −1.9 dBTP; captions y 351–601, x 184–897; labels y 1344–1476; 0 violations; caption↔speech 8/8; Whisper recall 1.0 full + per line;
+  music 10.0–19.8 dB under speech; 14 chunk starts continuous; full-frame spike scan clean; contact sheets inspected (JPEG previews).
+- Commands (in production/30s/2026-12-11-english-35): `TMPDIR=<scratch>/tmp bash build/render_chunks.sh …` (3 workers) →
+  `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english35-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
+- Unresolved: not yet watched or listened to by a human. Figures are CEEC's as reported (no CEEC release on its site at fetch time).
+  Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked. Earlier outputs untouched.
