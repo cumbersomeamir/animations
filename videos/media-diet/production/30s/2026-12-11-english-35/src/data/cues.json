@@ -1,0 +1,75 @@
+[
+ {
+  "line": "V1",
+  "lines": [
+   "A BATTERY",
+   "OF AIR?"
+  ],
+  "in": 0.0,
+  "out": 1.5,
+  "hook": true
+ },
+ {
+  "line": "V2",
+  "lines": [
+   "China just connected a",
+   "350-megawatt one to the grid."
+  ],
+  "in": 1.52,
+  "out": 5.563
+ },
+ {
+  "line": "V3",
+  "lines": [
+   "Spare power pumps air into",
+   "a salt cavern about 1 km down."
+  ],
+  "in": 5.63,
+  "out": 9.764
+ },
+ {
+  "line": "V4",
+  "lines": [
+   "Squeezing heats the air.",
+   "Hot-water tanks keep that heat."
+  ],
+  "in": 9.83,
+  "out": 13.495
+ },
+ {
+  "line": "V5",
+  "lines": [
+   "At peak hours,",
+   "reheated air spins a turbine."
+  ],
+  "in": 13.57,
+  "out": 16.653
+ },
+ {
+  "line": "V6",
+  "lines": [
+   "8 hours in, 4 hours out:",
+   "1.4 million kilowatt-hours."
+  ],
+  "in": 16.72,
+  "out": 21.571
+ },
+ {
+  "line": "V7",
+  "lines": [
+   "It burns no fuel, and over",
+   "70 percent comes back."
+  ],
+  "in": 21.64,
+  "out": 25.305
+ },
+ {
+  "line": "V8",
+  "lines": [
+   "Follow Media Diet for the",
+   "physics behind the headlines."
+  ],
+  "in": 25.38,
+  "out": 28.883
+ }
+]

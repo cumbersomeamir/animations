@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english35-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: how a compressed-air 'battery' stores power in a salt cavern — spare power pumps air into an old salt cavern about 1 km down, the compression heat is kept in hot-water tanks, and at peak hours the reheated air spins a turbine (8 h in, 4 h out, 1.4 million kWh per full charge, no fuel burned, over 70% back) — on China Energy Engineering's 350 MW Tai'an plant, first connected to the grid on 10 Dec 2026 (Science and Technology Daily / CCTV News citing CEEC)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}

@@ -1,0 +1,184 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "A battery of air?",
+   "cues": [
+    [
+     "A BATTERY",
+     "OF AIR?"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 1.6,
+   "say": "China just connected a three hundred fifty megawatt one to the grid.",
+   "cues": [
+    [
+     "China just connected a",
+     "350-megawatt one to the grid."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 5.71,
+   "say": "Spare power pumps air into a salt cavern about a kilometer down.",
+   "cues": [
+    [
+     "Spare power pumps air into",
+     "a salt cavern about 1 km down."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 9.91,
+   "say": "Squeezing heats the air. Hot-water tanks keep that heat.",
+   "cues": [
+    [
+     "Squeezing heats the air.",
+     "Hot-water tanks keep that heat."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 13.65,
+   "say": "At peak hours, reheated air spins a turbine.",
+   "cues": [
+    [
+     "At peak hours,",
+     "reheated air spins a turbine."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 16.8,
+   "say": "Eight hours in, four hours out: one point four million kilowatt hours.",
+   "cues": [
+    [
+     "8 hours in, 4 hours out:",
+     "1.4 million kilowatt-hours."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 21.72,
+   "say": "It burns no fuel, and over seventy percent comes back.",
+   "cues": [
+    [
+     "It burns no fuel, and over",
+     "70 percent comes back."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 25.46,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 1.5,
+   "beat": "frame 0 / thumbnail (winning candidate)"
+  },
+  {
+   "id": "S2",
+   "in": 1.5,
+   "out": 5.63,
+   "beat": "surface plant on top of the cutaway: turbine spins, first power pulses run out along the grid line; '350 MW · first grid connection' + CEEC via S&T Daily chip"
+  },
+  {
+   "id": "S3",
+   "in": 5.63,
+   "out": 9.83,
+   "beat": "charging: grid pulses run into the compressor, air dots stream down the shaft into the salt cavern, which brightens as it fills; depth ruler '≈1,000 m'; CCTV chip"
+  },
+  {
+   "id": "S4",
+   "in": 9.83,
+   "out": 13.57,
+   "beat": "closer on the surface: air leaves the compressor glowing hot, passes the heat exchanger, the hot-water tanks fill with orange, cooled air heads down the well; CEEC chip"
+  },
+  {
+   "id": "S5",
+   "in": 13.57,
+   "out": 16.72,
+   "beat": "discharging: air rises from the cavern, is reheated by the tanks (which drain), spins the turbine, power pulses leave along the grid line; PNNL chip"
+  },
+  {
+   "id": "S6",
+   "in": 16.72,
+   "out": 21.64,
+   "beat": "chart card: charge 8 h bar, generate 4 h bar at 350 MW, '= 1.4 million kWh'; CCTV chip"
+  },
+  {
+   "id": "S7",
+   "in": 21.64,
+   "out": 25.38,
+   "beat": "chart card flips to energy in vs out: crossed-out flame 'no fuel burned', out bar stops past 70 of 100; CEEC via S&T Daily chip"
+  },
+  {
+   "id": "S8",
+   "in": 25.38,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "connected": 2.44,
+  "mw": 3.16,
+  "grid": 5.04,
+  "pumps": 6.47,
+  "salt": 7.55,
+  "kilometer": 8.69,
+  "squeezing": 9.91,
+  "heats": 10.49,
+  "tanks": 12.09,
+  "peak": 13.87,
+  "reheated": 14.89,
+  "spins": 15.39,
+  "turbine": 15.93,
+  "eight": 16.8,
+  "four": 17.88,
+  "million": 19.14,
+  "fuel": 22.26,
+  "seventy": 23.62,
+  "sign": 25.6
+ }
+}

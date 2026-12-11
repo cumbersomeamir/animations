@@ -701,3 +701,16 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english34-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
 - Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
   Earlier outputs untouched. Earlier records (context/18…47) still contain the session email — left untouched, previously flagged.
+
+## Checkpoint 2026-12-11 — english-35 / batch 35 (topic + sources recorded; rendering on disk)
+- Start state: disk intact (checkout at remote tip 671a7da; batch 34 complete); nothing rendering. Dependencies symlinked from episode 29.
+- Candidates: CEEC 350 MW "Nengchu-1" salt-cavern compressed-air storage, first grid connection 10 Dec 2026 (Science and Technology Daily
+  + CCTV News citing CEEC: 8 h store / 4 h release, 1.4 million kWh per charge, > 70% efficiency, no fuel burned, cavern ≈ 1,000 m) +
+  PNNL CAES page → chosen; DARPA Albatross (primary 11 days old), ship-landing drone, sodium-ion moisture, methanol sail carrier
+  (english-33 repeat), quantum entanglement, 3D-printing claim set aside. Record context/50; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: A (full cutaway) vs B (close on the cavern), hook "A BATTERY" / "OF AIR?", 160-px grid → A (hook contrast 19.0 vs 16.8;
+  focal 4.9 vs 2.9; edges 0.17 vs 0.15; B reads as a pool of water).
+- Script 76 words / 25.24 s (Whisper-exact). Cuts 1.50 · 5.63 · 9.83 · 13.57 · 16.72 · 21.64 · 25.38.
+- Commands (in production/30s/2026-12-11-english-35): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
+  `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
+  build/render_chunks.sh …` (3 workers). Next: continuity/spike scans, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.
