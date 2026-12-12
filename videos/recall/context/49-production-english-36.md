@@ -73,7 +73,14 @@ Same verified wording as E13–E35: "Download Recall to turn your study material
 
 ## Progress
 - 2026-12-12: topic replaced (E27 repeat); sources verified; narration (one ASR rewording); trap cut-away + gas simulation + café sink;
-  two frame-0 candidates (A chosen); preview passes; foley + mix; QA_PENDING
+  two frame-0 candidates (A chosen); preview passes; foley + mix; full render 1 passed all checks; visual review found the escaping smell rising into the caption band → path
+  kept below it; full render 2 (final) passed all checks first time; final QA passed; committed and pushed.
 
 ## QA summary (verification results; details in the output folder's qa/QA.md)
-QA_SUMMARY_PENDING
+- MP4 sha256 `52c087beedc35c17f50316045f087b75a9dc5e581ec1abd315f9dd5f6d3f62fc`, 7,692,141 bytes; thumbnail sha256
+  `4df6147bae7afa07a689a229abbec8fddac2f68135835ac32ea4af4497444dfa`.
+- 25/25 automated checks; H.264 High 1080x1920 yuv420p 30 fps, 900 decoded frames, video/audio/container 30.000000 s; AAC-LC 48 kHz
+  stereo; full decode with empty stderr; −14.7 LUFS, −1.6 dBTP, LRA 3.2, 0 clipped samples; voice over bed +15.2…+20.2 dB.
+- ASR WER 0.0; narration sync within 0.1 ms on all 8 lines; 15 caption groups lead by 0.00–0.06 s, ≤ 2 lines, y 0–230 clear.
+- Frame 0 = thumbnail (mean abs. diff 1.43/255 outside the pill rows); longest static run 7 frames; luma 54.6/75.1/131.9.
+- Limits: audio not heard by ear; motion judged from decoded frames; gas drawn visible; drying is a time-lapse (no rate claimed).

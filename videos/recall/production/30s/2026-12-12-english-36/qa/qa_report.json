@@ -1,0 +1,449 @@
+{
+  "file": "production/30s/2026-12-12-english-36/recall-30s-english36-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "1849245"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "192686"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 7692141,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.7,
+    "lra_lu": 3.2,
+    "true_peak_dbfs": -1.6
+  },
+  "decoded_audio_peak": 0.8363275527954102,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "Why is this pipe bent? Your sink drains to the sewer, but it doesn't stink. The secret is this bend. Pour water in, and it pushes the old water out. When it stops, the dip stays full. Sewer gas comes up the drain, but it can't get past the water. So the water is the seal. No valve, no moving parts. Leave it unused, and it can dry out and let the smell in. Run the tap to refill it. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "Why",
+        "t": 0.0
+      },
+      {
+        "w": "is",
+        "t": 0.2
+      },
+      {
+        "w": "this",
+        "t": 0.34
+      },
+      {
+        "w": "pipe",
+        "t": 0.46
+      },
+      {
+        "w": "bent?",
+        "t": 0.66
+      },
+      {
+        "w": "Your",
+        "t": 2.2
+      },
+      {
+        "w": "sink",
+        "t": 2.36
+      },
+      {
+        "w": "drains",
+        "t": 2.6
+      },
+      {
+        "w": "to",
+        "t": 2.88
+      },
+      {
+        "w": "the",
+        "t": 3.24
+      },
+      {
+        "w": "sewer,",
+        "t": 3.32
+      },
+      {
+        "w": "but",
+        "t": 3.82
+      },
+      {
+        "w": "it",
+        "t": 3.88
+      },
+      {
+        "w": "doesn't",
+        "t": 3.98
+      },
+      {
+        "w": "stink.",
+        "t": 4.26
+      },
+      {
+        "w": "The",
+        "t": 5.2
+      },
+      {
+        "w": "secret",
+        "t": 5.22
+      },
+      {
+        "w": "is",
+        "t": 5.56
+      },
+      {
+        "w": "this",
+        "t": 5.82
+      },
+      {
+        "w": "bend.",
+        "t": 5.98
+      },
+      {
+        "w": "Pour",
+        "t": 7.02
+      },
+      {
+        "w": "water",
+        "t": 7.08
+      },
+      {
+        "w": "in,",
+        "t": 7.3
+      },
+      {
+        "w": "and",
+        "t": 7.88
+      },
+      {
+        "w": "it",
+        "t": 8.08
+      },
+      {
+        "w": "pushes",
+        "t": 8.16
+      },
+      {
+        "w": "the",
+        "t": 8.36
+      },
+      {
+        "w": "old",
+        "t": 8.66
+      },
+      {
+        "w": "water",
+        "t": 8.84
+      },
+      {
+        "w": "out.",
+        "t": 9.2
+      },
+      {
+        "w": "When",
+        "t": 9.94
+      },
+      {
+        "w": "it",
+        "t": 10.06
+      },
+      {
+        "w": "stops,",
+        "t": 10.16
+      },
+      {
+        "w": "the",
+        "t": 10.66
+      },
+      {
+        "w": "dip",
+        "t": 10.7
+      },
+      {
+        "w": "stays",
+        "t": 10.82
+      },
+      {
+        "w": "full.",
+        "t": 11.14
+      },
+      {
+        "w": "Sewer",
+        "t": 12.16
+      },
+      {
+        "w": "gas",
+        "t": 12.36
+      },
+      {
+        "w": "comes",
+        "t": 12.54
+      },
+      {
+        "w": "up",
+        "t": 12.92
+      },
+      {
+        "w": "the",
+        "t": 13.04
+      },
+      {
+        "w": "drain,",
+        "t": 13.14
+      },
+      {
+        "w": "but",
+        "t": 13.76
+      },
+      {
+        "w": "it",
+        "t": 13.96
+      },
+      {
+        "w": "can't",
+        "t": 14.04
+      },
+      {
+        "w": "get",
+        "t": 14.3
+      },
+      {
+        "w": "past",
+        "t": 14.42
+      },
+      {
+        "w": "the",
+        "t": 14.68
+      },
+      {
+        "w": "water.",
+        "t": 14.86
+      },
+      {
+        "w": "So",
+        "t": 15.76
+      },
+      {
+        "w": "the",
+        "t": 15.86
+      },
+      {
+        "w": "water",
+        "t": 15.96
+      },
+      {
+        "w": "is",
+        "t": 16.18
+      },
+      {
+        "w": "the",
+        "t": 16.4
+      },
+      {
+        "w": "seal.",
+        "t": 16.54
+      },
+      {
+        "w": "No",
+        "t": 17.36
+      },
+      {
+        "w": "valve,",
+        "t": 17.44
+      },
+      {
+        "w": "no",
+        "t": 17.9
+      },
+      {
+        "w": "moving",
+        "t": 18.02
+      },
+      {
+        "w": "parts.",
+        "t": 18.26
+      },
+      {
+        "w": "Leave",
+        "t": 19.36
+      },
+      {
+        "w": "it",
+        "t": 19.48
+      },
+      {
+        "w": "unused,",
+        "t": 19.66
+      },
+      {
+        "w": "and",
+        "t": 20.16
+      },
+      {
+        "w": "it",
+        "t": 20.62
+      },
+      {
+        "w": "can",
+        "t": 20.7
+      },
+      {
+        "w": "dry",
+        "t": 20.82
+      },
+      {
+        "w": "out",
+        "t": 21.0
+      },
+      {
+        "w": "and",
+        "t": 21.32
+      },
+      {
+        "w": "let",
+        "t": 21.46
+      },
+      {
+        "w": "the",
+        "t": 21.58
+      },
+      {
+        "w": "smell",
+        "t": 21.7
+      },
+      {
+        "w": "in.",
+        "t": 21.9
+      },
+      {
+        "w": "Run",
+        "t": 22.84
+      },
+      {
+        "w": "the",
+        "t": 23.0
+      },
+      {
+        "w": "tap",
+        "t": 23.16
+      },
+      {
+        "w": "to",
+        "t": 23.36
+      },
+      {
+        "w": "refill",
+        "t": 23.6
+      },
+      {
+        "w": "it.",
+        "t": 23.78
+      },
+      {
+        "w": "Download",
+        "t": 25.8
+      },
+      {
+        "w": "Recall",
+        "t": 26.62
+      },
+      {
+        "w": "to",
+        "t": 27.08
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.92
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.24
+      },
+      {
+        "w": "into",
+        "t": 28.72
+      },
+      {
+        "w": "lessons.",
+        "t": 29.02
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 206.580322265625,
+    "right": 873.419677734375,
+    "top": 341.5,
+    "bottom": 582.2
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 1.541,
+    "min_frame_diff": 0.0317,
+    "longest_static_run_frames": 7,
+    "max_frame_diff": 82.24,
+    "max_diff_at_s": 5.1
+  },
+  "luma_min_mean_max": [
+    54.6,
+    75.1,
+    131.9
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}

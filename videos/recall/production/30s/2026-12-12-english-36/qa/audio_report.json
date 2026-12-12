@@ -1,0 +1,284 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.63,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.235,
+      "text": "Why is this pipe bent?",
+      "words": 5,
+      "words_per_s": 4.22,
+      "voice_over_bed_db": 16.6
+    },
+    {
+      "id": "l02",
+      "start": 2.25,
+      "end": 6.567,
+      "text": "Your sink drains to the sewer, but it doesn't stink. The secret is this bend.",
+      "words": 15,
+      "words_per_s": 3.47,
+      "voice_over_bed_db": 16.3
+    },
+    {
+      "id": "l03",
+      "start": 6.9,
+      "end": 9.656,
+      "text": "Pour water in, and it pushes the old water out.",
+      "words": 10,
+      "words_per_s": 3.63,
+      "voice_over_bed_db": 15.4
+    },
+    {
+      "id": "l04",
+      "start": 10.0,
+      "end": 11.646,
+      "text": "When it stops, the dip stays full.",
+      "words": 7,
+      "words_per_s": 4.25,
+      "voice_over_bed_db": 20.2
+    },
+    {
+      "id": "l05",
+      "start": 12.05,
+      "end": 15.335,
+      "text": "Sewer gas comes up the drain, but it can't get past the water.",
+      "words": 13,
+      "words_per_s": 3.96,
+      "voice_over_bed_db": 15.6
+    },
+    {
+      "id": "l06",
+      "start": 15.75,
+      "end": 18.891,
+      "text": "So the water is the seal. No valve, no moving parts.",
+      "words": 11,
+      "words_per_s": 3.5,
+      "voice_over_bed_db": 15.7
+    },
+    {
+      "id": "l07",
+      "start": 19.3,
+      "end": 24.248,
+      "text": "Leave it unused, and it can dry out and let the smell in. Run the tap to refill it.",
+      "words": 19,
+      "words_per_s": 3.84,
+      "voice_over_bed_db": 15.2
+    },
+    {
+      "id": "l08",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 89,
+  "speech_s": 24.56,
+  "overall_words_per_s": 2.97,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "beat": 0.0,
+      "sfx": "sewer gas murmur behind the water (hook)"
+    },
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 1.95,
+      "beat": 3.9,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.1,
+      "beat": 4.2,
+      "sfx": "caf\u00e9: the tap runs into the sink"
+    },
+    {
+      "t": 2.15,
+      "beat": 4.3,
+      "sfx": "caf\u00e9: water going down the drain"
+    },
+    {
+      "t": 3.8,
+      "beat": 7.6,
+      "sfx": "tap off"
+    },
+    {
+      "t": 3.93,
+      "beat": 7.86,
+      "sfx": "the sniff"
+    },
+    {
+      "t": 4.7,
+      "beat": 9.4,
+      "sfx": "no smell!"
+    },
+    {
+      "t": 4.97,
+      "beat": 9.94,
+      "sfx": "cut under the sink"
+    },
+    {
+      "t": 5.75,
+      "beat": 11.5,
+      "sfx": "U-bend tag"
+    },
+    {
+      "t": 6.6,
+      "beat": 13.2,
+      "sfx": "cut to the giant cut-away"
+    },
+    {
+      "t": 6.7,
+      "beat": 13.4,
+      "sfx": "tap lever on"
+    },
+    {
+      "t": 6.8,
+      "beat": 13.6,
+      "sfx": "the stream pours into the drain"
+    },
+    {
+      "t": 7.102,
+      "beat": 14.2,
+      "sfx": "the stream hits the water"
+    },
+    {
+      "t": 7.202,
+      "beat": 14.4,
+      "sfx": "old water spills over the weir"
+    },
+    {
+      "t": 8.55,
+      "beat": 17.1,
+      "sfx": "old water tag"
+    },
+    {
+      "t": 10.11,
+      "beat": 20.22,
+      "sfx": "tap lever off"
+    },
+    {
+      "t": 10.97,
+      "beat": 21.94,
+      "sfx": "stays full tag"
+    },
+    {
+      "t": 11.06,
+      "beat": 22.12,
+      "sfx": "the level settles at the weir"
+    },
+    {
+      "t": 11.7,
+      "beat": 23.4,
+      "sfx": "cut to the drain stack"
+    },
+    {
+      "t": 11.85,
+      "beat": 23.7,
+      "sfx": "sewer gas rising"
+    },
+    {
+      "t": 12.34,
+      "beat": 24.68,
+      "sfx": "sewer gas tag"
+    },
+    {
+      "t": 14.33,
+      "beat": 28.66,
+      "sfx": "blocked by the water"
+    },
+    {
+      "t": 15.4,
+      "beat": 30.8,
+      "sfx": "cut to the seal"
+    },
+    {
+      "t": 16.47,
+      "beat": 32.94,
+      "sfx": "water seal"
+    },
+    {
+      "t": 18.9,
+      "beat": 37.8,
+      "sfx": "cut to the unused trap"
+    },
+    {
+      "t": 19.54,
+      "beat": 39.08,
+      "sfx": "water evaporating"
+    },
+    {
+      "t": 19.58,
+      "beat": 39.16,
+      "sfx": "unused tag"
+    },
+    {
+      "t": 20.898,
+      "beat": 41.8,
+      "sfx": "the dip uncovers: gas rushes through"
+    },
+    {
+      "t": 21.58,
+      "beat": 43.16,
+      "sfx": "the smell comes in"
+    },
+    {
+      "t": 22.65,
+      "beat": 45.3,
+      "sfx": "cut to the refill"
+    },
+    {
+      "t": 22.92,
+      "beat": 45.84,
+      "sfx": "tap lever on"
+    },
+    {
+      "t": 23.11,
+      "beat": 46.22,
+      "sfx": "the tap runs"
+    },
+    {
+      "t": 23.535,
+      "beat": 47.07,
+      "sfx": "water hits the bottom of the trap"
+    },
+    {
+      "t": 23.535,
+      "beat": 47.07,
+      "sfx": "the trap fills up"
+    },
+    {
+      "t": 24.48,
+      "beat": 48.96,
+      "sfx": "tap lever off"
+    },
+    {
+      "t": 24.83,
+      "beat": 49.66,
+      "sfx": "sealed again"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.5,
+  "voice_gain": 1.0
+}
