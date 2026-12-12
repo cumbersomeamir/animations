@@ -382,9 +382,9 @@ function drawOverlay(t, shot) {
   if (id === 'S3') { big('aiming = turning the craft', 1370, win(t, E.aim - 0.1, E.wheels - 0.2), C.violet, { size: 64 }); big('reaction wheels inside', 1370, prog(t, E.wheels - 0.2, E.wheels + 0.05), C.teal, { size: 70 });
     small('NASA/JPL, 2023: wheels spinning inside point the orbiter', prog(t, 6.45, 6.75)); }
   if (id === 'S4') { big('wheel spins one way', 1370, win(t, E.wheel - 0.1, E.craft - 0.15), C.teal, { size: 70 }); big('craft turns the other way', 1370, prog(t, E.craft - 0.15, E.craft + 0.1), C.amber, { size: 66 });
-    small('NASA/JPL, 2023: wheel torque turns Odyssey the opposite way', prog(t, 9.95, 10.25)); }
+    small('NASA/JPL, 2023: torque turns Odyssey the opposite way', prog(t, 9.95, 10.25)); }
   if (id === 'S5') { big('needs 3 to aim', 1370, win(t, E.three - 0.15, E.launched - 0.1), C.violet, { size: 74 }); big('launched with 4', 1370, prog(t, E.launched - 0.1, E.launched + 0.15), C.teal, { size: 74 });
-    small('NASA, 8 Dec 2026: at least 3 wheels needed; launched with 4', prog(t, 13.15, 13.45)); }
+    small('NASA, 8 Dec 2026: 3+ wheels needed, launched with 4', prog(t, 13.15, 13.45)); }
   if (id === 'S6') { big('2013: one wheel fails', 1370, win(t, E.y2013 - 0.05, E.november - 0.1), C.rose, { size: 68 }); big('Nov 2026: another fails', 1370, win(t, E.november - 0.1, E.two - 0.1), C.rose, { size: 66 });
     big('2 left · needs 3', 1370, win(t, E.two - 0.1, E.one - 0.1), C.violet, { size: 72 }); big('one wheel short', 1370, prog(t, E.one - 0.1, E.one + 0.15), C.rose, { size: 80 });
     small('NASA, 8 Dec 2026: one failed 2013, another early Nov 2026', prog(t, 15.95, 16.25)); }
