@@ -1,0 +1,10 @@
+Measured on each candidate scaled to 160 x 284 px (Rec.709 luminance, 0-1). Hook background = rows 30-49 (x 20-140, above the headline) plus the 8 px side margins beside the headline (rows 85-129). Subject band = rows 160-249.
+A @160 px: mean luminance 0.307; background luminance around the hook 0.166 (lower = more contrast for white/yellow type); frame luminance spread (std) 0.245; subject-band spread 0.232
+B @160 px: mean luminance 0.315; background luminance around the hook 0.166 (lower = more contrast for white/yellow type); frame luminance spread (std) 0.256; subject-band spread 0.249
+Feed neighbours: nutriai-30s-english28-thumbnail.png, nutriai-30s-english29-thumbnail.png, nutriai-30s-english30-thumbnail.png, nutriai-30s-english31-thumbnail.png, nutriai-30s-english32-thumbnail.png, nutriai-30s-english33-thumbnail.png, nutriai-30s-english34-thumbnail.png, nutriai-30s-english35-thumbnail.png
+
+Decision (creative): candidate A ("LOST IN / THE POT?", one broccoli in a glass pot of boiling water with orange vitamin C beads already loose in the water) is frame zero.
+- A has one dominant focal subject filling the middle of the frame; at 130-160 px the pot, the green crown and the orange beads still read.
+- B ("STEAM / OR BOIL?") splits the frame into two smaller pots that compete, and its subjects shrink to half size in the feed cell.
+- B measured slightly higher on tonal spread (0.256 vs 0.245) and subject-band spread (0.249 vs 0.232); the single focal point and the open question were judged more important than that margin.
+- The stage moved from violet to raspberry and the headline from "WHERE'S / THE C?" to "LOST IN / THE POT?" because english-32 already shows "WHERE'S THE FIBRE?" on violet in the same feed.

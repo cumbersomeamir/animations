@@ -1,0 +1,27 @@
+# Verbatim excerpts, fetched 2026-12-12 (page text after stripping HTML; each sentence checked as an exact substring of the page text).
+
+## Yuan GF, Sun B, Yuan J, Wang QM. Effects of different cooking methods on health-promoting compounds of broccoli. J Zhejiang Univ Sci B. 2009;10(8):580-588. doi:10.1631/jzus.B0920051. https://pmc.ncbi.nlm.nih.gov/articles/PMC2722699/
+Page sha256 (as fetched): 82a7ad34977dcc2000bbf6f562c56a2cd7700a8e253511be0264081fbe0d188a
+- "The results show that all cooking treatments, except steaming, caused significant losses of chlorophyll and vitamin C and significant decreases of total soluble proteins and soluble sugars."
+- "All cooking treatments, except steaming, caused a dramatic loss of vitamin C ( P <0.05)."
+- "The greatest loss of vitamin C was observed in broccoli after stir-frying/boiling and boiling (38% and 33%, respectively) treatments, followed by microwaving and stir-frying (16% and 24%, respectively) treatments."
+- "In contrast, steaming did not cause any significant loss of vitamin C, compared with the raw sample (Fig. 3 )."
+- "Vitamin C is water soluble, stir-frying/boiling and boiling might cause great losses of vitamin C by leaching into surrounding water other than thermal degradation."
+- "Vitamin C content was determined according to the Association of Official Analytical Chemists (AOAC) Official Method 985.33 (2,6-dichloroindophenol titrimetric method) (AOAC, 1990 )."
+- "In boiling method, 200 g of homogeneous pieces of broccoli were immersed in 400 ml of boiling water, which instantly made boiling."
+- "The broccoli was drained off after being boiled for 5 min."
+- "Steaming was conducted by suspending 200 g of cut broccoli above 200 ml of boiling water for 5 min in a steamer with a lid."
+Each value is the mean ± SD of three replicate samples (figure legends); cultivar Youxiu, harvested and cooked in China.
+
+## MedlinePlus (NIH NLM), Medical Encyclopedia, Vitamin C. https://medlineplus.gov/ency/article/002404.htm (Review Date 1/21/2025; editorial update 08/12/2025)
+Page sha256 (as fetched): 4a4f825e2f21a7da7ca3b4adedaca8b2b9ec2af3e9519a4d42410445082b93f0
+- "Vitamin C is a water-soluble vitamin."
+- "Water-soluble vitamins dissolve in water."
+- "The best food sources of vitamin C are uncooked or raw fruits and vegetables."
+- "Cooking vitamin C-rich foods or storing them for a long period of time can reduce the vitamin C content."
+- "Microwaving and steaming vitamin C-rich foods may reduce the content of vitamin C."
+Note: the last MedlinePlus sentence says microwaving and steaming may reduce vitamin C. It is not used for the steaming claim; the video's steaming claim is limited to Yuan et al. 2009 ('in one lab test').
+
+## NIH ODS Vitamin C Health Professional fact sheet: https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/ returned HTTP 403 to automated fetches on 2026-12-12; not read, not cited.
+
+## USDA Table of Nutrient Retention Factors, Release 6 (2007), https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/retn06.pdf, sha256 53ea1b82008226d8f4d24998d10a19995268bf64cd63da87543d0b94e6c8af8f: downloaded, but its column headings are rotated text that did not extract reliably, so no factor is quoted or used.

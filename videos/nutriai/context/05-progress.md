@@ -439,3 +439,47 @@ PAUSED (2026-11-02). Status: 30 s campaign source in progress (rig, props, phone
   - Visual: dense review of every 6th frame on the final encode, plus contact sheet and transition strips.
   - No human watch/listen.
 - Unresolved: none blocking. Next step: none requested.
+
+## 43. Batch 36 (2026-12-12), english-36 broccoli boiled vs steamed, vitamin C seeping into the cooking water, "LOST IN / THE POT?" (CalMeter; English)
+- Pre-check: CLAUDE.md and this file reread; batch 35 complete and pushed (`53f2008d`); no batch-36 folder.
+- Decision (topic): the requested dry vs cooked pasta (water uptake, portion weight) repeats english-13 (rice, dry vs cooked, 50 g → ≈ 140 g), and batch 27 already refused dry vs cooked lentils for that reason. Replaced by broccoli, boiled vs steamed (vitamin C dissolves into the cooking water), never a subject; cooking losses of a vitamin never covered. Overlaps disclosed: english-13, english-30, english-35.
+  - Details: `context/51-production-30s-english36-broccoli-vitamin-c.md`.
+- Facts:
+  - USDA SR Legacy FDC 170379 (raw: vitamin C 89.2 mg / 100 g, n 19; 34 kcal) and FDC 169967 (boiled, drained: 64.9 mg, n 2; 35 kcal); 27.2 % lower; water 89.30 vs 89.25 g. SR28 rows saved.
+  - Yuan et al. 2009 (PMC2722699): 5 min boiling −33 % vitamin C; steaming no significant loss; leaching into the water. MedlinePlus Vitamin C: water-soluble; cooking can reduce it (and steaming may, so the claim says "in one lab test").
+  - NIH ODS 403 (not cited); USDA retention table not extractable (not used).
+  - Not claimed: health effects, other vegetables or methods, that steaming keeps all of it.
+- Thumbnail: two frame-zero candidates compared at 160 px and in a 3×3 feed of english-28..35.
+  - A won: one broccoli in a glass pot with vitamin C beads loose in the water, "LOST IN / THE POT?", raspberry stage.
+  - B (steamer vs boiling pot, "STEAM / OR BOIL?") measured slightly higher (spread 0.256 vs 0.245; subject band 0.249 vs 0.232) but splits the frame into two small competing subjects.
+  - The first A (violet, "WHERE'S / THE C?") echoed english-32's violet "WHERE'S THE FIBRE?", so stage and headline changed. Frame 0 equals the thumbnail below the headline (rows 900–1920 diff 0.000).
+- Commands, from `production/30s/2026-12-12-english-36/source/`:
+  - `python audio/voice_kokoro.py <onnx> <voices.bin> script.json audio/voice-takes` (T9 = cached CTA take)
+  - `python3 assemble.py`
+  - `python audio/mix.py`
+  - `node render.mjs` (≈ 40 s)
+  - `./master.sh`
+  - `PY=<venv python> ASR=<asr_takes.py> ./qa_run.sh`
+  - `python3 qa_sync.py > ../qa/sync.txt`
+  - `python qa_stem.py "and about a quarter=1.1" "Per 100 grams,=10.2" "Calories?=16.1" "and keep more=24.9" "Track your nutrition=27.0"`
+  - `python qa_audio.py > ../qa/audio-balance.txt`
+  - `node render.mjs --thumb [--candB]`, then `python3 qa_bounds.py textlog-thumb.json`
+  - `python qa_thumbs.py`
+- Fixes:
+  - Voice: "leaches" → "seeps" (heard "leeches"); "keep more of the C" → "keep more vitamin C" (heard "the sea"); T2/T5 shortened.
+  - Render: missing `flame()` added; underwater and lab-pot beads drawn over the water veil; dissolve wobble reduced; seeping beads aimed at the sides; USDA scene enlarged; hook scaled 1.1; motion added to static stretches.
+  - Bounds: "KEPT ✓" inward; labels follow the camera x with lean ±45; "STEAM?" 150 px; lab group 0.86 at counter 1362; big thumbnail lines +10 px → 0 out.
+  - Frame 0 vs thumbnail: still pose now uses the frame-0 bead bob (0.33 → 0.000).
+  - Test tubes lost their outline and showed a black dot once filled (stroke hit the last bubble path) → tube path rebuilt before the stroke; found in the dense review of the final encode, video re-rendered.
+  - Steam hiss 0.8 → 0.55 s so it ends before "no".
+- Verification:
+  - Streams and decode: 900 frames / 30.000 s / H.264 High yuv420p / AAC 48 kHz stereo; full decode clean.
+  - Loudness: −15.0 LUFS, −1.5 dBFS true peak, LRA 3.1.
+  - Black/freeze: 0 black; 0 freeze (default and strict).
+  - Bounds: captions 0 of 1 205 runs outside x 100–900 / y 280–460; labels 0 of 1 742 and CTA 0 of 106 outside x 100–940 / y 480–1450; thumbnail candidates 0 out.
+  - Sync: 28/28 caption lines within ±0.25 s (22 base.en + 6 voice-stem).
+  - ASR: small.en verbatim on the full file, including "CalMeter", with no invented tail; 29.2 s cut verbatim ("calmeter"); base.en verbatim except "florids", "For", "cow meter".
+  - Audio balance: voice-to-background median 19.2 dB; tightest window 5.5 dB at 22.35 s (onset of "no", chord bed); no clipping.
+  - Visual: dense review of every 6th frame on the final encode, the USDA stretch again after the tube fix, plus contact sheet and transition strips.
+  - No human watch/listen.
+- Unresolved: none blocking. Next step: none requested.

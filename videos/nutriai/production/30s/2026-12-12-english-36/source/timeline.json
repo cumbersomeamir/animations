@@ -1,0 +1,453 @@
+{
+ "_doc": "CalMeter English 30 s english-36 (batch 36, 2026-12-12): broccoli, boiled vs steamed, vitamin C into the water. Requested dry vs cooked pasta (water uptake, weight change) replaced as a repeat of english-13 (rice: 50 g dry soaks up water and weighs about 140 g; batch 27 refused dry vs cooked lentils for the same reason). USDA SR28/SR Legacy per 100 g: NDB 11090/FDC 170379 'Broccoli, raw' vitamin C 89.2 mg, 34 kcal, water 89.30 g; NDB 11091/FDC 169967 'Broccoli, cooked, boiled, drained, without salt' vitamin C 64.9 mg, 35 kcal, water 89.25 g (27 % lower). Yuan et al. 2009 J Zhejiang Univ Sci B 10(8):580-588 (PMC2722699): boiling 5 min, 33 % vitamin C loss; steaming 5 min, no significant loss; leaching into the surrounding water. MedlinePlus: vitamin C is water-soluble; water-soluble vitamins dissolve in water. 30 fps, 900 frames; captions 80 px in y 280-460; one headline at a time.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 4.15
+  },
+  {
+   "id": "T2",
+   "at": 5.4
+  },
+  {
+   "id": "T3",
+   "at": 10.35
+  },
+  {
+   "id": "T4",
+   "at": 16.2
+  },
+  {
+   "id": "T5",
+   "at": 18.65
+  },
+  {
+   "id": "T6",
+   "at": 24.2
+  },
+  {
+   "id": "T9",
+   "at": 27.3
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 56,
+   "lines": [
+    [
+     "Boil broccoli,",
+     5
+    ],
+    [
+     "and about a quarter",
+     41
+    ]
+   ]
+  },
+  {
+   "in": 58,
+   "out": 116,
+   "lines": [
+    [
+     "of its vitamin C",
+     59
+    ],
+    [
+     "is gone.",
+     90
+    ]
+   ]
+  },
+  {
+   "in": 123,
+   "out": 156,
+   "lines": [
+    [
+     "Where does",
+     125
+    ],
+    [
+     "it go?",
+     133
+    ]
+   ]
+  },
+  {
+   "in": 161,
+   "out": 233,
+   "lines": [
+    [
+     "Vitamin C dissolves",
+     163
+    ],
+    [
+     "in water.",
+     203
+    ]
+   ]
+  },
+  {
+   "in": 236,
+   "out": 272,
+   "lines": [
+    [
+     "In the pot,",
+     238
+    ],
+    [
+     "it seeps out",
+     259
+    ]
+   ]
+  },
+  {
+   "in": 273,
+   "out": 304,
+   "lines": [
+    [
+     "of the",
+     274
+    ],
+    [
+     "florets.",
+     280
+    ]
+   ]
+  },
+  {
+   "in": 309,
+   "out": 371,
+   "lines": [
+    [
+     "Per 100 grams,",
+     311
+    ],
+    [
+     "USDA lists",
+     351
+    ]
+   ]
+  },
+  {
+   "in": 373,
+   "out": 480,
+   "lines": [
+    [
+     "89 milligrams raw,",
+     375
+    ],
+    [
+     "65 boiled.",
+     431
+    ]
+   ]
+  },
+  {
+   "in": 485,
+   "out": 553,
+   "lines": [
+    [
+     "Calories?",
+     487
+    ],
+    [
+     "Still about 35.",
+     513
+    ]
+   ]
+  },
+  {
+   "in": 558,
+   "out": 594,
+   "lines": [
+    [
+     "In one lab test,",
+     560
+    ]
+   ]
+  },
+  {
+   "in": 596,
+   "out": 644,
+   "lines": [
+    [
+     "boiling cut it",
+     597
+    ],
+    [
+     "by a third.",
+     614
+    ]
+   ]
+  },
+  {
+   "in": 647,
+   "out": 716,
+   "lines": [
+    [
+     "Steaming?",
+     648
+    ],
+    [
+     "No significant loss.",
+     671
+    ]
+   ]
+  },
+  {
+   "in": 725,
+   "out": 750,
+   "lines": [
+    [
+     "So steam it,",
+     727
+    ]
+   ]
+  },
+  {
+   "in": 752,
+   "out": 808,
+   "lines": [
+    [
+     "and keep more",
+     753
+    ],
+    [
+     "vitamin C.",
+     766
+    ]
+   ]
+  },
+  {
+   "in": 817,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     819
+    ],
+    [
+     "with CalMeter",
+     836
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "ring": 50,
+  "hw0": 44,
+  "vitL": 62,
+  "gone": 90,
+  "q": 126,
+  "dive": 148,
+  "whipAB": 155,
+  "dis": 187,
+  "disL": 188,
+  "pot": 244,
+  "seep": 258,
+  "seepL": 261,
+  "whipBC": 302,
+  "dropL": 312,
+  "dropR": 318,
+  "perG": 312,
+  "usda": 351,
+  "k89": 375,
+  "k65": 431,
+  "gap": 448,
+  "cal": 486,
+  "k35": 523,
+  "whipCD": 553,
+  "potL": 562,
+  "potR": 568,
+  "labL": 562,
+  "cut": 600,
+  "steamL": 648,
+  "kept": 674,
+  "whipDE": 716,
+  "st": 731,
+  "keepL": 760,
+  "cta": 812,
+  "ctaWord": 850,
+  "sBub": 0,
+  "sChime": 50,
+  "sGone": 90,
+  "sBoing": 126,
+  "sDive": 150,
+  "sBub2": 187,
+  "sSeep": 258,
+  "sThudL": 314,
+  "sThudR": 320,
+  "sTick89": 375,
+  "sPour89": 377,
+  "sTick65": 431,
+  "sPour65": 433,
+  "sCal": 486,
+  "sChime2": 523,
+  "sClinkL": 564,
+  "sClinkR": 570,
+  "sSlash": 600,
+  "sHiss": 648,
+  "sChime3": 674,
+  "sBoing2": 731,
+  "sChime4": 760,
+  "sCta": 810,
+  "sBoing5": 858
+ },
+ "sfx": [
+  {
+   "ev": "sBub",
+   "type": "bubbles",
+   "dur": 3.0,
+   "gain": -40
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "sGone",
+   "type": "boing",
+   "gain": -35
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -34
+  },
+  {
+   "ev": "sDive",
+   "type": "whoosh",
+   "dur": 0.35,
+   "gain": -30
+  },
+  {
+   "ev": "sBub2",
+   "type": "bubbles",
+   "dur": 2.0,
+   "gain": -39
+  },
+  {
+   "ev": "sSeep",
+   "type": "swish",
+   "dur": 0.35,
+   "gain": -36
+  },
+  {
+   "ev": "whipBC",
+   "type": "whoosh",
+   "dur": 0.4,
+   "gain": -28
+  },
+  {
+   "ev": "sThudL",
+   "type": "thud",
+   "gain": -31
+  },
+  {
+   "ev": "sThudR",
+   "type": "thud",
+   "gain": -31
+  },
+  {
+   "ev": "sTick89",
+   "type": "tick",
+   "gain": -34
+  },
+  {
+   "ev": "sPour89",
+   "type": "pour",
+   "dur": 0.5,
+   "gain": -38
+  },
+  {
+   "ev": "sTick65",
+   "type": "tick",
+   "gain": -34
+  },
+  {
+   "ev": "sPour65",
+   "type": "pour",
+   "dur": 0.45,
+   "gain": -38
+  },
+  {
+   "ev": "sCal",
+   "type": "swish",
+   "dur": 0.35,
+   "gain": -36
+  },
+  {
+   "ev": "sChime2",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "whipCD",
+   "type": "whoosh",
+   "dur": 0.35,
+   "gain": -29
+  },
+  {
+   "ev": "sClinkL",
+   "type": "clink",
+   "gain": -33
+  },
+  {
+   "ev": "sClinkR",
+   "type": "clink",
+   "gain": -33
+  },
+  {
+   "ev": "sSlash",
+   "type": "slash",
+   "gain": -33
+  },
+  {
+   "ev": "sHiss",
+   "type": "hiss",
+   "dur": 0.55,
+   "gain": -38
+  },
+  {
+   "ev": "sChime3",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "whipDE",
+   "type": "whoosh",
+   "dur": 0.3,
+   "gain": -30
+  },
+  {
+   "ev": "sBoing2",
+   "type": "boing",
+   "gain": -34
+  },
+  {
+   "ev": "sChime4",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "sCta",
+   "type": "swish",
+   "dur": 0.5,
+   "gain": -34
+  },
+  {
+   "ev": "sBoing5",
+   "type": "boing",
+   "gain": -30
+  }
+ ],
+ "_sfx_note": "foley from the accepted english-20..35 set plus two quiet new kinds (bubbles, hiss); every effect at -28 dB or quieter before the voice-ducked sum"
+}

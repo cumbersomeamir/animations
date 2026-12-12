@@ -1,0 +1,107 @@
+{
+ "_source": "USDA FoodData Central SR Legacy JSON (FoodData_Central_sr_legacy_food_json_2021-10-28), extracted 2026-12-12",
+ "foods": [
+  {
+   "fdcId": 169967,
+   "ndbNumber": 11091,
+   "description": "Broccoli, cooked, boiled, drained, without salt",
+   "per_100_g": {
+    "Vitamin C, total ascorbic acid": {
+     "amount": 64.9,
+     "unit": "mg",
+     "dataPoints": 2
+    },
+    "Water": {
+     "amount": 89.2,
+     "unit": "g",
+     "dataPoints": 7
+    },
+    "Protein": {
+     "amount": 2.38,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Energy": {
+     "amount": 35.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "modifier": "stalk, large (11\"-12\" long)",
+     "gramWeight": 280.0
+    },
+    {
+     "modifier": "spear (about 5\" long)",
+     "gramWeight": 37.0
+    },
+    {
+     "modifier": "cup, chopped",
+     "gramWeight": 78.0
+    },
+    {
+     "modifier": "stalk, medium (7-1/2\" - 8\" long)",
+     "gramWeight": 180.0
+    },
+    {
+     "modifier": "stalk, small (5\" long)",
+     "gramWeight": 140.0
+    }
+   ]
+  },
+  {
+   "fdcId": 170379,
+   "ndbNumber": 11090,
+   "description": "Broccoli, raw",
+   "per_100_g": {
+    "Energy": {
+     "amount": 34.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 89.3,
+     "unit": "g",
+     "dataPoints": 49
+    },
+    "Protein": {
+     "amount": 2.82,
+     "unit": "g",
+     "dataPoints": 23
+    },
+    "Vitamin C, total ascorbic acid": {
+     "amount": 89.2,
+     "unit": "mg",
+     "dataPoints": 19
+    }
+   },
+   "portions": [
+    {
+     "modifier": "bunch",
+     "gramWeight": 608.0
+    },
+    {
+     "modifier": "cup, chopped or diced",
+     "gramWeight": 44.0
+    },
+    {
+     "modifier": "stalk",
+     "gramWeight": 151.0
+    },
+    {
+     "modifier": "spear (about 5\" long)",
+     "gramWeight": 31.0
+    },
+    {
+     "modifier": "NLEA serving",
+     "gramWeight": 148.0
+    },
+    {
+     "modifier": "cup chopped",
+     "gramWeight": 91.0
+    }
+   ]
+  }
+ ]
+}

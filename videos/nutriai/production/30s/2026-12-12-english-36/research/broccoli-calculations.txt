@@ -1,0 +1,19 @@
+Broccoli vitamin C, raw vs boiled (calculations for english-36, 2026-12-12)
+
+USDA SR Legacy / SR28 (research/sr28-broccoli-rows.txt, research/fdc-broccoli-raw-boiled-key-values.json), per 100 g:
+  NDB 11090 / FDC 170379 Broccoli, raw:                                   vitamin C 89.2 mg (n = 19, SE 3.977), water 89.30 g, energy 34 kcal (calculated)
+  NDB 11091 / FDC 169967 Broccoli, cooked, boiled, drained, without salt: vitamin C 64.9 mg (n = 2, analytical), water 89.25 g, energy 35 kcal (calculated)
+
+Difference per 100 g: 89.2 - 64.9 = 24.3 mg; 24.3 / 89.2 = 27.2 % lower  -> spoken "about a quarter"; captions show 89 and 65 mg.
+Water per 100 g is almost the same (89.30 vs 89.25 g), so the per-100-g comparison is not distorted by water gain or loss.
+Energy 34 vs 35 kcal per 100 g -> spoken "Calories? Still about thirty-five." (shown as flames 34 and 35).
+These are separate USDA samples (raw n = 19; boiled n = 2), not one batch measured before and after; the USDA boiled entry gives no cooking time.
+
+Yuan et al. 2009 (research/vitamin-c-cooking-excerpts-2026-12-12.txt), one lab test, broccoli cv. Youxiu, 200 g pieces, 5 min:
+  boiling (400 ml boiling water, drained): vitamin C loss 33 %   -> spoken "boiling cut it by a third"
+  steaming (above 200 ml boiling water, lidded): "did not cause any significant loss of vitamin C, compared with the raw sample" -> spoken "Steaming? No significant loss."
+  Authors' explanation: vitamin C is water soluble; boiling "might cause great losses of vitamin C by leaching into surrounding water".
+Both sources point the same way (27 % lower in USDA tables; 33 % loss in the lab test).
+
+Not claimed: any health effect, a daily-value percentage, results for other vegetables, microwaving or stir-frying, cooking times other than the study's 5 min,
+or that the lost vitamin C can be recovered by drinking the cooking water.
