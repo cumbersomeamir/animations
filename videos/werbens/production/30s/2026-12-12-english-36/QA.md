@@ -1,10 +1,10 @@
 # QA — Werbens English-36 30 s #01 "WHICH IS HER?" (final export = render 2)
 
 **File:** `videos/werbens/production/30s/2026-12-12-english-36/werbens-30s-english36-01.mp4`
-**sha256:** `@@MP4SHA@@` · @@MP4BYTES@@ bytes · checked 2026-12-12
+**sha256:** `60b1f6d55c983dda612bc1d438ac38ae4dd35a3bac3e48fa7b0447551a9e9cbb` · 8,365,668 bytes · checked 2026-12-12
 **Thumbnail (= frame 0 + logo row):**
-- `werbens-30s-english36-01-thumbnail.png` (1080×1920; sha256 `@@PNGSHA@@`)
-- `.jpg` (sha256 `@@JPGSHA@@`)
+- `werbens-30s-english36-01-thumbnail.png` (1080×1920; sha256 `f9d1a1c89fdbeef93546a6e5b1cf2e7aa46e4b39fb1010480f29dad46bb501f1`)
+- `.jpg` (sha256 `d314584a3554c0b659ffe8a489fe31427c2e80cf5121a9e64fdf230936e383e9`)
 - Re-rendered after render 2 (`build/thumb/t_0.00.png`); byte-identical to the exported PNG and to the candidate-B render
   used in the 160 px comparison.
 
@@ -24,7 +24,7 @@ experiment, so it is not a repeat (`context/52` §2).
 | Video | 1080×1920, 30 fps, H.264, yuv420p | h264 High, 1080×1920, yuv420p, r/avg 30/1 | PASS |
 | Audio | AAC | AAC-LC, 48000 Hz, 2 ch, ~193 kb/s | PASS |
 | Full decode | 0 errors | `ffmpeg -xerror … -f null -` OK (0 errors) | PASS |
-| Render log | no page errors | `build/render2.log`: video written in @@R2SEC@@ s, EXIT 0, "PAGE ERRORS/WARNINGS:" lists only Chromium driver performance notices ("GPU stall due to ReadPixels"), as in earlier batches | PASS |
+| Render log | no page errors | `build/render2.log`: video written in 476.9 s, EXIT 0, "PAGE ERRORS/WARNINGS:" lists only Chromium driver performance notices ("GPU stall due to ReadPixels"), as in earlier batches | PASS |
 
 ## 2. Thumbnail and first frame (context/27 §5; batch36 brief)
 **Frame 0** (`qa/frames/f000.jpg`): the two finished pencil sketches of the same (invented) woman side by side on teal easels in
@@ -92,7 +92,8 @@ the CTA.
   - L4 8/9: "two:" is written as the digit "2" (same word; the full-mix pass writes "two").
   - L8 6/7: the app name "Werbens" is transcribed "Warbins" (full-mix pass "Wurbans"). This is the same known ASR limit with the
     established brand pronunciation as in every earlier episode. The on-screen caption and the wordmark spell it correctly.
-- Render 1's mix gave the same transcript; render 2 uses the identical sound track.
+- Re-run on the delivered file (render 2): the same transcript as render 1's mix; the decoded sound tracks of the two renders are
+  bit-identical (same MD5).
 
 **ASR only; no human listening was performed in this cloud session.** I did not watch the video in real time; frames were inspected
 as stills (§7).
@@ -163,7 +164,7 @@ single-easel shots (by design) and while the camera moves past it.
 - render 1's frame review: during the move into the CTA (26.77–26.83 s) badges 1 and 2 rose into the caption band beside the pill,
   and at 26.9 s they floated beside the logo tile, because the camera dropped toward the tile while the stage was still sinking. The
   badges now shrink right after "compare" (26.62–26.8 s) and the camera holds the payoff framing until 26.8 s, so the boards sink out
-  of view before it moves to the tile (27.12 s). Render 2 was compared with render 1 frame by frame (PSNR filter): @@DIFF@@.
+  of view before it moves to the tile (27.12 s). Render 2 was compared with render 1 frame by frame (PSNR filter): frames 0–752 match exactly (MSE 0.00), frames 753–798 differ by MSE ≤ 1 with no visible change, and frames 799–866 (26.63–28.87 s, the badge exit and the move to the tile) carry the fix (MSE > 1); the decoded sound track is bit-identical (same MD5).
 
 **Renders:**
 - render 1: the full render; superseded after the frame review (not delivered);
