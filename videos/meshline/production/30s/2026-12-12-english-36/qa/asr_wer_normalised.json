@@ -1,0 +1,7 @@
+{
+ "method": "lower-case, punctuation removed, hyphens split; spoken \"two point four five gigahertz\" = \"2.45 GHz\" and \"ten\" = \"10\" (numeral formatting only); \"MeshLine\" vs \"Meshline\" is casing only",
+ "reference_words": 79,
+ "base.en": 0.0,
+ "small": 0.0,
+ "audio_pcm_sha256_prefix": "4eada2ab78bf24d6"
+}

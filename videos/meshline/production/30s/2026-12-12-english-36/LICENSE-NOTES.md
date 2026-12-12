@@ -1,0 +1,23 @@
+# Licence notes: batch 2026-12-12-english-36
+- **Visuals:** original Canvas2D code (`src/oven.mjs`). Art direction comes from the Transit Map STYLE.md (lemomo-ai/lemo-opuscar), which was read only; nothing from it was copied or executed.
+  - Code-drawn shapes only:
+    - a generic top-down map with faint transit lines;
+    - a kitchen counter block and an unbranded front-view microwave oven (window, turntable, bowl, timer, keypad dots);
+    - coral leak rings, a bouncing zigzag and small escaping arcs;
+    - a "2.4 GHz band" line with a hump, dots and arcs;
+    - two unbranded phones with ripples and a link line;
+    - a speaker icon with static marks, a walk line with stations, tags and a two-row readout.
+  - No real oven, phone, brand, chart or document artwork was copied.
+- **Palette and signature icon:** `videos/meshline/assets/icon.png` (an approved app asset).
+- **Fonts:** Inter / Inter Display (OFL-1.1), from `videos/meshline/project/fonts`.
+- **Voice:** Kokoro-82M ONNX (Apache-2.0), approved Meshline English blend 0.7 af_bella + 0.3 am_puck, speed 0.98, en-us, run locally. It imitates no person.
+- **Music and SFX:** synthesised from scratch (`audio/mix_e36.py` plus `education/pilot-01/audio/mix.py` helpers). No samples. No real oven beep or device sound is imitated.
+- **ASR check:** faster-whisper 1.1.1 (MIT) with Systran faster-whisper-base.en and faster-whisper-small (MIT), local, QA only.
+- **Tools:** `@napi-rs/canvas` 1.0.11 (MIT), FFmpeg 6.1, numpy, scipy, Pillow (grid comparison and RGB export only).
+- **Research documents:**
+  - Sources: FCC OET Bulletin 56, NIST SP 800-121, 47 CFR 18.301, 21 CFR 1030.10, the FDA "Microwave Oven Radiation" page (US government works) and Apple Support.
+  - Only short attributed quotes appear in `research/claims.md`. Nothing is shown on screen beyond the source names in the readout.
+- **Thumbnail:** `meshline-30s-english36-01-thumbnail.png` (1080x1920).
+  - Rendered by the same scene code (`node src/render.mjs --thumb <file>`) with the official icon. No stock art.
+  - The losing frame-zero candidate A was not exported. It appears only as a 160 px tile in `qa/frame0-candidates-phone-grid.png`, which also shows earlier Meshline thumbnails as feed neighbours.
+- **CTA button:** "Download free · Android" is plain text on a code-drawn blue pill (listing facts: price 0, Android). No store badge or third-party logo.

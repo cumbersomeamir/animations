@@ -130,3 +130,6 @@
 
 ## Production 2026-12-11-english-35 (English, terrain shielding: a hill's radio shadow and the strip of direct signal through a gap; move sideways to line the gap up; kept, never a core topic)
 - Done. Output `production/30s/2026-12-11-english-35/meshline-30s-english35-01.mp4`, sha256 `e2e05850…2057`, plus a thumbnail equal to frame zero (candidate B "FIND THE GAP", chosen at 160 px over A, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `48-production-30s-english35-01.md`.
+
+## Production 2026-12-12-english-36 (English, microwave-oven leakage in the 2.4 GHz band: walk away and the voice clears; requested multipath topic replaced as a repeat of 16, third time)
+- Done. Output `production/30s/2026-12-12-english-36/meshline-30s-english36-01.mp4`, sha256 `9b5e7872…e988`, plus a thumbnail equal to frame zero (candidate B "BREAKING UP?", chosen at 160 px over A, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `49-production-30s-english36-01.md`.

@@ -1,0 +1,9 @@
+Caption text vs spoken script (case/punctuation ignored; hyphens split; "two point four five gigahertz" = "2.45 GHz")
+l1 MATCH | spoken: Microwave on, and your friend's voice breaks up. Walk away, and it's clear. | caption: Microwave on, and your friend's voice breaks up. Walk away, and it's clear.
+l2 MATCH | spoken: The oven cooks with microwaves at two point four five gigahertz. | caption: The oven cooks with microwaves at 2.45 GHz.
+l3 MATCH | spoken: Bluetooth and Wi-Fi use that same band. | caption: Bluetooth and Wi-Fi use that same band.
+l4 MATCH | spoken: Metal walls keep it in, but a tiny leak is allowed. | caption: Metal walls keep it in, but a tiny leak is allowed.
+l5 MATCH | spoken: Up close, that leak can drown your friend. Ten times farther, it's about a hundredth. | caption: Up close, that leak can drown your friend. Ten times farther, it's about a hundredth.
+l6 MATCH | spoken: So if a voice breaks up, step away from the oven, or wait till it stops. | caption: So if a voice breaks up, step away from the oven, or wait till it stops.
+l7 MATCH | spoken: Download Meshline for private nearby messages, even offline. | caption: Download Meshline for private nearby messages, even offline.
+ALL MATCH

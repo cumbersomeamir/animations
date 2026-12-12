@@ -1,0 +1,49 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "Microwave on, and your friend's voice breaks up. Walk away, and it's clear."
+  },
+  {
+   "id": "l2",
+   "start": 5.021,
+   "text": "The oven cooks with microwaves at two point four five gigahertz."
+  },
+  {
+   "id": "l3",
+   "start": 9.381,
+   "text": "Bluetooth and Wi-Fi use that same band."
+  },
+  {
+   "id": "l4",
+   "start": 12.247,
+   "text": "Metal walls keep it in, but a tiny leak is allowed."
+  },
+  {
+   "id": "l5",
+   "start": 15.814,
+   "text": "Up close, that leak can drown your friend. Ten times farther, it's about a hundredth."
+  },
+  {
+   "id": "l6",
+   "start": 20.994,
+   "text": "So if a voice breaks up, step away from the oven, or wait till it stops."
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline."
+  }
+ ]
+}

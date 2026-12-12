@@ -167,3 +167,6 @@
 
 ## Production 2026-12-11-english-35 (English, how a gap between hills brings a radio call back): complete
 - See `48-production-30s-english35-01.md`; output sha256 `e2e058501fa063fd9c3389d4665fd55f6114211ad0be1ce284453baa1af82057`; thumbnail = frame-zero composition (candidate B of two).
+
+## Production 2026-12-12-english-36 (English, why a running microwave can break up a nearby voice): complete
+- See `49-production-30s-english36-01.md`; output sha256 `9b5e78729c8e0f5917bcf2b09d03eb170e5e8e9a8b23917ee7d08b0dee9ae988`; thumbnail = frame-zero composition (candidate B of two).

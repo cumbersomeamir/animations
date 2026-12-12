@@ -1,0 +1,52 @@
+{
+ "reference": "Microwave on, and your friend's voice breaks up. Walk away, and it's clear. The oven cooks with microwaves at two point four five gigahertz. Bluetooth and Wi-Fi use that same band. Metal walls keep it in, but a tiny leak is allowed. Up close, that leak can drown your friend. Ten times farther, it's about a hundredth. So if a voice breaks up, step away from the oven, or wait till it stops. Download Meshline for private nearby messages, even offline.",
+ "asr": "Microwave on and your friend's voice breaks up. Walk away and it's clear. The oven cooks with microwaves at 2.45 gigahertz. Bluetooth and Wi-Fi use that same band. Metal walls keep it in, but a tiny leak is allowed. Up close that leak can drown your friend. Ten times farther, it's about a hundredth. So if a voice breaks up, step away from the oven, or wait till it stops. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.049,
+ "segments": [
+  [
+   0.0,
+   2.7,
+   "Microwave on and your friend's voice breaks up."
+  ],
+  [
+   2.7,
+   4.7,
+   "Walk away and it's clear."
+  ],
+  [
+   4.7,
+   9.0,
+   "The oven cooks with microwaves at 2.45 gigahertz."
+  ],
+  [
+   9.0,
+   11.9,
+   "Bluetooth and Wi-Fi use that same band."
+  ],
+  [
+   11.9,
+   15.5,
+   "Metal walls keep it in, but a tiny leak is allowed."
+  ],
+  [
+   15.5,
+   18.0,
+   "Up close that leak can drown your friend."
+  ],
+  [
+   18.0,
+   20.6,
+   "Ten times farther, it's about a hundredth."
+  ],
+  [
+   20.6,
+   25.2,
+   "So if a voice breaks up, step away from the oven, or wait till it stops."
+  ],
+  [
+   25.2,
+   29.8,
+   "Download Meshline for private nearby messages, even offline."
+  ]
+ ]
+}
