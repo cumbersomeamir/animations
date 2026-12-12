@@ -1,0 +1,89 @@
+{
+ "engine": "faster-whisper 1.1.1, model Systran/faster-whisper-medium (int8, CPU), language=en",
+ "transcript_full_pass": "One wheel short, NASA just ended Mars Odyssey after over 25 years at Mars. To aim, it spins reaction wheels inside its body. Spin a wheel one way and the craft turns the other. It needs three to aim. It launched with four. One failed in 2013, another in November. Two left, one short. So thrusters burned hydrazine to aim until the tanks ran nearly dry. Follow Media Diet for the physics behind the headlines. You",
+ "recall_full_pass": 1.0,
+ "lines": [
+  {
+   "id": "V1",
+   "window": [
+    0.05,
+    0.98
+   ],
+   "transcript": "One wheel short.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V2",
+   "window": [
+    1.55,
+    5.96
+   ],
+   "transcript": "NASA just ended Mars Odyssey, after over 25 years at Mars.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V3",
+   "window": [
+    6.42,
+    9.51
+   ],
+   "transcript": "To aim, it spins reaction wheels inside its body.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V4",
+   "window": [
+    9.97,
+    12.72
+   ],
+   "transcript": "Spin a wheel one way and the craft turns the other.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V5",
+   "window": [
+    13.18,
+    15.51
+   ],
+   "transcript": "It needs three to aim. It launched with four.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V6",
+   "window": [
+    15.97,
+    20.32
+   ],
+   "transcript": "One failed in 2013, another in November. Two left, one short.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V7",
+   "window": [
+    20.8,
+    25.21
+   ],
+   "transcript": "So thrusters burned hydrazine to aim, until the tanks ran nearly dry.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V8",
+   "window": [
+    25.68,
+    28.8
+   ],
+   "transcript": "Follow Media Diet for the physics behind the headlines.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  }
+ ],
+ "transcript": "One wheel short. NASA just ended Mars Odyssey, after over 25 years at Mars. To aim, it spins reaction wheels inside its body. Spin a wheel one way and the craft turns the other. It needs three to aim. It launched with four. One failed in 2013, another in November. Two left, one short. So thrusters burned hydrazine to aim, until the tanks ran nearly dry. Follow Media Diet for the physics behind the headlines.",
+ "recall_overall": 1.0
+}

@@ -66,5 +66,14 @@ Whisper medium per take: exact (numbers as digits). Hook "ONE WHEEL / SHORT." re
 Dependencies symlinked from episode 29; frames and encode on disk; scratch in the session scratchpad. NASA Science blog pages (8 Dec,
 11 Dec, 19 Nov 2026) and the NASA/JPL 2023 fuel article saved and read directly; Ars Technica (9 Dec) read for context.
 
-## QA / limits
-Pending render (filled in at delivery; details in the output folder's QA.md).
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 959330caa3ac6e780c4574aaeede2e7e46c556f154d1a6e4848b9070ab97c260 (15.9 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.1 LUFS / −1.9 dBTP; captions ink y 354–594,
+x 187–896; labels x 188–893, y 1343–1476; 0 violations; caption↔speech 10/10; Whisper word recall 1.0 full pass and per line (spoken
+numbers ↔ digits normalised); music 10.9–21.8 dB under speech; 15 chunk starts continuous; full 900-frame spike scan clean. Thumbnail =
+frame 0 = candidate B as JPEG (SHA-256 aa1baf8e…96bb7), mean abs diff vs encoded frame 0 = 2.10/255. Cuts 1.47 · 6.34 · 9.89 · 13.10 ·
+15.89 · 20.72 · 25.60 s.
+Fixes: two source chips were too wide (172 label violations in the first build) → shortened, chunks 240–479 re-rendered, 0 violations;
+preview passes on dish, foil, tally card, arc and dial (see QA.md).
+Limits: NASA's 8 Dec post is just outside 72 h (11 Dec post inside it confirms the end); no fuel gauge, so the dial is scale-less tank
+pressure; wheel/craft ratio, year counter and which wheels are crossed out are illustrative; not yet watched or listened to by a human.

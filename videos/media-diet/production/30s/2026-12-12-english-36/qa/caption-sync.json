@@ -1,0 +1,152 @@
+[
+ {
+  "line": "V1",
+  "text": "ONE WHEEL / SHORT.",
+  "cue": [
+   0.0,
+   1.45
+  ],
+  "speech": [
+   0.071,
+   0.936
+  ],
+  "lead_s": 0.071,
+  "tail_s": 0.514,
+  "ok": true
+ },
+ {
+  "line": "V2",
+  "text": "NASA just ended Mars Odyssey, / after over 25 years at Mars.",
+  "cue": [
+   1.47,
+   6.262
+  ],
+  "speech": [
+   1.571,
+   5.915
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.347,
+  "ok": true
+ },
+ {
+  "line": "V3",
+  "text": "To aim, it spins reaction / wheels inside its body.",
+  "cue": [
+   6.34,
+   9.809
+  ],
+  "speech": [
+   6.44,
+   9.454
+  ],
+  "lead_s": 0.1,
+  "tail_s": 0.355,
+  "ok": true
+ },
+ {
+  "line": "V4",
+  "text": "Spin a wheel one way, / and the craft turns the other.",
+  "cue": [
+   9.89,
+   13.021
+  ],
+  "speech": [
+   9.992,
+   12.666
+  ],
+  "lead_s": 0.102,
+  "tail_s": 0.355,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "It needs three to aim. / It launched with four.",
+  "cue": [
+   13.1,
+   15.809
+  ],
+  "speech": [
+   13.202,
+   15.46
+  ],
+  "lead_s": 0.102,
+  "tail_s": 0.349,
+  "ok": true
+ },
+ {
+  "line": "V6",
+  "text": "One failed in 2013, / another in November.",
+  "cue": [
+   15.89,
+   18.7
+  ],
+  "speech": [
+   15.992,
+   18.496
+  ],
+  "lead_s": 0.102,
+  "tail_s": 0.204,
+  "ok": true
+ },
+ {
+  "line": "V6",
+  "text": "Two left: / one short.",
+  "cue": [
+   18.72,
+   20.623
+  ],
+  "speech": [
+   18.955,
+   20.27
+  ],
+  "lead_s": 0.235,
+  "tail_s": 0.353,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "So thrusters burned / hydrazine to aim,",
+  "cue": [
+   20.72,
+   23.29
+  ],
+  "speech": [
+   20.826,
+   23.137
+  ],
+  "lead_s": 0.106,
+  "tail_s": 0.153,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "until the tanks / ran nearly dry.",
+  "cue": [
+   23.31,
+   25.513
+  ],
+  "speech": [
+   23.483,
+   25.163
+  ],
+  "lead_s": 0.173,
+  "tail_s": 0.35,
+  "ok": true
+ },
+ {
+  "line": "V8",
+  "text": "Follow Media Diet for the / physics behind the headlines.",
+  "cue": [
+   25.6,
+   29.103
+  ],
+  "speech": [
+   25.734,
+   28.756
+  ],
+  "lead_s": 0.134,
+  "tail_s": 0.347,
+  "ok": true
+ }
+]
