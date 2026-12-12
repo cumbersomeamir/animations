@@ -1,0 +1,49 @@
+{
+ "sfx_cues": [
+  [
+   2.18,
+   "RAG PAPER stamp lands on the finished sheet (short and low: it lands inside line 1; checked with ASR on the export)"
+  ],
+  [
+   3.15,
+   "to the cutting table (between lines 1 and 2)"
+  ],
+  [
+   5.9,
+   "to the rag chopper (between lines 2 and 3)"
+  ],
+  [
+   9.8,
+   "sheet press arrives (between lines 3 and 4)"
+  ],
+  [
+   12.58,
+   "to the paper clusters (between lines 4 and 5)"
+  ],
+  [
+   17.35,
+   "project-report card lands (between lines 5 and 6)"
+  ],
+  [
+   21.85,
+   "cost bar starts (between lines 6 and 7)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.38",
+  "input_tp": "-3.09",
+  "input_lra": "2.40",
+  "input_thresh": "-27.90",
+  "output_i": "-15.01",
+  "output_tp": "-1.50",
+  "output_lra": "2.00",
+  "output_thresh": "-25.53",
+  "normalization_type": "dynamic",
+  "target_offset": "0.01"
+ }
+}

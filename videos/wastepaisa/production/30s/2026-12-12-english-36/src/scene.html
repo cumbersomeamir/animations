@@ -1,0 +1,474 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-800-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+html,body{margin:0;background:#000} canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// WastePaisa english-36 episode 01 "Why would paper makers buy a knitwear factory's scraps?" (cotton knit offcuts are >95 % cellulose -> rag chopper, Hollander beater, sheets lifted on a mould by hand -> pressed and sun-dried into strong rag paper -> made in the Kalpi and Sanganer clusters, the US and UK are India's top export buyers in 2024 (WITS); revenue vs costs vs profit from a government (NIRDPR) project report for an 80 kg/day unit, year one)
+// Accepted 'Scrap Shop X-ray' renderer copied from 2026-12-11-english-35/src/scene.html (round-02 lineage, with the english-27 caption auto-shrink),
+// kept as-is (point-cloud shop, camera grammar, mascot, caption panel and CTA layout). Captions centred at x 500 in y ~290-460.
+// New: two frame-zero candidates (A dark stage: a heap of knit offcuts and a growing stack of handmade paper, scraps fly across and land as sheets; B orange disc: one big handmade sheet whose left side is still a patchwork of offcuts; the winner is HERO_PICK),
+// knit offcuts and heap, T-shirt cutting table and round knife, X-ray fibre view, rag chopper, Hollander beater, vat, mould and deckle held by the mascot, sheet press, drying line, paper sheet/stack/ream, export buyers card.
+// Every frame is a pure function of t.
+const W = 1080, H = 1920, BASE = '/production/30s/2026-12-12-english-36';
+const cv = document.getElementById('c'); const g = cv.getContext('2d');
+const C = { bg: '#07090b', dot: '233,241,242', cyan: '143,211,224', warm: '#f46d12', warmRGB: '244,109,18', cream: '#fef7ee', green: '#1a6535', ink: '#1d130e',
+  tin: '#c4c9cf', tinLight: '#dde1e5', tinDark: '#959ca4', copper: '#d9822b', copperDark: '#a85a1c', alu: '#cfd4da', aluDark: '#8f969e', glove: '#ee7a1e',
+  sheath: '#3a4048', panel: 'rgba(8,10,12,0.74)' };
+const timing = await (await fetch(`${BASE}/audio/narration/timing.json`)).json();
+const icon = new Image(); icon.src = '/assets/icon.png'; await icon.decode();
+await document.fonts.load('800 58px "Baloo 2"'); await document.fonts.load('700 30px "Baloo 2"');
+await document.fonts.load('800 62px "Baloo 2"', 'कबाड़ ₹'); await document.fonts.load('700 40px "Baloo 2"', 'कबाड़ ₹');
+if (!document.fonts.check('800 62px "Baloo 2"', 'कबाड़') || !document.fonts.check('700 40px "Baloo 2"', 'कबाड़')) throw new Error('Devanagari Baloo 2 face not loaded');
+
+// ---------- helpers ----------
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let r = Math.imul(a ^ (a >>> 15), 1 | a); r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r; return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; }
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const ease = (k) => k * k * (3 - 2 * k);
+const easeOut = (k) => 1 - Math.pow(1 - k, 3);
+const back = (k) => { const s = 1.6; return 1 + (s + 1) * Math.pow(k - 1, 3) + s * Math.pow(k - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function textC(s, x, y, size, col, weight = 800) { g.font = `${weight} ${size}px "Baloo 2"`; g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y); }
+function label(s, x, y, a, o = {}) { // short readable label on a dark chip, optional leader line to a point
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.font = `700 ${o.size || 32}px "Baloo 2"`; const w = g.measureText(s).width + 36, h = (o.size || 32) + 20;
+  if (o.to) { g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y); g.lineTo(o.to[0], o.to[1]); g.stroke(); g.beginPath(); g.arc(o.to[0], o.to[1], 7, 0, 7); g.fillStyle = o.warm ? C.warm : C.cream; g.fill(); }
+  rr(x - w / 2, y - h / 2, w, h, h / 2); g.fillStyle = o.warm ? C.warm : 'rgba(18,22,26,0.92)'; g.fill(); g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.35)'; g.lineWidth = 2; g.stroke();
+  g.fillStyle = o.warm ? '#1d130e' : C.cream; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y + 2); g.restore();
+}
+
+// ---------- point-cloud scrap shop (world space, seeded once, never re-randomised) ----------
+const PTS = [];
+function line3(a, b, step, warm = false, cyan = false) { const d = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]); const n = Math.max(2, Math.round(d / step));
+  for (let i = 0; i <= n; i++) { const u = i / n; PTS.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, warm ? 2 : cyan ? 1 : 0]); } }
+function box3(x0, y0, z0, x1, y1, z1, step, warm, cyan) { const P = [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]];
+  [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(([i, j]) => line3(P[i], P[j], step, warm, cyan)); }
+function coil3(cx, cy, z, r, step) { const n = Math.round(2 * Math.PI * r / step); for (let k = 0; k < 2; k++) for (let i = 0; i < n; i++) { const a = i / n * 6.283; PTS.push([cx + Math.cos(a) * (r - k * 0.05), cy + Math.sin(a) * (r - k * 0.05), z, 1]); } }
+(() => {
+  const S = 0.075;
+  for (let x = -4.5; x <= 4.5; x += 1.0) line3([x, 0, -1.5], [x, 0, -9], S * 1.4); // floor plan grid
+  for (let z = -1.5; z >= -9; z -= 1.0) line3([-4.5, 0, z], [4.5, 0, z], S * 1.4);
+  box3(-4.5, 0, -9, 4.5, 3.4, -9, S); // back wall outline
+  for (const side of [-1, 1]) { const xa = side * 1.7, xb = side * 4.2; // shelving units with scrap on them
+    for (const y of [0.05, 0.75, 1.45, 2.15, 2.85]) line3([Math.min(xa, xb), y, -7.6], [Math.max(xa, xb), y, -7.6], S), line3([Math.min(xa, xb), y, -6.9], [Math.max(xa, xb), y, -6.9], S);
+    for (const x of [xa, (xa + xb) / 2, xb]) line3([x, 0, -7.6], [x, 2.85, -7.6], S), line3([x, 0, -6.9], [x, 2.85, -6.9], S);
+    const r = rng(side > 0 ? 7 : 9);
+    for (const y of [0.05, 0.75, 1.45, 2.15]) for (let i = 0; i < 3; i++) { const x = Math.min(xa, xb) + 0.4 + i * 0.8 + r() * 0.2;
+      if (r() < 0.5) coil3(x, y + 0.28, -7.25, 0.24, S * 0.8); else box3(x - 0.25, y, -7.5, x + 0.25, y + 0.45, -7.0, S); } }
+  box3(-2.3, 0, -3.6, 2.3, 1.0, -2.6, S * 0.9); // the X-ray counter (warm top edge = the small accent)
+  line3([-2.3, 1.0, -2.6], [2.3, 1.0, -2.6], S * 0.5, true); line3([-2.3, 1.0, -3.6], [2.3, 1.0, -3.6], S * 0.5, true);
+  box3(-0.4, 3.0, -4.6, 0.4, 3.1, -4.2, S * 0.6, true); // hanging scan lamp
+})();
+const CAM = [[0, [0, 1.95, 3.6]], [3.25, [0, 1.6, 2.4]], [6.02, [0.2, 1.7, 2.6]], [9.92, [-0.25, 1.5, 2.0]], [12.70, [0.2, 1.85, 3.1]], [17.45, [0, 2.35, 3.7]], [22.0, [0.15, 2.0, 3.2]], [27.0, [0, 2.05, 5.0]], [30, [0, 2.05, 5.5]]]; // same moves, re-timed to this episode
+function camAt(t) { for (let i = 1; i < CAM.length; i++) if (t <= CAM[i][0]) { const [ta, a] = CAM[i - 1], [tb, b] = CAM[i]; const k = ease(clamp((t - ta) / (tb - ta))); return a.map((v, j) => lerp(v, b[j], k)); } return CAM[CAM.length - 1][1]; }
+function pointCloud(t, dim) {
+  const [cx, cy, cz] = camAt(t), f = 1050;
+  g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const vg = g.createRadialGradient(W / 2, H * 0.55, 100, W / 2, H * 0.55, 1200); vg.addColorStop(0, 'rgba(30,40,46,0.55)'); vg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  for (const [x, y, z, k] of PTS) {
+    const d = cz - z; if (d < 0.4) continue;
+    const sx = W / 2 + f * (x - cx) / d, sy = H * 0.56 - f * (y - cy) / d;
+    if (sx < -10 || sx > W + 10 || sy < -10 || sy > H + 10) continue;
+    const a = clamp(3.4 / d, 0.24, 0.85) * dim, r = clamp(4.2 / d + 0.9, 1.2, 2.7);
+    g.fillStyle = k === 2 ? `rgba(${C.warmRGB},${Math.min(1, a * 1.6)})` : k === 1 ? `rgba(${C.cyan},${a})` : `rgba(${C.dot},${a * 0.8})`;
+    g.beginPath(); g.arc(sx, sy, r, 0, 6.283); g.fill();
+  }
+}
+
+// ---------- the accepted simplified open-lid can mascot (cylinder, lid, two eyes, two arms) ----------
+function mascot(x, base, s, p) {
+  const bw = 170 * s, bh = 215 * s, X = x, Y = base - (p.hop || 0), top = Y - bh;
+  const shoulder = (side) => [X + side * bw / 2, top + bh * 0.56];
+  const hand = (side, a) => { const [sx, sy] = shoulder(side); return [sx + Math.cos(a[0]) * a[1] * s * side, sy + Math.sin(a[0]) * a[1] * s]; };
+  const arm = (side, a, white) => { const [sx, sy] = shoulder(side), [hx, hy] = hand(side, a); g.beginPath(); g.moveTo(sx, sy);
+    g.quadraticCurveTo(sx + side * 40 * s, (sy + hy) / 2 + 30 * s, hx, hy); g.strokeStyle = white ? '#fff6e8' : '#c47a42'; g.lineWidth = (white ? 24 : 11) * s; g.lineCap = 'round'; g.stroke();
+    g.beginPath(); g.arc(hx, hy, (white ? 25 : 17) * s, 0, 7); g.fillStyle = white ? '#fff6e8' : C.glove; g.fill(); };
+  const lidA = p.lid ?? -0.5;
+  const drawLid = (white) => { g.save(); g.translate(X - bw * 0.06, top - 4 * s); g.rotate(lidA); g.beginPath(); g.ellipse(0, -bw * 0.42, bw * 0.47 + (white ? 10 : 0), bw * 0.47 + (white ? 10 : 0), 0, 0, 7); g.fillStyle = white ? '#fff6e8' : C.tinLight; g.fill();
+    if (!white) { g.strokeStyle = C.tinDark; g.lineWidth = 6 * s; g.stroke(); } g.restore(); };
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 14 * s; g.shadowBlur = 24 * s;
+  drawLid(true); arm(-1, p.armR, true); arm(1, p.armL, true); rr(X - bw / 2 - 10 * s, top - 14 * s, bw + 20 * s, bh + 24 * s, 26 * s); g.fillStyle = '#fff6e8'; g.fill();
+  g.shadowColor = 'transparent'; drawLid(false);
+  rr(X - bw / 2, top, bw, bh, 18 * s); g.fillStyle = C.tin; g.fill();
+  g.fillStyle = C.tinLight; g.fillRect(X - bw / 2 + 12 * s, top + 6 * s, 22 * s, bh - 12 * s); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(X + bw / 2 - 30 * s, top + 6 * s, 22 * s, bh - 12 * s);
+  g.beginPath(); g.ellipse(X, top + 3 * s, bw / 2 - 4 * s, 13 * s, 0, 0, 7); g.fillStyle = C.tinDark; g.fill(); g.beginPath(); g.ellipse(X, top + 5 * s, bw / 2 - 16 * s, 8 * s, 0, 0, 7); g.fillStyle = '#5c6168'; g.fill();
+  const ly = top + bh * 0.52; g.fillStyle = C.cream; g.fillRect(X - bw / 2, ly, bw, bh * 0.34); g.fillStyle = C.warm; g.fillRect(X - bw / 2, ly, bw, 10 * s); g.fillStyle = C.green; g.fillRect(X - bw / 2, ly + bh * 0.34 - 7 * s, bw, 7 * s);
+  for (const side of [-1, 1]) { const ex = X + side * bw * 0.22, ey = top + bh * 0.3; g.beginPath(); g.ellipse(ex, ey, 27 * s, 30 * s, 0, 0, 7); g.fillStyle = '#fffaf0'; g.fill();
+    const [lx, lyy] = p.look || [0, 0]; g.beginPath(); g.arc(ex + lx * 9 * s, ey + lyy * 9 * s, 12 * s, 0, 7); g.fillStyle = C.ink; g.fill(); g.beginPath(); g.arc(ex + lx * 9 * s + 4 * s, ey + lyy * 9 * s - 5 * s, 3.5 * s, 0, 7); g.fillStyle = '#fff'; g.fill();
+    if (p.blink) { g.fillStyle = C.tin; g.fillRect(ex - 30 * s, ey - 32 * s, 60 * s, 62 * s * p.blink); }
+    if (p.stern) { g.strokeStyle = C.ink; g.lineWidth = 6 * s; g.beginPath(); g.moveTo(ex - 22 * s, ey - 38 * s - side * 6 * s); g.lineTo(ex + 22 * s, ey - 38 * s + side * 6 * s); g.stroke(); } }
+  arm(-1, p.armR, false); arm(1, p.armL, false);
+  g.restore();
+  return { hand: (side) => hand(side, side > 0 ? p.armL : p.armR) };
+}
+
+// ---------- shared props ----------
+function xrayClip(x0, y0, x1, y1, reveal, draw) { // draw() inside the part of the box the scan has passed, plus scan bar
+  if (reveal <= 0) return; const rx = x0 + (x1 - x0) * reveal; g.save(); g.beginPath(); g.rect(x0, y0, rx - x0, y1 - y0); g.clip(); draw(); g.restore();
+  if (reveal < 1) { g.fillStyle = 'rgba(143,211,224,0.35)'; g.fillRect(rx - 10, y0, 20, y1 - y0); g.fillStyle = 'rgba(200,240,250,0.95)'; g.fillRect(rx - 2, y0, 4, y1 - y0); }
+}
+function ticket(x, y, rot, title, value, a, w = 320) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(rot); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  rr(-w / 2, -96, w, 192, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -72, 9, 0, 7); g.fillStyle = '#07090b'; g.fill();
+  textC(title, 0, -26, 38, C.ink, 800); textC(value, 0, 40, 62, C.warm, 800); g.restore(); }
+function priceTag(x, y, line1, line2, a, sway = 0) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(sway); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; rr(-120, -60, 240, 120, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; textC(line1, 0, -20, 32, C.ink, 800); textC(line2, 0, 28, 50, C.warm, 800); g.restore(); }
+function stamp(x, y, text, k, rot = -0.12, size = 48) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 44;
+  rr(-w / 2, -size * 0.75, w, size * 1.5, 14); g.fillStyle = 'rgba(18,22,26,0.85)'; g.fill(); g.strokeStyle = C.warm; g.lineWidth = 5; g.stroke(); textC(text, 0, 4, size, C.warm, 800); g.restore(); }
+const fly = (x0, y0, x1, y1, k, arc = 120) => [lerp(x0, x1, k), lerp(y0, y1, k) - Math.sin(Math.PI * k) * arc];
+// ---------- rag paper props (solid foreground objects): knit offcuts and heap, T-shirt cutting table and round knife, X-ray fibre view, rag chopper, Hollander beater, vat, mould and deckle, sheet press, drying line, paper sheet/stack/ream, export buyers card ----------
+const TB = { body: '#141619', rub: '#1f2226', rubMid: '#2c3036', strip: ['#25282d', '#1d2024', '#2a2e33'], chrome: '#d9dee3', chromeLo: '#737b84', chromeHi: '#f7f9fb', brass: '#c9a24a', patch: '#e2562b', thread: '#f46d12', note: '#dfe6cf', card: '#f46d12', wood: '#7a5129', woodHi: '#9a6a3a' };
+function spot(x, y, r, a = 1) { // soft key light pooling behind the subject (depth + lighting)
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; const gr = g.createRadialGradient(x, y, 10, x, y, r); gr.addColorStop(0, 'rgba(255,236,214,0.16)'); gr.addColorStop(0.55, 'rgba(255,236,214,0.06)'); gr.addColorStop(1, 'rgba(255,236,214,0)');
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function shade(c, k) { const p = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return `rgb(${p.map((v) => Math.round(Math.min(255, v * k))).join(',')})`; }
+function mixc(a, b, k) { const p = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), q = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16)); return '#' + p.map((v, i) => Math.round(lerp(v, q[i], k)).toString(16).padStart(2, '0')).join(''); }
+function bez3(p0, p1, p2, p3, n = 48) { const P = []; for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u; P.push([v * v * v * p0[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * p3[0], v * v * v * p0[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * p3[1]]); } return P; }
+function dense(P, s = 4) { const O = [P[0]]; for (let i = 1; i < P.length; i++) { const [ax, ay] = P[i - 1], [bx, by] = P[i], d = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.round(d / s)); for (let j = 1; j <= n; j++) O.push([ax + (bx - ax) * j / n, ay + (by - ay) * j / n]); } return O; }
+function pathOf(P, close) { g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); if (close) g.closePath(); }
+function burst(x, y, k, r0 = 50) { if (k <= 0 || k >= 1) return; g.save(); g.globalAlpha *= 1 - k; g.strokeStyle = C.warm; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, r0 + k * 130, 0, 7); g.stroke();
+  for (let i = 0; i < 8; i++) { const an = i / 8 * 6.283 + 0.2, a0 = r0 + 30 + k * 70, a1 = a0 + 44; g.beginPath(); g.moveTo(x + Math.cos(an) * a0, y + Math.sin(an) * a0); g.lineTo(x + Math.cos(an) * a1, y + Math.sin(an) * a1); g.stroke(); } g.restore(); }
+function shopFront(x, base, s, o = {}) { /* small shop front: wall, sign, striped awning, window, door */
+  g.save(); g.globalAlpha *= o.a ?? 1; g.translate(x, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; rr(-170, -300, 340, 300, 10); g.fillStyle = o.col || '#34475a'; g.fill(); g.restore();
+  rr(-170, -300, 340, 46, 8); g.fillStyle = '#1f2b36'; g.fill(); if (o.sign) textC(o.sign, 0, -275, 30, C.cream, 800);
+  for (let i = 0; i < 7; i++) { const x0 = -185 + i * 52.86; g.beginPath(); g.moveTo(x0, -254); g.lineTo(x0 + 52.86, -254); g.lineTo(x0 + 52.86, -200); g.quadraticCurveTo(x0 + 26.4, -184, x0, -200); g.closePath(); g.fillStyle = i % 2 ? C.cream : C.warm; g.fill(); }
+  rr(-148, -172, 176, 132, 8); g.fillStyle = 'rgba(143,211,224,0.22)'; g.fill(); g.strokeStyle = 'rgba(254,247,238,0.5)'; g.lineWidth = 3; g.stroke();
+  if (o.bike) { g.strokeStyle = C.cream; g.lineWidth = 5; g.lineCap = 'round'; for (const cx of [-110, -22]) { g.beginPath(); g.arc(cx, -78, 25, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-110, -78); g.lineTo(-78, -118); g.lineTo(-36, -118); g.lineTo(-22, -78); g.moveTo(-78, -118); g.lineTo(-64, -78); g.lineTo(-36, -118); g.stroke(); }
+  rr(52, -172, 92, 172, 6); g.fillStyle = '#1a222b'; g.fill(); g.beginPath(); g.arc(126, -86, 5, 0, 7); g.fillStyle = TB.brass; g.fill();
+  g.restore(); }
+function scissors(x, y, s, open, ang) { /* blades point to local -x from the pivot; warm loop handles to +x */
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 6; g.shadowBlur = 10;
+  for (const sd of [-1, 1]) { g.save(); g.rotate(sd * open * 0.42); g.fillStyle = sd > 0 ? TB.chrome : TB.chromeHi; g.beginPath(); g.moveTo(8, -7); g.lineTo(-120, -1); g.lineTo(-120, 3); g.lineTo(8, 9); g.closePath(); g.fill(); g.strokeStyle = C.warm; g.lineWidth = 11; g.beginPath(); g.ellipse(44, sd * 20, 26, 15, 0, 0, 7); g.stroke(); g.restore(); }
+  g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, 0, 7, 0, 7); g.fillStyle = TB.chromeLo; g.fill(); g.restore(); }
+function washTub(TX, TY, k, t, inside) { if (k <= 0) return; g.save(); g.globalAlpha *= k;
+  g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, 7); g.fillStyle = '#2b3d4a'; g.fill();
+  if (inside) { g.save(); g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.clip(); inside(); g.restore(); }
+  g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.fillStyle = 'rgba(143,211,224,0.42)'; g.fill();
+  const R = rng(21), nb = inside ? 26 : 8; for (let i = 0; i < nb; i++) { const bx = TX + (R() - 0.5) * 320, by = TY - 6 - R() * 40 - ((t * 30 + R() * 40) % 30), br = 7 + R() * 12; g.beginPath(); g.arc(bx, by, br, 0, 7); g.fillStyle = 'rgba(250,252,255,0.75)'; g.fill(); g.strokeStyle = 'rgba(143,211,224,0.9)'; g.lineWidth = 2; g.stroke(); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 18; g.beginPath(); g.moveTo(TX - 190, TY); g.lineTo(TX + 190, TY); g.lineTo(TX + 148, TY + 175); g.lineTo(TX - 148, TY + 175); g.closePath();
+  const gr = g.createLinearGradient(TX - 190, 0, TX + 190, 0); gr.addColorStop(0, '#34495a'); gr.addColorStop(0.4, '#6b8ea8'); gr.addColorStop(1, '#2e4252'); g.fillStyle = gr; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 4; g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, Math.PI); g.stroke(); g.restore(); }
+function assumedTag(t, t0) { const k = back(prog(t, t0, t0 + 0.3)); if (k <= 0) return; g.save(); g.translate(260, 640); g.scale(k, k); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+function pill(text, x, y, k, size = 46, col = C.warm, ink = '#1d130e') { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 64; rr(-w / 2, -size, w, size * 2, size); g.fillStyle = col; g.fill(); textC(text, 0, 4, size, ink, 800); g.restore(); }
+function vignette(x, y) { g.save(); const vg = g.createRadialGradient(x, y, 220, x, y, 1150); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); g.restore(); }
+function halo(x, y, r, a = 0.32) { g.save(); const h = g.createRadialGradient(x, y, 40, x, y, r); h.addColorStop(0, `rgba(255,190,140,${a})`); h.addColorStop(0.6, `rgba(255,190,140,${a * 0.3})`); h.addColorStop(1, 'rgba(255,190,140,0)'); g.fillStyle = h; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function fitC(s, x, y, size, col, maxW = 990) { g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(s).width; textC(s, x, y, w > maxW ? Math.floor(size * maxW / w) : size, col, 800); }
+const CP = { stHi: '#5a646e', stMid: '#3b434b', stLo: '#1a1f24' };
+function steel(x, y, w, h, r = 6) { rr(x, y, w, h, r); const sg = g.createLinearGradient(x, 0, x + w, 0); sg.addColorStop(0, CP.stHi); sg.addColorStop(0.5, CP.stMid); sg.addColorStop(1, CP.stLo); g.fillStyle = sg; g.fill(); }
+function chromeV(x, y, w, h) { const cg = g.createLinearGradient(x, 0, x + w, 0); cg.addColorStop(0, '#e6ebef'); cg.addColorStop(0.5, '#9ca4ac'); cg.addColorStop(1, '#58606a'); g.fillStyle = cg; g.fillRect(x, y, w, h); }
+function sun(x, y, k, t) { if (k <= 0) return; g.save(); g.globalAlpha *= k; const sg = g.createRadialGradient(x, y, 10, x, y, 170); sg.addColorStop(0, 'rgba(255,220,140,0.5)'); sg.addColorStop(1, 'rgba(255,200,120,0)'); g.fillStyle = sg; g.fillRect(x - 170, y - 170, 340, 340);
+  g.strokeStyle = '#ffc861'; g.lineWidth = 8; g.lineCap = 'round'; for (let i = 0; i < 10; i++) { const an = i / 10 * 6.283 + t * 0.4; g.beginPath(); g.moveTo(x + Math.cos(an) * 74, y + Math.sin(an) * 74); g.lineTo(x + Math.cos(an) * 104, y + Math.sin(an) * 104); g.stroke(); }
+  g.beginPath(); g.arc(x, y, 58, 0, 7); g.fillStyle = '#ffd166'; g.fill(); g.restore(); }
+function wisps(x, y, t, a, w = 140) { if (a <= 0) return; g.save(); for (let i = 0; i < 5; i++) { const ph = (t * 0.6 + i / 5) % 1; g.beginPath(); g.arc(x + (i - 2) * w / 5 + Math.sin(t * 2 + i) * 10, y - ph * 120, 10 + ph * 18, 0, 7); g.fillStyle = `rgba(240,244,247,${0.35 * a * (1 - ph)})`; g.fill(); } g.restore(); }
+function sumBar(x, w, bot, val, px, rise, col) { const hh = val * px * rise; if (hh <= 0) return; g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(x, bot - hh, w, hh, Math.min(10, hh / 2)); g.fillStyle = col; g.fill(); g.restore(); }
+function cardF(x, y, k, w, h, l1, l2, l3) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-w / 2, -h / 2, w, h, 26); g.fillStyle = C.cream; g.fill(); g.restore();
+  fitC(l1, 0, -h / 2 + 40, 28, C.green, w - 60); fitC(l2, 0, 4, 52, C.ink, w - 60); fitC(l3, 0, h / 2 - 38, 27, C.ink, w - 60); g.restore(); }
+function source(s, y, a) { textC(s, 540, y, 28, `rgba(254,247,238,${0.8 * a})`, 700); }
+function bob(t, t0) { const dt = t - t0; return dt > 0 ? -16 * Math.abs(Math.sin(Math.min(Math.PI, dt * 10))) * Math.exp(-dt * 5) : 0; }
+function stream(x0, y0, x1, y1, t, t0, t1, col, arc = 120, n = 18, size = 7) { /* particles flowing along an arc while [t0, t1] is active */
+  for (let i = 0; i < n; i++) { const st = t0 + (i / n) * (t1 - t0), u = (t - st) / 0.32; if (u <= 0 || u >= 1) continue; const [x, y] = fly(x0, y0, x1, y1, u, arc); g.beginPath(); g.arc(x + Math.sin(i * 7.3) * 8, y + Math.cos(i * 3.1) * 5, size * (0.7 + (i % 3) * 0.25), 0, 7); g.fillStyle = col; g.fill(); } }
+function pour(x, y0, y1, t, k, w = 60, col = '106,68,36', n = 26, seed = 11) { /* a curtain of brown dust falling from y0 to y1 */ if (k <= 0 || y1 <= y0) return; const r = rng(seed); g.save();
+  for (let i = 0; i < n; i++) { const off = r(), ox = (r() - 0.5) * w, sz = 3 + r() * 5, ph = (t * 1.8 + off) % 1, y = lerp(y0, y1, ph * ph); g.fillStyle = `rgba(${col},${0.85 * k})`; g.fillRect(x + ox * (0.7 + ph * 0.5) - sz / 2, y, sz, sz); } g.restore(); }
+const KNIT = ['#f7f4ee', '#9fc6e8', '#f2a7b8', '#c9ccd1', '#f6d36b', '#9ad3b0'];
+const PAPER = '#f5eedf', PAPER_LO = '#ddd1b8', PULP = '#eee6d6';
+function scrapPath(type) { /* knit offcut outlines in local units (about 230 x 130): 0 neckline crescent, 1 curved hem strip, 2 armhole chunk */
+  g.beginPath();
+  if (type === 0) { g.moveTo(-105, -22); g.quadraticCurveTo(0, 124, 105, -22); g.lineTo(80, -40); g.quadraticCurveTo(0, 46, -80, -40); g.closePath(); }
+  else if (type === 1) { g.moveTo(-115, -24); g.quadraticCurveTo(0, -78, 115, -24); g.lineTo(108, 34); g.quadraticCurveTo(0, -12, -108, 34); g.closePath(); }
+  else { g.moveTo(-92, -54); g.lineTo(84, -62); g.quadraticCurveTo(16, 0, 94, 58); g.lineTo(-84, 52); g.closePath(); } }
+function knitScrap(cx, cy, s, o = {}) { /* cotton knit offcut: flat colour, rows of knit Vs, darker edge */ if (s <= 0) return; const col = o.col || KNIT[0], ty = o.type || 0;
+  g.save(); if (o.a != null) g.globalAlpha *= o.a; g.translate(cx, cy); g.rotate(o.ang || 0); g.scale(s, s);
+  g.save(); if (o.shadow !== false) { g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowOffsetY = 8; g.shadowBlur = 12; } scrapPath(ty); g.fillStyle = col; g.fill(); g.restore();
+  g.save(); scrapPath(ty); g.clip(); g.beginPath(); for (let y = -66; y < 72; y += 12) for (let x = -118; x < 122; x += 13) { g.moveTo(x - 4.5, y - 4); g.lineTo(x, y + 3.5); g.lineTo(x + 4.5, y - 4); } g.strokeStyle = shade(col, 0.8); g.lineWidth = 2.6; g.stroke(); g.restore();
+  scrapPath(ty); g.strokeStyle = shade(col, 0.66); g.lineWidth = 3; g.stroke(); g.restore(); }
+function scrapHeap(cx, base, w, h, o = {}) { /* mound of mixed-colour knit offcuts */ if (h <= 2) return; const R = rng(o.seed || 5), n = o.n || 24, P = [];
+  for (let i = 0; i < n; i++) { const u = R() * 2 - 1, x = cx + u * w * 0.42, top = base - h * (1 - u * u) * 0.9, y = lerp(base - 30, top + 26, Math.sqrt(R())); P.push([x, y, R() * 6.28, KNIT[Math.floor(R() * KNIT.length)], Math.floor(R() * 3), 0.5 + R() * 0.3]); }
+  P.sort((p, q) => p[1] - q[1]); g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  g.beginPath(); g.ellipse(cx, base - 6, w * 0.5, 24, 0, 0, 7); g.fillStyle = 'rgba(0,0,0,0.35)'; g.fill();
+  P.forEach(([x, y, an, col, ty, sc], i) => knitScrap(x, y, sc * (o.s || 1), { ang: an, col, type: ty, shadow: i % 3 === 0 })); g.restore(); }
+function deckleP(w, h, seed) { /* sheet outline with a soft deckle edge */ const R = rng(seed), am = Math.max(2, Math.min(w, h) * 0.018), n = 16, P = [];
+  for (let i = 0; i < n; i++) P.push([-w / 2 + w * i / n, -h / 2 + (R() - 0.5) * 2 * am]);
+  for (let i = 0; i < n; i++) P.push([w / 2 + (R() - 0.5) * 2 * am, -h / 2 + h * i / n]);
+  for (let i = 0; i < n; i++) P.push([w / 2 - w * i / n, h / 2 + (R() - 0.5) * 2 * am]);
+  for (let i = 0; i < n; i++) P.push([-w / 2 + (R() - 0.5) * 2 * am, h / 2 - h * i / n]); return P; }
+function paperSheet(cx, cy, w, h, o = {}) { /* handmade rag paper: deckle edge, visible fibres, optional coloured flecks (o.fleck) and wet tint (o.wet); o.sy squashes it into perspective */
+  if (w <= 2 || h <= 2) return; const P = deckleP(w, h, o.seed || 7), wet = o.wet || 0; g.save(); if (o.a != null) g.globalAlpha *= o.a; g.translate(cx, cy); g.rotate(o.ang || 0); if (o.sy) g.scale(1, o.sy);
+  g.save(); if (o.shadow !== false) { g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowOffsetY = 10; g.shadowBlur = 18; } pathOf(P, true); g.fillStyle = mixc(PAPER, '#9fb0ba', wet * 0.6); g.fill(); g.restore();
+  g.save(); pathOf(P, true); g.clip(); const R = rng((o.seed || 7) + 50), nf = Math.min(320, Math.round(w * h / 900));
+  g.beginPath(); for (let i = 0; i < nf; i++) { const x = (R() - 0.5) * w, y = (R() - 0.5) * h, an = R() * 6.28, l = 8 + R() * 14; g.moveTo(x, y); g.quadraticCurveTo(x + Math.cos(an + 1) * l * 0.5, y + Math.sin(an + 1) * l * 0.5, x + Math.cos(an) * l, y + Math.sin(an) * l); }
+  g.strokeStyle = `rgba(150,128,96,${0.24 - wet * 0.12})`; g.lineWidth = 1.6; g.stroke();
+  if (o.fleck) { const nk = Math.round(w * h / 2400 * o.fleck); for (let i = 0; i < nk; i++) { const x = (R() - 0.5) * w * 0.94, y = (R() - 0.5) * h * 0.94; g.fillStyle = KNIT[1 + Math.floor(R() * 5)]; g.fillRect(x, y, 4 + R() * 6, 2 + R() * 3); } }
+  if (wet > 0) { g.fillStyle = `rgba(143,211,224,${0.22 * wet})`; g.fillRect(-w / 2 - 10, -h / 2 - 10, w + 20, h + 20); }
+  g.restore(); pathOf(P, true); g.strokeStyle = 'rgba(160,138,104,0.65)'; g.lineWidth = 2; g.stroke(); g.restore(); }
+function paperStack(cx, base, w, n, o = {}) { /* stack of deckle-edged sheets seen from the front, top sheet in perspective */ if (n <= 0) return; const th = o.th || 7, R = rng(o.seed || 9); g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 24; g.shadowOffsetY = 12; rr(cx - w / 2, base - n * th, w, n * th, 4); g.fillStyle = PAPER_LO; g.fill(); g.restore();
+  for (let i = 0; i < n; i++) { const y = base - (i + 1) * th, dx = (R() - 0.5) * 8; rr(cx - w / 2 + dx, y, w, th - 1.5, 2); g.fillStyle = i % 2 ? PAPER : '#e9dfca'; g.fill(); }
+  paperSheet(cx, base - n * th - w * 0.15, w * 0.98, w * 0.86, { sy: 0.36, seed: o.seed || 9, shadow: false, fleck: o.fleck }); g.restore(); }
+function ream(x, y, w, o = {}) { /* bundle of finished sheets with a kraft band */ const h = w * 0.42, dx = w * 0.18, dy = -w * 0.12; g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  g.save(); if (o.shadow !== false) { g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; } rr(x - w / 2, y - h / 2, w, h, 4); g.fillStyle = '#ece3cf'; g.fill(); g.restore();
+  g.beginPath(); for (let i = 1; i < 6; i++) { const yy = y - h / 2 + h * i / 6; g.moveTo(x - w / 2 + 3, yy); g.lineTo(x + w / 2 - 3, yy); } g.strokeStyle = 'rgba(150,128,96,0.5)'; g.lineWidth = 1.5; g.stroke();
+  pathOf([[x - w / 2, y - h / 2], [x - w / 2 + dx, y - h / 2 + dy], [x + w / 2 + dx, y - h / 2 + dy], [x + w / 2, y - h / 2]], true); g.fillStyle = PAPER; g.fill();
+  pathOf([[x + w / 2, y - h / 2], [x + w / 2 + dx, y - h / 2 + dy], [x + w / 2 + dx, y + h / 2 + dy], [x + w / 2, y + h / 2]], true); g.fillStyle = '#d3c6ac'; g.fill();
+  g.fillStyle = '#b07a46'; g.fillRect(x - w * 0.12, y - h / 2, w * 0.24, h); pathOf([[x - w * 0.12, y - h / 2], [x - w * 0.12 + dx, y - h / 2 + dy], [x + w * 0.12 + dx, y - h / 2 + dy], [x + w * 0.12, y - h / 2]], true); g.fillStyle = '#c8955a'; g.fill(); g.restore(); }
+function teePts(cx, cy, s) { /* T-shirt pattern outline as a dense point list (neck curve first) */ const p = (x, y) => [cx + x * s, cy + y * s];
+  const neck = bez3(p(-38, -120), p(-30, -78), p(30, -78), p(38, -120), 16), rest = [[100, -104], [160, -60], [128, -18], [100, -40], [100, 120], [-100, 120], [-100, -40], [-128, -18], [-160, -60], [-100, -104], [-38, -120]].map(([x, y]) => p(x, y));
+  return dense(neck.concat(rest), 6); }
+function knitFabric(x, y, w, h, col) { rr(x, y, w, h, 8); g.fillStyle = col; g.fill(); g.save(); rr(x, y, w, h, 8); g.clip(); g.beginPath(); for (let yy = y + 8; yy < y + h; yy += 13) for (let xx = x + 6; xx < x + w; xx += 14) { g.moveTo(xx - 5, yy - 4); g.lineTo(xx, yy + 4); g.lineTo(xx + 5, yy - 4); } g.strokeStyle = shade(col, 0.82); g.lineWidth = 2.6; g.stroke(); g.restore(); }
+function cutTable(cx, top, w, k) { /* cutting table seen from the front: dark top, two legs */ if (k <= 0) return; g.save(); g.globalAlpha *= k; g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; rr(cx - w / 2, top, w, 40, 8); g.fillStyle = '#3a2c22'; g.fill(); g.restore();
+  rr(cx - w / 2 + 30, top + 40, 34, 1700 - top - 40, 6); g.fillStyle = '#2a1f18'; g.fill(); rr(cx + w / 2 - 64, top + 40, 34, 1700 - top - 40, 6); g.fill(); g.restore(); }
+function roundKnife(x, y, s, t) { /* round-blade cloth cutter: chrome disc on a handle */ g.save(); g.translate(x, y); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 12;
+  g.beginPath(); g.arc(0, 0, 40, 0, 7); g.fillStyle = TB.chrome; g.fill(); g.shadowColor = 'transparent'; g.strokeStyle = TB.chromeLo; g.lineWidth = 3; g.beginPath(); g.arc(0, 0, 30, t * 12, t * 12 + 4); g.stroke();
+  rr(-14, -110, 28, 90, 10); g.fillStyle = C.warm; g.fill(); g.beginPath(); g.arc(0, 0, 8, 0, 7); g.fillStyle = TB.chromeLo; g.fill(); g.restore(); }
+function fibreView(cx, cy, s, ang, type) { /* X-ray inside a knit scrap: long twisted cotton fibres (cellulose) on a dark field */
+  g.save(); g.translate(cx, cy); g.rotate(ang); g.scale(s, s); scrapPath(type); g.fillStyle = '#0d2233'; g.fill(); scrapPath(type); g.clip(); const R = rng(77);
+  g.lineCap = 'round'; for (let i = 0; i < 34; i++) { const y0 = -70 + R() * 140, x0 = -130 + R() * 40, L = 150 + R() * 110, amp = 4 + R() * 8, ph = R() * 6; g.beginPath(); for (let j = 0; j <= 24; j++) { const u = j / 24, x = x0 + u * L, y = y0 + Math.sin(u * 9 + ph) * amp + (R() - 0.5) * 1.5; j ? g.lineTo(x, y) : g.moveTo(x, y); }
+    g.strokeStyle = i % 4 ? 'rgba(220,244,250,0.85)' : 'rgba(143,211,224,0.9)'; g.lineWidth = (2.2 + R() * 1.8) / s; g.stroke(); }
+  g.restore(); }
+function badge(x, y, k, big, small) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; g.beginPath(); g.arc(0, 0, 118, 0, 7); g.fillStyle = C.cream; g.fill(); g.restore();
+  g.strokeStyle = C.warm; g.lineWidth = 10; g.beginPath(); g.arc(0, 0, 104, 0, 7); g.stroke(); textC(big, 0, -16, 70, C.warm, 800); textC(small, 0, 42, 27, C.ink, 800); g.restore(); }
+function ragChopper(cx, base, s, t, o = {}) { /* guillotine rag chopper: steel cabinet, feed table with a knit strip, blade dropping in a frame; returns the outlet */ const on = o.on || 0;
+  g.save(); g.translate(cx, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 22; steel(-200, -300, 400, 300, 12); g.restore();
+  rr(-170, -250, 120, 70, 8); g.fillStyle = '#1f252b'; g.fill(); g.beginPath(); g.arc(-110, -215, 18, 0, 7); g.fillStyle = on > 0 ? '#5fd18a' : '#4a5158'; g.fill();
+  rr(-250, -336, 470, 36, 8); g.fillStyle = '#2b3239'; g.fill();
+  const feed = (t * 90) % 26; g.save(); rr(-250, -372, 250, 36, 4); g.clip(); knitFabric(-280 + feed, -372, 300, 36, KNIT[1]); g.restore();
+  steel(-24, -660, 26, 330, 4); steel(64, -660, 26, 330, 4); steel(-46, -690, 158, 40, 10);
+  const d = on * (0.5 - 0.5 * Math.cos(t * 17)), by = lerp(-630, -386, d); chromeV(6, by - 70, 54, 70); g.beginPath(); g.moveTo(6, by); g.lineTo(60, by - 16); g.lineTo(60, by - 6); g.lineTo(6, by + 10); g.closePath(); g.fillStyle = '#eef2f5'; g.fill();
+  const R = rng(8); for (let i = 0; i < 7; i++) { const x = 100 + R() * 100, y = -350 - R() * 14; g.fillStyle = KNIT[Math.floor(R() * 6)]; rr(x, y, 22, 14, 3); g.fill(); }
+  g.restore(); return { out: [cx + 210 * s, base - 340 * s] }; }
+function beater(cx, cy, w, t, o = {}) { /* Hollander beater seen from above: oval trough, centre wall, hooded beating roll; o.mix 0 coloured bits .. 1 smooth pulp */
+  const rx = w / 2, ry = w * 0.24, mix = o.mix || 0; g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 16; g.shadowBlur = 26; g.beginPath(); g.ellipse(cx, cy + 70, rx, ry, 0, 0, Math.PI); g.lineTo(cx - rx, cy); g.ellipse(cx, cy, rx, ry, 0, Math.PI, 0); g.closePath();
+  const wg = g.createLinearGradient(cx - rx, 0, cx + rx, 0); wg.addColorStop(0, '#5b6670'); wg.addColorStop(0.45, '#8a96a0'); wg.addColorStop(1, '#46505a'); g.fillStyle = wg; g.fill(); g.restore();
+  g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, 0, 7); g.fillStyle = '#9aa5ae'; g.fill();
+  g.save(); g.beginPath(); g.ellipse(cx, cy + 4, rx - 18, ry - 12, 0, 0, 7); g.clip(); g.fillStyle = mixc('#5f7480', PULP, mix); g.fillRect(cx - rx, cy - ry, w, 2 * ry + 10);
+  const R = rng(19); for (let i = 0; i < 64; i++) { const lane = 0.62 + R() * 0.32, th = R() * 6.283 + t * (1.5 + lane * 0.6), x = cx + Math.cos(th) * (rx - 24) * lane, y = cy + 4 + Math.sin(th) * (ry - 14) * lane, sz = lerp(16, 5, mix);
+    g.save(); g.globalAlpha *= lerp(1, 0.55, mix); g.translate(x, y); g.rotate(th * 2 + i); g.fillStyle = mix < 0.85 ? mixc(KNIT[i % 6], PULP, mix) : 'rgba(255,255,255,0.8)'; g.fillRect(-sz / 2, -sz * 0.35, sz, sz * 0.7); g.restore(); }
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 4; g.lineCap = 'round'; for (let i = 0; i < 6; i++) { const th0 = i / 6 * 6.283 + t * 2.1; g.beginPath(); g.ellipse(cx, cy + 4, (rx - 24) * 0.8, (ry - 14) * 0.8, 0, th0, th0 + 0.5); g.stroke(); } g.restore();
+  rr(cx - rx * 0.56, cy - ry * 0.1, rx * 1.12, ry * 0.26, ry * 0.13); g.fillStyle = '#7d8993'; g.fill();
+  const hx = cx + rx * 0.22, hy = cy - ry * 0.56; g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; rr(hx - 90, hy - 50, 180, 70, 30); g.fillStyle = '#3b434b'; g.fill(); g.restore();
+  g.save(); rr(hx - 70, hy - 4, 140, 28, 10); g.clip(); g.fillStyle = '#1a1f24'; g.fillRect(hx - 70, hy - 4, 140, 28); g.strokeStyle = TB.chrome; g.lineWidth = 6; for (let i = 0; i < 9; i++) { const xx = hx - 80 + ((i * 20 + t * 260) % 180); g.beginPath(); g.moveTo(xx, hy - 4); g.lineTo(xx - 8, hy + 24); g.stroke(); } g.restore();
+  g.restore(); }
+function vatBack(cx, top, w, t) { /* masonry vat: rim and milky pulp water seen from the front-above */ rr(cx - w / 2, top - 52, w, 52, 10); g.fillStyle = '#6d7a84'; g.fill(); rr(cx - w / 2 + 14, top - 44, w - 28, 40, 8); g.fillStyle = '#dfe3df'; g.fill();
+  g.strokeStyle = 'rgba(160,190,200,0.6)'; g.lineWidth = 3; for (let i = 0; i < 4; i++) { const xx = cx - w / 2 + 60 + ((i * 160 + t * 40) % (w - 120)); g.beginPath(); g.ellipse(xx, top - 24, 34, 6, 0, 0, 7); g.stroke(); } }
+function vatFront(cx, top, w, h) { g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; rr(cx - w / 2, top - 4, w, h, 10); const vg = g.createLinearGradient(0, top, 0, top + h); vg.addColorStop(0, '#7f8b93'); vg.addColorStop(1, '#4d5860'); g.fillStyle = vg; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(0,0,0,0.18)'; g.lineWidth = 3; for (let r = 1; r < 4; r++) { const yy = top + r * h / 4; g.beginPath(); g.moveTo(cx - w / 2 + 6, yy); g.lineTo(cx + w / 2 - 6, yy); g.stroke(); for (let c = 0; c < 6; c++) { const xx = cx - w / 2 + (c + (r % 2) * 0.5) * w / 6; g.beginPath(); g.moveTo(xx, yy - h / 4); g.lineTo(xx, yy); g.stroke(); } } }
+function mould(cx, cy, w, tilt, pulp, o = {}) { /* papermaker's mould and deckle: wooden frame, wire mesh, a layer of pulp (the new sheet) */ const h = w * lerp(0.16, 0.56, tilt); g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 16; rr(cx - w / 2, cy - h / 2, w, h, 8); g.fillStyle = '#8a5a32'; g.fill(); g.restore();
+  rr(cx - w / 2 + 14, cy - h / 2 + 10, w - 28, h - 20, 4); g.fillStyle = '#2f3a40'; g.fill(); g.save(); rr(cx - w / 2 + 14, cy - h / 2 + 10, w - 28, h - 20, 4); g.clip(); g.beginPath(); for (let x = cx - w / 2; x < cx + w / 2; x += 9) { g.moveTo(x, cy - h / 2); g.lineTo(x, cy + h / 2); } for (let y = cy - h / 2; y < cy + h / 2; y += 9) { g.moveTo(cx - w / 2, y); g.lineTo(cx + w / 2, y); } g.strokeStyle = 'rgba(200,210,215,0.45)'; g.lineWidth = 1.5; g.stroke(); g.restore();
+  if (pulp > 0) { g.save(); g.globalAlpha *= pulp; paperSheet(cx, cy, w - 34, h - 24, { seed: 61, shadow: false, wet: 0.7, fleck: 0.3 }); g.restore(); }
+  g.strokeStyle = '#6b4424'; g.lineWidth = 5; rr(cx - w / 2 + 3, cy - h / 2 + 3, w - 6, h - 6, 7); g.stroke(); g.restore(); return { bottom: cy + h / 2 }; }
+function sheetPress(cx, base, s, t, o = {}) { /* hydraulic sheet press: a post of felts and wet sheets squeezed by a platen; o.ram 0..1, o.squirt 0..1 */ const ram = o.ram || 0;
+  g.save(); g.translate(cx, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 22; steel(-240, -80, 480, 80, 10); g.restore();
+  steel(-220, -600, 36, 530, 6); steel(184, -600, 36, 530, 6); steel(-250, -650, 500, 64, 12); chromeV(-40, -590, 80, 34);
+  const n = 10, lay = lerp(26, 15, ram), postH = n * lay; for (let i = 0; i < n; i++) { const y = -80 - (i + 1) * lay; rr(-160, y, 320, lay - 2, 4); g.fillStyle = i % 2 ? mixc(PAPER, '#9fb0ba', 0.55 - ram * 0.25) : '#56606a'; g.fill(); }
+  const py = -80 - postH; chromeV(-26, -560, 52, py - 44 + 560); g.save(); g.shadowColor = 'rgba(0,0,0,0.4)'; g.shadowOffsetY = 6; g.shadowBlur = 10; steel(-180, py - 44, 360, 44, 8); g.restore();
+  const sq = o.squirt || 0; if (sq > 0) { g.save(); g.globalAlpha *= sq; for (let i = 0; i < 16; i++) { const sd = i % 2 ? 1 : -1, ph = (t * 2.4 + i / 16) % 1, x = sd * (160 + ph * 110), y = py + 20 + (i % 4) * 14 + ph * ph * (-80 - py); g.beginPath(); g.ellipse(x, y, 7, 10, 0, 0, 7); g.fillStyle = 'rgba(160,215,235,0.9)'; g.fill(); } g.restore(); }
+  g.restore(); }
+function dryLine(x0, x1, y, t, k, dry, n = 3) { /* sheets hung from a line with pegs, turning from wet grey to dry cream */ if (k <= 0) return; g.save(); g.globalAlpha *= k;
+  steel(x0 - 12, y - 30, 20, 1700 - y + 30, 4); steel(x1 - 8, y - 30, 20, 1700 - y + 30, 4); const sag = 40;
+  g.strokeStyle = '#d9c9a8'; g.lineWidth = 4; g.beginPath(); g.moveTo(x0, y - 20); g.quadraticCurveTo((x0 + x1) / 2, y + sag, x1, y - 20); g.stroke();
+  for (let i = 0; i < n; i++) { const u = (i + 0.5) / n, x = lerp(x0, x1, u), yy = y - 20 + 4 * u * (1 - u) * (sag + 20) * 0.95, kk = easeOut(prog(k, i * 0.2, i * 0.2 + 0.5)), sw = Math.sin(t * 2.2 + i) * 0.03;
+    if (kk <= 0) continue; g.save(); g.translate(x, yy); g.rotate(sw); paperSheet(0, 92 * kk, 136, 180 * kk, { seed: 70 + i, wet: 1 - dry, fleck: 0.4 }); rr(-30, -10, 14, 30, 3); g.fillStyle = '#c8955a'; g.fill(); rr(16, -10, 14, 30, 3); g.fill(); g.restore(); }
+  g.restore(); }
+function arrowH(x, y, dir, k) { if (k <= 0) return; g.save(); g.globalAlpha *= clamp(k * 1.5); g.translate(x, y); g.scale(dir, 1); g.fillStyle = C.warm; g.beginPath(); g.moveTo(0, -12); g.lineTo(60, -12); g.lineTo(60, -32); g.lineTo(104, 0); g.lineTo(60, 32); g.lineTo(60, 12); g.lineTo(0, 12); g.closePath(); g.fill(); g.restore(); }
+function buyersCard(x, y, k, f) { /* India's 2024 exports of hand-made paper (HS 480210) by buyer country, three bars; f = [us, uk, de, total] 0..1 */ if (k <= 0) return; const w = 880, h = 420; g.save(); g.translate(x, y); g.scale(k, k);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-w / 2, -h / 2, w, h, 26); g.fillStyle = C.cream; g.fill(); g.restore();
+  fitC("INDIA'S HANDMADE PAPER EXPORTS · 2024", 0, -h / 2 + 46, 30, C.green, w - 70);
+  const rows = [['USA', 1.12, '$1.12M', true], ['UK', 0.98, '$0.98M', true], ['GERMANY', 0.23, '$0.23M', false]], bx = -w / 2 + 230, maxW = 440;
+  rows.forEach(([name, v, s, hot], i) => { const yy = -h / 2 + 128 + i * 90, kk = ease(clamp(f[i])); g.font = '800 40px "Baloo 2"'; g.textBaseline = 'middle'; g.textAlign = 'right'; g.fillStyle = hot ? C.ink : 'rgba(29,19,14,0.6)'; g.fillText(name, bx - 22, yy + 3);
+    rr(bx, yy - 26, maxW, 52, 12); g.fillStyle = 'rgba(29,19,14,0.08)'; g.fill(); const bw = maxW * v / 1.12 * kk; if (bw > 1) { rr(bx, yy - 26, bw, 52, 12); g.fillStyle = hot ? C.warm : '#9aa1a8'; g.fill(); }
+    const va = prog(f[i], 0.85, 1); if (va > 0) { g.globalAlpha *= 1; g.textAlign = 'left'; g.fillStyle = `rgba(29,19,14,${va})`; g.fillText(s, bx + bw + 16, yy + 3); } });
+  g.textAlign = 'center'; fitC('all buyers: $4.14 million', 0, h / 2 - 42, 30, `rgba(29,19,14,${0.75 * clamp(f[3])})`, w - 70); g.restore(); }
+function heroA(t) { /* CANDIDATE A (dark stage): a heap of cotton knit offcuts on the left, a growing stack of handmade rag paper on the right; scraps fly across and land as new sheets */
+  vignette(540, 1250); halo(540, 1300, 760, 0.42);
+  const HX = 290, base = 1660, take = easeOut(prog(t, 0.35, 2.3)), add = Math.floor(prog(t, 0.75, 2.4) * 8 + 1e-6), SX = 780, n0 = 20, th = 9;
+  scrapHeap(HX, base, 500, lerp(360, 290, take), { seed: 6, n: 26, s: 1.2 });
+  paperStack(SX, base, 330, n0 + add, { seed: 4, fleck: 0.6, th });
+  const ak = 1 - prog(t, 0.3, 0.5); if (ak > 0) { g.save(); g.globalAlpha *= ak; g.setLineDash([24, 16]); g.lineDashOffset = -t * 80; g.strokeStyle = C.warm; g.lineWidth = 12; g.lineCap = 'round'; g.beginPath(); g.moveTo(390, 1240); g.quadraticCurveTo(540, 1020, 690, 1240); g.stroke(); g.setLineDash([]); g.fillStyle = C.warm; g.beginPath(); g.moveTo(712, 1272); g.lineTo(650, 1236); g.lineTo(706, 1200); g.closePath(); g.fill(); g.restore(); }
+  for (let i = 0; i < 8; i++) { const t0 = 0.35 + i * 0.25, k = prog(t, t0, t0 + 0.6); if (k <= 0 || k >= 1) continue; const [x, y] = fly(HX + 30, base - 300, SX, base - (n0 + i) * th - 60, ease(k), 280);
+    if (k < 0.5) knitScrap(x, y, lerp(0.75, 0.5, k / 0.5), { ang: k * 6 + i, col: KNIT[(i * 2 + 1) % 6], type: i % 3 }); else { const u = (k - 0.5) / 0.5; paperSheet(x, y, lerp(140, 320, u), lerp(110, 110, u), { seed: 20 + i, fleck: 0.7, sy: lerp(1, 0.36, u), shadow: false }); } }
+  burst(SX, base - (n0 + add) * th - 120, prog(t, 2.4, 2.85), 110); }
+function heroB(t) { /* CANDIDATE B (bold orange disc): one big handmade sheet, its left side still a patchwork of knit offcuts; a pulp front sweeps left and the scraps melt into flecks of paper */
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 70; const dg = g.createRadialGradient(470, 1120, 60, 540, 1220, 480); dg.addColorStop(0, '#ff9a4d'); dg.addColorStop(0.7, '#f46d12'); dg.addColorStop(1, '#d8550a'); g.beginPath(); g.arc(540, 1220, 480, 0, 7); g.fillStyle = dg; g.fill(); g.restore();
+  const SW = 640, SH = 480, ang = -0.07, front = lerp(110, -360, ease(prog(t, 0.45, 2.1))), lift = bob(t, 2.2);
+  for (const sd of [-1, 1]) { const k = easeOut(prog(t, 2.35 + (sd > 0 ? 0.15 : 0), 2.8 + (sd > 0 ? 0.15 : 0))); if (k > 0) paperSheet(540 + sd * k * 150, 1240 + k * 30, SW * 0.9, SH * 0.9, { seed: 40 + sd, fleck: 0.9, ang: ang + sd * k * 0.2 }); }
+  g.save(); g.translate(540, 1230 + lift); g.rotate(ang); paperSheet(0, 0, SW, SH, { seed: 5, fleck: 0.9 });
+  if (front > -SW / 2) { g.save(); pathOf(deckleP(SW, SH, 5), true); g.clip(); g.beginPath(); g.moveTo(-SW, -SH); for (let i = 0; i <= 24; i++) { const y = -SH / 2 - 20 + (SH + 40) * i / 24; g.lineTo(front + Math.sin(i * 1.7 + t * 3) * 14, y); } g.lineTo(-SW, SH); g.closePath(); g.clip();
+    const PS = [[-260, -150, 0.9, 1, 0], [-130, -170, 1.0, 2, 1.2], [20, -150, 0.95, 4, 2.3], [-250, 0, 1.0, 5, 0.6], [-110, 10, 1.05, 0, 2.9], [40, 20, 0.9, 3, 1.8], [-250, 150, 0.95, 1, 3.6], [-120, 160, 1.0, 4, 0.3], [30, 160, 0.95, 2, 2.0]];
+    g.fillStyle = '#c9ccd1'; g.fillRect(-SW, -SH, SW * 2, SH * 2); PS.forEach(([x, y, s, c, an], i) => knitScrap(x, y, s, { col: KNIT[c], type: i % 3, ang: an, shadow: false }));
+    g.restore(); g.strokeStyle = 'rgba(255,255,255,0.85)'; g.lineWidth = 7; g.beginPath(); for (let i = 0; i <= 24; i++) { const y = -SH / 2 + SH * i / 24; i ? g.lineTo(front + Math.sin(i * 1.7 + t * 3) * 14, y) : g.moveTo(front + Math.sin(t * 3) * 14, y); } g.stroke(); }
+  g.restore(); burst(540, 1230, prog(t, 2.1, 2.55), 150); stamp(540, 1235 + lift, 'RAG PAPER', prog(t, 2.15, 2.35), -0.1, 84); }
+const HEROES = { A: heroA, B: heroB }; let HERO_PICK = 'B';
+function hero(t) { (HEROES[window.__heroPick || HERO_PICK])(t); }
+
+// ---------- scenes ----------
+function sHook(t, a) { g.save(); g.globalAlpha = a; hero(t); g.restore(); } // 0 - 3.25: thumbnail promise paid off (see HERO_PICK)
+function sSource(t, a) { // 3.25 - 6.02: a knitwear cutting table: the T-shirt panel is cut out and the offcuts are left; X-ray of an offcut shows long cotton fibres (IJFMR 2026, KNHPI scientists: cotton rags and hosiery waste from textile industries 'consist more than 95% of cellulosic content'; IPPTA: hosiery cuttings about 80 % of the handmade paper industry's raw material)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const FX = 540, FY = 1180, FS = 1.55, fw = 420 * FS, fh = 300 * FS, tk = easeOut(prog(t, 3.27, 3.55)), cut = prog(t, 3.5, 4.05), lift = prog(t, 4.05, 4.45), brk = prog(t, 4.35, 4.85), HB = 1700;
+  cutTable(FX, FY + fh / 2 + 10, 820, tk * (1 - prog(t, 4.6, 4.85)));
+  scrapHeap(200, HB, 320, lerp(100, 210, easeOut(brk)), { seed: 12, n: 14, a: tk, s: 1.1 });
+  const TP = teePts(FX, FY + 6, FS);
+  if (tk > 0 && brk < 1) { g.save(); g.globalAlpha *= tk * (1 - brk); g.save(); g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(FX - fw / 2, FY - fh / 2, fw, fh, 8); g.fillStyle = KNIT[1]; g.fill(); g.restore();
+    g.save(); g.beginPath(); g.rect(FX - fw / 2, FY - fh / 2, fw, fh); if (lift > 0) { TP.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.closePath(); } g.clip('evenodd'); knitFabric(FX - fw / 2, FY - fh / 2, fw, fh, KNIT[1]); g.restore();
+    if (lift > 0) { g.save(); pathOf(TP, true); g.fillStyle = 'rgba(0,0,0,0.35)'; g.fill(); g.restore(); }
+    const m = Math.floor(TP.length * cut); if (m > 1) { g.strokeStyle = lift > 0 ? 'rgba(254,247,238,0.6)' : C.warm; g.lineWidth = 6; g.setLineDash([16, 10]); pathOf(TP.slice(0, m), false); g.stroke(); g.setLineDash([]); }
+    if (cut > 0 && cut < 1) { const [kx, ky] = TP[Math.min(TP.length - 1, m)]; roundKnife(kx, ky, 0.8, t); } g.restore(); }
+  if (lift > 0 && lift < 1) { const k = ease(lift), [x, y] = fly(FX, FY, 900, 560, k, 120), s = lerp(1, 0.35, k); g.save(); g.globalAlpha *= 1 - prog(lift, 0.75, 1); g.translate(x, y); g.scale(s, s); g.translate(-FX, -FY); pathOf(TP, true); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 20; g.fillStyle = KNIT[1]; g.fill(); g.restore(); g.clip(); knitFabric(FX - fw / 2, FY - fh / 2, fw, fh, KNIT[1]); g.restore(); }
+  label('T-SHIRT PANEL', 880, 760, prog(t, 4.08, 4.22) * (1 - prog(t, 4.5, 4.62)), { size: 34 });
+  const OFF = [[FX - fw / 2 + 60, FY - fh / 2 + 70, 0, 0.3], [FX + fw / 2 - 60, FY - fh / 2 + 70, 2, 2.5], [FX - fw / 2 + 50, FY + 40, 1, 1.5], [FX + fw / 2 - 50, FY + 50, 1, -1.4], [FX - fw / 2 + 80, FY + fh / 2 - 50, 2, 0.4], [FX + fw / 2 - 80, FY + fh / 2 - 50, 0, 3.0], [FX, FY - fh / 2 + 40, 0, 3.14]];
+  OFF.forEach(([x0, y0, ty, an], i) => { const k = prog(t, 4.35 + i * 0.04, 4.8 + i * 0.04); if (k <= 0 || k >= 1) return; const [x, y] = fly(x0, y0, 120 + (i % 4) * 40, HB - 90 - (i % 3) * 30, ease(k), 160); knitScrap(x, y, lerp(0.75, 0.55, k), { col: KNIT[1], type: ty, ang: an + k * 2 }); });
+  label('OFFCUTS', 230, 1360, prog(t, 4.6, 4.75) * (1 - prog(t, 5.5, 5.62)), { size: 36, warm: t > 4.6 && t < 5.2, to: [210, HB - 160] });
+  const xk = prog(t, 4.74, 5.0), XS = 2.5, XX = 580, XY = 1240, XA = -0.1, rev = prog(t, 5.0, 5.45);
+  if (xk > 0) { const k = easeOut(xk), [x, y] = fly(210, HB - 150, XX, XY, k, 200), s = lerp(0.6, XS, k); knitScrap(x, y, s, { col: KNIT[0], type: 2, ang: XA * k });
+    if (rev > 0) xrayClip(XX - 120 * XS, XY - 75 * XS, XX + 120 * XS, XY + 75 * XS, rev, () => fibreView(XX, XY, XS, XA, 2)); }
+  label('X-RAY: LONG COTTON FIBRES', 540, 800, prog(t, 5.0, 5.15), { size: 34, warm: t > 5.0 && t < 5.5 });
+  badge(860, 1000, prog(t, 5.3, 5.55), '95%+', 'CELLULOSE');
+  stamp(540, 1560, 'PAPER FIBRE', prog(t, 5.42, 5.62), -0.08, 60);
+  source('KNHPI scientists · IJFMR 2026 · cotton rags & hosiery waste', 1800, prog(t, 5.5, 5.75));
+  g.restore(); }
+function sPulp(t, a) { // 6.02 - 9.92: a rag chopper cuts the offcuts, a Hollander beater turns them into pulp, then each sheet is lifted from the vat on a wire mould by hand (NIRDPR DPR process: sorting and dusting, rag chopping, beating in a Hollander beater, lifting/dipping method with a mould, couching, pressing, drying, calendering)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const p1 = 1 - prog(t, 7.95, 8.2), ck = easeOut(prog(t, 6.04, 6.32)), mix = ease(prog(t, 6.95, 7.85));
+  if (p1 > 0) { g.save(); g.globalAlpha *= p1;
+    scrapHeap(95, 1700, 200, lerp(170, 80, prog(t, 6.3, 7.4)), { seed: 21, n: 10, a: ck });
+    g.save(); g.translate(290, 1700); g.scale(ck, ck); g.translate(-290, -1700); const CH = ragChopper(290, 1700, 0.88, t, { on: prog(t, 6.25, 6.35) * (1 - prog(t, 7.3, 7.45)) }); g.restore();
+    const bk = easeOut(prog(t, 6.2, 6.5)); g.save(); g.translate(775, 1500); g.scale(bk, bk); g.translate(-775, -1500); beater(775, 1500, 540, t, { mix }); g.restore();
+    for (let i = 0; i < 16; i++) { const st = 6.45 + i * 0.055, u = (t - st) / 0.4; if (u <= 0 || u >= 1) continue; const [x, y] = fly(CH.out[0], CH.out[1], 660 + (i % 4) * 34, 1470, u, 170); g.save(); g.translate(x, y); g.rotate(u * 6 + i); g.fillStyle = KNIT[i % 6]; g.fillRect(-11, -7, 22, 14); g.restore(); }
+    label('RAG CHOPPER', 290, 770, prog(t, 6.3, 6.45) * (1 - prog(t, 6.95, 7.05)), { size: 36, warm: true });
+    label('BEATER', 775, 770, prog(t, 6.95, 7.08) * (1 - prog(t, 7.4, 7.5)), { size: 36, warm: true });
+    stamp(775, 1300, 'PULP', prog(t, 7.4, 7.6) * (1 - prog(t, 7.95, 8.1)), -0.08, 70);
+    g.restore(); }
+  const vk = easeOut(prog(t, 7.98, 8.25)); if (vk > 0) { g.save(); g.globalAlpha *= vk;
+    const VX = 540, VT = 1420, VW = 680, VH = 270, dip = ease(prog(t, 8.2, 8.5)) * (1 - ease(prog(t, 8.62, 9.1))), up = ease(prog(t, 8.62, 9.1)), pulp = prog(t, 8.55, 8.8);
+    const aAng = lerp(lerp(0.75, 1.25, dip), 0.55, up), M = mascot(VX, 1400, 1.15, { armL: [aAng, 110], armR: [aAng, 110], look: up > 0.6 ? [0, -0.2] : [0, 0.85], lid: -0.5 });
+    const [lx, ly] = M.hand(-1), [rx, ry] = M.hand(1), mw = rx - lx + 40, mcx = (lx + rx) / 2, mcy = (ly + ry) / 2, tilt = up * 0.6;
+    vatBack(VX, VT, VW, t);
+    if (up < 0.35) { const MB = mould(mcx, mcy, mw, tilt, pulp); vatFront(VX, VT, VW, VH); if (dip > 0.4) { g.save(); g.globalAlpha *= 0.4; rr(VX - VW / 2 + 14, VT - 44, VW - 28, 40, 8); g.fillStyle = '#dfe3df'; g.fill(); g.restore(); } }
+    else { vatFront(VX, VT, VW, VH); const MB = mould(mcx, mcy, mw, tilt, pulp); const dr = prog(t, 8.9, 9.0) * (1 - prog(t, 9.7, 9.9)); if (dr > 0) { g.save(); g.globalAlpha *= dr; for (let i = 0; i < 14; i++) { const ph = (t * 1.8 + i / 14) % 1, x = mcx - mw / 2 + 30 + ((i * 47) % (mw - 60)), y = lerp(MB.bottom, VT - 30, ph); g.beginPath(); g.ellipse(x, y, 5, 9, 0, 0, 7); g.fillStyle = 'rgba(170,220,240,0.85)'; g.fill(); } g.restore(); } }
+    for (const [hx, hy] of [[lx, ly], [rx, ry]]) { g.beginPath(); g.arc(hx, hy, 28, 0, 7); g.fillStyle = '#fff6e8'; g.fill(); g.beginPath(); g.arc(hx, hy, 19, 0, 7); g.fillStyle = C.glove; g.fill(); }
+    g.restore(); }
+  label('VAT OF PULP', 540, 770, prog(t, 8.15, 8.3) * (1 - prog(t, 8.62, 8.72)), { size: 36, warm: true });
+  label('LIFTED BY HAND', 540, 770, prog(t, 8.75, 8.9) * (1 - prog(t, 9.62, 9.78)), { size: 36, warm: true });
+  burst(540, 1250, prog(t, 9.15, 9.6), 140);
+  g.restore(); }
+function sDry(t, a) { // 9.92 - 12.70: the wet sheets are pressed, hung to dry and stack up as strong rag paper (NIRDPR DPR: hydraulic press removes excess water; sheets hung in the sunlight to dry; handmade paper 'has greater tensile, bursting, tearing and double fold strength compared to conventional papers')
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const p1 = 1 - prog(t, 11.05, 11.3), pk = easeOut(prog(t, 9.94, 10.2)), ram = ease(prog(t, 10.1, 10.45)), lk = prog(t, 10.4, 11.0), dry = ease(prog(t, 10.6, 11.1));
+  if (p1 > 0) { g.save(); g.globalAlpha *= p1;
+    g.save(); g.translate(300, 1700); g.scale(pk, pk); g.translate(-300, -1700); sheetPress(300, 1700, 0.82, t, { ram, squirt: prog(t, 10.2, 10.3) * (1 - prog(t, 10.75, 10.9)) }); g.restore();
+    dryLine(600, 1010, 1000, t, lk, dry); sun(930, 760, easeOut(prog(t, 10.45, 10.7)), t); wisps(800, 1040, t, (1 - dry) * lk, 300);
+    label('PRESSED', 300, 770, prog(t, 10.05, 10.2) * (1 - prog(t, 10.45, 10.55)), { size: 36, warm: true });
+    label('SUN-DRIED', 720, 770, prog(t, 10.5, 10.65) * (1 - prog(t, 11.0, 11.1)), { size: 36, warm: true }); g.restore(); }
+  const fk = prog(t, 11.1, 11.35), pull = ease(prog(t, 11.35, 11.75)) * (1 - ease(prog(t, 12.1, 12.4)));
+  if (fk > 0) { paperStack(540, 1700, 470, Math.round(lerp(6, 18, easeOut(fk))), { seed: 15, fleck: 0.5, th: 8, a: fk });
+    const k = back(fk); g.save(); g.translate(540, 1190); g.scale(k, k); paperSheet(0, 0, 560 + pull * 12, 390 - pull * 4, { seed: 18, fleck: 0.6, ang: -0.03 }); g.restore();
+    arrowH(255 - pull * 40, 1190, -1, pull); arrowH(825 + pull * 40, 1190, 1, pull); }
+  label('STRONG', 540, 800, prog(t, 11.38, 11.52) * (1 - prog(t, 12.05, 12.15)), { size: 40, warm: true });
+  stamp(540, 1470, 'RAG PAPER', prog(t, 11.75, 11.95), -0.08, 70);
+  source('NIRDPR · project report on handmade paper', 1800, prog(t, 11.9, 12.15));
+  g.restore(); }
+function sBuyer(t, a) { // 12.70 - 17.45: makers: handmade paper clusters at Kalpi (Uttar Pradesh) and Sanganer (Rajasthan) (IJFMR 2026, KNHPI scientists); buyers: World Bank WITS, India's 2024 exports of HS 480210 hand-made paper and paperboard = US$4,143.17K: United States $1,119.96K, United Kingdom $977.84K, Germany $225.89K
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const SH = [[285, 'KALPI', 'UTTAR PRADESH', 12.82, '#34475a'], [770, 'SANGANER', 'RAJASTHAN', 13.38, '#4a3b5a']], grow = easeOut(prog(t, 14.45, 14.95)), give = prog(t, 15.35, 16.5);
+  SH.forEach(([x, name, st, t0, col], i) => { const k = back(prog(t, t0, t0 + 0.3)); if (k <= 0) return; g.save(); g.translate(x, 1700); g.scale(k, k); g.translate(-x, -1700);
+    shopFront(x, 1450, 1.0, { sign: name, col }); textC(st, x, 1494, 30, 'rgba(254,247,238,0.85)', 800);
+    paperStack(x, 1700, 210, Math.max(3, Math.round(lerp(5, 14, grow) - give * 6)), { seed: 30 + i, th: 8, fleck: 0.5 }); g.restore(); });
+  label('PAPER CLUSTERS', 540, 780, prog(t, 13.95, 14.1) * (1 - prog(t, 14.95, 15.05)), { size: 36, warm: true });
+  const ck = back(prog(t, 15.05, 15.35)), f = [prog(t, 15.35, 15.85), prog(t, 16.05, 16.5), prog(t, 16.45, 16.75), prog(t, 16.7, 17.0)];
+  for (let i = 0; i < 6; i++) { const t0 = 15.35 + i * 0.17, k = prog(t, t0, t0 + 0.42); if (k <= 0 || k >= 1) continue; const from = i % 2 ? 770 : 285, row = i < 3 ? 0 : 1, [x, y] = fly(from, 1560, 380 + row * 0, 730 + row * 90, ease(k), 180); paperSheet(x, y, lerp(120, 70, k), lerp(90, 50, k), { seed: 90 + i, fleck: 0.5, a: k > 0.8 ? (1 - k) / 0.2 : 1, ang: k * 2 }); }
+  buyersCard(540, 820, ck, f);
+  const cheer = t > 16.5; mascot(1000, 1720, 0.5, { armL: cheer ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.9, 60], armR: cheer ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [-0.4, 80], look: cheer ? [-0.3, -0.8] : [-0.9, -0.2], lid: cheer ? -0.9 : -0.5, hop: cheer ? Math.max(0, Math.sin((t - 16.5) * 9)) * 10 : 0 });
+  source('World Bank WITS · India exports, HS 480210 hand-made paper, 2024', 1810, prog(t, 15.5, 15.75));
+  g.restore(); }
+function sMoney(t, a) { // 17.45 - 27.0: NIRDPR (Hyderabad) Detailed Project Report, handmade paper manufacturing unit, 80 kg a day x 300 days, plan for year one at 70 % utilisation = 16,800 kg at Rs 200/kg (Income projection, Rs): sales 33,60,000; raw materials (cotton hosiery rags, cotton jeans waste cuttings, jute bag waste, office record waste paper) 12,60,000; wages 5,88,000 + salary 2,40,000 = 8,28,000; electricity 1,92,000 + colours 15,975 + adhesives 54,000 + maintenance 50,000 + miscellaneous 80,000 = 3,91,975; depreciation 1,73,065; loan interest 2,21,053 + tax 1,68,000 = 3,89,053; all costs 30,42,093; earnings after tax 3,17,907 (9.5 % of sales)
+  g.save(); g.globalAlpha = a; spot(560, 1250, 860);
+  cardF(540, 700, back(prog(t, 17.6, 17.9)), 860, 200, 'NIRDPR PROJECT REPORT · 2017', 'HANDMADE PAPER UNIT · 80 KG A DAY', 'government plan · year one at 70% capacity');
+  const px = 21.5, bot = 1700, SXb = 150, CXb = 390, BW = 170, sales = 33.6, cost = 30.4, sTop = bot - sales * px, cTop = bot - cost * px;
+  const PL = 810, PB = 1700, sold = (i) => 19.0 + i * 0.1, pk = easeOut(prog(t, 17.9, 18.2)), pos = (i) => [PL + (i % 3 - 1) * 140, PB - 34 - Math.floor(i / 3) * 64];
+  if (pk > 0) { g.save(); g.globalAlpha *= pk; for (let i = 0; i < 9; i++) if (t < sold(8 - i)) { const [x, y] = pos(i); ream(x, y, 120, { shadow: i < 3 }); } g.restore(); }
+  for (let i = 0; i < 9; i++) { const k = prog(t, sold(8 - i), sold(8 - i) + 0.38); if (k <= 0 || k >= 1) continue; const [x0, y0] = pos(i), [x, y] = fly(x0, y0, SXb + BW / 2, bot - sales * px * clamp(prog(t, 19.0, 20.2)), easeOut(k), 140); ream(x, y, lerp(120, 70, k), { a: 1 - k * 0.3 }); }
+  sumBar(SXb, BW, bot, sales, px, easeOut(prog(t, 19.0, 20.2)), C.cream);
+  const vk = back(prog(t, 20.2, 20.45)); if (vk > 0) { g.save(); g.translate(SXb + BW / 2, sTop - 50); g.scale(vk, vk); textC('₹33.6 L', 0, 0, 50, C.cream, 800); g.restore(); }
+  textC('SALES', SXb + BW / 2, bot + 40, 32, `rgba(254,247,238,${0.85 * prog(t, 19.05, 19.35)})`, 800);
+  pill('YEAR ONE · 16,800 KG', 740, 1200, prog(t, 20.75, 20.95) * (1 - prog(t, 21.8, 21.95)), 38);
+  const SEG = [[12.6, '#6b737b', 22.07, 22.42, 'RAGS & SCRAP ₹12.6 L', 1560], [8.3, '#80888f', 22.33, 22.68, 'WAGES & SALARY ₹8.3 L', 1380], [3.9, '#959ca3', 22.58, 22.88, 'POWER & SUPPLIES ₹3.9 L', 1270], [1.7, '#aab0b6', 22.75, 23.05, 'MACHINE WEAR ₹1.7 L', 1185], [3.9, '#c0c5ca', 22.95, 23.3, 'INTEREST & TAX ₹3.9 L', 1100]]; let acc = 0;
+  SEG.forEach(([v, col, t0, t1, lab, ly], i) => { const k = easeOut(prog(t, t0, t1)); if (k > 0) { g.save(); if (i === 0) { g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; } rr(CXb, bot - (acc + v * k) * px, BW, v * k * px, i === 0 ? [0, 0, 10, 10] : i === SEG.length - 1 ? [10, 10, 0, 0] : 0); g.fillStyle = col; g.fill(); g.restore();
+      if (i > 0) { g.strokeStyle = 'rgba(0,0,0,0.3)'; g.lineWidth = 2; g.beginPath(); g.moveTo(CXb, bot - acc * px); g.lineTo(CXb + BW, bot - acc * px); g.stroke(); } }
+    label(lab, 800, ly, prog(t, t0 + 0.08, t0 + 0.24), { size: 30, warm: t > t0 + 0.08 && t < t1 + 0.2, to: [CXb + BW - 6, bot - (acc + v / 2) * px] }); acc += v; });
+  textC('COSTS', CXb + BW / 2, bot + 40, 32, `rgba(254,247,238,${0.85 * prog(t, 22.07, 22.37)})`, 800);
+  const ck = back(prog(t, 23.6, 23.85)); if (ck > 0) { g.save(); g.translate(CXb + BW / 2, cTop + 40); g.scale(ck, ck); textC('₹30.4 L', 0, 0, 42, C.ink, 800); g.restore(); }
+  const gk = prog(t, 24.6, 25.0); if (gk > 0) { g.save(); g.setLineDash([12, 8]); g.strokeStyle = `rgba(244,109,18,${gk})`; g.lineWidth = 4; g.beginPath(); g.moveTo(SXb + BW, sTop); g.lineTo(SXb + BW + (CXb + BW + 40 - SXb - BW) * gk, sTop); g.stroke(); g.restore();
+    g.save(); g.globalAlpha *= gk; rr(CXb, sTop, BW, cTop - sTop - 4, 4); g.fillStyle = C.warm; g.fill(); g.restore(); }
+  const pp = back(prog(t, 25.6, 25.9)); if (pp > 0) { g.save(); g.translate(820, 930); g.scale(pp, pp); rr(-215, -48, 430, 96, 48); g.fillStyle = C.warm; g.fill(); textC('PROFIT ≈ ₹3.2 L', 0, 4, 48, '#1d130e', 800); g.restore();
+    g.save(); g.globalAlpha *= clamp(pp); g.strokeStyle = C.warm; g.lineWidth = 4; g.beginPath(); g.moveTo(640, 966); g.lineTo(CXb + BW + 6, (sTop + cTop) / 2); g.stroke(); g.restore(); }
+  textC('about 9% of sales · year one', 820, 1012, 28, `rgba(254,247,238,${0.9 * prog(t, 26.1, 26.35)})`, 800);
+  source('NIRDPR, Hyderabad · project report, income projection, year one', 1800, prog(t, 17.95, 18.2));
+  g.restore(); }
+// ---------- thumbnail (separate vertical image = the frame-zero composition + a short hook sized for a 160 px-wide feed tile) ----------
+window.__thumbFor = (v) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent'; g.filter = 'none'; pointCloud(0, 1); HEROES[v](0);
+  g.save(); const tg = g.createLinearGradient(0, 140, 0, 660); tg.addColorStop(0, 'rgba(7,9,11,0.88)'); tg.addColorStop(1, 'rgba(7,9,11,0)'); g.fillStyle = tg; g.fillRect(0, 140, W, 520); g.restore();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.75)'; g.shadowBlur = 26; g.shadowOffsetY = 6; fitC('T-SHIRT SCRAPS', 540, 300, 168, C.cream); fitC('INTO PAPER?', 540, 486, 210, C.warm); g.restore();
+};
+window.renderThumb = () => window.__thumbFor(HERO_PICK);
+function sCTA(t, a) { // 27.0 - 30: accepted English CTA card
+  g.save(); g.globalAlpha = a;
+  const k = back(prog(t, 27.05, 27.5));
+  g.save(); g.translate(540, 900); g.scale(k, k); g.shadowColor = 'rgba(244,109,18,0.45)'; g.shadowBlur = 60; rr(-130, -130, 260, 260, 56); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent';
+  g.save(); rr(-120, -120, 240, 240, 50); g.clip(); g.drawImage(icon, -120, -120, 240, 240); g.restore(); g.restore();
+  textC('WastePaisa', 540, 1110, 80, C.cream, 800);
+  textC('Put your scrap to use', 540, 1190, 46, C.warm, 700);
+  mascot(895, 1465, 0.85, { armL: [-1.15 + Math.sin(t * 6) * 0.22, 95], armR: [1.2, 65], look: [-0.5, -0.3], lid: -0.5, hop: Math.max(0, Math.sin((t - 27) * 5)) * 8 * (t > 27 && t < 28.3 ? 1 : 0) });
+  g.restore();
+}
+const SCENES = [[sHook, 0, 3.25], [sSource, 3.25, 6.02], [sPulp, 6.02, 9.92], [sDry, 9.92, 12.70], [sBuyer, 12.70, 17.45], [sMoney, 17.45, 27.0], [sCTA, 27.0, 30.1]];
+const XF = 0.35; // dissolve plus a depth push between scenes (incoming grows from 94 %, outgoing grows past 100 %), camera travel carries the move
+
+// ---------- captions (English): centred at x 500 so ink stays inside x 100-900 (clear of the right-side action rail), y ~350-520, max 2 lines ----------
+// A group is 'text' (onset by character share) or ['text', onset-in-seconds-from-line-start] taken from English ASR word times.
+const GROUPS = {
+  L1: ['Why would [paper makers] buy|a [knitwear factory\'s scraps?]'],
+  L2: ['[Cotton offcuts] are nearly|[pure paper fibre.]'],
+  L3: ['They\'re [chopped,] [beaten to pulp,]', ['and each sheet is|[lifted by hand.]', 1.75]],
+  L4: ['[Pressed] and [dried,]|it\'s [strong rag paper.]'],
+  L5: ['[Kalpi] and [Sanganer]|clusters make it;', ['the [US] and [UK]|[buy the most.]', 2.3]],
+  L6: ['One [government plan:]', ['[₹33.6 lakh] of|[first-year sales.]', 1.4]],
+  L7: ['Costs, interest, tax:|[₹30.4 lakh.]', ['Profit:|[₹3.2 lakh.]', 3.0]],
+  L8: ['Join [WastePaisa]|and put your scrap to use.'],
+};
+const plain = (s) => s.replace(/[\[\]|]/g, ' ').replace(/\s+/g, ' ').trim();
+const CAPS = [];
+timing.lines.forEach((L) => { const gs = GROUPS[L.id].map((e) => (Array.isArray(e) ? e : [e, null])), tot = gs.reduce((a, [s]) => a + plain(s).length, 0); let acc = 0;
+  gs.forEach(([s, at], gi) => { const a = gi === 0 ? L.start - 0.1 : at != null ? L.start + at - 0.06 : L.start + L.duration * (acc / tot) - 0.06; acc += plain(s).length; CAPS.push({ id: `${L.id}.${gi}`, text: s, a, L }); }); });
+CAPS.forEach((c, i) => { const n = CAPS[i + 1]; c.b = n ? (n.L.id === c.L.id ? n.a : Math.min(n.a - 0.08, c.L.end + 0.9)) : 29.85; });
+CAPS[0].a = -0.2; // english-15..18: the hook words are fully visible at frame 0
+function caption(c, t) {
+  const big = c.L.id === 'L1', CX = 500, lines = c.text.split('|'); let fs = big ? 86 : 62; g.font = `800 ${fs}px "Baloo 2"`; const w0 = Math.max(...lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')).width)); if (w0 > 790) { fs = Math.floor(fs * 790 / w0); g.font = `800 ${fs}px "Baloo 2"`; } /* english-27: auto-shrink keeps ink inside x 100-900 */
+  const lh = Math.round((big ? 94 : 70) * fs / (big ? 86 : 62)), ms = lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')));
+  const asc = Math.max(...ms.map((m) => m.actualBoundingBoxAscent)), desc = Math.max(...ms.map((m) => m.actualBoundingBoxDescent));
+  const inkH = asc + desc + (lines.length - 1) * lh, top = 375 - inkH / 2, wMax = Math.max(...ms.map((m) => m.width));
+  const a = Math.min(clamp((t - c.a) / 0.12), clamp((c.b - t) / 0.1));
+  g.save(); g.globalAlpha = a; rr(CX - wMax / 2 - 30, top - 20, wMax + 60, inkH + 40, 26); g.fillStyle = C.panel; g.fill();
+  lines.forEach((l, i) => { const parts = l.split(/(\[[^\]]+\])/).filter(Boolean); let x = CX - ms[i].width / 2; const y = top + asc + i * lh; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    for (const p of parts) { const hl = p.startsWith('['); const s = p.replace(/[\[\]]/g, ''); g.fillStyle = hl ? C.warm : C.cream; g.fillText(s, x, y); x += g.measureText(s).width; } });
+  g.restore();
+  return { id: c.id, inkTop: +top.toFixed(1), inkBottom: +(top + inkH).toFixed(1), x0: +(CX - wMax / 2).toFixed(1), x1: +(CX + wMax / 2).toFixed(1), lines: lines.length };
+}
+
+window.renderAt = (t) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent';
+  const dim = t < 26.9 ? 1 : lerp(1, 0.5, prog(t, 26.9, 27.6));
+  pointCloud(t, dim);
+  const active = [];
+  for (const [f, a, b] of SCENES) { const fadeIn = a === 0 ? 1 : clamp((t - a) / XF), fadeOut = clamp((b + XF - t) / XF); const al = Math.min(fadeIn, fadeOut); if (t >= a - 0.001 && t < b + XF && al > 0) { const sc = fadeIn < 1 ? lerp(0.94, 1, ease(fadeIn)) : fadeOut < 1 ? lerp(1.06, 1, ease(fadeOut)) : 1; g.save(); g.translate(540, 1100); g.scale(sc, sc); g.translate(-540, -1100); f(t, al); g.restore(); active.push(f.name); } }
+  let cap = null; for (const c of CAPS) if (t >= c.a && t < c.b) cap = caption(c, t);
+  return { cap, scenes: active };
+};
+window.__ready = true;
+</script></body></html>

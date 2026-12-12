@@ -1,0 +1,134 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english36-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.832,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Why would paper makers buy a knitwear factory's scraps?",
+   "heard": "why would paper makers by and it were factory scraps",
+   "word_acc": 0.556,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 3.078,
+   "heard_off": 3.06,
+   "missed": [
+    [
+     "buy",
+     "a",
+     "knitwear",
+     "factory's"
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "ref": "Cotton offcuts are nearly pure paper fiber.",
+   "heard": "cotton offcuts are nearly pure paper fiber",
+   "word_acc": 1.0,
+   "plan_on": 3.4,
+   "heard_on": 3.4,
+   "plan_off": 5.848,
+   "heard_off": 5.83,
+   "missed": []
+  },
+  {
+   "id": "L3",
+   "ref": "They're chopped, beaten to pulp, and each sheet is lifted by hand.",
+   "heard": "they're chopped beaten to pulp and each sheet is lifted by hand",
+   "word_acc": 1.0,
+   "plan_on": 6.17,
+   "heard_on": 6.14,
+   "plan_off": 9.747,
+   "heard_off": 9.74,
+   "missed": []
+  },
+  {
+   "id": "L4",
+   "ref": "Pressed and dried, it's strong rag paper.",
+   "heard": "pressed and dried it strong rag paper",
+   "word_acc": 0.857,
+   "plan_on": 10.07,
+   "heard_on": 10.04,
+   "plan_off": 12.517,
+   "heard_off": 12.5,
+   "missed": [
+    [
+     "it's"
+    ]
+   ]
+  },
+  {
+   "id": "L5",
+   "ref": "Kalpi and Sanganer clusters make it; the US and UK buy the most.",
+   "heard": "colby and sangin air clusters make it the us and uk by the most",
+   "word_acc": 0.769,
+   "plan_on": 12.85,
+   "heard_on": 12.85,
+   "plan_off": 17.271,
+   "heard_off": 17.26,
+   "missed": [
+    [
+     "kalpi"
+    ],
+    [
+     "sanganer"
+    ],
+    [
+     "buy"
+    ]
+   ]
+  },
+  {
+   "id": "L6",
+   "ref": "One government plan: thirty-three point six lakh of first-year sales.",
+   "heard": "one government plan thirty three point six lock of first year sales",
+   "word_acc": 0.917,
+   "plan_on": 17.59,
+   "heard_on": 17.56,
+   "plan_off": 21.771,
+   "heard_off": 21.79,
+   "missed": [
+    [
+     "lakh"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "Costs, interest, tax: thirty point four lakh. Profit: three point two lakh.",
+   "heard": "costs interest tax thirty point for lock profit three point to lock",
+   "word_acc": 0.667,
+   "plan_on": 22.02,
+   "heard_on": 21.99,
+   "plan_off": 26.881,
+   "heard_off": 26.88,
+   "missed": [
+    [
+     "four",
+     "lakh"
+    ],
+    [
+     "two",
+     "lakh"
+    ]
+   ]
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

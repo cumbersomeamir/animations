@@ -1,0 +1,41 @@
+English intelligibility and timing evidence: wastepaisa-30s-english36-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 0.56 | onset plan 0.10 heard 0.09 | offset plan 3.08 heard 3.06 | heard: why would paper makers by and it were factory scraps
+   L2 word acc 1.00 | onset plan 3.40 heard 3.40 | offset plan 5.85 heard 5.83 | heard: cotton offcuts are nearly pure paper fiber
+   L3 word acc 1.00 | onset plan 6.17 heard 6.14 | offset plan 9.75 heard 9.74 | heard: they're chopped beaten to pulp and each sheet is lifted by hand
+   L4 word acc 0.86 | onset plan 10.07 heard 10.04 | offset plan 12.52 heard 12.50 | heard: pressed and dried it strong rag paper
+   L5 word acc 0.77 | onset plan 12.85 heard 12.85 | offset plan 17.27 heard 17.26 | heard: colby and sangin air clusters make it the us and uk by the most
+   L6 word acc 0.92 | onset plan 17.59 heard 17.56 | offset plan 21.77 heard 21.79 | heard: one government plan thirty three point six lock of first year sales
+   L7 word acc 0.67 | onset plan 22.02 heard 21.99 | offset plan 26.88 heard 26.88 | heard: costs interest tax thirty point for lock profit three point to lock
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.832; every onset and offset within 0.03 s of plan. Full record in qa/asr-english-vosk.json.
+   Misses: in L1 "buy a knitwear factory's" is written "by and it were factory" (on the clean narration WAV Vosk writes "by a knitwear
+   factory scraps", so the music bed and AAC push this small model off "knitwear"; the second engine hears L1 exactly); "buy" is written
+   as its homophone "by" (L1, L5); the unstressed "it's" in L4 is dropped; "Kalpi" and "Sanganer" (place names, out of vocabulary) are
+   written "colby" and "sangin air"; "lakh" is said the Indian way (/lˈɑːk/, "laakh"), which a US model writes "lock"; in L7 "four"
+   and "two" are written as the homophones "for" and "to"; the brand is out of vocabulary.
+   Test (on the first export): muxing the same video with the one low in-line cue (the RAG PAPER stamp rustle at 2.18 s) removed gave
+   the identical L1 result (0.56), so that cue does not cause the L1 miss; the cue was kept. Outside L7 the corrected mix is the same audio at 0.3% lower
+   gain (loudness normalisation; residual 0.1% in the first 3 s), and the L1 result is unchanged.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   Why would paper makers buy a knitwear factory scraps? Cotton offcuts are nearly pure paper fiber. They're chopped, beaten to pulp, and each sheet is lifted by hand. Pressed and dried, it's strong rag paper. Culpe and Sungunair clusters make it. The U.S. and U.K. buy the most. One government plan, 33.6 lock of first-year sales. Costs interest tax, 30.4 lock. Profit, 3.2 lock. Join Waste Pisa and put your scrap to use.
+   Differences: "factory's" written "factory" (the possessive -s runs into "scraps"), the place names written phonetically as "Culpe"
+   and "Sungunair" (the captions show "Kalpi" and "Sanganer"), "lakh" written as its US homophone "lock" (the captions show "lakh"),
+   "fiber" (the US spelling the voice was given; the captions read "fibre"), numerals for spoken numbers, punctuation and the brand
+   spelling. Every other word matches the script, including "knitwear", "chopped, beaten to pulp", "lifted by hand" and "it's".
+
+3) Draft-stage checks on the narration WAVs:
+   the first draft ran 28.4 s of speech for 26.75 s of room; shortening L1, L2, L5 and L7 settled the gaps at 0.32 s;
+   "Kalpi" uses /kˈʌlpi/ and "Sanganer" /sˈʌŋɡənˌɛɹ/ instead of the G2P's /kˈælpi/ ("kal-pee" with the a of cat) and /sˈæŋɡeɪnɚ/;
+   "lakh" uses /lˈɑːk/ (Indian "laakh") instead of the G2P's /lˈæk/ ("lack").
+
+4) Correction found by this check (before commit): on the first export both engines heard L7 as "thirty point four. Profit"
+   (Vosk "thirty point for profit", Whisper "30.4. Profit") with no "lakh" after 30.4, and the L7 phonemes confirmed the speech text
+   had lost it while the caption showed "₹30.4 lakh". L7 was changed to "Costs, interest, tax: thirty point four lakh. Profit: three
+   point two lakh." (4.86 s, start 22.02 s), re-synthesised (the other seven WAVs are byte-identical), the cost bars were retimed, and
+   the video was rendered, mixed and muxed again. All results above are from the corrected export; both engines now hear the first
+   "lakh" ("lock").

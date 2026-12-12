@@ -1,0 +1,99 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 27.398,
+  "words": 72,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Why would paper makers buy a knitwear factory's scraps?",
+      "start": 0.1,
+      "phonemes": "wˌaɪ wʊd pˈeɪpɚ mˈeɪkɚz bˈaɪ ɐ nˈɪtwɛɹ fˈæktɚɹiz skɹˈæps?",
+      "duration": 2.978,
+      "end": 3.078
+    },
+    {
+      "id": "L2",
+      "text": "Cotton offcuts are nearly pure paper fibre.",
+      "tts": "Cotton offcuts are nearly pure paper fiber.",
+      "start": 3.4,
+      "phonemes": "kˈɑːʔn ˈɔfkʌts ɑːɹ nˌɪɹli pjˈʊɹ pˈeɪpɚ fˈaɪbɚ.",
+      "duration": 2.448,
+      "end": 5.848
+    },
+    {
+      "id": "L3",
+      "text": "They're chopped, beaten to pulp, and each sheet is lifted by hand.",
+      "start": 6.17,
+      "phonemes": "ðeɪɚ tʃˈɑːpt, bˈiːʔn tə pˈʌlp, ænd ˈiːtʃ ʃˈiːt ɪz lˈɪftᵻd baɪ hˈænd.",
+      "duration": 3.577,
+      "end": 9.747
+    },
+    {
+      "id": "L4",
+      "text": "Pressed and dried, it's strong rag paper.",
+      "start": 10.07,
+      "phonemes": "pɹˈɛst ænd dɹˈaɪd, ɪts stɹˈɔŋ ɹˈæɡ pˈeɪpɚ.",
+      "duration": 2.447,
+      "end": 12.517
+    },
+    {
+      "id": "L5",
+      "text": "Kalpi and Sanganer clusters make it; the US and UK buy the most.",
+      "ph_sub": [
+        [
+          "kˈælpi",
+          "kˈʌlpi"
+        ],
+        [
+          "sˈæŋɡeɪnɚ",
+          "sˈʌŋɡənˌɛɹ"
+        ]
+      ],
+      "start": 12.85,
+      "phonemes": "kˈʌlpi ænd sˈʌŋɡənˌɛɹ klˈʌstɚz mˈeɪk ɪt; ðə jˌuːˈɛs ænd jˌuːkˈeɪ bˈaɪ ðə mˈoʊst.",
+      "duration": 4.421,
+      "end": 17.271
+    },
+    {
+      "id": "L6",
+      "text": "One government plan: ₹33.6 lakh of first-year sales.",
+      "tts": "One government plan: thirty-three point six lakh of first-year sales.",
+      "ph_sub": [
+        [
+          "lˈæk",
+          "lˈɑːk"
+        ]
+      ],
+      "start": 17.59,
+      "phonemes": "wˈʌn ɡˈʌvɚnmənt plˈæn: θˈɜːɾiθɹˈiː pˈɔɪnt sˈɪks lˈɑːk ʌv fˈɜːstjˈɪɹ sˈeɪlz.",
+      "duration": 4.181,
+      "end": 21.771
+    },
+    {
+      "id": "L7",
+      "text": "Costs, interest, tax: ₹30.4 lakh. Profit: ₹3.2 lakh.",
+      "tts": "Costs, interest, tax: thirty point four lakh. Profit: three point two lakh.",
+      "ph_sub": [
+        [
+          "lˈæk",
+          "lˈɑːk"
+        ]
+      ],
+      "start": 22.02,
+      "phonemes": "kˈɔsts, ˈɪntɹɛst, tˈæks: θˈɜːɾi pˈɔɪnt fˈɔːɹ lˈɑːk. pɹˈɑːfɪt: θɹˈiː pˈɔɪnt tˈuː lˈɑːk.",
+      "duration": 4.861,
+      "end": 26.881
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

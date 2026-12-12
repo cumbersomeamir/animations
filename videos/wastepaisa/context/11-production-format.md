@@ -202,6 +202,10 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     greenhouse growers (english-35; replaced the brief's retired advertising banners into market bags, a repeat of english-18's flex
     banner totes that english-25 had already rejected as a billboard-to-bag brief; IJTRD 2015 TNAU survey for one year's sales vs costs vs
     profit, PIB 2020 export share, CFC/FAO technical paper for the fibre-to-pith ratio).
+    Cotton knit (hosiery) offcuts chopped, beaten to pulp and hand-formed into rag paper made in the Kalpi and Sanganer clusters
+    (english-36; replaced the brief's fabric offcuts into industrial wiping rags, a repeat of english-09's cotton wiping rags; NIRDPR 2017
+    project report for year-one planned sales vs costs vs profit, World Bank WITS 2024 export buyers, IJFMR 2026 and IPPTA for the raw
+    material).
   - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
     recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
     palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.

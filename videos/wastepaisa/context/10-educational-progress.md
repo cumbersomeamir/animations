@@ -1034,6 +1034,46 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   substitute; EC standards); UP MSME project profile and an IIFL guide (process, EC meter, 5 kg blocks, greenhouse use; supporting only).
   - Episode record: `context/48-english-35-01.md`. No automation.
 
+## english-36 (2026-12-12-english-36) episode 01: COMPLETE (English)
+- **Topic (repeat replaced):** the brief proposed fabric offcuts turned into industrial wiping rags, which repeats english-09 (old cotton
+  garments sorted and cut into wiping rags, with the US A-A-2522A spec, a Louisiana rag contract and SMART grading); only the input
+  differed. Replaced with a same-genre, fresh, verified use of the same offcuts: cotton knit (hosiery) cuttings chopped, beaten to pulp
+  and hand-formed into rag paper. No delivered episode covers handmade paper, hosiery, Kalpi or Sanganer; english-01 (paper cups) and
+  english-24 (waste paper into moulded egg trays) start from paper, not from cloth.
+  - Spine: why would paper makers buy a knitwear factory's scraps? Cotton offcuts are nearly pure paper fibre. They're chopped, beaten
+    to pulp, and each sheet is lifted by hand; pressed and dried, it's strong rag paper. Kalpi and Sanganer clusters make it; the US and
+    UK buy the most (WITS 2024).
+  - Grounded money (NIRDPR 2017 detailed project report, planned 80 kg/day unit, year one at 70%): ₹33.6 lakh sales; costs, interest
+    and tax ₹30.4 lakh (raw materials ₹12.6 L, wages and salary ₹8.3 L, power and supplies ₹3.9 L, depreciation ₹1.7 L, interest and
+    tax ₹3.9 L); about ₹3.2 lakh profit after tax (about 9% of sales). A plan, not a survey or a promise.
+- **Start state:** english-35 pushed (83736fc); no active render; scratchpad toolchain still present; 56 GB free.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates: A, a heap of knit offcuts and a growing paper stack on the dark stage; B, one big handmade sheet on a
+    vivid orange disc, its left side still a patchwork of knit offcuts. Hook "T-SHIRT SCRAPS / INTO PAPER?".
+  - Compared at 160 px in a phone grid with e32–e35. B won: one pale focal shape on orange that reads as half scrap, half paper; at
+    160 px A became a small cluster and its arrow was too thin.
+  - Only B was exported. The opening shot pays it off: a pulp front melts the patchwork into flecked paper, a "RAG PAPER" stamp lands
+    and two more sheets fan out.
+- **Correction before commit:** the first export's L7 speech had lost the first "lakh" ("thirty point four" against a "₹30.4 lakh"
+  caption); both ASR engines showed it. L7 became "Costs, interest, tax: ₹30.4 lakh. Profit: ₹3.2 lakh.", was re-synthesised, the cost
+  bars were retimed to the new word times, and the episode was re-rendered and re-checked. The first export was never committed.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-12-english-36/wastepaisa-30s-english36-01.mp4`,
+  SHA-256 `1459d4473ac992c9dce8949d31fade08641136d99c078eb3a6bcc42196f8e6f7`; thumbnail `wastepaisa-30s-english36-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.4 dBTP (0.1 dB over the target after AAC) · no clipping.
+- **Checks:**
+  - Caption ink x 107.0–893.0, y 311.0–439.0; hook caption at frame 0; frame 0 matches the thumbnail (subject-region diff ≈ 1.7/255).
+  - Vosk mean 0.832 (misses: "by and it were" for "buy a knitwear" in L1, which the clean WAV gets right; "by" for "buy"; "it's"
+    dropped; "colby" / "sangin air" for Kalpi / Sanganer; "lock" for the Indian "lakh"; "for" and "to" for "four" and "two"; the brand);
+    Whisper matches the script apart from "factory" for "factory's", "Culpe" / "Sungunair", "lock", "fiber", numerals and the brand.
+  - 48 decoded frames across every cut. Every figure pops at its final value (no counting up).
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:** NIRDPR, Hyderabad, "A Detailed Project Report on Handmade Paper Manufacturing & Conversion Unit" (2017; process and
+  year-one income projection); World Bank WITS, India exports of HS 480210 hand-made paper, 2024 (US $1.12M, UK $0.98M, Germany $0.23M
+  of $4.14M); Kumar, Saakshy, Chauhan & Mishra, IJFMR 2026 (cotton rags and hosiery waste over 95% cellulose; clusters incl. Kalpi and
+  Sanganer); Singh & Chauhan, IPPTA (hosiery cuttings 80% of a unit's raw material).
+  - Episode record: `context/49-english-36-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts
