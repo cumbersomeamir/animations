@@ -302,7 +302,7 @@ const CR = K([0, 1.9, 2.3], [0, 0.1, -0.4]), CRb = K([0, 2.1, 2.45], [0, 0.08, -
 const PO = K([0, 0.5, 1.85], [0, 0.48, 0]), POb = push(PO, 0.94);
 const CTAV = K([0, 0.28, 1.3], [0, 0.098, 0]), CTAV2 = K([0, 0.28, 1.26], [0, 0.098, 0]);
 const CAMS = [[0, ...F0], [0.3, ...F0], [2.95, ...H0], [3.95, ...ST], [7.55, ...STb], [8.45, ...B1], [10.95, ...B1b], [11.9, ...HI], [13.2, ...HIb],
-  [13.95, ...B2], [15.0, ...B2b], [15.7, ...SB], [19.25, ...SBb], [21.0, ...CR], [23.9, ...CRb], [24.6, ...PO], [26.6, ...POb], [26.95, ...CTAV], [30, ...CTAV2]];
+  [13.95, ...B2], [15.0, ...B2b], [15.7, ...SB], [19.25, ...SBb], [21.0, ...CR], [23.9, ...CRb], [24.6, ...PO], [26.6, ...POb], [26.8, ...POb], [27.12, ...CTAV], [30, ...CTAV2]];
 function cameraAt(t) { if (THUMB || t <= 0) return { pos: v3(...F0[0]), tgt: v3(...F0[1]) };
   let i = CAMS.findIndex((k) => k[0] > t); if (i < 0) i = CAMS.length; if (i === 0) i = 1;
   const a = CAMS[Math.min(i - 1, CAMS.length - 1)], b = CAMS[Math.min(i, CAMS.length - 1)], u = a === b ? 0 : E.inOut(clamp((t - a[0]) / (b[0] - a[0])));
@@ -373,7 +373,7 @@ function frame(t) {
 
   // --- number badges over the boards (hook, then on "Sketch one" / "Sketch two"); the ≠ sign on "different"
   badges.forEach((b, i) => { const tb = i ? T.badge2 : T.badge1, tb2 = i ? T.badge2b[0] : T.badge1b[0];
-    const s = t < tb2 ? E.outBack(ramp(t, tb, tb + 0.25)) * (1 - E.in(ramp(t, ...T.badgesOut))) : E.outBack(ramp(t, tb2, tb2 + 0.25)); show(b, s * (1 + 0.12 * pulse(t, tb2 + 0.2, 0.3)) * (cl < 1 ? 1 : 0));
+    const s = t < tb2 ? E.outBack(ramp(t, tb, tb + 0.25)) * (1 - E.in(ramp(t, ...T.badgesOut))) : E.outBack(ramp(t, tb2, tb2 + 0.25)) * (1 - E.in(ramp(t, 26.62, 26.8))); show(b, s * (1 + 0.12 * pulse(t, tb2 + 0.2, 0.3)) * (cl < 1 ? 1 : 0));
     if (b.visible) { b.position.copy(easels[i].position).add(v3(0, BY + PH / 2 + 0.05, 0.01)); b.quaternion.copy(camera.quaternion); } });
   { const s = E.outBack(ramp(t, ...T.neq)) * (1 - E.in(ramp(t, ...T.badgesOut))); show(NEQ, s * (1 + 0.1 * wig(t, T.neq[1], 30, 6))); if (NEQ.visible) { NEQ.position.set(0, BY, 0.05); NEQ.quaternion.copy(camera.quaternion); } }
 

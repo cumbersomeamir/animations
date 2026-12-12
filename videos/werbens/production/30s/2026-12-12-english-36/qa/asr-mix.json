@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        2.9
+      ],
+      "script": "Same woman, two sketches. Why so different?",
+      "heard": "Same woman two sketches. Why so different?",
+      "words": "7/7"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        2.87,
+        7.92
+      ],
+      "script": "In Dove's Real Beauty Sketches, a forensic artist drew women he couldn't see.",
+      "heard": "In Dove's real beauty sketches, a forensic artist drew women he couldn't see.",
+      "words": "13/13"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7.89,
+        10.7
+      ],
+      "script": "Sketch one: each woman described herself.",
+      "heard": "Sketch one, each woman described herself.",
+      "words": "6/6"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        10.67,
+        14.37
+      ],
+      "script": "Sketch two: a stranger she'd met briefly described her.",
+      "heard": "Sketch 2, a stranger she'd met briefly described her.",
+      "words": "8/9"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        14.34,
+        19.25
+      ],
+      "script": "Most strangers' sketches were more beautiful, happier, often more accurate.",
+      "heard": "Most strangers' sketches were more beautiful, happier, often more accurate.",
+      "words": "10/10"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        19.22,
+        24.28
+      ],
+      "script": "About a month later, Unilever reported over 114 million views.",
+      "heard": "About a month later, Unilever reported over 114 million views.",
+      "words": "9/9"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        24.25,
+        26.94
+      ],
+      "script": "Don't just claim it. Let people compare.",
+      "heard": "Don't just claim it. Let people compare.",
+      "words": "7/7"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.91,
+        29.68
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Same woman, two sketches, why so different? In Dove's real beauty sketches, a forensic artist drew women he couldn't see. Sketch one, each woman described herself. Sketch two, a stranger she'd met briefly described her. Most strangers' sketches were more beautiful, happier, often more accurate. About a month later, Unilever reported over 114 million views. Don't just claim it, let people compare. Follow Wurbans to decode how brands sell."
+}
