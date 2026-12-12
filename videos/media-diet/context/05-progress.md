@@ -726,3 +726,16 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english35-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
 - Unresolved: not yet watched or listened to by a human. Figures are CEEC's as reported (no CEEC release on its site at fetch time).
   Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked. Earlier outputs untouched.
+
+## Checkpoint 2026-12-12 — english-36 / batch 36 (topic + sources recorded; rendering on disk)
+- Start state: disk intact (checkout at remote tip 4bad5fc; batch 35 complete); nothing rendering. Dependencies symlinked from episode 29.
+- Candidates: NASA 2001 Mars Odyssey end of mission (NASA Mars blog 8 Dec 2026 + Perseverance update 11 Dec 2026, inside 72 h: four
+  reaction wheels, one failed 2013, one early Nov 2026, two left, at least three needed; thrusters on hydrazine; tank-pressure drop 6 Dec;
+  end-of-mission command 7 Dec; "more than 25 years") + NASA/JPL 2023 mechanism page → chosen; Perseverance radio fix, EPFL photonic
+  chip, floating wind-to-hydrogen, Kodak microfilm, Airbus tanker set aside. Record context/51; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: A (orbiter in front of Mars) vs B (close on the four wheels), hook "ONE WHEEL" / "SHORT." (134 px), 160-px grid → B (focal
+  contrast 10.0 vs 7.8; hook contrast 16.7 vs 17.0; edges 0.15 vs 0.13; A's crosses shrink to dots).
+- Script 76 words / 25.40 s (Whisper-exact). Cuts 1.47 · 6.34 · 9.89 · 13.10 · 15.89 · 20.72 · 25.60.
+- Commands (in production/30s/2026-12-12-english-36): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
+  `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
+  build/render_chunks.sh …` (3 workers). Next: continuity/spike scans, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.

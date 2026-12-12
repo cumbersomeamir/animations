@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english36-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: why NASA's 2001 Mars Odyssey ended its mission after more than 25 years at Mars — it aims by spinning reaction wheels inside its body (spin a wheel one way and the craft turns the other), it needs three and launched with four; one failed in 2013 and another in November 2026, leaving two, so hydrazine thrusters took over until a tank-pressure drop on 6 Dec showed the fuel nearly gone; end-of-mission command sent 7 Dec 2026 (NASA, 8 and 11 Dec 2026; NASA/JPL 2023)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}

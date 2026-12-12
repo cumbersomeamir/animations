@@ -1,0 +1,202 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "One wheel short.",
+   "cues": [
+    [
+     "ONE WHEEL",
+     "SHORT."
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 1.55,
+   "say": "NASA just ended Mars Odyssey, after over twenty-five years at Mars.",
+   "cues": [
+    [
+     "NASA just ended Mars Odyssey,",
+     "after over 25 years at Mars."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 6.42,
+   "say": "To aim, it spins reaction wheels inside its body.",
+   "cues": [
+    [
+     "To aim, it spins reaction",
+     "wheels inside its body."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 9.97,
+   "say": "Spin a wheel one way, and the craft turns the other.",
+   "cues": [
+    [
+     "Spin a wheel one way,",
+     "and the craft turns the other."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 13.18,
+   "say": "It needs three to aim. It launched with four.",
+   "cues": [
+    [
+     "It needs three to aim.",
+     "It launched with four."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 15.97,
+   "say": "One failed in twenty thirteen, another in November. Two left: one short.",
+   "cues": [
+    [
+     "One failed in 2013,",
+     "another in November."
+    ],
+    [
+     "Two left:",
+     "one short."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 20.8,
+   "say": "So thrusters burned hydrazine to aim, until the tanks ran nearly dry.",
+   "cues": [
+    [
+     "So thrusters burned",
+     "hydrazine to aim,"
+    ],
+    [
+     "until the tanks",
+     "ran nearly dry."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 25.68,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 1.47,
+   "beat": "frame 0 / thumbnail (winning candidate)"
+  },
+  {
+   "id": "S2",
+   "in": 1.47,
+   "out": 6.34,
+   "beat": "Mars desk globe with a polar orbit ring; a small Odyssey laps it, leaving a trail; 'end of mission · 7 Dec 2026' then a 2001 → 2026 year counter; NASA chip"
+  },
+  {
+   "id": "S3",
+   "in": 6.34,
+   "out": 9.89,
+   "beat": "close on the big Odyssey model: it slews to aim, the gold body turns see-through and three reaction wheels spin up inside; NASA/JPL 2023 chip"
+  },
+  {
+   "id": "S4",
+   "in": 9.89,
+   "out": 13.1,
+   "beat": "from above: one wheel spins clockwise (cyan arc) while the whole craft yaws the other way (gold arc); NASA/JPL chip"
+  },
+  {
+   "id": "S5",
+   "in": 13.1,
+   "out": 15.89,
+   "beat": "three axis arrows light one wheel each ('needs 3 to aim'), then the fourth, spare wheel pops in ('launched with 4'); NASA chip"
+  },
+  {
+   "id": "S6",
+   "in": 15.89,
+   "out": 20.72,
+   "beat": "tally card: four spinning wheels; 2013 wheel stops and turns red, November 2026 wheel stops; the two left drop into the 'needed to aim' row of three; the empty third slot pulses red: ONE SHORT; NASA chip"
+  },
+  {
+   "id": "S7",
+   "in": 20.72,
+   "out": 25.6,
+   "beat": "back on the craft in front of Mars: thrusters puff, the orange hydrazine tank fades, a tank-pressure dial drops; NASA chip"
+  },
+  {
+   "id": "S8",
+   "in": 25.6,
+   "out": 30.0,
+   "beat": "CTA: Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "ended": 2.37,
+  "odyssey": 3.09,
+  "n25": 4.47,
+  "years": 4.99,
+  "aim": 6.6,
+  "spins": 7.3,
+  "wheels": 8.14,
+  "body": 9.14,
+  "spin": 9.97,
+  "wheel": 10.41,
+  "craft": 11.69,
+  "turns": 11.87,
+  "other": 12.45,
+  "three": 13.56,
+  "launched": 14.68,
+  "four": 15.14,
+  "failed": 16.21,
+  "y2013": 16.81,
+  "november": 18.01,
+  "two": 18.99,
+  "one": 19.77,
+  "short": 19.89,
+  "thrusters": 21.16,
+  "burned": 21.58,
+  "hydrazine": 22.06,
+  "until": 23.52,
+  "tanks": 23.94,
+  "dry": 24.8,
+  "sign": 25.6
+ }
+}
