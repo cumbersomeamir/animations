@@ -269,7 +269,7 @@
   per-line ASR window can clip a line's first words — read the full-mix pass too.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
 
-- 2026-12-12 English-36 IN PROGRESS (`production/30s/2026-12-12-english-36/`): topic "Dove Real Beauty Sketches — the two-drawing
+- 2026-12-12 English-36 IN PROGRESS → DELIVERED (see the entry below) (`production/30s/2026-12-12-english-36/`): topic "Dove Real Beauty Sketches — the two-drawing
   mechanism". Repeat check: `git grep -i` for dove / real beauty / sketch / unilever / forensic over the whole workspace and the
   context/11 rows 01–37 — no Dove or sketch episode (the nearest, #06 Hindi-04, is an honest product before/after with no beauty filter, a different mechanism) → keep
   the brief's topic. Facts (sources saved in the scratchpad, quoted in context/52): Dove press release, PR Newswire, Englewood Cliffs
@@ -281,3 +281,30 @@
   Narration (8 lines, Kokoro af_bella 0.7 + am_puck 0.3, speed 0.98) generated and aligned (`src/words.json`, WORD_FIX /
   WORD_TEXT_FIX in narration.js). Decision: camera grammar "the sketch studio" (two easels, a curtain, pencil portraits of one generic
   illustrated woman — no Dove logo, no real person, no real sketches). Next: scene code, frame-0 A/B, render, QA, docs, commit.
+
+- English-36 (batch36 2026-12-12-english-36) DELIVERED `production/30s/2026-12-12-english-36/werbens-30s-english36-01.mp4`
+  + thumbnail (Dove Real Beauty Sketches: the two-drawing mechanism; "WHICH IS HER?"). Topic check: no Dove, Real Beauty, sketch,
+  Unilever or forensic-artist record in any context file or delivered episode (nearest: #06 Hindi-04, an honest product before/after
+  with no beauty filter — a different mechanism) → the brief's topic was kept. Facts (read 2026-12-12, verbatim in context/52 §4):
+  Dove press release, PR Newswire, 16 April 2013 (an FBI-trained forensic artist drew women hidden behind a curtain from their own
+  descriptions, then from a stranger's after a short meeting; "Most of the sketches drafted from the stranger's point of view showed
+  a more beautiful, happier and frequently more accurate portrayal"); AFP via phys.org, 20 May 2013 (Unilever: "been seen more than
+  114 million times on YouTube and other video platforms", citing Unruly Media; said as "Unilever reported", UNILEVER · MAY 2013 chip).
+  Facts vs. decisions: no sales, brand-result or later view-count claims; the release's survey figures not used; all props generic
+  (one invented illustrated woman, no Dove logo or campaign art, no real sketch or real person; bubbles hold doodles, not invented
+  quotes). Brand re-check 2026-12-12: app.werbens.com unchanged (appweb-dl-1212 = 1211, logo sha256 816c1761 identical). Frame 0 = B
+  (tight frontal pair of sketches) over A (wider studio; faces about two-thirds the size) at 160 px (`qa/thumbnail-phone-grid.png`). New
+  camera grammar "the sketch studio" (two easels, a curtain, a flying pencil that draws each sketch line by line). Render 2 is the
+  delivered file (render 1 superseded after the frame review: badges 1 and 2 rose into the caption band and floated beside the logo
+  tile during the move into the CTA — the badges now shrink right after "compare" and the camera holds until 26.8 s); sha256 60b1f6d5;
+  0 decode errors, −15.0 LUFS / −1.9 dBFS, DOM every frame 0 issues, caption coverage complete, ASR full-mix pass hears every word (L8
+  "Wurbans"/"Warbins", known). Render 2 vs render 1: frames 0–752 identical (MSE 0.00), the fix in frames 799–866; same sound track.
+  Frame review: transition, contact and dense cut sheets (`qa/cuts*.png`), no empty frames, nothing behind the caption pill. All 38
+  earlier MP4s match their committed blobs.
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `node src/render.mjs --thumb --stills 0 --out build/thumb`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_caption_cover.mjs`, `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english36-01.mp4` (see build.sh).
+  Lessons: when the stage sinks for the CTA, anything floating above it (badges, chips) must exit before the camera moves, or it
+  crosses the caption band on the way down — check every frame of the CTA move, not only the stills either side; pencil hatching
+  reads as stubble if it is zigzagged — use parallel strokes for shading on faces.
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
