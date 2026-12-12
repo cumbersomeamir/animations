@@ -4,6 +4,90 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-12 (english-36, batch 36): "Too young for this film?": UA age labels are for parents; "A" is adults only
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at 60a7f3c
+  - **no batch-36 folder or file locally or remotely**; no render active
+- **Topic:** the proposed cinema outside-food question repeats **episode 18** (same SC judgment, K C Cinema v. State of
+  J&K, 3 Jan 2023; same water / infant-food / medical points). Batch 26 already rejected it and batch 27 rejected a
+  cinema-MRP variant; a search found no later SC change. Replaced with a fresh angle in the same genre (your rights at
+  the cinema): Cinematograph Act 1952 ss.2(i), 4(2)(i) proviso + Explanation (b), 7(1)(d). Record:
+  `context/episodes/2026-12-12-english36-ua-labels-parents-decide.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail.
+
+### Verified facts (details: `production/30s/2026-12-12-english-36/notes/LEGAL-SOURCES.md`)
+- **s.4(2)(i) proviso:** where viewing by any child between seven and eighteen "is subject to guidance of parents or
+  lawful guardian", the Board may sanction unrestricted exhibition with an endorsement containing a UA marker.
+  s.2(i): markers "UA 7+", "UA 13+" or "UA 16+".
+- **Explanation (b):** the endorsement "shall enable the parents and lawful guardian of the child to consider whether
+  such child should view such a film, and shall not be enforced by any person other than the parents or lawful guardian
+  of the child".
+- **s.7(1)(d)** (Jan Vishwas Act 2023, w.e.f. 7 Sep 2023): exhibiting an "A" film "to any minor" → "penalty not
+  exceeding ten thousand rupees per person for every such exhibition". The s.7(1) second proviso protects exhibitors
+  from punishment over a "UA" endorsement. s.2(a): adult = completed 18 years.
+- **CBFC categories:** U, UA 7+, UA 13+, UA 16+ and A, from 24.10.2024 (PIB, 15 Nov 2024). The markers are "only
+  recommendatory" (PIB, 31 Jul 2023).
+- **Sources** (fetched 2026-12-12; sha256 in the notes): the MIB consolidated Act PDF (read from page images, the OCR
+  being garbled), PIB 2073592 and 1944435, the CBFC FAQ.
+- **Jan Vishwas Act 2026:** its Schedule does not list the Cinematograph Act.
+- **Not checked:** egazette (Act 12 of 2023) failed TLS verification; India Code timed out.
+
+### Creative decisions
+- **Thumbnail A/B:**
+  - **B won:** a dark cinema screen with a glowing UA 16+ badge, a red velvet rope, and a kid with popcorn in front of
+    the rope (subject RMS contrast 0.343 vs 0.235; dark pixels 3855 vs 2197; headline 0.87 vs 0.87).
+  - A (a ticket with a UA 16+ stub, the kid's hand, a gloved stop hand, an AGE 12 sticker, seats) split attention.
+  - Before the decision the kid was moved in front of the rope (they first stood behind it, i.e. inside) and lifted
+    clear of the bottom UI zone.
+  - Only B is exported (the default variant). The grid is in scratch at
+    `/tmp/claude-0/-home-user-animations/26c71293-3026-5150-a819-735137bad454/scratchpad/cand36/grid.png`.
+- **Opening payoff:** a rewind, then the kid walks in, "AGE 12" pops, UA 16+ stamps onto the screen, the rope posts
+  spring up and a gloved stop hand slides in with a red glow.
+- **Beats:**
+  - CINEMATOGRAPH ACT / FILM RATINGS stamp
+  - UA 7+/13+/16+ pop in on the words, dashed lines to a parent-and-child pictogram ✓, the usher's hand ✕: PARENTS
+    DECIDE
+  - the red A slams in, an 18+ padlock, a PENALTY · UP TO notice counting to ₹10,000, a coin per child
+  - UA 16+ + family ✓ vs A + padlock: CHECK THE LABEL
+  - unchanged CTA
+- **Narration:** 26.8 s of speech (a 28.0 s first draft was cut). TTS spellings: "Cinema-tograph", "UA", "A-rated
+  means".
+  - Per-line ASR WER 0 except "Courtlens" → "Courtlands".
+  - `textnorm.py` gained the number words 12/13/16, "plus" folding, letter–digit splitting and the cinematograph
+    phrases.
+  - Mix gain 5.8 dB (test mix −16.0 LUFS, peak −2.4).
+- **Stills fixes:**
+  - a missing `coin` helper (it lived in the ep35 props), which stopped renders after 20.2 s
+  - the shrunk stamp kicker → "CINEMATOGRAPH ACT"
+  - the rope sinking into view during the superhook (it now sinks fully off-screen)
+  - the stop hand crowding the age tag (moved)
+  - small badges, kids and coins (enlarged)
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-12-english-36/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand36 candA.png; VARIANT=B node render.cjs thumb $S/cand36 candB.png
+python3 -I $S/thumbcmp.py $S/cand36/grid.png $S/cand36/candA.png $S/cand36/candB.png <ep35 ep34 ep33 thumbs>
+node render.cjs thumb .. courtlens-30s-english36-01-thumbnail.png      # = B (default); cmp == candB.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build36 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english36-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english36-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english36-01.mp4 ../courtlens-30s-english36-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Unresolved (pending the render)
+- Listening will be ASR-only.
+- **Scope:** cinemas only (not TV or OTT); "S" films, old "UA" (12) certificates, how penalties are levied and the
+  Jan Vishwas revision clause are in the notes only.
+
+### Next
+- Full render, QA, delivery commit and push.
+
 ## Round 2026-12-11 (english-35, batch 35): "Is a refund enough?": product liability for harm from a defective product
 
 ### Status
