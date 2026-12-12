@@ -41,7 +41,7 @@ export const sLeft = h => yTop - h;                                            /
 export const sRight = h => (yTop - yB) + Math.PI * Rb + (h - yB);              // s of a level h in the outlet leg (h ≥ yB)
 const PIPE = makePath([line([xL, yTop], [xL, yB]), arc([0, yB], Rb, Math.PI, 2 * Math.PI), line([xR, yB], [xR, TR.yE]), arc([TR.eX, TR.yE], TR.Re, Math.PI, Math.PI / 2), line([TR.eX, TR.armY], [TR.armEnd, TR.armY])]);
 // sewer gas: up the stack, along the arm, down the outlet to the water; past a broken seal: through the bend, up the tailpiece and out of the drain
-export const GAS_MAIN = polyline([[TR.xS, -4.2], [TR.xS, 1.72], [3.42, 2.06], [1.62, 2.1], [1.1, 1.86], [1.0, 1.4], [1.0, 0.9], [0.86, 0.56], [0.55, 0.36], [0.2, 0.27], [-0.2, 0.27], [-0.55, 0.36], [-0.86, 0.56], [-1.0, 0.9], [-1.0, 3.4], [-1.0, 4.3], [-1.12, 5.4], [-1.35, 7.0]]);
+export const GAS_MAIN = polyline([[TR.xS, -4.2], [TR.xS, 1.72], [3.42, 2.06], [1.62, 2.1], [1.1, 1.86], [1.0, 1.4], [1.0, 0.9], [0.86, 0.56], [0.55, 0.36], [0.2, 0.27], [-0.2, 0.27], [-0.55, 0.36], [-0.86, 0.56], [-1.0, 0.9], [-1.0, 3.4], [-1.05, 3.95], [-1.7, 4.12], [-3.3, 4.2]]);   // out of the drain and sideways over the rim (below the caption band)
 export const GAS_VENT = polyline([[TR.xS, -4.2], [TR.xS, 7.6]]);
 export const GAS_ARM_S = (() => { let s = 0; const segs = GAS_MAIN.segs; for (let i = 0; i < 4; i++) s += segs[i].len; return s; })();   // s where the gas reaches (1.1, 1.86)
 export const GAS_DRAIN_S = (() => { let s = 0; const segs = GAS_MAIN.segs; for (let i = 0; i < 14; i++) s += segs[i].len; return s; })(); // s at the drain hole (-1.0, 3.4)

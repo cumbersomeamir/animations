@@ -106,9 +106,9 @@ export function makeChoreo(tl) {
       if (a <= 0.01) { out.push(null); return; }
       const path = p.vent ? GAS_VENT : GAS_MAIN, { p: q, t: tg } = path.at(d), N = [-tg[1], tg[0]];
       const wig = Math.sin(1.7 * t + p.ph), off = p.off * (1 + 0.25 * wig);
-      let x = q[0] + N[0] * off, y = q[1] + N[1] * off; if (y > 4.3) x -= 0.9 * (y - 4.3) * (0.5 + p.off);   // past the drain: spill out of the basin and drift
-      const fadeTop = p.vent ? 1 - clamp((y - 5.6) / 1.4) : 1 - clamp((y - 4.9) / 1.6);
-      out.push({ x, y, z: p.z + 0.04 * Math.sin(1.3 * t + 2 * p.ph), a: a * fadeTop * clamp((y - TR.yLow) / 0.6), size: p.size * (0.9 + 0.12 * Math.sin(2.1 * t + p.ph)) * (1 + 0.6 * clamp((y - 3.4) / 0.9)) });
+      const x = q[0] + N[0] * off, y = q[1] + N[1] * off;
+      const fadeTop = p.vent ? 1 - clamp((y - 5.6) / 1.4) : 1 - clamp((-1.9 - x) / 1.2);   // smell spilling out of the basin fades as it drifts left
+      out.push({ x, y, z: p.z + 0.04 * Math.sin(1.3 * t + 2 * p.ph), a: a * fadeTop * clamp((y - TR.yLow) / 0.6), size: p.size * (0.9 + 0.12 * Math.sin(2.1 * t + p.ph)) * (1 + 0.3 * clamp((y - 3.4) / 0.6)) });
     });
     return out;
   }

@@ -64,7 +64,8 @@ Same verified wording as E13–E35: "Download Recall to turn your study material
 - **Preview fixes:** the giant tap's neck was a flat arc (rebuilt as a half-loop gooseneck); gas puffs too pale on the light pipe interior
   (stronger violet, darker interior); café face under the caption (camera aimed higher); a pan down to the trap swept the face through the
   caption (replaced by a hard cut to an under-sink shot); slanted seal lines (front view, lines drawn level); a see-through gap where the
-  arm joins the stack (the arm now reaches into the open stack); foley too loud under l03/l05/l07 (beds lowered to ≥ 15 dB below voice).
+  arm joins the stack (the arm now reaches into the open stack); foley too loud under l03/l05/l07 (beds lowered to ≥ 15 dB below voice); after the first full render, smell puffs drifted up
+  into the caption band at ~22.5–24.5 s (the escaping gas now spills sideways over the basin rim and fades; full re-render).
 
 ## Skill adjustments learned this round
 - To show a moving dye front in a liquid along a bent pipe, colour a strip mesh per vertex by arc length and clip the levels per leg.
