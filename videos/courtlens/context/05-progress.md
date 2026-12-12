@@ -15,8 +15,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
   cinema-MRP variant; a search found no later SC change. Replaced with a fresh angle in the same genre (your rights at
   the cinema): Cinematograph Act 1952 ss.2(i), 4(2)(i) proviso + Explanation (b), 7(1)(d). Record:
   `context/episodes/2026-12-12-english36-ua-labels-parents-decide.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
-  thumbnail.
+- CHECKPOINT (before the full render, commit 5ab71eb, pushed): sources, narration, audio lines, timeline, scene,
+  notes and the winning thumbnail.
+- DELIVERED:
+  - `production/30s/2026-12-12-english-36/courtlens-30s-english36-01.mp4`
+    sha256 `ae63c4b71cf0c1f0cbf23f335c279c602488fec96ea63e8f55abab2262619062`
+  - `courtlens-30s-english36-01-thumbnail.png`
+    sha256 `722a11ec0ad1d93449baee01655c1a9d3f691cc77a85d3ad24a366d17bf634a5`
+  - QA: `production/30s/2026-12-12-english-36/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-12-english-36/notes/LEGAL-SOURCES.md`)
 - **s.4(2)(i) proviso:** where viewing by any child between seven and eighteen "is subject to guidance of parents or
@@ -80,13 +86,29 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english36-01.mp4 ../courtlens-30s-english36-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
-### Unresolved (pending the render)
-- Listening will be ASR-only.
-- **Scope:** cinemas only (not TV or OTT); "S" films, old "UA" (12) certificates, how penalties are levied and the
-  Jan Vishwas revision clause are in the notes only.
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.0 LUFS, true peak −2.5 dBFS; music bed present from frame 0 and in the narration gaps; 8/8 lines at +3 ms; CTA
+  26.95–29.90 s.
+- ASR WER 0.013 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Hook y 329–506 (intended); regular captions y 305–448, with no ink at y 452–470 in any frame; y<280 clear (darkest
+  180).
+- Frame 0 vs thumbnail mean abs diff 1.65/255; the thumbnail was re-exported before the checkpoint, byte-identical to B.
+- Render: 900/900 frames in one pass (106.5 s). Frame review found no defect needing a re-render; the brief breath cuts
+  at 6.3, ~8.0, ~16.0 and 22.5–22.9 s are recorded in QA.md.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Scope:** cinemas only (not TV or OTT). "S" films, old "UA" (12) certificates, how penalties are levied and the Jan
+  Vishwas revision clause (marked "not fully verified") are in the notes only.
+- **Not checked:** egazette (Act 12 of 2023) failed TLS verification and India Code timed out; the text is from the MIB
+  consolidated PDF (read from page images).
+- **Hook size:** the large hook is kept, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
 
 ### Next
-- Full render, QA, delivery commit and push.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build36/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-11 (english-35, batch 35): "Is a refund enough?": product liability for harm from a defective product
 
