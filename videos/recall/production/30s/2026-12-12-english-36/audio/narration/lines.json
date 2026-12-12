@@ -1,0 +1,71 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why is this pipe bent?",
+      "file": "l01.wav",
+      "duration": 1.185,
+      "sr": 24000,
+      "words_per_s": 4.22
+    },
+    {
+      "id": "l02",
+      "text": "Your sink drains to the sewer, but it doesn't stink. The secret is this bend.",
+      "file": "l02.wav",
+      "duration": 4.317,
+      "sr": 24000,
+      "words_per_s": 3.47
+    },
+    {
+      "id": "l03",
+      "text": "Pour water in, and it pushes the old water out.",
+      "file": "l03.wav",
+      "duration": 2.756,
+      "sr": 24000,
+      "words_per_s": 3.63
+    },
+    {
+      "id": "l04",
+      "text": "When it stops, the dip stays full.",
+      "file": "l04.wav",
+      "duration": 1.647,
+      "sr": 24000,
+      "words_per_s": 4.25
+    },
+    {
+      "id": "l05",
+      "text": "Sewer gas comes up the drain, but it can't get past the water.",
+      "file": "l05.wav",
+      "duration": 3.285,
+      "sr": 24000,
+      "words_per_s": 3.96
+    },
+    {
+      "id": "l06",
+      "text": "So the water is the seal. No valve, no moving parts.",
+      "file": "l06.wav",
+      "duration": 3.141,
+      "sr": 24000,
+      "words_per_s": 3.5
+    },
+    {
+      "id": "l07",
+      "text": "Leave it unused, and it can dry out and let the smell in. Run the tap to refill it.",
+      "file": "l07.wav",
+      "duration": 4.948,
+      "sr": 24000,
+      "words_per_s": 3.84
+    },
+    {
+      "id": "l08",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l08.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}
