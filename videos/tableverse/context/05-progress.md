@@ -662,10 +662,53 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   totals 8 / 20 / 40, 4 coins per fan and the card rows checked on contact sheet + 70 frames + stills. Machine-only
   listening; frame-based viewing; no OCR.
 
+## 2026-12-12 batch english-36 — "The Mirror Path" (delivered)
+Brief (verbatim), checks, topic decision, cover comparison, history table, script, sources:
+34-episode-the-mirror-path.md.
+- Checks: batch 35 complete on the remote (7d443c7 = local HEAD = origin after a fetch); no 2026-12-12-english-36 path on
+  the remote. Delivery history verified on the branch: 24 tracked episode MP4s (feedback-01, english13-01 …
+  english35-01) + the unrelated first test output/tableverse-30s.mp4.
+- Topic decision: proposal "five fireflies light two paper lanterns each" = 5 × 2 = 10 equal groups / counting in twos
+  (feedback-01's model; 2 × 5 = 10 was batch 30's key step; counting in twos with lanterns was batch 34; batch 26's
+  replaced proposal was ten lanterns regrouped into five pairs) → substantially different verified same-genre topic:
+  line symmetry — every lantern needs a mirror twin across the middle line, same height and same distance from the
+  line; folding on the line proves it (England NC Y2 statutory "line symmetry in a vertical line"; Y4 statutory lines of
+  symmetry + "complete a simple symmetric figure"; CCSS 4.G.A.3). 5 × 2 = 10 kept only as the payoff tally of the pairs.
+  Never taught before (searched "symmetr" / "mirror" in all context files and READMEs): first geometry episode, first
+  fold-based proof.
+- Cover: A (the lost moth with a tear on the dark path, "LOST IN / THE DARK!") vs B (the first fold with four crosses
+  and one tick, "DO THEY / MATCH?") on a 160 px grid with english-32…35 + measured on the final code (subject 9.2 % vs
+  19.8 %; ΔE76 45.4 vs 13.5; luma Δ 104 vs 10) → A only (B's marks are unreadable at 160 px and it needs the setup).
+- Creative: new cut-paper moth, five scarfed fireflies and paper lanterns (src/moth.mjs); the moonlit meadow page with a
+  red moon gate; a vertical-hinge folding flap (front in strips, back as one mirrored translucent image) as the proof.
+  Gags: the hurried toss, the zigzag and BONK, dizzy stars, four buzzing crosses and one tick, lilac's bow, the escort
+  up the mirror path, banner + fireworks. F-major score at 100 bpm (D-minor lost figure, palindromic mirror figure,
+  count bells). Desk lamp dropped (nothing lantern-like off the page). v06 rewritten before any picture ("The lanterns
+  don't match!" was untrue — lilac already matches → "Only one pair matches!"); all 16 clips matched their lines.
+- Fixes during the batch: firefly head colour; moth sad brows; path colour/width; flap-back strip seams (single affine
+  mirrored draw); fold-helper fireflies clipped by the page (drawn unclipped); tan band below the bookArt canvas in two
+  tilt shots (fy + 960/z must stay ≤ 1920); lantern-drop discontinuity at the count landings; mint vs fold 2 timing;
+  lilac's bow over tag 8; equal-distance arrows under the moth; lantern rings flashing all festival; the escort formation
+  covered the banner's "2" → gate ring below the banner, yellow loops round the moth, gate shot z 1.72–1.78.
+- Commands: see production/30s/2026-12-12-english-36/README.md (run_qa.sh, cut_check.py with cuts
+  54,144,198,252,360,486,594,684,756,810 and beat 18, asr_windows.py, stems_check.py). Render ≈ 65 s (4 workers).
+- Paths: production/30s/2026-12-12-english-36/ — tableverse-30s-english36-01.mp4 (sha256 a8bec522d20b81b471978e9712ec0f3e15e9fb60853c0e5a23192ec2b10eeb1f, 25 315 647 bytes) +
+  tableverse-30s-english36-01-thumbnail.png (= frame 0, candidate A; sha256 fd9ce045…6299); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p (BT.709 tags), AAC 48 kHz stereo, full decode of the final file 0
+  errors, −16.1 LUFS, −2.2 dBTP, LRA 2.5 LU; stems VO −17.3 / SFX −24.9 / music −28.3 LUFS, VO 14.7–24.0 dB above the
+  music in every clip; all 16 clips + whole-file ASR match the script word for word, except a hallucinated "Five, four."
+  in the 25.3–27.9 s music gap (VO stem digitally silent; nothing with VAD; stems alone give only p ≤ 0.17 non-speech
+  tokens — qa/asr_gap_check.txt); VO-stem onsets +0.007…+0.034 s after plan; no clip overlaps; VO stem silent in every
+  gap; captions x 195–805 / y 294–450; 9 hard cuts on the 18-frame grid (7.1–40.1×), f54 a continuous pull-back (0.8×);
+  thumbnail = decoded frame 0 (PSNR 38.9 dB); fold 1 = 4 crosses + 1 tick, fold 2 = 5 ticks, count tags 2–10, banner
+  clear of the fireflies — checked on contact sheet + 74 frames + stills. Machine-only listening; frame-based viewing;
+  no OCR.
+
 ## Unresolved / next
-- Await user review of english20-01 … english35-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–35 each repeated covered maths; replacements are documented in context/18–33. Any next brief must also differ
-  from batch 35's coin-value subject (three tiny dragons, glowstone vending machine, parade float, 4 × 2 / 4 × 5 /
+- Await user review of english20-01 … english36-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–36 each repeated covered maths; replacements are documented in context/18–34. Any next brief must also differ
+  from batch 36's line-symmetry fold subject (lost moth, five fireflies, paper lanterns, moon festival, mirror twins,
+  5 pairs = 10), batch 35's coin-value subject (three tiny dragons, glowstone vending machine, parade float, 4 × 2 / 4 × 5 /
   4 × 10), batch 34's jumps-vs-posts number line (fox, lantern bridge, night), batch 33's repeating-pattern /
   3-times-table kite-and-squirrel meadow subject and batch 32's fair-sharing / fractions-of-a-set croc subject (core
   question, setting, mechanism) and from earlier topics.
@@ -673,6 +716,8 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   equation text before the payoff.
 - "Uh-oh" transcribes as "Oh" in the english-34 full mix (clean in stems); if a human listen finds it unclear, re-time
   or re-voice v06 and remux (picture unaffected).
-- Start the next episode from english-35's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
+- Start the next episode from english-36's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
   a shot whose z crosses 1.06 must keep fx at 540, or the page clamp snaps the camera. Run QA cut_check with the actual
-  SHOTS list; every hard cut must be a multiple of the beat.
+  SHOTS list; every hard cut must be a multiple of the beat. bookArt is only 1920 tall: keep fy + 960/z ≤ 1920.
+- The whole-file ASR can hallucinate words over long music-only gaps (english-36: "Five, four." at 25 s); confirm with
+  the VO stem gap check + a VAD re-transcription of that excerpt before treating it as a mix problem.

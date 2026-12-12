@@ -1,0 +1,778 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1-hook",
+      "from": 0,
+      "to": 54,
+      "name": "Close: a little moth sits alone on a leaf in the dark night meadow, a tear on its cheek — \"LOST MOTH!\""
+    },
+    {
+      "id": "S2-wide",
+      "from": 54,
+      "to": 144,
+      "name": "Wide: the moon festival glows far up the dark path; five fireflies fly in, two unlit lanterns each"
+    },
+    {
+      "id": "S3-toss",
+      "from": 144,
+      "to": 198,
+      "name": "The fireflies toss their lanterns in a hurry: each lands on a stake and lights up — all over the place"
+    },
+    {
+      "id": "S4-wobble",
+      "from": 198,
+      "to": 252,
+      "name": "The moth follows the lights: zig, zag … BONK into a lantern on the path; it tumbles back to its leaf, dizzy"
+    },
+    {
+      "id": "S5-fold1",
+      "from": 252,
+      "to": 360,
+      "name": "Yellow draws the middle line; the page folds on it: only the lilac pair matches (4 crosses, 1 tick)"
+    },
+    {
+      "id": "S6-twin",
+      "from": 360,
+      "to": 486,
+      "name": "Close on the pink pair: the mirror twin spot — same height (dashed line), same distance from the line (equal arrows)"
+    },
+    {
+      "id": "S7-count",
+      "from": 486,
+      "to": 594,
+      "name": "Each firefly moves its stray lantern to the mirror spot: 2, 4, 6, 8, 10"
+    },
+    {
+      "id": "S8-fold2",
+      "from": 594,
+      "to": 684,
+      "name": "Fold again: every lantern lands on its twin — five ticks; unfold"
+    },
+    {
+      "id": "S9-flight",
+      "from": 684,
+      "to": 756,
+      "name": "The moth flies straight up the mirror path, the fireflies escorting it in mirror pairs"
+    },
+    {
+      "id": "S10-festival",
+      "from": 756,
+      "to": 810,
+      "name": "Close: the moon gate — banner 5 × 2 = 10, fireworks, the moth dances with the fireflies"
+    },
+    {
+      "id": "S11-cta",
+      "from": 810,
+      "to": 900,
+      "name": "Page turns to the TableVerse card"
+    }
+  ],
+  "vo": {
+    "v01": 2,
+    "v02": 62,
+    "v03": 132,
+    "v04": 214,
+    "v05": 262,
+    "v06": 326,
+    "v07": 370,
+    "v08": 424,
+    "c2": 504,
+    "c4": 522,
+    "c6": 540,
+    "c8": 558,
+    "c10": 576,
+    "v09": 612,
+    "v10": 686,
+    "v11": 838
+  },
+  "vo_clip": {},
+  "captions": [
+    [
+      [
+        "5 fireflies bring",
+        "2 lanterns each."
+      ],
+      62,
+      128
+    ],
+    [
+      [
+        "Light a path to the",
+        "moon festival!"
+      ],
+      132,
+      196
+    ],
+    [
+      [
+        "Whoa! A wobbly path!"
+      ],
+      214,
+      256
+    ],
+    [
+      [
+        "Fold the page on",
+        "the middle line."
+      ],
+      262,
+      322
+    ],
+    [
+      [
+        "Only 1 pair matches!"
+      ],
+      326,
+      364
+    ],
+    [
+      [
+        "Each lantern needs",
+        "a mirror twin:"
+      ],
+      370,
+      422
+    ],
+    [
+      [
+        "Same height, same",
+        "distance from the line."
+      ],
+      424,
+      496
+    ],
+    [
+      [
+        "2"
+      ],
+      504,
+      522
+    ],
+    [
+      [
+        "2, 4"
+      ],
+      522,
+      540
+    ],
+    [
+      [
+        "2, 4, 6"
+      ],
+      540,
+      558
+    ],
+    [
+      [
+        "2, 4, 6, 8"
+      ],
+      558,
+      576
+    ],
+    [
+      [
+        "2, 4, 6, 8, 10!"
+      ],
+      576,
+      606
+    ],
+    [
+      [
+        "Fold again.",
+        ""
+      ],
+      612,
+      634
+    ],
+    [
+      [
+        "Fold again.",
+        "A perfect match!"
+      ],
+      634,
+      678
+    ],
+    [
+      [
+        "5 pairs, 10 lanterns:",
+        "a mirror path!"
+      ],
+      686,
+      766
+    ],
+    [
+      [
+        "Play and learn tables",
+        "with TableVerse."
+      ],
+      838,
+      900
+    ]
+  ],
+  "sfx": [
+    [
+      "crickets",
+      0,
+      {
+        "dur": 806
+      }
+    ],
+    [
+      "sniff",
+      10,
+      {}
+    ],
+    [
+      "sniff",
+      32,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "flap",
+      26,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "whoosh",
+      54,
+      {}
+    ],
+    [
+      "flutter",
+      44,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "flutter",
+      49,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "flutter",
+      54,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "flutter",
+      59,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "flutter",
+      64,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "blip",
+      100,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "blip",
+      108,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "blip",
+      116,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "blip",
+      124,
+      {
+        "pitch": 1.2000000000000002
+      }
+    ],
+    [
+      "blip",
+      132,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "glint",
+      142,
+      {}
+    ],
+    [
+      "whoosh",
+      150,
+      {
+        "short": true
+      }
+    ],
+    [
+      "thunk",
+      162,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "glow",
+      163,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "whoosh",
+      158,
+      {
+        "short": true
+      }
+    ],
+    [
+      "thunk",
+      170,
+      {
+        "pitch": 1.06
+      }
+    ],
+    [
+      "glow",
+      171,
+      {
+        "pitch": 0.98
+      }
+    ],
+    [
+      "whoosh",
+      166,
+      {
+        "short": true
+      }
+    ],
+    [
+      "thunk",
+      178,
+      {
+        "pitch": 1.12
+      }
+    ],
+    [
+      "glow",
+      179,
+      {
+        "pitch": 1.06
+      }
+    ],
+    [
+      "whoosh",
+      174,
+      {
+        "short": true
+      }
+    ],
+    [
+      "thunk",
+      186,
+      {
+        "pitch": 1.18
+      }
+    ],
+    [
+      "glow",
+      187,
+      {
+        "pitch": 1.1400000000000001
+      }
+    ],
+    [
+      "whoosh",
+      182,
+      {
+        "short": true
+      }
+    ],
+    [
+      "thunk",
+      194,
+      {
+        "pitch": 1.24
+      }
+    ],
+    [
+      "glow",
+      195,
+      {
+        "pitch": 1.22
+      }
+    ],
+    [
+      "flutter",
+      200,
+      {
+        "dur": 36
+      }
+    ],
+    [
+      "wobble",
+      204,
+      {
+        "dur": 32
+      }
+    ],
+    [
+      "bonk",
+      236,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "swing",
+      238,
+      {}
+    ],
+    [
+      "slidedown",
+      238,
+      {}
+    ],
+    [
+      "thud",
+      258,
+      {}
+    ],
+    [
+      "score",
+      284,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "page",
+      304,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "nope",
+      324,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "nope",
+      327,
+      {
+        "pitch": 0.95
+      }
+    ],
+    [
+      "nope",
+      330,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "ding",
+      333,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "nope",
+      336,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "page",
+      344,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      382,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "glint",
+      400,
+      {}
+    ],
+    [
+      "score",
+      428,
+      {
+        "dur": 14
+      }
+    ],
+    [
+      "tick",
+      452,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "tick",
+      461,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "sparkle",
+      476,
+      {}
+    ],
+    [
+      "pop",
+      486,
+      {
+        "pitch": 1.1,
+        "quiet": true
+      }
+    ],
+    [
+      "thunk",
+      504,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      505,
+      {
+        "step": 0
+      }
+    ],
+    [
+      "pop",
+      504,
+      {
+        "pitch": 1.1500000000000001,
+        "quiet": true
+      }
+    ],
+    [
+      "thunk",
+      522,
+      {
+        "pitch": 1.05
+      }
+    ],
+    [
+      "chime",
+      523,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "pop",
+      522,
+      {
+        "pitch": 1.2000000000000002,
+        "quiet": true
+      }
+    ],
+    [
+      "thunk",
+      540,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "chime",
+      541,
+      {
+        "step": 2
+      }
+    ],
+    [
+      "chime",
+      559,
+      {
+        "step": 3
+      }
+    ],
+    [
+      "pop",
+      558,
+      {
+        "pitch": 1.3,
+        "quiet": true
+      }
+    ],
+    [
+      "thunk",
+      576,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "chime",
+      577,
+      {
+        "step": 4
+      }
+    ],
+    [
+      "page",
+      614,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "ding",
+      634,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "ding",
+      637,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "ding",
+      640,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "ding",
+      643,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "ding",
+      646,
+      {
+        "pitch": 1.4
+      }
+    ],
+    [
+      "page",
+      654,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "flutter",
+      688,
+      {
+        "dur": 64
+      }
+    ],
+    [
+      "rise",
+      692,
+      {
+        "dur": 58
+      }
+    ],
+    [
+      "jackpot",
+      748,
+      {}
+    ],
+    [
+      "sparkle",
+      752,
+      {}
+    ],
+    [
+      "firework",
+      766,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "firework",
+      780,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "firework",
+      794,
+      {
+        "pitch": 0.85
+      }
+    ],
+    [
+      "confetti",
+      768,
+      {
+        "dur": 40
+      }
+    ],
+    [
+      "page",
+      810,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      822,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "sparkle",
+      826,
+      {}
+    ]
+  ],
+  "pause": [
+    0,
+    0
+  ]
+}

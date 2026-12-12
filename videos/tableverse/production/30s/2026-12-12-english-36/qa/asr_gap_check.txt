@@ -1,0 +1,19 @@
+Gap check 25.28-27.93 s (no narration; VO stem digitally silent there, see vo_stem_gaps.txt).
+The whole-file transcript (asr_words.txt) lists 'Five, four.' at 25.12-25.94 s. Re-transcribed locally (faster-whisper base.en, int8)
+on excerpts cut from the final MP4 and the stems as mixed; cond/nocond = condition_on_previous_text; VAD = Silero VAD filter on:
+music stem 24.5-27.9 s cond -> You@0.00(p0.03)
+music stem 24.5-27.9 s nocond -> You@0.00(p0.03)
+music stem 24.5-27.9 s VAD -> (nothing)
+sfx stem 24.5-27.9 s cond -> You@0.00(p0.01)
+sfx stem 24.5-27.9 s nocond -> And...@0.00(p0.01) I'm@1.20(p0.16) so@1.92(p0.03) glad@3.38(p0.09) you@3.38(p0.17) did.@3.38(p0.04)
+sfx stem 24.5-27.9 s VAD -> (nothing)
+final MP4 24.5-27.9 s cond -> A@0.00(p0.51) mirror@0.14(p0.29) part.@0.30(p0.18)
+final MP4 24.5-27.9 s nocond -> A@0.00(p0.51) mirror@0.14(p0.29) part.@0.30(p0.18)
+final MP4 24.5-27.9 s VAD ->  A mirror part.
+final MP4 25.3-27.9 s cond -> Bye!@0.00(p0.31)
+final MP4 25.3-27.9 s nocond -> Bye!@0.00(p0.31)
+final MP4 25.3-27.9 s VAD -> (nothing)
+Verdict: no speech in the gap. Music and SFX alone give only low-confidence non-speech hallucinations without VAD ('You', p<=0.03; one
+run on the SFX stem: 'And... I'm so glad you did.', every word p<=0.17, from Whisper's random temperature fallback) and nothing with VAD;
+the final mix gives the real end of v10 ('a mirror pa[th]') and then nothing; the gap alone gives nothing with VAD.
+'Five, four.' is a decoder hallucination of the long-context pass over the festival music + fireworks.

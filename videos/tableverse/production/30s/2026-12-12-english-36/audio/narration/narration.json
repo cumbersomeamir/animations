@@ -1,0 +1,88 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "This little moth is lost in the dark!",
+      "seconds": 1.851,
+      "frames": 55.5
+    },
+    "v02": {
+      "text": "Five fireflies bring two lanterns each.",
+      "seconds": 2.134,
+      "frames": 64.0
+    },
+    "v03": {
+      "text": "Light a path to the moon festival!",
+      "seconds": 1.603,
+      "frames": 48.1
+    },
+    "v04": {
+      "text": "Whoa! A wobbly path!",
+      "seconds": 1.142,
+      "frames": 34.3
+    },
+    "v05": {
+      "text": "Fold the page on the middle line.",
+      "seconds": 1.569,
+      "frames": 47.1
+    },
+    "v06": {
+      "text": "Only one pair matches!",
+      "seconds": 1.244,
+      "frames": 37.3
+    },
+    "v07": {
+      "text": "Each lantern needs a mirror twin:",
+      "seconds": 1.674,
+      "frames": 50.2
+    },
+    "v08": {
+      "text": "same height, same distance from the line.",
+      "seconds": 2.208,
+      "frames": 66.2
+    },
+    "c2": {
+      "text": "Two!",
+      "seconds": 0.466,
+      "frames": 14.0
+    },
+    "c4": {
+      "text": "Four!",
+      "seconds": 0.493,
+      "frames": 14.8
+    },
+    "c6": {
+      "text": "Six!",
+      "seconds": 0.524,
+      "frames": 15.7
+    },
+    "c8": {
+      "text": "Eight!",
+      "seconds": 0.47,
+      "frames": 14.1
+    },
+    "c10": {
+      "text": "Ten!",
+      "seconds": 0.474,
+      "frames": 14.2
+    },
+    "v09": {
+      "text": "Fold again. A perfect match!",
+      "seconds": 1.69,
+      "frames": 50.7
+    },
+    "v10": {
+      "text": "Five pairs, ten lanterns: a mirror path!",
+      "seconds": 2.417,
+      "frames": 72.5
+    },
+    "v11": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}
