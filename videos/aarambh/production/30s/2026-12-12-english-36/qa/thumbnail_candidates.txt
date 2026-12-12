@@ -1,0 +1,22 @@
+Frame-0 / thumbnail candidates, english-36 #01 (László Bíró and the rotating ball that made his pen practical). Both rendered by
+`node src/render.mjs --candidates` (build/cand, not committed); compared at phone-grid size (160 px wide) beside the last four episodes' covers:
+qa/thumbnail_phone_grid.png (grid36.py in the session scratchpad).
+
+A — "WHY A / BALL?": a lit, macro ballpoint tip (original illustration: brass cone, steel ball, dark barrel) on a diagonal, its ball writing a
+    looping blue line on a cream paper strip; his c. 1950s portrait as a small taped print at the upper left.
+B — "THE BALL / THAT WRITES": his own 1938 Fig. 2 (GB 498,997, the ball in the point) as the hero print, the ball tinted gold and lit; the same
+    small portrait at the upper left.
+Both truthful: his 1938 patent describes "a rotatably mounted small ball" in the point of a pen; A asks the question the video answers
+(10.6-22 s: the ball turns, carries thick ink onto the paper, and seals the ink in), B states it.
+
+Measured at 160 px (subject-region luminance, x 20..140, y 60..200): A mean 139.4 sd 69.8; B mean 165.9 sd 79.5.
+
+Decision: A.
+- A has one bold focal point: a single lit object on a strong diagonal, with the glowing ball as the brightest spot in the frame.
+- B reads as a pale card at 160 px; the line drawing turns into thin grey hatching and the gold ball is small.
+- Spare large text: "WHY A / BALL?" (5 + 5 characters) is larger and shorter than B's second line "THAT WRITES" (11 characters); nothing in
+  the caption zone (y 300..460).
+- Distinct from the last four covers (portrait + map, Petri dish, paper bag, cocoon): a lit object on a diagonal with handwriting.
+The hook animates the same composition: the ball keeps writing on "write" and glows on "tiny ball", then the headline fades.
+Exported thumbnail = frame 0 = candidate A (the thumbnail render vs the candidate render: 0.75 / 255; the ball's seam lines were made lighter after
+the comparison, and grain differs).

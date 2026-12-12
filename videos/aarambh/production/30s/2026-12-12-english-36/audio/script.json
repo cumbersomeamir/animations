@@ -1,0 +1,57 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {
+  "bˈɪɹoʊ": "bˈiːɹˌoʊ"
+ },
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Why does your pen write with a tiny ball?",
+   "tts": "Why does your pen write with a tiny ball?"
+  },
+  {
+   "id": "S2",
+   "start": 2.7,
+   "text": "Journalist László Bíró saw newspaper ink dry fast, without smudging.",
+   "tts": "Journalist Lahslo Beero saw newspaper ink dry fast, without smudging."
+  },
+  {
+   "id": "S3",
+   "start": 7.8,
+   "text": "But it was too thick to flow through a fountain pen.",
+   "tts": "But it was too thick to flow through a fountain pen."
+  },
+  {
+   "id": "S4",
+   "start": 10.6,
+   "text": "His 1938 patent: a tiny ball, free to turn in the tip.",
+   "tts": "His nineteen thirty-eight patent: a tiny ball, free to turn in the tip."
+  },
+  {
+   "id": "S5",
+   "start": 15.15,
+   "text": "Rolling, it carries thick ink from inside onto the paper.",
+   "tts": "Rolling, it carries thick ink from inside onto the paper."
+  },
+  {
+   "id": "S6",
+   "start": 18.6,
+   "text": "Sealed behind the ball, the ink won't dry out.",
+   "tts": "Sealed behind the ball, the ink won't dry out."
+  },
+  {
+   "id": "S7",
+   "start": 22.3,
+   "text": "Lesson: if a better material won't fit, redesign the tool.",
+   "tts": "Lesson: if a better material won't fit, redesign the tool."
+  },
+  {
+   "id": "S8",
+   "start": 27.05,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

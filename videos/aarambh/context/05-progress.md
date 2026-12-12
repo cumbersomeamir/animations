@@ -308,3 +308,15 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; archival crops via `python -I tools/cutouts.py <download dir>`.
 - **Open:** a human listen.
 - **Read first next time:** 25 (incl. both addenda), then 11 and 49.
+
+## 2026-12-12: english-36 #01 (English; seventeenth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 35 was complete and pushed (`bd61d53`; record 49); no batch-36 folder existed; 57 GB free disk; the environment survived (CTA md5 unchanged).
+- **Topic check:** László Bíró (briefed) has no delivered episode (grep over the context: no Bíró, ballpoint, Birome or pen episode), so the topic was kept. Reasoning and claim map in 50.
+- **Accuracy decision:** the episode does not say he invented the ball point (Loud, 1888); it states what his 1938 patent describes.
+- **Thumbnail:** two frame-0 candidates (A a lit ballpoint tip writing "WHY A / BALL?", B his Fig. 2 with a gold ball "THE BALL / THAT WRITES") were compared at phone-grid size beside the last four episodes; A won and only A was exported (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`). The hook animates the same composition.
+- `videos/aarambh/production/30s/2026-12-12-english-36/aarambh-30s-english36-01.mp4` (sha256 `89d2f340834dde7919cdaca7f827f2914680294df9ad2faf83d5532ec5fcba7b`) and thumbnail = frame 0 (sha256 `257f04a039121bd1fc602b708f37646d43ca4042d983ba286044dc5165232fcd`).
+  - Story: the lit tip writes, WHY A BALL? → his patent's "Journalist,", a swipe test on newsprint (print crisp, wet pen ink smeared), DRIES FAST → a thick drop stuck on a nib, TOO THICK → GB 498,997: "Application Date: June 15, 1938.", his Fig. 2 ball turns → dive into a cut-away: the ball rolls thick ink onto the paper → sealed, air kept out, "will not become dry" → his 1945 Birome ad, "Seca en el acto", REDESIGN THE TOOL → Aarambh CTA.
+- **QA:** 30.000 s, 900/900 frames decoded, no decode errors, −15.0 LUFS / −1.9 dBTP, frame 0 = thumbnail (1.43/255); tiny.en and small.en word for word apart from his name's accents and the app name without a prompt; sync table: 25 events, cues 0.10–0.15 s before their words, transitions 0.30–0.40 s ahead of sentence onsets.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; archival crops via `python -I tools/cutouts.py <download dir>`.
+- **Open:** a human listen (his name's stress).
+- **Read first next time:** 25 (incl. both addenda), then 11 and 50.

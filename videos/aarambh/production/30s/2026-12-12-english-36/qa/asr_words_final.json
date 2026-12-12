@@ -1,0 +1,396 @@
+{
+ "model": "faster-whisper tiny.en int8",
+ "words": [
+  {
+   "w": "Why",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "does",
+   "start": 0.3,
+   "end": 0.44
+  },
+  {
+   "w": "your",
+   "start": 0.44,
+   "end": 0.64
+  },
+  {
+   "w": "pen",
+   "start": 0.64,
+   "end": 0.92
+  },
+  {
+   "w": "write",
+   "start": 0.92,
+   "end": 1.26
+  },
+  {
+   "w": "with",
+   "start": 1.26,
+   "end": 1.44
+  },
+  {
+   "w": "a",
+   "start": 1.44,
+   "end": 1.78
+  },
+  {
+   "w": "tiny",
+   "start": 1.78,
+   "end": 1.78
+  },
+  {
+   "w": "ball?",
+   "start": 1.78,
+   "end": 2.28
+  },
+  {
+   "w": "Journalist",
+   "start": 2.86,
+   "end": 3.38
+  },
+  {
+   "w": "Los",
+   "start": 3.38,
+   "end": 3.66
+  },
+  {
+   "w": "Lo",
+   "start": 3.66,
+   "end": 3.88
+  },
+  {
+   "w": "Biro",
+   "start": 3.88,
+   "end": 4.26
+  },
+  {
+   "w": "saw",
+   "start": 4.26,
+   "end": 4.48
+  },
+  {
+   "w": "newspaper",
+   "start": 4.48,
+   "end": 4.96
+  },
+  {
+   "w": "ink",
+   "start": 4.96,
+   "end": 5.38
+  },
+  {
+   "w": "dry",
+   "start": 5.38,
+   "end": 5.68
+  },
+  {
+   "w": "fast",
+   "start": 5.68,
+   "end": 6.22
+  },
+  {
+   "w": "without",
+   "start": 6.22,
+   "end": 6.8
+  },
+  {
+   "w": "smudging,",
+   "start": 6.8,
+   "end": 7.32
+  },
+  {
+   "w": "but",
+   "start": 7.76,
+   "end": 7.96
+  },
+  {
+   "w": "it",
+   "start": 7.96,
+   "end": 8.04
+  },
+  {
+   "w": "was",
+   "start": 8.04,
+   "end": 8.24
+  },
+  {
+   "w": "too",
+   "start": 8.24,
+   "end": 8.48
+  },
+  {
+   "w": "thick",
+   "start": 8.48,
+   "end": 8.68
+  },
+  {
+   "w": "to",
+   "start": 8.68,
+   "end": 8.88
+  },
+  {
+   "w": "flow",
+   "start": 8.88,
+   "end": 9.08
+  },
+  {
+   "w": "through",
+   "start": 9.08,
+   "end": 9.28
+  },
+  {
+   "w": "a",
+   "start": 9.28,
+   "end": 9.72
+  },
+  {
+   "w": "fountain",
+   "start": 9.72,
+   "end": 9.72
+  },
+  {
+   "w": "pen.",
+   "start": 9.72,
+   "end": 10.2
+  },
+  {
+   "w": "His",
+   "start": 10.7,
+   "end": 10.84
+  },
+  {
+   "w": "1938",
+   "start": 10.84,
+   "end": 11.62
+  },
+  {
+   "w": "patent,",
+   "start": 11.62,
+   "end": 12.24
+  },
+  {
+   "w": "a",
+   "start": 12.86,
+   "end": 12.86
+  },
+  {
+   "w": "tiny",
+   "start": 12.86,
+   "end": 13.12
+  },
+  {
+   "w": "ball",
+   "start": 13.12,
+   "end": 13.58
+  },
+  {
+   "w": "free",
+   "start": 13.58,
+   "end": 13.76
+  },
+  {
+   "w": "to",
+   "start": 13.76,
+   "end": 13.94
+  },
+  {
+   "w": "turn",
+   "start": 13.94,
+   "end": 14.08
+  },
+  {
+   "w": "in",
+   "start": 14.08,
+   "end": 14.28
+  },
+  {
+   "w": "the",
+   "start": 14.28,
+   "end": 14.4
+  },
+  {
+   "w": "tip.",
+   "start": 14.4,
+   "end": 14.8
+  },
+  {
+   "w": "Rolling,",
+   "start": 15.44,
+   "end": 15.58
+  },
+  {
+   "w": "it",
+   "start": 15.94,
+   "end": 16.02
+  },
+  {
+   "w": "carries",
+   "start": 16.02,
+   "end": 16.28
+  },
+  {
+   "w": "thick",
+   "start": 16.28,
+   "end": 16.62
+  },
+  {
+   "w": "ink",
+   "start": 16.62,
+   "end": 16.86
+  },
+  {
+   "w": "from",
+   "start": 16.86,
+   "end": 17.02
+  },
+  {
+   "w": "inside",
+   "start": 17.02,
+   "end": 17.4
+  },
+  {
+   "w": "onto",
+   "start": 17.4,
+   "end": 17.62
+  },
+  {
+   "w": "the",
+   "start": 17.62,
+   "end": 18.4
+  },
+  {
+   "w": "paper.",
+   "start": 18.4,
+   "end": 18.4
+  },
+  {
+   "w": "Sealed",
+   "start": 18.8,
+   "end": 18.98
+  },
+  {
+   "w": "behind",
+   "start": 18.98,
+   "end": 19.24
+  },
+  {
+   "w": "the",
+   "start": 19.24,
+   "end": 19.5
+  },
+  {
+   "w": "ball,",
+   "start": 19.5,
+   "end": 19.78
+  },
+  {
+   "w": "the",
+   "start": 20.04,
+   "end": 20.16
+  },
+  {
+   "w": "ink",
+   "start": 20.16,
+   "end": 20.34
+  },
+  {
+   "w": "won't",
+   "start": 20.34,
+   "end": 20.62
+  },
+  {
+   "w": "dry",
+   "start": 20.62,
+   "end": 20.84
+  },
+  {
+   "w": "out.",
+   "start": 20.84,
+   "end": 21.48
+  },
+  {
+   "w": "Lesson,",
+   "start": 22.48,
+   "end": 22.88
+  },
+  {
+   "w": "if",
+   "start": 22.98,
+   "end": 23.12
+  },
+  {
+   "w": "a",
+   "start": 23.12,
+   "end": 23.3
+  },
+  {
+   "w": "better",
+   "start": 23.3,
+   "end": 23.46
+  },
+  {
+   "w": "material",
+   "start": 23.46,
+   "end": 23.88
+  },
+  {
+   "w": "won't",
+   "start": 23.88,
+   "end": 24.28
+  },
+  {
+   "w": "fit,",
+   "start": 24.28,
+   "end": 24.6
+  },
+  {
+   "w": "redesign",
+   "start": 25.0,
+   "end": 25.2
+  },
+  {
+   "w": "the",
+   "start": 25.2,
+   "end": 25.52
+  },
+  {
+   "w": "tool.",
+   "start": 25.52,
+   "end": 26.02
+  },
+  {
+   "w": "Download",
+   "start": 26.02,
+   "end": 27.5
+  },
+  {
+   "w": "RM",
+   "start": 27.5,
+   "end": 28.02
+  },
+  {
+   "w": "to",
+   "start": 28.02,
+   "end": 28.48
+  },
+  {
+   "w": "support",
+   "start": 28.48,
+   "end": 28.88
+  },
+  {
+   "w": "livelihood",
+   "start": 28.88,
+   "end": 29.24
+  },
+  {
+   "w": "tools.",
+   "start": 29.24,
+   "end": 29.76
+  }
+ ],
+ "text": "Why does your pen write with a tiny ball? Journalist Los Lo Biro saw newspaper ink dry fast without smudging, but it was too thick to flow through a fountain pen. His 1938 patent, a tiny ball free to turn in the tip. Rolling, it carries thick ink from inside onto the paper. Sealed behind the ball, the ink won't dry out. Lesson, if a better material won't fit, redesign the tool. Download RM to support livelihood tools."
+}
