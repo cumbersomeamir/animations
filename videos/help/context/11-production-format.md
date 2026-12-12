@@ -484,3 +484,14 @@ icon should be taken from play store or app store"
 - Thin soft smoke disappears at 160 px; use a denser radial-gradient plume and check it in the phone grid before judging the candidate.
 - When a rule binds businesses, not households (the 2022 Rules regulate producers, recyclers, refurbishers and bulk consumers), phrase the payoff
   as advice and say so in QA.
+
+## Update 2026-12-12 (batch 36) — english-36 lessons
+- Topic gate: winter coats sorted by size/fit (record 12 coat exchange; english-09 shoes by size; english-24 winter layers) are covered — replace
+  coat / size / fit proposals. Newborn warmth in winter (WHO: delay the first bath ≥ 24 h, wipe dry, one or two layers more than adults + a cap,
+  skin-to-skin) now covered by english-36.
+- Canvas rotation: a prop whose head is at negative x points DOWN when rotated by a negative angle; to hold a baby upright, draw a dedicated upright
+  prop (face upright) instead of rotating the lying one. Check every untested composition at full size before the full render.
+- Items "dropped into a box" vanish behind the box front; let them land stacked on the open box so the payoff stays visible.
+- A round skin-tone head on a grey swaddle reads as a ball at 160 px; a light hood behind the head and lighter swaddle fix it.
+- Medical-adjacent topics: narrate the main WHO rule, keep exceptions (e.g. 6 h where 24 h is not possible) and "not medical advice" in QA and the
+  post copy.
