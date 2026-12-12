@@ -268,3 +268,16 @@
   camera's distance) fades it before the pill; check side figures at the payoff camera's push-in key, not only its first key; the
   per-line ASR window can clip a line's first words — read the full-mix pass too.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
+
+- 2026-12-12 English-36 IN PROGRESS (`production/30s/2026-12-12-english-36/`): topic "Dove Real Beauty Sketches — the two-drawing
+  mechanism". Repeat check: `git grep -i` for dove / real beauty / sketch / unilever / forensic over the whole workspace and the
+  context/11 rows 01–37 — no Dove or sketch episode (the nearest, #06 Hindi-04, is an honest product before/after with no beauty filter, a different mechanism) → keep
+  the brief's topic. Facts (sources saved in the scratchpad, quoted in context/52): Dove press release, PR Newswire, Englewood Cliffs
+  N.J., April 16, 2013 (Gil Zamora, FBI-trained forensic artist; seven women hidden behind a curtain described themselves; each had
+  earlier spent a short time with a stranger, who then described her; "Most of the sketches drafted from the stranger's point of view
+  showed a more beautiful, happier and frequently more accurate portrayal"); AFP via phys.org, May 20, 2013 (Unilever said the film had
+  "been seen more than 114 million times on YouTube and other video platforms", citing Unruly Media). Not used: later view counts, the
+  4% / 54% survey figures. Brand re-check 2026-12-12: app.werbens.com unchanged (appweb-dl-1212 = 1211, logo sha256 816c1761 identical).
+  Narration (8 lines, Kokoro af_bella 0.7 + am_puck 0.3, speed 0.98) generated and aligned (`src/words.json`, WORD_FIX /
+  WORD_TEXT_FIX in narration.js). Decision: camera grammar "the sketch studio" (two easels, a curtain, pencil portraits of one generic
+  illustrated woman — no Dove logo, no real person, no real sketches). Next: scene code, frame-0 A/B, render, QA, docs, commit.

@@ -1,0 +1,35 @@
+{
+  "rules": "caption + frame-0 headline x100-900 y230-1500; labels x100-900 y560-1500; nothing in y<300; one big label at a time; headline never with caption/label",
+  "caption": {
+    "minTop": 309,
+    "maxBottom": 429,
+    "minLeft": 130,
+    "maxRight": 870,
+    "maxLines": 2,
+    "pillTop": 293,
+    "pillBottom": 447,
+    "pillLeft": 100,
+    "pillRight": 900
+  },
+  "captionOutside": [],
+  "labels": {
+    "minLeft": 116,
+    "maxRight": 884,
+    "minTop": 562,
+    "maxBottom": 1457
+  },
+  "headline": {
+    "frames": 13,
+    "minLeft": 116,
+    "maxRight": 884,
+    "minTop": 330,
+    "maxBottom": 752
+  },
+  "headlineConflicts": [],
+  "labelInTop300": [],
+  "labelOutsideSafe": [],
+  "labelUnderCaption": [],
+  "labelOverlaps": [],
+  "multiBig": [],
+  "samples": 900
+}
