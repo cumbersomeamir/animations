@@ -1,0 +1,13 @@
+{
+  "name": "tensorblue-30s-english36-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Original Blue Receipt Theatre canvas renderer + toy3d depth module for Tensorblue 30s english-36 episode 01 (why an authenticator app makes the right sign-in code in airplane mode: RFC 6238 TOTP, same secret key + same 30-second time slot = same six digits; our own TOTP from RFC 4226/6238 with Node built-ins, checked against the RFC test values).",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.1.0"
+  }
+}

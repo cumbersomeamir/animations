@@ -1,0 +1,275 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "Airplane mode on."
+   ],
+   "t0": 0.04,
+   "tEnd": 1.05,
+   "frame": 19,
+   "box": {
+    "x0": 262,
+    "x1": 734,
+    "y0": 344,
+    "y1": 396,
+    "n": 7739
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Your code still works."
+   ],
+   "t0": 1.05,
+   "tEnd": 2.21,
+   "frame": 50,
+   "box": {
+    "x0": 221,
+    "x1": 775,
+    "y0": 349,
+    "y1": 390,
+    "n": 8736
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "How?"
+   ],
+   "t0": 2.21,
+   "tEnd": 2.84,
+   "frame": 81,
+   "box": {
+    "x0": 430,
+    "x1": 570,
+    "y0": 351,
+    "y1": 389,
+    "n": 2467
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "At setup, your phone",
+    "and the server save"
+   ],
+   "t0": 2.84,
+   "tEnd": 5,
+   "frame": 103,
+   "box": {
+    "x0": 228,
+    "x1": 770,
+    "y0": 313,
+    "y1": 415,
+    "n": 16840
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "the same secret key."
+   ],
+   "t0": 5,
+   "tEnd": 6.48,
+   "frame": 168,
+   "box": {
+    "x0": 231,
+    "x1": 764,
+    "y0": 345,
+    "y1": 394,
+    "n": 8514
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Every thirty seconds,"
+   ],
+   "t0": 6.48,
+   "tEnd": 7.91,
+   "frame": 212,
+   "box": {
+    "x0": 225,
+    "x1": 773,
+    "y0": 344,
+    "y1": 396,
+    "n": 8956
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "both mix that key",
+    "with the clock."
+   ],
+   "t0": 7.91,
+   "tEnd": 9.78,
+   "frame": 255,
+   "box": {
+    "x0": 279,
+    "x1": 722,
+    "y0": 312,
+    "y1": 417,
+    "n": 13471
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Same key, same slot,",
+    "same six digits."
+   ],
+   "t0": 9.78,
+   "tEnd": 12.21,
+   "frame": 312,
+   "box": {
+    "x0": 228,
+    "x1": 769,
+    "y0": 314,
+    "y1": 428,
+    "n": 15406
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "No signal needed."
+   ],
+   "t0": 12.21,
+   "tEnd": 13.62,
+   "frame": 384,
+   "box": {
+    "x0": 268,
+    "x1": 730,
+    "y0": 343,
+    "y1": 396,
+    "n": 8076
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test: two programs",
+    "that never talk,"
+   ],
+   "t0": 13.62,
+   "tEnd": 15.78,
+   "frame": 427,
+   "box": {
+    "x0": 201,
+    "x1": 798,
+    "y0": 313,
+    "y1": 425,
+    "n": 16053
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "same codes."
+   ],
+   "t0": 15.78,
+   "tEnd": 16.98,
+   "frame": 491,
+   "box": {
+    "x0": 336,
+    "x1": 661,
+    "y0": 351,
+    "y1": 389,
+    "n": 5269
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "And the standard’s test",
+    "values: 18 of 18."
+   ],
+   "t0": 16.98,
+   "tEnd": 20.25,
+   "frame": 527,
+   "box": {
+    "x0": 199,
+    "x1": 800,
+    "y0": 320,
+    "y1": 422,
+    "n": 16418
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building the check?"
+   ],
+   "t0": 20.25,
+   "tEnd": 21.34,
+   "frame": 625,
+   "box": {
+    "x0": 248,
+    "x1": 752,
+    "y0": 343,
+    "y1": 396,
+    "n": 8949
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Accept one slot back",
+    "for late codes,"
+   ],
+   "t0": 21.34,
+   "tEnd": 23.56,
+   "frame": 658,
+   "box": {
+    "x0": 227,
+    "x1": 773,
+    "y0": 315,
+    "y1": 427,
+    "n": 14873
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "but never the same",
+    "code twice."
+   ],
+   "t0": 23.56,
+   "tEnd": 26.95,
+   "frame": 725,
+   "box": {
+    "x0": 253,
+    "x1": 747,
+    "y0": 320,
+    "y1": 422,
+    "n": 12730
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

@@ -1,0 +1,64 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "at": 0.1,
+   "text": "Airplane mode on. Your code still works. How?",
+   "after": 0.25
+  },
+  {
+   "id": "L2",
+   "text": "At setup, your phone and the server save the same secret key.",
+   "after": 0.25
+  },
+  {
+   "id": "L3",
+   "text": "Every thirty seconds, both mix that key with the clock.",
+   "after": 0.25
+  },
+  {
+   "id": "L4",
+   "text": "Same key, same slot, same six digits. No signal needed.",
+   "after": 0.3
+  },
+  {
+   "id": "L5",
+   "text": "Our test: two programs that never talk, same codes. And the standard's test values: eighteen of eighteen.",
+   "after": 0.3
+  },
+  {
+   "id": "L6",
+   "text": "Building the check? Accept one slot back for late codes,",
+   "after": 0.15
+  },
+  {
+   "id": "L7",
+   "text": "but never the same code twice.",
+   "after": 0.3
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.",
+   "after": 0.0
+  }
+ ]
+}

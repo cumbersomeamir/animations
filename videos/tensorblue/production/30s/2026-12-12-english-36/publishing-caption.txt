@@ -1,0 +1,18 @@
+AIRPLANE MODE. CODE WORKS? Why an authenticator app makes the right sign-in code with no signal, and the two rules for checking it.
+
+Airplane mode on. Your code still works. How? At setup, your phone and the server save the same secret key. Every thirty seconds, both mix that key with the clock. Same key, same slot, same six digits. No signal needed.
+
+Our test: two programs that never talk, same codes. And the standard's test values: 18 of 18. Building the check? Accept one slot back for late codes, but never the same code twice.
+
+Our test: our own TOTP code, written from RFC 4226 and RFC 6238 with Node's built-in crypto. It matches all 10 RFC 4226 test values and all 18 RFC 6238 test values. Two separate programs with the same demo secret printed the same code at 11 of 11 clock readings, with no network. A server check at 09:01:10 accepted a code from one slot back once, then rejected it as already used.
+
+Note: the phone screen is our own illustration, not any app's real interface, and the secret is a demo secret, not a real account. We did not test a real phone or app. Services can use other step sizes and code lengths.
+
+Sources:
+- RFC 6238, TOTP: Time-Based One-Time Password Algorithm ("X represents the time step in seconds (default value X = 30 seconds)"; "TOTP = HOTP(K, T)"; "The prover and verifier MUST either share the same secret or the knowledge of a secret transformation to generate a shared secret."; "An OTP generated within the same time step will be the same."; "We RECOMMEND that at most one time step is allowed as the network delay."; "The verifier MUST NOT accept the second attempt of the OTP after the successful validation has been issued for the first OTP"): https://www.rfc-editor.org/rfc/rfc6238.txt
+- RFC 4226, HOTP: An HMAC-Based One-Time Password Algorithm ("Implementations MUST extract a 6-digit code at a minimum"): https://www.rfc-editor.org/rfc/rfc4226.txt
+- Google Account Help, Get verification codes with Google Authenticator ("You can still generate codes without an internet connection or mobile service."): https://support.google.com/accounts/answer/1066447?hl=en
+
+Follow Tensorblue for software explained simply.
+
+#AppDevelopment #Security #SoftwareExplained

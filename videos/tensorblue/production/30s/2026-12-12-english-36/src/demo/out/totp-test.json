@@ -1,0 +1,427 @@
+{
+ "node": "v22.23.5",
+ "openssl": "3.5.9",
+ "rfc4226": {
+  "secret_ascii": "12345678901234567890",
+  "matched": 10,
+  "of": 10,
+  "rows": [
+   {
+    "count": 0,
+    "want": "755224",
+    "got": "755224",
+    "hmac_match": true,
+    "match": true
+   },
+   {
+    "count": 1,
+    "want": "287082",
+    "got": "287082",
+    "hmac_match": true,
+    "match": true
+   },
+   {
+    "count": 2,
+    "want": "359152",
+    "got": "359152",
+    "hmac_match": true,
+    "match": true
+   },
+   {
+    "count": 3,
+    "want": "969429",
+    "got": "969429",
+    "hmac_match": true,
+    "match": true
+   },
+   {
+    "count": 4,
+    "want": "338314",
+    "got": "338314",
+    "hmac_match": true,
+    "match": true
+   },
+   {
+    "count": 5,
+    "want": "254676",
+    "got": "254676",
+    "hmac_match": true,
+    "match": true
+   },
+   {
+    "count": 6,
+    "want": "287922",
+    "got": "287922",
+    "hmac_match": true,
+    "match": true
+   },
+   {
+    "count": 7,
+    "want": "162583",
+    "got": "162583",
+    "hmac_match": true,
+    "match": true
+   },
+   {
+    "count": 8,
+    "want": "399871",
+    "got": "399871",
+    "hmac_match": true,
+    "match": true
+   },
+   {
+    "count": 9,
+    "want": "520489",
+    "got": "520489",
+    "hmac_match": true,
+    "match": true
+   }
+  ]
+ },
+ "rfc6238": {
+  "matched": 18,
+  "of": 18,
+  "rows": [
+   {
+    "time": 59,
+    "algo": "sha1",
+    "step_hex": "0000000000000001",
+    "want": "94287082",
+    "got": "94287082",
+    "match": true
+   },
+   {
+    "time": 59,
+    "algo": "sha256",
+    "step_hex": "0000000000000001",
+    "want": "46119246",
+    "got": "46119246",
+    "match": true
+   },
+   {
+    "time": 59,
+    "algo": "sha512",
+    "step_hex": "0000000000000001",
+    "want": "90693936",
+    "got": "90693936",
+    "match": true
+   },
+   {
+    "time": 1111111109,
+    "algo": "sha1",
+    "step_hex": "00000000023523EC",
+    "want": "07081804",
+    "got": "07081804",
+    "match": true
+   },
+   {
+    "time": 1111111109,
+    "algo": "sha256",
+    "step_hex": "00000000023523EC",
+    "want": "68084774",
+    "got": "68084774",
+    "match": true
+   },
+   {
+    "time": 1111111109,
+    "algo": "sha512",
+    "step_hex": "00000000023523EC",
+    "want": "25091201",
+    "got": "25091201",
+    "match": true
+   },
+   {
+    "time": 1111111111,
+    "algo": "sha1",
+    "step_hex": "00000000023523ED",
+    "want": "14050471",
+    "got": "14050471",
+    "match": true
+   },
+   {
+    "time": 1111111111,
+    "algo": "sha256",
+    "step_hex": "00000000023523ED",
+    "want": "67062674",
+    "got": "67062674",
+    "match": true
+   },
+   {
+    "time": 1111111111,
+    "algo": "sha512",
+    "step_hex": "00000000023523ED",
+    "want": "99943326",
+    "got": "99943326",
+    "match": true
+   },
+   {
+    "time": 1234567890,
+    "algo": "sha1",
+    "step_hex": "000000000273EF07",
+    "want": "89005924",
+    "got": "89005924",
+    "match": true
+   },
+   {
+    "time": 1234567890,
+    "algo": "sha256",
+    "step_hex": "000000000273EF07",
+    "want": "91819424",
+    "got": "91819424",
+    "match": true
+   },
+   {
+    "time": 1234567890,
+    "algo": "sha512",
+    "step_hex": "000000000273EF07",
+    "want": "93441116",
+    "got": "93441116",
+    "match": true
+   },
+   {
+    "time": 2000000000,
+    "algo": "sha1",
+    "step_hex": "0000000003F940AA",
+    "want": "69279037",
+    "got": "69279037",
+    "match": true
+   },
+   {
+    "time": 2000000000,
+    "algo": "sha256",
+    "step_hex": "0000000003F940AA",
+    "want": "90698825",
+    "got": "90698825",
+    "match": true
+   },
+   {
+    "time": 2000000000,
+    "algo": "sha512",
+    "step_hex": "0000000003F940AA",
+    "want": "38618901",
+    "got": "38618901",
+    "match": true
+   },
+   {
+    "time": 20000000000,
+    "algo": "sha1",
+    "step_hex": "0000000027BC86AA",
+    "want": "65353130",
+    "got": "65353130",
+    "match": true
+   },
+   {
+    "time": 20000000000,
+    "algo": "sha256",
+    "step_hex": "0000000027BC86AA",
+    "want": "77737706",
+    "got": "77737706",
+    "match": true
+   },
+   {
+    "time": 20000000000,
+    "algo": "sha512",
+    "step_hex": "0000000027BC86AA",
+    "want": "47863826",
+    "got": "47863826",
+    "match": true
+   }
+  ]
+ },
+ "demo": {
+  "note": "demo secret derived from a fixed phrase; not a real account",
+  "secret_base32": "W6JK2L4I4NHXE7TYIRMFLTOWURQI743X",
+  "step_seconds": 30,
+  "digits": 6,
+  "algo": "HMAC-SHA-1",
+  "clock_start_utc": "09:00:00",
+  "processes": [
+   "two separate processes"
+  ],
+  "slots": [
+   {
+    "step": 59902200,
+    "starts": "09:00:00",
+    "code": "129480",
+    "readings": [
+     "09:00:00",
+     "09:00:05",
+     "09:00:29"
+    ]
+   },
+   {
+    "step": 59902201,
+    "starts": "09:00:30",
+    "code": "884421",
+    "readings": [
+     "09:00:30",
+     "09:00:31",
+     "09:00:59"
+    ]
+   },
+   {
+    "step": 59902202,
+    "starts": "09:01:00",
+    "code": "180077",
+    "readings": [
+     "09:01:00",
+     "09:01:01",
+     "09:01:29"
+    ]
+   },
+   {
+    "step": 59902203,
+    "starts": "09:01:30",
+    "code": "281803",
+    "readings": [
+     "09:01:30",
+     "09:01:59"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "clock": "09:00:00",
+    "step": 59902200,
+    "phone": "129480",
+    "server": "129480",
+    "same": true
+   },
+   {
+    "clock": "09:00:05",
+    "step": 59902200,
+    "phone": "129480",
+    "server": "129480",
+    "same": true
+   },
+   {
+    "clock": "09:00:29",
+    "step": 59902200,
+    "phone": "129480",
+    "server": "129480",
+    "same": true
+   },
+   {
+    "clock": "09:00:30",
+    "step": 59902201,
+    "phone": "884421",
+    "server": "884421",
+    "same": true
+   },
+   {
+    "clock": "09:00:31",
+    "step": 59902201,
+    "phone": "884421",
+    "server": "884421",
+    "same": true
+   },
+   {
+    "clock": "09:00:59",
+    "step": 59902201,
+    "phone": "884421",
+    "server": "884421",
+    "same": true
+   },
+   {
+    "clock": "09:01:00",
+    "step": 59902202,
+    "phone": "180077",
+    "server": "180077",
+    "same": true
+   },
+   {
+    "clock": "09:01:01",
+    "step": 59902202,
+    "phone": "180077",
+    "server": "180077",
+    "same": true
+   },
+   {
+    "clock": "09:01:29",
+    "step": 59902202,
+    "phone": "180077",
+    "server": "180077",
+    "same": true
+   },
+   {
+    "clock": "09:01:30",
+    "step": 59902203,
+    "phone": "281803",
+    "server": "281803",
+    "same": true
+   },
+   {
+    "clock": "09:01:59",
+    "step": 59902203,
+    "phone": "281803",
+    "server": "281803",
+    "same": true
+   }
+  ],
+  "all_same": true
+ },
+ "server_check": {
+  "server_clock": "09:01:10",
+  "window": "current step and one step back",
+  "checks": [
+   {
+    "case": "code from this slot",
+    "typed_at": "09:01:10",
+    "code": "180077",
+    "ok": true,
+    "step": 59902202,
+    "delta": 0
+   },
+   {
+    "case": "the same code again",
+    "typed_at": "09:01:10",
+    "code": "180077",
+    "ok": false,
+    "reason": "already used",
+    "step": 59902202,
+    "delta": 0
+   },
+   {
+    "case": "code from one slot back (shown at 09:00:58, arrives 09:01:10)",
+    "typed_at": "09:00:58",
+    "code": "884421",
+    "ok": true,
+    "step": 59902201,
+    "delta": -1
+   },
+   {
+    "case": "that late code again",
+    "typed_at": "09:00:58",
+    "code": "884421",
+    "ok": false,
+    "reason": "already used",
+    "step": 59902201,
+    "delta": -1
+   },
+   {
+    "case": "code from two slots back (shown at 09:00:20)",
+    "typed_at": "09:00:20",
+    "code": "129480",
+    "ok": false,
+    "reason": "no match in window",
+    "delta": null
+   },
+   {
+    "case": "phone clock 2 minutes fast",
+    "typed_at": "09:03:10",
+    "code": "065456",
+    "ok": false,
+    "reason": "no match in window",
+    "delta": null
+   },
+   {
+    "case": "a different secret",
+    "typed_at": "09:01:10",
+    "code": "469675",
+    "ok": false,
+    "reason": "no match in window",
+    "delta": null
+   }
+  ]
+ }
+}

@@ -394,6 +394,18 @@ Practical system design · useful new GitHub tools · research explained through
     - **Push-ins: let the aim lead the dolly.** A straight eye-and-aim mix raised the back props into the headline box. Turning toward the subject first (aim at 1.7× the dolly's pace) pans them out sideways; the headline check went from 792 prop pixels to 0.
     - **Check the cover's lowest edge, not just its text.** The hook bubble's outline dipped to y 1565 while its text stayed above 1525. A 42 px lift fixed it, and the 160 px comparison was rerun because frame zero changed.
   - Notes: `49-production-30s-english35-01.md`.
+- **2026-12-12 brief (batch36) — english-36:**
+  - **Topic replaced** after the history check. The proposal (a video app switching to smaller chunks when bandwidth drops, on a buffer timeline) repeats english-19 ("blurry, not frozen": chunks in several qualities, the next chunk picked from the buffer level). english-26 had already declined "swaps quality midstream" as the same mechanism.
+  - **Replacement, same genre (something a well-known app does):** why an authenticator app makes the right sign-in code in airplane mode. Phone and server share a secret key; every 30 s both compute HOTP(key, time slot) (RFC 6238 TOTP). Payoff for builders (RFC 6238 §5.2): accept at most one slot back, never the same code twice. The brief's "one timeline" became one 3D timeline of four 30 s slots. No earlier round mentions TOTP, HOTP or authenticator codes.
+  - **Branding re-checked on tensorblue.com (12 Dec):** the homepage, all three stylesheets and the logo are byte-identical to the 11 Dec fetch.
+  - **Test (Node built-ins only, no new packages):** our own TOTP matches RFC 4226 10/10 and RFC 6238 18/18; two separate processes with the same demo secret print the same code at 11/11 readings with no network; a verifier at 09:01:10 accepts a code from one slot back once, then rejects it as already used.
+  - **Frame zero:** **AIRPLANE MODE. / CODE WORKS?** with one phone close-up: amber airplane pill, a big raised code 129 480 and a green ✓. Candidate A beat B (phone + server, both codes illegible at 160 px).
+  - **Practices added:**
+    - **Measure the exact case the payoff shows.** "Never the same code twice" is narrated over the late code being replayed, so the test gained that case ("that late code again" → already used) instead of relying on a different code's replay.
+    - **Transparent colours don't survive the shader.** `lit()` parses hex only, so an `rgba(0,0,0,0)` fill painted the airplane pill black. Glows are now raised duplicates with an edge, never transparent boxes.
+    - **`scale` doesn't scale depth.** A box scaled from 0 shows as a thin sliver. Enter thick objects by moving them (drop in) rather than scaling them.
+    - **Sweep the bottom edge too, for all vital colours.** `color-extent.mjs` now reports y as well as x for red, green and amber, over a time range; it caught a green LED at y 1637 during an entrance.
+  - Notes: `50-production-30s-english36-01.md`.
 
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/
