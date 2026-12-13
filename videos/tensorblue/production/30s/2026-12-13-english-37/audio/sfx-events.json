@@ -1,0 +1,312 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 0.069,
+   "type": "unpop"
+  },
+  {
+   "t": 0.894,
+   "type": "tick"
+  },
+  {
+   "t": 3.106,
+   "type": "tap"
+  },
+  {
+   "t": 3.366,
+   "type": "rewind"
+  },
+  {
+   "t": 3.546,
+   "type": "wipe"
+  },
+  {
+   "t": 3.953,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 4.433,
+   "type": "tick"
+  },
+  {
+   "t": 4.493,
+   "type": "hop",
+   "hi": false
+  },
+  {
+   "t": 4.703,
+   "type": "tick"
+  },
+  {
+   "t": 4.973,
+   "type": "tick"
+  },
+  {
+   "t": 5.033,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 5.243,
+   "type": "tick"
+  },
+  {
+   "t": 5.513,
+   "type": "tick"
+  },
+  {
+   "t": 5.573,
+   "type": "hop",
+   "hi": false
+  },
+  {
+   "t": 5.581,
+   "type": "confirm"
+  },
+  {
+   "t": 5.783,
+   "type": "tick"
+  },
+  {
+   "t": 6.053,
+   "type": "tick"
+  },
+  {
+   "t": 6.597,
+   "type": "hop"
+  },
+  {
+   "t": 7.117,
+   "type": "strike"
+  },
+  {
+   "t": 7.897,
+   "type": "fall",
+   "soft": true
+  },
+  {
+   "t": 8.147,
+   "type": "pop"
+  },
+  {
+   "t": 8.784,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 10.547,
+   "type": "blip"
+  },
+  {
+   "t": 11.341,
+   "type": "pop"
+  },
+  {
+   "t": 11.838,
+   "type": "hop"
+  },
+  {
+   "t": 12.948,
+   "type": "reject"
+  },
+  {
+   "t": 13.54,
+   "type": "stamp"
+  },
+  {
+   "t": 14.688,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 15.235,
+   "type": "hop"
+  },
+  {
+   "t": 15.685,
+   "type": "match"
+  },
+  {
+   "t": 15.98,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 16.23,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 16.41,
+   "type": "tick"
+  },
+  {
+   "t": 16.48,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 16.66,
+   "type": "tick"
+  },
+  {
+   "t": 16.91,
+   "type": "tick"
+  },
+  {
+   "t": 16.95,
+   "type": "chime"
+  },
+  {
+   "t": 17.246,
+   "type": "wipe"
+  },
+  {
+   "t": 17.376,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 18.246,
+   "type": "drop"
+  },
+  {
+   "t": 19.376,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 19.511,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 19.646,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 19.781,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 19.916,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 20.088,
+   "type": "pop"
+  },
+  {
+   "t": 20.438,
+   "type": "confirm"
+  },
+  {
+   "t": 21.097,
+   "type": "wipe"
+  },
+  {
+   "t": 21.367,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 21.517,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 23.709,
+   "type": "confirm"
+  },
+  {
+   "t": 24.786,
+   "type": "reject"
+  },
+  {
+   "t": 25.446,
+   "type": "fall",
+   "soft": true
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.175,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "wifi": 0.119,
+  "drops": 0.544,
+  "seventy": 0.944,
+  "no1": 2.356,
+  "restart": 2.544,
+  "how": 3.156,
+  "each": 3.786,
+  "chunk2": 3.993,
+  "up": 4.556,
+  "server2": 5.268,
+  "confirms": 5.631,
+  "chunk3": 6.647,
+  "breaks": 7.147,
+  "app3": 8.197,
+  "counted": 8.422,
+  "thirty3": 8.834,
+  "server3": 9.934,
+  "kept": 10.322,
+  "twenty3": 10.597,
+  "resume4": 11.491,
+  "from4": 11.888,
+  "count4": 12.413,
+  "rejected": 12.988,
+  "conflict": 13.6,
+  "asks": 14.748,
+  "server5": 15.185,
+  "then5": 15.848,
+  "sends": 16.06,
+  "twenty5": 16.473,
+  "test": 17.526,
+  "two": 18.026,
+  "twice": 18.913,
+  "not6": 19.276,
+  "thirty6": 19.488,
+  "file": 20.188,
+  "matches": 20.488,
+  "building": 21.337,
+  "resume7": 22.609,
+  "servers7": 23.284,
+  "offset": 23.759,
+  "not7": 24.334,
+  "counter": 24.846,
+  "follow": 27,
+  "tb": 27.275,
+  "scenes": [
+   0,
+   3.666,
+   6.516,
+   11.371,
+   14.411000000000001,
+   17.366,
+   21.217,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

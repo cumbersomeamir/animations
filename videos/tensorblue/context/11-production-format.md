@@ -406,6 +406,19 @@ Practical system design · useful new GitHub tools · research explained through
     - **`scale` doesn't scale depth.** A box scaled from 0 shows as a thin sliver. Enter thick objects by moving them (drop in) rather than scaling them.
     - **Sweep the bottom edge too, for all vital colours.** `color-extent.mjs` now reports y as well as x for red, green and amber, over a time range; it caught a green LED at y 1637 during an entrance.
   - Notes: `50-production-30s-english36-01.md`.
+- **2026-12-13 brief (batch37) — english-37:**
+  - **Topic kept** after the history check: how a large upload resumes after the connection drops by tracking confirmed chunks. No episode covers resumable uploads. english-29 (rsync: which blocks two versions share), english-21 (progress bar at 99 %) and english-27 (when to retry) are different mechanisms. Batch 36 had rejected "HTTP Range resume" as a download framed like rsync; this brief is the upload side, where the client's counter runs ahead of what the server confirmed.
+  - **Story:** each chunk is confirmed with its new offset (tus 204 + `Upload-Offset`); the link dies mid-chunk 8; the app counted 30 MB, the server kept 28; resuming from the app's count gets 409 Conflict; asking first (HEAD) returns 28 and the upload finishes. Payoff for builders (Google Drive docs: "Don't assume that the server received all bytes sent in the previous request"): resume from the server's offset, not your own counter.
+  - **Branding re-checked on tensorblue.com (13 Dec):** the homepage, all three stylesheets and the logo are byte-identical to the 12 Dec fetch.
+  - **Test (Node built-ins only, no new packages):** our own tus-core-style server and client on 127.0.0.1, 40,000,000 bytes in 10 chunks, the connection destroyed after 2,000,000 bytes of chunk 8. Result: 409 from the app's counter, HEAD → 28,000,000, SHA-256 match, 2,000,000 bytes sent twice (starting over would re-send 30,000,000). Our server keeps whole chunks only, a stated simplification (tus: a server SHOULD keep as much as it received).
+  - **Frame zero:** **WI-FI DIED AT 75% / NO RESTART** with one phone close-up: red "No Wi-Fi" pill, a big raised "30 MB" plate and chunk 8 cracked beside it. Candidate A beat B (the whole bench: small and busy at 160 px).
+  - **Practices added:**
+    - **Stage in depth, not width.** With a phone and a server side by side, the fit was width-limited and every prop was small. Put the second object behind and to the side, raise the camera, and fly things into the distance.
+    - **Never start a headline during a wipe.** Three headlines rose while the blue band crossed the headline zone; headlines now wait for `SHOTS[j] + 0.27`.
+    - **Enter cards by popping, not sliding from off-screen.** A card sliding in from x 1300 put green at x 1079; `color-extent.mjs` caught it.
+    - **Split one face, not two copies.** A broken cube reads as broken only if each half keeps its half of the same texture (half-outline `pts` with the full-width texture).
+    - **Run the heavy QA scripts one at a time** (they share one memory limit).
+  - Notes: `51-production-30s-english37-01.md`.
 
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/

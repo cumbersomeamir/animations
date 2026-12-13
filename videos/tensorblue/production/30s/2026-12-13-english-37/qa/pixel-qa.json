@@ -1,0 +1,289 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "Wi-Fi drops at 75%."
+   ],
+   "t0": 0.04,
+   "tEnd": 2.3,
+   "frame": 19,
+   "box": {
+    "x0": 242,
+    "x1": 754,
+    "y0": 344,
+    "y1": 396,
+    "n": 7897
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "No restart. How?"
+   ],
+   "t0": 2.3,
+   "tEnd": 3.73,
+   "frame": 87,
+   "box": {
+    "x0": 284,
+    "x1": 716,
+    "y0": 351,
+    "y1": 389,
+    "n": 6965
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Each chunk goes up,"
+   ],
+   "t0": 3.73,
+   "tEnd": 5,
+   "frame": 130,
+   "box": {
+    "x0": 232,
+    "x1": 766,
+    "y0": 345,
+    "y1": 395,
+    "n": 8755
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "and the server",
+    "confirms it."
+   ],
+   "t0": 5,
+   "tEnd": 6.58,
+   "frame": 168,
+   "box": {
+    "x0": 313,
+    "x1": 687,
+    "y0": 320,
+    "y1": 422,
+    "n": 10624
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Chunk 8 breaks."
+   ],
+   "t0": 6.58,
+   "tEnd": 7.99,
+   "frame": 215,
+   "box": {
+    "x0": 289,
+    "x1": 708,
+    "y0": 351,
+    "y1": 389,
+    "n": 6932
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The app counted",
+    "30 megabytes;"
+   ],
+   "t0": 7.99,
+   "tEnd": 9.74,
+   "frame": 258,
+   "box": {
+    "x0": 281,
+    "x1": 716,
+    "y0": 313,
+    "y1": 427,
+    "n": 14196
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "the server kept 28."
+   ],
+   "t0": 9.74,
+   "tEnd": 11.43,
+   "frame": 310,
+   "box": {
+    "x0": 254,
+    "x1": 741,
+    "y0": 345,
+    "y1": 394,
+    "n": 7792
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Resume from the",
+    "app’s count?"
+   ],
+   "t0": 11.43,
+   "tEnd": 12.93,
+   "frame": 361,
+   "box": {
+    "x0": 281,
+    "x1": 719,
+    "y0": 312,
+    "y1": 428,
+    "n": 12832
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Rejected: conflict."
+   ],
+   "t0": 12.93,
+   "tEnd": 14.47,
+   "frame": 406,
+   "box": {
+    "x0": 267,
+    "x1": 732,
+    "y0": 344,
+    "y1": 396,
+    "n": 8009
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "So it asks the server,"
+   ],
+   "t0": 14.47,
+   "tEnd": 15.79,
+   "frame": 452,
+   "box": {
+    "x0": 231,
+    "x1": 766,
+    "y0": 344,
+    "y1": 395,
+    "n": 8483
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "then sends from 28."
+   ],
+   "t0": 15.79,
+   "tEnd": 17.31,
+   "frame": 492,
+   "box": {
+    "x0": 239,
+    "x1": 757,
+    "y0": 349,
+    "y1": 390,
+    "n": 8397
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Our test: 2 megabytes",
+    "sent twice, not 30."
+   ],
+   "t0": 17.31,
+   "tEnd": 20.13,
+   "frame": 537,
+   "box": {
+    "x0": 213,
+    "x1": 786,
+    "y0": 314,
+    "y1": 426,
+    "n": 17043
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "File matches."
+   ],
+   "t0": 20.13,
+   "tEnd": 21.28,
+   "frame": 622,
+   "box": {
+    "x0": 330,
+    "x1": 669,
+    "y0": 349,
+    "y1": 390,
+    "n": 5655
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building uploads?"
+   ],
+   "t0": 21.28,
+   "tEnd": 22.55,
+   "frame": 656,
+   "box": {
+    "x0": 272,
+    "x1": 728,
+    "y0": 343,
+    "y1": 396,
+    "n": 8538
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Resume from the",
+    "server’s offset,"
+   ],
+   "t0": 22.55,
+   "tEnd": 24.27,
+   "frame": 694,
+   "box": {
+    "x0": 281,
+    "x1": 719,
+    "y0": 312,
+    "y1": 427,
+    "n": 13617
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "not your own counter."
+   ],
+   "t0": 24.27,
+   "tEnd": 26.95,
+   "frame": 746,
+   "box": {
+    "x0": 218,
+    "x1": 780,
+    "y0": 346,
+    "y1": 393,
+    "n": 8541
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

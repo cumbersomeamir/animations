@@ -1,0 +1,464 @@
+{
+ "model": "small.en",
+ "transcript": "Wi-Fi drops at 75 percent. No restart. How? Each chunk goes up, and the server confirms it. Chunk 8 breaks. The app counted 30 megabytes. The server kept 28. Resume from the app's count. Rejected. Conflict. So it asks the server, then sends from 28. Our test, 2 megabytes sent twice, not 30. File matches. Building uploads. Resume from the server's offset, not your own counter. Follow TensorBlue for software explained simply.",
+ "reference": "Wi-Fi drops at seventy-five percent. No restart. How? Each chunk goes up, and the server confirms it. Chunk eight breaks. The app counted thirty megabytes; the server kept twenty-eight. Resume from the app's count? Rejected: conflict. So it asks the server, then sends from twenty-eight. Our test: two megabytes sent twice, not thirty. File matches. Building uploads? Resume from the server's offset, not your own counter. Follow Tensorblue for software explained simply.",
+ "wer": 0.1316,
+ "matched_words": 64,
+ "scripted_words": 72,
+ "mean_abs_start_drift_s": 0.061,
+ "max_abs_start_drift_s": 0.66,
+ "low_confidence_words": [
+  {
+   "w": "percent.",
+   "t0": 1.5,
+   "t1": 1.94,
+   "p": 0.243
+  },
+  {
+   "w": "Follow",
+   "t0": 26.34,
+   "t1": 27.22,
+   "p": 0.313
+  }
+ ],
+ "words": [
+  {
+   "w": "Wi",
+   "t0": 0.0,
+   "t1": 0.3,
+   "p": 0.749
+  },
+  {
+   "w": "-Fi",
+   "t0": 0.3,
+   "t1": 0.52,
+   "p": 0.987
+  },
+  {
+   "w": "drops",
+   "t0": 0.52,
+   "t1": 0.8,
+   "p": 0.995
+  },
+  {
+   "w": "at",
+   "t0": 0.8,
+   "t1": 1.0,
+   "p": 0.987
+  },
+  {
+   "w": "75",
+   "t0": 1.0,
+   "t1": 1.5,
+   "p": 0.992
+  },
+  {
+   "w": "percent.",
+   "t0": 1.5,
+   "t1": 1.94,
+   "p": 0.243
+  },
+  {
+   "w": "No",
+   "t0": 2.46,
+   "t1": 2.56,
+   "p": 0.99
+  },
+  {
+   "w": "restart.",
+   "t0": 2.56,
+   "t1": 2.98,
+   "p": 0.99
+  },
+  {
+   "w": "How?",
+   "t0": 3.26,
+   "t1": 3.4,
+   "p": 0.986
+  },
+  {
+   "w": "Each",
+   "t0": 3.8,
+   "t1": 3.98,
+   "p": 0.992
+  },
+  {
+   "w": "chunk",
+   "t0": 3.98,
+   "t1": 4.24,
+   "p": 0.997
+  },
+  {
+   "w": "goes",
+   "t0": 4.24,
+   "t1": 4.48,
+   "p": 0.999
+  },
+  {
+   "w": "up,",
+   "t0": 4.48,
+   "t1": 4.78,
+   "p": 1.0
+  },
+  {
+   "w": "and",
+   "t0": 5.02,
+   "t1": 5.2,
+   "p": 0.995
+  },
+  {
+   "w": "the",
+   "t0": 5.2,
+   "t1": 5.32,
+   "p": 0.999
+  },
+  {
+   "w": "server",
+   "t0": 5.32,
+   "t1": 5.58,
+   "p": 0.998
+  },
+  {
+   "w": "confirms",
+   "t0": 5.58,
+   "t1": 6.06,
+   "p": 0.997
+  },
+  {
+   "w": "it.",
+   "t0": 6.06,
+   "t1": 6.4,
+   "p": 0.999
+  },
+  {
+   "w": "Chunk",
+   "t0": 6.82,
+   "t1": 6.9,
+   "p": 0.949
+  },
+  {
+   "w": "8",
+   "t0": 6.9,
+   "t1": 7.1,
+   "p": 0.764
+  },
+  {
+   "w": "breaks.",
+   "t0": 7.1,
+   "t1": 7.48,
+   "p": 0.951
+  },
+  {
+   "w": "The",
+   "t0": 8.12,
+   "t1": 8.22,
+   "p": 0.993
+  },
+  {
+   "w": "app",
+   "t0": 8.22,
+   "t1": 8.42,
+   "p": 0.987
+  },
+  {
+   "w": "counted",
+   "t0": 8.42,
+   "t1": 8.76,
+   "p": 0.996
+  },
+  {
+   "w": "30",
+   "t0": 8.76,
+   "t1": 9.16,
+   "p": 0.981
+  },
+  {
+   "w": "megabytes.",
+   "t0": 9.16,
+   "t1": 9.68,
+   "p": 0.927
+  },
+  {
+   "w": "The",
+   "t0": 9.92,
+   "t1": 9.94,
+   "p": 0.996
+  },
+  {
+   "w": "server",
+   "t0": 9.94,
+   "t1": 10.28,
+   "p": 0.999
+  },
+  {
+   "w": "kept",
+   "t0": 10.28,
+   "t1": 10.54,
+   "p": 0.996
+  },
+  {
+   "w": "28.",
+   "t0": 10.54,
+   "t1": 11.04,
+   "p": 0.996
+  },
+  {
+   "w": "Resume",
+   "t0": 11.56,
+   "t1": 11.84,
+   "p": 0.943
+  },
+  {
+   "w": "from",
+   "t0": 11.84,
+   "t1": 12.04,
+   "p": 0.997
+  },
+  {
+   "w": "the",
+   "t0": 12.04,
+   "t1": 12.16,
+   "p": 0.995
+  },
+  {
+   "w": "app's",
+   "t0": 12.16,
+   "t1": 12.46,
+   "p": 0.955
+  },
+  {
+   "w": "count.",
+   "t0": 12.46,
+   "t1": 12.72,
+   "p": 0.996
+  },
+  {
+   "w": "Rejected.",
+   "t0": 13.1,
+   "t1": 13.48,
+   "p": 0.969
+  },
+  {
+   "w": "Conflict.",
+   "t0": 13.78,
+   "t1": 14.1,
+   "p": 0.894
+  },
+  {
+   "w": "So",
+   "t0": 14.5,
+   "t1": 14.68,
+   "p": 0.996
+  },
+  {
+   "w": "it",
+   "t0": 14.68,
+   "t1": 14.78,
+   "p": 0.85
+  },
+  {
+   "w": "asks",
+   "t0": 14.78,
+   "t1": 15.02,
+   "p": 0.996
+  },
+  {
+   "w": "the",
+   "t0": 15.02,
+   "t1": 15.24,
+   "p": 0.997
+  },
+  {
+   "w": "server,",
+   "t0": 15.24,
+   "t1": 15.58,
+   "p": 0.999
+  },
+  {
+   "w": "then",
+   "t0": 15.78,
+   "t1": 16.04,
+   "p": 0.996
+  },
+  {
+   "w": "sends",
+   "t0": 16.04,
+   "t1": 16.3,
+   "p": 0.998
+  },
+  {
+   "w": "from",
+   "t0": 16.3,
+   "t1": 16.48,
+   "p": 0.998
+  },
+  {
+   "w": "28.",
+   "t0": 16.48,
+   "t1": 16.9,
+   "p": 0.998
+  },
+  {
+   "w": "Our",
+   "t0": 17.38,
+   "t1": 17.52,
+   "p": 0.903
+  },
+  {
+   "w": "test,",
+   "t0": 17.52,
+   "t1": 17.84,
+   "p": 0.991
+  },
+  {
+   "w": "2",
+   "t0": 18.1,
+   "t1": 18.26,
+   "p": 0.614
+  },
+  {
+   "w": "megabytes",
+   "t0": 18.26,
+   "t1": 18.74,
+   "p": 0.989
+  },
+  {
+   "w": "sent",
+   "t0": 18.74,
+   "t1": 18.92,
+   "p": 0.959
+  },
+  {
+   "w": "twice,",
+   "t0": 18.92,
+   "t1": 19.18,
+   "p": 0.999
+  },
+  {
+   "w": "not",
+   "t0": 19.34,
+   "t1": 19.44,
+   "p": 0.999
+  },
+  {
+   "w": "30.",
+   "t0": 19.44,
+   "t1": 19.82,
+   "p": 0.989
+  },
+  {
+   "w": "File",
+   "t0": 20.38,
+   "t1": 20.46,
+   "p": 0.988
+  },
+  {
+   "w": "matches.",
+   "t0": 20.46,
+   "t1": 20.86,
+   "p": 0.833
+  },
+  {
+   "w": "Building",
+   "t0": 21.38,
+   "t1": 21.62,
+   "p": 0.993
+  },
+  {
+   "w": "uploads.",
+   "t0": 21.62,
+   "t1": 22.44,
+   "p": 0.987
+  },
+  {
+   "w": "Resume",
+   "t0": 22.76,
+   "t1": 23.02,
+   "p": 0.995
+  },
+  {
+   "w": "from",
+   "t0": 23.02,
+   "t1": 23.2,
+   "p": 0.999
+  },
+  {
+   "w": "the",
+   "t0": 23.2,
+   "t1": 23.34,
+   "p": 0.998
+  },
+  {
+   "w": "server's",
+   "t0": 23.34,
+   "t1": 23.76,
+   "p": 0.989
+  },
+  {
+   "w": "offset,",
+   "t0": 23.76,
+   "t1": 24.22,
+   "p": 0.955
+  },
+  {
+   "w": "not",
+   "t0": 24.4,
+   "t1": 24.5,
+   "p": 0.998
+  },
+  {
+   "w": "your",
+   "t0": 24.5,
+   "t1": 24.64,
+   "p": 0.998
+  },
+  {
+   "w": "own",
+   "t0": 24.64,
+   "t1": 24.86,
+   "p": 0.999
+  },
+  {
+   "w": "counter.",
+   "t0": 24.86,
+   "t1": 25.22,
+   "p": 0.997
+  },
+  {
+   "w": "Follow",
+   "t0": 26.34,
+   "t1": 27.22,
+   "p": 0.313
+  },
+  {
+   "w": "TensorBlue",
+   "t0": 27.22,
+   "t1": 27.8,
+   "p": 0.852
+  },
+  {
+   "w": "for",
+   "t0": 27.8,
+   "t1": 28.02,
+   "p": 0.992
+  },
+  {
+   "w": "software",
+   "t0": 28.02,
+   "t1": 28.44,
+   "p": 0.972
+  },
+  {
+   "w": "explained",
+   "t0": 28.44,
+   "t1": 28.98,
+   "p": 0.998
+  },
+  {
+   "w": "simply.",
+   "t0": 28.98,
+   "t1": 29.42,
+   "p": 0.983
+  }
+ ]
+}

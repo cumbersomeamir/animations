@@ -1,0 +1,163 @@
+{
+ "what": "english-37 resumable upload test: our own tus-1.0.0-core-style server and client on 127.0.0.1, Node built-ins only",
+ "file": {
+  "bytes": 40000000,
+  "chunkBytes": 4000000,
+  "chunks": 10,
+  "sha256": "941f65b71ea9600de27052b1498338700fa23de1c7d38964644d030962521850",
+  "seedPhrase": "tensorblue english-37 demo upload file"
+ },
+ "serverRule": "a PATCH body is stored only when it arrives whole; 409 Conflict if Upload-Offset != current offset",
+ "receiptsBeforeDrop": [
+  {
+   "chunk": 1,
+   "status": 204,
+   "uploadOffset": 4000000
+  },
+  {
+   "chunk": 2,
+   "status": 204,
+   "uploadOffset": 8000000
+  },
+  {
+   "chunk": 3,
+   "status": 204,
+   "uploadOffset": 12000000
+  },
+  {
+   "chunk": 4,
+   "status": 204,
+   "uploadOffset": 16000000
+  },
+  {
+   "chunk": 5,
+   "status": 204,
+   "uploadOffset": 20000000
+  },
+  {
+   "chunk": 6,
+   "status": 204,
+   "uploadOffset": 24000000
+  },
+  {
+   "chunk": 7,
+   "status": 204,
+   "uploadOffset": 28000000
+  }
+ ],
+ "drop": {
+  "chunk": 8,
+  "clientWroteOfThisChunk": 2000000,
+  "appCounterBytes": 30000000,
+  "appCounterPercent": 75,
+  "serverConfirmedBytes": 28000000,
+  "serverConfirmedPercent": 70,
+  "serverKeptFromBrokenChunk": 0,
+  "note": "bytes that reached the server before the cut vary by run (1..2,000,000); none are kept"
+ },
+ "wrongResume": {
+  "uploadOffsetSent": 30000000,
+  "status": 409,
+  "serverOffsetAfter": 28000000,
+  "bodyBytesSentAndIgnored": 4000000
+ },
+ "rightResume": {
+  "headStatus": 200,
+  "headUploadOffset": 28000000,
+  "cacheControl": "no-store",
+  "patches": [
+   {
+    "chunk": 8,
+    "status": 204,
+    "uploadOffset": 32000000
+   },
+   {
+    "chunk": 9,
+    "status": 204,
+    "uploadOffset": 36000000
+   },
+   {
+    "chunk": 10,
+    "status": 204,
+    "uploadOffset": 40000000
+   }
+  ]
+ },
+ "result": {
+  "serverFileBytes": 40000000,
+  "serverFileSha256": "941f65b71ea9600de27052b1498338700fa23de1c7d38964644d030962521850",
+  "matchesOriginal": true,
+  "bytesWrittenRightWay": 42000000,
+  "bytesSentTwice": 2000000,
+  "restartFromZeroWouldResend": 30000000,
+  "restartFromZeroTotal": 70000000
+ },
+ "timeline": [
+  {
+   "step": "chunk 1",
+   "status": 204,
+   "uploadOffset": 4000000
+  },
+  {
+   "step": "chunk 2",
+   "status": 204,
+   "uploadOffset": 8000000
+  },
+  {
+   "step": "chunk 3",
+   "status": 204,
+   "uploadOffset": 12000000
+  },
+  {
+   "step": "chunk 4",
+   "status": 204,
+   "uploadOffset": 16000000
+  },
+  {
+   "step": "chunk 5",
+   "status": 204,
+   "uploadOffset": 20000000
+  },
+  {
+   "step": "chunk 6",
+   "status": 204,
+   "uploadOffset": 24000000
+  },
+  {
+   "step": "chunk 7",
+   "status": 204,
+   "uploadOffset": 28000000
+  },
+  {
+   "step": "chunk 8",
+   "status": "connection lost after the client wrote 2,000,000 of 4,000,000 bytes",
+   "serverKept": 0
+  },
+  {
+   "step": "resume from the app counter",
+   "uploadOffsetSent": 30000000,
+   "status": 409,
+   "serverOffsetAfter": 28000000
+  },
+  {
+   "step": "HEAD (ask the server)",
+   "status": 200,
+   "uploadOffset": 28000000
+  },
+  {
+   "step": "chunk 8",
+   "status": 204,
+   "uploadOffset": 32000000
+  },
+  {
+   "step": "chunk 9",
+   "status": 204,
+   "uploadOffset": 36000000
+  },
+  {
+   "step": "chunk 10",
+   "status": 204,
+   "uploadOffset": 40000000
+  }
+ ]
+}

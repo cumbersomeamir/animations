@@ -1,0 +1,19 @@
+WI-FI DIED AT 75%. NO RESTART. How a big upload picks up where it stopped, and the one rule for building it.
+
+Wi-Fi drops at 75%. No restart. How? Each chunk goes up, and the server confirms it. Chunk 8 breaks. The app counted 30 megabytes; the server kept 28. Resume from the app's count? Rejected: conflict. So it asks the server, then sends from 28.
+
+Our test: 2 megabytes sent twice, not 30. File matches. Building uploads? Resume from the server's offset, not your own counter.
+
+Our test: our own small upload server and client (tus 1.0.0 core style, Node built-ins, on one machine). A 40,000,000-byte file went up in 10 chunks of 4,000,000 bytes; each chunk was confirmed with its new offset. We cut the connection after 2,000,000 bytes of chunk 8: the app's own counter said 30,000,000 (75%), the server had kept 28,000,000. Resuming from 30,000,000 got 409 Conflict. Asking first (HEAD) returned 28,000,000; the last three chunks went up and the server's copy matched the original's SHA-256. Bytes sent twice: 2,000,000. Starting over would have re-sent the 30,000,000 already sent.
+
+Note: the phone screen is our own illustration, not any app's real interface. We did not test a real app, phone or Wi-Fi; our server keeps only whole chunks (a simplification: tus servers should keep as much as they receive), so a real server may report a different offset. The rule is the same: ask, then send from there.
+
+Sources:
+- tus resumable upload protocol 1.0.0 ("A `HEAD` request is used to determine the offset at which the upload should be continued."; "If the offsets do not match, the Server MUST respond with the `409 Conflict` status without modifying the upload resource."; "The Server MUST acknowledge successful `PATCH` requests with the `204 No Content` status."; "It MUST include the `Upload-Offset` header containing the new offset."): https://tus.io/protocols/resumable-upload
+- Google Drive API, Upload file data ("A resumable upload lets you resume an upload operation after a communication failure interrupts the flow of data."; "Use the `Range` header in the response to determine where to start the next chunk."; "Don't assume that the server received all bytes sent in the previous request."): https://developers.google.com/drive/api/guides/manage-uploads
+- Google Cloud Storage, Resumable uploads ("A resumable upload lets you resume data transfer operations to Cloud Storage after a communication failure has interrupted the flow of data."): https://cloud.google.com/storage/docs/resumable-uploads
+- Google Cloud Storage, Perform resumable uploads ("Ensure that that object data you're about to upload begins at the byte following the upper value in the `Range` header."): https://docs.cloud.google.com/storage/docs/performing-resumable-uploads
+
+Follow Tensorblue for software explained simply.
+
+#AppDevelopment #SystemDesign #SoftwareExplained

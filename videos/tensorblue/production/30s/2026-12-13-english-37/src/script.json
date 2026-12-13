@@ -1,0 +1,64 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "at": 0.1,
+   "text": "Wi-Fi drops at seventy-five percent. No restart. How?",
+   "after": 0.22
+  },
+  {
+   "id": "L2",
+   "text": "Each chunk goes up, and the server confirms it.",
+   "after": 0.22
+  },
+  {
+   "id": "L3",
+   "text": "Chunk eight breaks. The app counted thirty megabytes; the server kept twenty-eight.",
+   "after": 0.22
+  },
+  {
+   "id": "L4",
+   "text": "Resume from the app's count? Rejected: conflict.",
+   "after": 0.22
+  },
+  {
+   "id": "L5",
+   "text": "So it asks the server, then sends from twenty-eight.",
+   "after": 0.22
+  },
+  {
+   "id": "L6",
+   "text": "Our test: two megabytes sent twice, not thirty. File matches.",
+   "after": 0.22
+  },
+  {
+   "id": "L7",
+   "text": "Building uploads? Resume from the server's offset, not your own counter.",
+   "after": 0.22
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.",
+   "after": 0.0
+  }
+ ]
+}

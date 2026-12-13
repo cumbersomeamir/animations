@@ -1,0 +1,13 @@
+{
+  "name": "tensorblue-30s-english37-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Original Blue Receipt Theatre canvas renderer + toy3d depth module for Tensorblue 30s english-37 episode 01 (how a big upload resumes after the connection drops: the app asks the server for its confirmed offset instead of trusting its own counter; our own tus-1.0.0-core-style server and client with Node built-ins, 40,000,000 bytes in 10 chunks, link cut mid-chunk 8).",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.1.0"
+  }
+}
