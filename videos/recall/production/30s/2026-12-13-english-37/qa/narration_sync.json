@@ -1,0 +1,82 @@
+[
+ {
+  "id": "l01",
+  "planned_start": 0.05,
+  "measured_start": 0.05,
+  "error_ms": -0.1,
+  "corr": 0.854,
+  "end": 1.072,
+  "shot_at_start": "hook_giant",
+  "shot_at_end": "hook_giant"
+ },
+ {
+  "id": "l02",
+  "planned_start": 2.25,
+  "measured_start": 2.25,
+  "error_ms": 0.0,
+  "corr": 0.844,
+  "end": 6.044,
+  "shot_at_start": "cafe_react",
+  "shot_at_end": "cafe_react"
+ },
+ {
+  "id": "l03",
+  "planned_start": 6.35,
+  "measured_start": 6.35,
+  "error_ms": 0.0,
+  "corr": 0.836,
+  "end": 8.834,
+  "shot_at_start": "shaft_wide",
+  "shot_at_end": "shaft_wide"
+ },
+ {
+  "id": "l04",
+  "planned_start": 9.15,
+  "measured_start": 9.15,
+  "error_ms": 0.0,
+  "corr": 0.83,
+  "end": 12.515,
+  "shot_at_start": "shaft_sensor",
+  "shot_at_end": "shaft_sensor"
+ },
+ {
+  "id": "l05",
+  "planned_start": 12.85,
+  "measured_start": 12.85,
+  "error_ms": 0.0,
+  "corr": 0.842,
+  "end": 16.468,
+  "shot_at_start": "shaft_slow",
+  "shot_at_end": "shaft_slow"
+ },
+ {
+  "id": "l06",
+  "planned_start": 16.8,
+  "measured_start": 16.8,
+  "error_ms": -0.1,
+  "corr": 0.842,
+  "end": 19.895,
+  "shot_at_start": "shaft_level",
+  "shot_at_end": "shaft_level"
+ },
+ {
+  "id": "l07",
+  "planned_start": 20.3,
+  "measured_start": 20.3,
+  "error_ms": 0.0,
+  "corr": 0.847,
+  "end": 25.986,
+  "shot_at_start": "shaft_relevel",
+  "shot_at_end": "shaft_relevel"
+ },
+ {
+  "id": "l08",
+  "planned_start": 26.45,
+  "measured_start": 26.45,
+  "error_ms": 0.0,
+  "corr": 0.843,
+  "end": 29.733,
+  "shot_at_start": "cafe_cta",
+  "shot_at_end": "cafe_cta"
+ }
+]

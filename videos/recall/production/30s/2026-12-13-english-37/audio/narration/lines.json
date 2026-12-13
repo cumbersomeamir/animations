@@ -1,0 +1,71 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "How does it know it's here?",
+      "file": "l01.wav",
+      "duration": 1.022,
+      "sr": 24000,
+      "words_per_s": 5.87
+    },
+    {
+      "id": "l02",
+      "text": "The doors open, and the floors line up. The secret is in the shaft.",
+      "file": "l02.wav",
+      "duration": 3.794,
+      "sr": 24000,
+      "words_per_s": 3.69
+    },
+    {
+      "id": "l03",
+      "text": "Each floor has a metal strip fixed in the shaft.",
+      "file": "l03.wav",
+      "duration": 2.484,
+      "sr": 24000,
+      "words_per_s": 4.03
+    },
+    {
+      "id": "l04",
+      "text": "On the car, a sensor shines two beams, one above the other.",
+      "file": "l04.wav",
+      "duration": 3.365,
+      "sr": 24000,
+      "words_per_s": 3.57
+    },
+    {
+      "id": "l05",
+      "text": "Near the floor, the car slows, and the strip cuts the top beam.",
+      "file": "l05.wav",
+      "duration": 3.618,
+      "sr": 24000,
+      "words_per_s": 3.59
+    },
+    {
+      "id": "l06",
+      "text": "When both beams are cut, the car is level, so it stops.",
+      "file": "l06.wav",
+      "duration": 3.095,
+      "sr": 24000,
+      "words_per_s": 3.88
+    },
+    {
+      "id": "l07",
+      "text": "If people step in, the car sinks a little. Only the top beam stays cut, so it nudges back up.",
+      "file": "l07.wav",
+      "duration": 5.686,
+      "sr": 24000,
+      "words_per_s": 3.52
+    },
+    {
+      "id": "l08",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l08.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}

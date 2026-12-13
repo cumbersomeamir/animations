@@ -1,0 +1,477 @@
+{
+  "file": "production/30s/2026-12-13-english-37/recall-30s-english37-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "2401380"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "193296"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 9764544,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 1.9,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8416422605514526,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "How does it know it's here? The doors open and the floors line up. The secret is in the shaft. Each floor has a metal strip fixed in the shaft. On the car, a sensor shines two beams, one above the other. Near the floor, the car slows. And the strip cuts the top beam. When both beams are cut, the car is level so it stops. If people step in, the car sinks a little. Only the top beam stays cut so it nudges back up. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "How",
+        "t": 0.0
+      },
+      {
+        "w": "does",
+        "t": 0.16
+      },
+      {
+        "w": "it",
+        "t": 0.28
+      },
+      {
+        "w": "know",
+        "t": 0.36
+      },
+      {
+        "w": "it's",
+        "t": 0.5
+      },
+      {
+        "w": "here?",
+        "t": 0.72
+      },
+      {
+        "w": "The",
+        "t": 2.24
+      },
+      {
+        "w": "doors",
+        "t": 2.3
+      },
+      {
+        "w": "open",
+        "t": 2.48
+      },
+      {
+        "w": "and",
+        "t": 2.88
+      },
+      {
+        "w": "the",
+        "t": 3.18
+      },
+      {
+        "w": "floors",
+        "t": 3.28
+      },
+      {
+        "w": "line",
+        "t": 3.56
+      },
+      {
+        "w": "up.",
+        "t": 3.92
+      },
+      {
+        "w": "The",
+        "t": 4.66
+      },
+      {
+        "w": "secret",
+        "t": 4.72
+      },
+      {
+        "w": "is",
+        "t": 5.02
+      },
+      {
+        "w": "in",
+        "t": 5.26
+      },
+      {
+        "w": "the",
+        "t": 5.38
+      },
+      {
+        "w": "shaft.",
+        "t": 5.48
+      },
+      {
+        "w": "Each",
+        "t": 6.36
+      },
+      {
+        "w": "floor",
+        "t": 6.44
+      },
+      {
+        "w": "has",
+        "t": 6.76
+      },
+      {
+        "w": "a",
+        "t": 7.02
+      },
+      {
+        "w": "metal",
+        "t": 7.14
+      },
+      {
+        "w": "strip",
+        "t": 7.36
+      },
+      {
+        "w": "fixed",
+        "t": 7.66
+      },
+      {
+        "w": "in",
+        "t": 7.96
+      },
+      {
+        "w": "the",
+        "t": 8.2
+      },
+      {
+        "w": "shaft.",
+        "t": 8.28
+      },
+      {
+        "w": "On",
+        "t": 9.16
+      },
+      {
+        "w": "the",
+        "t": 9.22
+      },
+      {
+        "w": "car,",
+        "t": 9.32
+      },
+      {
+        "w": "a",
+        "t": 9.82
+      },
+      {
+        "w": "sensor",
+        "t": 9.86
+      },
+      {
+        "w": "shines",
+        "t": 10.1
+      },
+      {
+        "w": "two",
+        "t": 10.48
+      },
+      {
+        "w": "beams,",
+        "t": 10.82
+      },
+      {
+        "w": "one",
+        "t": 11.58
+      },
+      {
+        "w": "above",
+        "t": 11.76
+      },
+      {
+        "w": "the",
+        "t": 11.9
+      },
+      {
+        "w": "other.",
+        "t": 12.12
+      },
+      {
+        "w": "Near",
+        "t": 12.92
+      },
+      {
+        "w": "the",
+        "t": 12.96
+      },
+      {
+        "w": "floor,",
+        "t": 13.12
+      },
+      {
+        "w": "the",
+        "t": 13.54
+      },
+      {
+        "w": "car",
+        "t": 13.64
+      },
+      {
+        "w": "slows.",
+        "t": 13.84
+      },
+      {
+        "w": "And",
+        "t": 14.86
+      },
+      {
+        "w": "the",
+        "t": 14.9
+      },
+      {
+        "w": "strip",
+        "t": 14.98
+      },
+      {
+        "w": "cuts",
+        "t": 15.2
+      },
+      {
+        "w": "the",
+        "t": 15.46
+      },
+      {
+        "w": "top",
+        "t": 15.68
+      },
+      {
+        "w": "beam.",
+        "t": 15.88
+      },
+      {
+        "w": "When",
+        "t": 16.76
+      },
+      {
+        "w": "both",
+        "t": 16.88
+      },
+      {
+        "w": "beams",
+        "t": 17.04
+      },
+      {
+        "w": "are",
+        "t": 17.34
+      },
+      {
+        "w": "cut,",
+        "t": 17.56
+      },
+      {
+        "w": "the",
+        "t": 18.16
+      },
+      {
+        "w": "car",
+        "t": 18.26
+      },
+      {
+        "w": "is",
+        "t": 18.46
+      },
+      {
+        "w": "level",
+        "t": 18.66
+      },
+      {
+        "w": "so",
+        "t": 18.9
+      },
+      {
+        "w": "it",
+        "t": 19.14
+      },
+      {
+        "w": "stops.",
+        "t": 19.26
+      },
+      {
+        "w": "If",
+        "t": 20.32
+      },
+      {
+        "w": "people",
+        "t": 20.38
+      },
+      {
+        "w": "step",
+        "t": 20.58
+      },
+      {
+        "w": "in,",
+        "t": 20.96
+      },
+      {
+        "w": "the",
+        "t": 21.42
+      },
+      {
+        "w": "car",
+        "t": 21.5
+      },
+      {
+        "w": "sinks",
+        "t": 21.72
+      },
+      {
+        "w": "a",
+        "t": 22.0
+      },
+      {
+        "w": "little.",
+        "t": 22.22
+      },
+      {
+        "w": "Only",
+        "t": 22.94
+      },
+      {
+        "w": "the",
+        "t": 23.16
+      },
+      {
+        "w": "top",
+        "t": 23.34
+      },
+      {
+        "w": "beam",
+        "t": 23.54
+      },
+      {
+        "w": "stays",
+        "t": 23.82
+      },
+      {
+        "w": "cut",
+        "t": 24.18
+      },
+      {
+        "w": "so",
+        "t": 24.54
+      },
+      {
+        "w": "it",
+        "t": 24.92
+      },
+      {
+        "w": "nudges",
+        "t": 25.04
+      },
+      {
+        "w": "back",
+        "t": 25.32
+      },
+      {
+        "w": "up.",
+        "t": 25.58
+      },
+      {
+        "w": "Download",
+        "t": 25.82
+      },
+      {
+        "w": "Recall",
+        "t": 26.6
+      },
+      {
+        "w": "to",
+        "t": 27.12
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.9
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.62
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 205.88955688476562,
+    "right": 874.1104431152344,
+    "top": 341.5,
+    "bottom": 549.24
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 3.667,
+    "min_frame_diff": 0.0,
+    "longest_static_run_frames": 36,
+    "max_frame_diff": 59.1,
+    "max_diff_at_s": 26.467
+  },
+  "luma_min_mean_max": [
+    53.2,
+    79.0,
+    114.4
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}

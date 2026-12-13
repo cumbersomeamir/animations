@@ -1,0 +1,284 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.56,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.072,
+      "text": "How does it know it's here?",
+      "words": 6,
+      "words_per_s": 5.87,
+      "voice_over_bed_db": 17.6
+    },
+    {
+      "id": "l02",
+      "start": 2.25,
+      "end": 6.044,
+      "text": "The doors open, and the floors line up. The secret is in the shaft.",
+      "words": 14,
+      "words_per_s": 3.69,
+      "voice_over_bed_db": 15.4
+    },
+    {
+      "id": "l03",
+      "start": 6.35,
+      "end": 8.834,
+      "text": "Each floor has a metal strip fixed in the shaft.",
+      "words": 10,
+      "words_per_s": 4.03,
+      "voice_over_bed_db": 15.0
+    },
+    {
+      "id": "l04",
+      "start": 9.15,
+      "end": 12.515,
+      "text": "On the car, a sensor shines two beams, one above the other.",
+      "words": 12,
+      "words_per_s": 3.57,
+      "voice_over_bed_db": 14.8
+    },
+    {
+      "id": "l05",
+      "start": 12.85,
+      "end": 16.468,
+      "text": "Near the floor, the car slows, and the strip cuts the top beam.",
+      "words": 13,
+      "words_per_s": 3.59,
+      "voice_over_bed_db": 16.2
+    },
+    {
+      "id": "l06",
+      "start": 16.8,
+      "end": 19.895,
+      "text": "When both beams are cut, the car is level, so it stops.",
+      "words": 12,
+      "words_per_s": 3.88,
+      "voice_over_bed_db": 16.3
+    },
+    {
+      "id": "l07",
+      "start": 20.3,
+      "end": 25.986,
+      "text": "If people step in, the car sinks a little. Only the top beam stays cut, so it nudges back up.",
+      "words": 20,
+      "words_per_s": 3.52,
+      "voice_over_bed_db": 15.7
+    },
+    {
+      "id": "l08",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 96,
+  "speech_s": 26.35,
+  "overall_words_per_s": 3.2,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "beat": 0.0,
+      "sfx": "hook: car creeping up (machine hum)"
+    },
+    {
+      "t": 0.0,
+      "beat": 0.0,
+      "sfx": "sensor beams humming"
+    },
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.5,
+      "beat": 1.0,
+      "sfx": "tension: the strip nears the beam"
+    },
+    {
+      "t": 1.95,
+      "beat": 3.9,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.2,
+      "beat": 4.4,
+      "sfx": "lift arrival chime"
+    },
+    {
+      "t": 2.33,
+      "beat": 4.66,
+      "sfx": "the lift doors slide open"
+    },
+    {
+      "t": 3.65,
+      "beat": 7.3,
+      "sfx": "the floors line up"
+    },
+    {
+      "t": 4.2,
+      "beat": 8.4,
+      "sfx": "impressed"
+    },
+    {
+      "t": 6.05,
+      "beat": 12.1,
+      "sfx": "cut to the shaft"
+    },
+    {
+      "t": 6.1,
+      "beat": 12.2,
+      "sfx": "the car rides up; slows; levels; stops"
+    },
+    {
+      "t": 6.928,
+      "beat": 13.86,
+      "sfx": "passing landing 2: top beam cut"
+    },
+    {
+      "t": 6.98,
+      "beat": 13.96,
+      "sfx": "metal strip tag"
+    },
+    {
+      "t": 7.69,
+      "beat": 15.38,
+      "sfx": "passing landing 2: bottom beam cut"
+    },
+    {
+      "t": 7.762,
+      "beat": 15.52,
+      "sfx": "passing landing 2: top beam clear"
+    },
+    {
+      "t": 8.523,
+      "beat": 17.05,
+      "sfx": "passing landing 2: bottom beam clear"
+    },
+    {
+      "t": 8.85,
+      "beat": 17.7,
+      "sfx": "cut to the sensor"
+    },
+    {
+      "t": 9.0,
+      "beat": 18.0,
+      "sfx": "the two beams"
+    },
+    {
+      "t": 9.77,
+      "beat": 19.54,
+      "sfx": "sensor tag"
+    },
+    {
+      "t": 11.52,
+      "beat": 23.04,
+      "sfx": "top beam tag"
+    },
+    {
+      "t": 11.75,
+      "beat": 23.5,
+      "sfx": "bottom beam tag"
+    },
+    {
+      "t": 12.55,
+      "beat": 25.1,
+      "sfx": "cut to the car approaching"
+    },
+    {
+      "t": 13.75,
+      "beat": 27.5,
+      "sfx": "slowing down"
+    },
+    {
+      "t": 15.35,
+      "beat": 30.7,
+      "sfx": "the strip cuts the top beam (leveling speed)"
+    },
+    {
+      "t": 17.48,
+      "beat": 34.96,
+      "sfx": "the strip cuts the bottom beam too"
+    },
+    {
+      "t": 17.53,
+      "beat": 35.06,
+      "sfx": "level: brake sets, the car stops"
+    },
+    {
+      "t": 18.61,
+      "beat": 37.22,
+      "sfx": "level"
+    },
+    {
+      "t": 20.0,
+      "beat": 40.0,
+      "sfx": "cut to the loading"
+    },
+    {
+      "t": 20.42,
+      "beat": 40.84,
+      "sfx": "footsteps into the car"
+    },
+    {
+      "t": 21.52,
+      "beat": 43.04,
+      "sfx": "the ropes stretch"
+    },
+    {
+      "t": 21.55,
+      "beat": 43.1,
+      "sfx": "the bottom beam comes clear"
+    },
+    {
+      "t": 21.82,
+      "beat": 43.64,
+      "sfx": "the car sinks a little"
+    },
+    {
+      "t": 23.26,
+      "beat": 46.52,
+      "sfx": "top beam only tag"
+    },
+    {
+      "t": 24.94,
+      "beat": 49.88,
+      "sfx": "re-leveling up"
+    },
+    {
+      "t": 25.67,
+      "beat": 51.34,
+      "sfx": "both beams cut again"
+    },
+    {
+      "t": 25.73,
+      "beat": 51.46,
+      "sfx": "stop"
+    },
+    {
+      "t": 25.83,
+      "beat": 51.66,
+      "sfx": "level again"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.454,
+  "voice_gain": 1.0
+}
