@@ -44,7 +44,7 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
 ### Creative decisions
 - **Thumbnail A/B at 160 px** (vs episodes 34–36):
   - **A won:** a navy phone with "₹499 / month", a giant glowing KEEP PLAN button and a magnifier enlarging a tiny red
-    "cancel" (subject RMS contrast 0.243 vs 0.214; dark pixels 2581 vs 1141; headline 0.85 vs 0.85).
+    "cancel" (subject RMS contrast 0.243 vs 0.214; dark pixels 2316 vs 876; headline 0.86 vs 0.86, re-measured after the hook fit).
   - B (a mousetrap mid-snap on a bank card with a FREE TRIAL bait) needed a beat to read, its wood blended into the
     paper, and its lower half was empty.
   - Fixed before the decision: A's phone collided with the chip; B's tag crossed x 900; B's bar had no tension.

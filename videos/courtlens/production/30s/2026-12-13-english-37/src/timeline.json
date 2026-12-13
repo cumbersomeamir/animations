@@ -55,7 +55,8 @@
     "CANCEL"
    ],
    "hook": true,
-   "big": true
+   "big": true,
+   "minSize": 84
   },
   {
    "start": 1.6,

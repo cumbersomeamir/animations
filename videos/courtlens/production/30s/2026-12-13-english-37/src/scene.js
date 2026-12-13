@@ -709,7 +709,7 @@
     const key0 = cp.text + (cp.hook ? '#h' : '');
     if (capCache.has(key0)) return capCache.get(key0);
     const words = cp.text.split(' ');
-    let size = cp.hook ? (cp.big ? 150 : 90) : CAP.size, lines; const minS = cp.hook ? (cp.big ? 96 : 64) : CAP.minSize;
+    let size = cp.hook ? (cp.big ? 150 : 90) : CAP.size, lines; const minS = cp.hook ? (cp.big ? (cp.minSize || 96) : 64) : CAP.minSize;   // a long hook may set its own floor so it stays inside x 100..900
     for (; size >= minS; size -= 2) {
       setFont(ctx, `${cp.hook ? 900 : 800} ${size}px Inter`, 0);
       const sp = ctx.measureText(' ').width, ws = words.map(w => ctx.measureText(w).width);

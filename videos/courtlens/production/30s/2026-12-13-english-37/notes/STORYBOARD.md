@@ -11,8 +11,8 @@ words stay in the captions.
 | Focal point | One: the phone + lens | The card under the bar |
 | Tension | Giant KEEP vs tiny cancel that needs a magnifier | The bar about to snap |
 | Subject RMS contrast | **0.243** | 0.214 |
-| Dark pixels | **2581** | 1141 |
-| Headline contrast | 0.85 | 0.85 |
+| Dark pixels | **2316** | 876 |
+| Headline contrast | 0.86 | 0.86 |
 | At 160 px | Reads at once: the cancel is hidden; "cancel" is legible in the lens | Metaphor needs a beat; the wood blends with the beige; empty lower half |
 
 - **Decision:** A is the default variant; the exported PNG is byte-identical to the A render. B was not exported; its
