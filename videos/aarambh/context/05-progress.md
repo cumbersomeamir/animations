@@ -320,3 +320,16 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; archival crops via `python -I tools/cutouts.py <download dir>`.
 - **Open:** a human listen (his name's stress).
 - **Read first next time:** 25 (incl. both addenda), then 11 and 50.
+
+## 2026-12-13: english-37 #01 (English; eighteenth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 36 was complete and pushed (`4407408`; record 50); no batch-37 folder existed; 56 GB free disk; the environment survived (CTA md5 unchanged).
+- **Topic check:** Chien-Shiung Wu (briefed) has no delivered episode (grep over the context: no Wu, parity, cobalt or symmetry episode), so the topic was kept. Reasoning and claim map in 51.
+- **Accuracy decisions:** "Wu and colleagues" (NBS team named in the caption note); the notebook heading credited to Hudson; electron streams, counters and the drawn split marked illustrative.
+- **Thumbnail:** two frame-0 candidates (A a spinning nucleus beside a cracked mirror "MIRROR / BROKEN", B her portrait with a mirror shard "SHE TESTED / THE MIRROR") were compared at phone-grid size beside the last four episodes; A won and only A was exported (`qa/thumbnail_candidates.txt`).
+- `videos/aarambh/production/30s/2026-12-13-english-37/aarambh-30s-english37-01.mp4` (sha256 `bfe8f6121220bd2773ba9276bfb343aadbd1609335a6231e1b5089dca59e1875`) and thumbnail = frame 0 (sha256 `d04cb87727df7688a0f8a83a797aa5708b9ab83f4aec300e19495e95971210a0`).
+  - Story: cracked mirror, MIRROR BROKEN → mirror flip to two tops and a mirror, MIRROR RULE → slide to her portrait, the 1957 paper header, the NBS team → page turn to the NBS sketch, COBALT-60, 0.003 K → dive to aligning nuclei, counters, PREDICTED: EQUAL, OPPOSITE THE SPIN → shatter to Ambler's notebook, date and PARITY NOT CONSERVED! highlighted → slide to the lesson, TRUSTED struck, TESTED → CTA.
+- **QA:** 30.000 s, 900/900 frames decoded, no decode errors, −15.0 LUFS / −2.0 dBTP, frame 0 = thumbnail (1.61/255); tiny.en and small.en word for word apart from her name, "cobalt-60 near" (tiny only) and the app name without a prompt; small.en with a name prompt word for word, no echo; sync table: 27 events, word-tied cues lead by 0.08–0.31 s; captions x 143–857, y 300–460.
+- **Fix after the first full render:** the nuclei grid's fade was ignored by the nucleus helper (it sets its own alpha), overlapping the counters around 15.4 s; fixed and re-rendered.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; archival crops via `python -I tools/cutouts.py <download dir>`.
+- **Open:** a human listen (her name).
+- **Read first next time:** 25 (incl. both addenda), then 11 and 51.

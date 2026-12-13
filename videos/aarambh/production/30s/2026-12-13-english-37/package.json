@@ -1,0 +1,13 @@
+{
+  "name": "aarambh-30s-english37-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Aarambh English 30 s english-37 #01: Chien-Shiung Wu and the cobalt-60 experiment that showed nature can tell left from right.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@fontsource/fraunces": "5.3.0",
+    "@fontsource/inter": "5.3.0",
+    "@napi-rs/canvas": "1.0.11"
+  }
+}

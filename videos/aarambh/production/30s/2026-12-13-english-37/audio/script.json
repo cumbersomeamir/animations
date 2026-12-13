@@ -1,0 +1,61 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {},
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Does nature care about left and right?",
+   "tts": "Does nature care about left and right?"
+  },
+  {
+   "id": "S2",
+   "start": 2.22,
+   "text": "Physicists assumed not: a mirror world would work the same.",
+   "tts": "Physicists assumed not: a mirror world would work the same."
+  },
+  {
+   "id": "S3",
+   "start": 6.12,
+   "text": "In 1956, Chien-Shiung Wu and colleagues tested it.",
+   "tts": "In nineteen fifty-six, Chen-Shoong Woo and colleagues tested it."
+  },
+  {
+   "id": "S4",
+   "start": 10.0,
+   "text": "They chilled cobalt-60 near absolute zero, lining up its spinning nuclei.",
+   "tts": "They chilled cobalt sixty near absolute zero, lining up its spinning nuclei."
+  },
+  {
+   "id": "S5",
+   "start": 15.25,
+   "text": "The rule said electrons should fly out equally both ways.",
+   "tts": "The rule said electrons should fly out equally both ways."
+  },
+  {
+   "id": "S6",
+   "start": 19.08,
+   "text": "Instead, more shot out opposite the spin.",
+   "tts": "Instead, more shot out opposite the spin."
+  },
+  {
+   "id": "S7",
+   "start": 21.8,
+   "text": "The mirror rule, parity, was broken.",
+   "tts": "The mirror rule, parity, was broken."
+  },
+  {
+   "id": "S8",
+   "start": 24.1,
+   "text": "Lesson: test the rules everyone trusts.",
+   "tts": "Lesson: test the rules everyone trusts."
+  },
+  {
+   "id": "S9",
+   "start": 27.05,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

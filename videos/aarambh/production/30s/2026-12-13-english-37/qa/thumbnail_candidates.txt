@@ -1,0 +1,28 @@
+Frame-0 / thumbnail candidates, english-37 #01 (Chien-Shiung Wu and the cobalt-60 experiment that showed parity is not conserved). Both
+rendered by `node src/render.mjs --candidates` (build/cand, not committed); compared at phone-grid size (160 px wide) beside the last four
+episodes' covers (ep36, ep35, ep34, ep33): qa/thumbnail_phone_grid.png (grid37.py in the session scratchpad).
+
+A - "MIRROR / BROKEN": a spinning cobalt-60 nucleus (original illustration: blue sphere, gold spin ring, spin arrow up, electrons streaming
+    mostly down) beside a standing mirror pane with a crack through it; in the reflection the spin turns the other way (arrow down) while the
+    electrons still stream down.
+B - "SHE TESTED / THE MIRROR": her AIP portrait as the hero print with a mirror shard holding the spinning nucleus over its corner.
+Both truthful: NIST describes parity conservation as "two physical systems, one of which is a mirror image of the other, must behave in
+identical fashion", and the 1956-57 NBS cobalt-60 experiment showed "a spinning 60Co nucleus has a beta emission distribution that is not the
+same as that of its mirror image". A's reflection is drawn the way a mirror reflects it: spin (an axial vector) flips, the electrons' up/down
+direction does not, so in the mirror the electrons go along the spin. "BROKEN" is the video's own word for parity violation (8 s, "the mirror
+rule, parity, was broken").
+
+Measured at 160 px (subject-region luminance, x 20..140, y 60..200): A mean 105.2 sd 46.3; B mean 107.7 sd 58.7.
+Headline size: A "MIRROR" / "BROKEN" both fit at the full 168 px; B "SHE TESTED" / "THE MIRROR" shrink to 139 / 137 px to fit 860 px.
+
+Decision: A.
+- One bold focal point: the glowing crack in the mirror, framed by the nucleus and its reflection, is the brightest spot in the frame.
+- Visual tension: a broken mirror, and the reflection visibly disagreeing with the original (spin flips, the electrons do not).
+- Spare large text: two 6-letter words at full size versus B's two 10-letter lines at about 82% size; nothing in the caption zone (y 300..460).
+- B splits attention between the face and the shard; the shard's nucleus is small at 160 px.
+- Distinct from the last four covers (ep36 portrait + pen tip, ep35 portrait + map, ep34 Petri dish, ep33 paper bag): no portrait print, a lit
+  glass object in the centre.
+A was strengthened once before the decision (bigger nucleus, spin arrows, denser electron streams, thicker crack lines) and re-measured; the
+numbers above are from that render. Her portrait appears at 6.1 s (her page) and again in the lesson.
+The hook animates the same composition: the nucleus and its reflection spin, electrons stream, light runs down the glass, then the
+headline fades at 1.55 s.
