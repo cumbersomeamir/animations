@@ -309,7 +309,7 @@
   reads as stubble if it is zigzagged — use parallel strokes for shading on faces.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
 
-- 2026-12-13 English-37 IN PROGRESS (`production/30s/2026-12-13-english-37/`). Facts: the brief's topic "How IKEA used its flat-pack
+- 2026-12-13 English-37 DELIVERED (`production/30s/2026-12-13-english-37/`; record context/53). Facts: the brief's topic "How IKEA used its flat-pack
   packaging as part of the customer promise" repeats #15 English-13 (its L3 was IKEA's own promise "We do our part. You do your part.
   Together we save money", shown with a flat-pack parcel, assembly and a hex key; context/29) and overlaps #26 English-24 (IKEA
   showroom-first store guide; flat packs collected in the self-serve area; context/40) → replaced, per the brief, by a substantially
@@ -325,4 +325,20 @@
   cars.com / just-auto (403) were not readable and were not retried. Brand re-check 2026-12-13: appweb-dl-1213 = 1212, logo sha256
   816c1761 identical. Narration synthesised and aligned (8 lines, 72 words, ends 29.49 s); WORD_FIX pins for L1, L2, L5–L8.
   Decision: camera grammar "the showroom" (sales columns of toy cars, a worry cloud over buyers, the promise, a road out and back, a
-  car park, a table). Next: scene code, frame-0 A/B, stills, audio, render, QA, docs, commit.
+  car park, a table). Frame 0 = B (low and close on the mint car high on its column under "HOW DID / IT RISE?", the grey market cars
+  sunk low and clipped at the edges) over A (frontal view of the whole five-column chart; the mint car about half the size) at 160 px (`qa/thumbnail-phone-grid.png`). Render 3 is the delivered file
+  `werbens-30s-english37-01.mp4`, sha256 c4c000ee, 8,695,338 bytes (render 1 superseded after the frame review: the buyers loomed huge
+  during the pull back and the lens entered half outside the frame; render 2 superseded after the DOM check: two promise labels above
+  the y 560 label floor → labels at y 620, worry cloud lowered). 30.000000 s, 900 frames, H.264 High 1080×1920 yuv420p, AAC 48 kHz
+  stereo; 0 decode errors; −15.0 LUFS / −1.9 dBFS / LRA 2.4; 0 NaN/Inf in mix and stems; DOM every frame 0 issues; caption coverage
+  complete; ASR full-mix pass hears every word ("a hundred" for 100; the app name "Warbans", known). Render 3 vs 2 differs only in
+  frames 272–423. Frame review: transition, contact and dense cut sheets (`qa/cuts*.png`); only transitional oddities (column caps
+  briefly flat at 13.97–14.1 s and 24.03–24.1 s; the seal large in the lower left at 14.2–14.4 s), left as is. All 39 earlier MP4s match
+  their committed blobs. Not done: human listening, real-time viewing, phone playback.
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `CAND=A|B node src/render.mjs --thumb --stills 0 --out build/thumb`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_caption_cover.mjs`, `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english37-01.mp4` (see build.sh).
+  Lessons: check caption coverage before the first render (a group's `to` index one short silently drops the last word); when people
+  walk in during a camera pull back they pass close to the lens and loom — start them after the camera settles; place labels with the
+  DOM bounds rule (y ≥ 560) in mind, since a label at y 630 with a tall font can still top out above it.
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.

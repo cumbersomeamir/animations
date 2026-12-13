@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        3.23
+      ],
+      "script": "Car sales crashed. So how did Hyundai's rise?",
+      "heard": "Car sales crashed, so how did Hyundai's rise?",
+      "words": "8/8"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        3.17,
+        9.02
+      ],
+      "script": "In January 2009, job fears sent auto sales down 37%.",
+      "heard": "In January 2009, job fears sent auto sales down 37%.",
+      "words": "8/8"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        8.97,
+        10.57
+      ],
+      "script": "Hyundai made a promise:",
+      "heard": "Hyundai made a promise. Bye!",
+      "words": "4/4"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        10.3,
+        14.05
+      ],
+      "script": "buy one, lose your job within a year, and we'll take it back.",
+      "heard": "Buy one, lose your job within a year, and we'll take it back.",
+      "words": "13/13"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        14.02,
+        18.45
+      ],
+      "script": "Hyundai credited it for a 14% rise in January sales.",
+      "heard": "Hyundai credited it for a 14% rise in January sales.",
+      "words": "9/9"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        18.42,
+        24.12
+      ],
+      "script": "By its count, fewer than 100 came back, of 435,000 sold.",
+      "heard": "By its count, fewer than 100 came back, of 435,000 sold.",
+      "words": "9/9"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        24.07,
+        27.1
+      ],
+      "script": "Find the buyer's fear, and take it off the table.",
+      "heard": "Find the buyer's fear and take it off the table.",
+      "words": "10/10"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        27.02,
+        29.79
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Car sales crashed, so how did Hyundai's rise? In January 2009, job fears sent auto sales down 37%. Hyundai made a promise, buy one, lose your job within a year, and we'll take it back. Hyundai credited it for a 14% rise in January sales. By its count, fewer than a hundred came back, of 435,000 sold. Find the buyer's fear and take it off the table. Follow Warbans to decode how brands sell."
+}
