@@ -77,7 +77,15 @@ and New Atlas article saved and read directly; arXiv HTML read in part by a fetc
 refused automated requests (not cited). First render pass stopped after ~200 frames when the no-ambient-motion rule was re-checked:
 drifting water specks and swaying plants removed, sea frozen behind the CTA, all frames re-rendered from scratch.
 
-## QA / limits
-Pending final export (details will be in the output folder's QA.md). Cuts 1.39 · 5.82 · 8.75 · 13.26 · 15.96 · 22.08 · 26.06 s.
-Limits: still-water lab result, not yet shown in real waves; the boat, wake swirls, collision glow, jet dots, heave rate and tail bend are
-illustrative; the two stacked channels show tests run one at a time; not yet watched or listened to by a human.
+## QA / limits (final export; details in the output folder's QA.md)
+SHA-256 529e0961ec8ebb9ee46f6f09371cc7a5cf07fd771dcccd2eb1e83e906aef03e6 (13.4 MB, CRF 20); 900 frames; video/audio/container 30.000 s;
+H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng); full decode clean; −15.1 LUFS / −2.0 dBTP; captions ink y 362–585,
+x 187–895; labels x 202–877, y 1341–1476; 0 violations; caption↔speech 10/10; Whisper word recall 1.0 full pass and per line ("a hundred
+sixty-four percent" ↔ "164%" normalised); music 12.6–20.7 dB under speech; 15 chunk starts continuous; full 900-frame spike scan clean
+(large change only during the planned S6 pull-out). Thumbnail = frame 0 = candidate A as JPEG (SHA-256 a75b82d6…3b6f00), mean abs diff vs
+encoded frame 0 = 1.90/255. Cuts 1.39 · 5.82 · 8.75 · 13.26 · 15.96 · 22.08 · 26.06 s.
+Fixes: no-ambient-motion rule re-checked mid-render (specks and plant sway removed, sea frozen behind the CTA, full re-render); one pad
+chord lowered after the stem check (V4 music 9.0 → 12.9 dB under speech); preview passes listed in QA.md.
+Limits: still-water lab result, not yet shown in real waves; "up to" is the best tested case; the boat, wake swirls, collision glow, jet
+dots, heave rate and tail bend are illustrative; the two stacked channels show tests run one at a time; not yet watched or listened to by
+a human.
