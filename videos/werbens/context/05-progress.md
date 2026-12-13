@@ -308,3 +308,21 @@
   crosses the caption band on the way down — check every frame of the CTA move, not only the stills either side; pencil hatching
   reads as stubble if it is zigzagged — use parallel strokes for shading on faces.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
+
+- 2026-12-13 English-37 IN PROGRESS (`production/30s/2026-12-13-english-37/`). Facts: the brief's topic "How IKEA used its flat-pack
+  packaging as part of the customer promise" repeats #15 English-13 (its L3 was IKEA's own promise "We do our part. You do your part.
+  Together we save money", shown with a flat-pack parcel, assembly and a hex key; context/29) and overlaps #26 English-24 (IKEA
+  showroom-first store guide; flat packs collected in the self-serve area; context/40) → replaced, per the brief, by a substantially
+  different same-genre customer-promise case not covered before (no guarantee / risk-reversal / Hyundai record in any context file):
+  Hyundai Assurance (US, 2009) — buy or lease a new Hyundai; if you lose your job within a year, Hyundai takes the car back. Sources
+  (saved in the scratchpad `e37/dl-*`, quoted in context/53): Hyundai Motor America releases (5 Jan 2009 via The Auto Channel: program
+  "just been announced", protection for buyers "who lose their income"; 3 Feb 2009 via The Auto Channel: January sales 24,512, up 14%,
+  "thanks to the rollout of our all new Hyundai Assurance Program", "fear of job loss"; 5 Jan 2010 via PR Newswire: 2009 sales 435,064,
+  up 8% on 401,742); AP via NBC News, 3 Feb 2009 (U.S. car and truck sales fell 37% in January, buyers "frightened by the prospect of
+  losing their jobs"); WardsAuto, 1 Mar 2009 (buy-back if owners lose their jobs within 12 months; Jan. 3 start; CEO Krafcik: "We've
+  taken that off the table for them"); The Truth About Cars, 12 Jan 2010, reporting NPR (fewer than 100 uses in the first year while
+  Hyundai sold over 435k vehicles); AP via 6abc, 21 Oct 2009 (spokesman: fewer than 75 returned). NPR (403), CNN Money (503),
+  cars.com / just-auto (403) were not readable and were not retried. Brand re-check 2026-12-13: appweb-dl-1213 = 1212, logo sha256
+  816c1761 identical. Narration synthesised and aligned (8 lines, 72 words, ends 29.49 s); WORD_FIX pins for L1, L2, L5–L8.
+  Decision: camera grammar "the showroom" (sales columns of toy cars, a worry cloud over buyers, the promise, a road out and back, a
+  car park, a table). Next: scene code, frame-0 A/B, stills, audio, render, QA, docs, commit.
