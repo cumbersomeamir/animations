@@ -170,3 +170,6 @@
 
 ## Production 2026-12-12-english-36 (English, why a running microwave can break up a nearby voice): complete
 - See `49-production-30s-english36-01.md`; output sha256 `9b5e78729c8e0f5917bcf2b09d03eb170e5e8e9a8b23917ee7d08b0dee9ae988`; thumbnail = frame-zero composition (candidate B of two).
+
+## Production 2026-12-13-english-37 (English, why a faraway AM station comes in after dark): complete
+- See `50-production-30s-english37-01.md`; output sha256 `ef14a95b621115e767586c4b1e482684b74ffabdd31e95064296a6f9870a64e4`; thumbnail = frame-zero composition (candidate B of two).

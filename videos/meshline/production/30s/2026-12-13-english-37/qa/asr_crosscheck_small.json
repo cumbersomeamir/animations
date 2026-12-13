@@ -1,0 +1,6 @@
+{
+ "model": "whisper-small",
+ "asr": "After dark, a far away station plays. At noon, it's gone. By day, AM signals mostly hug the ground. Signals heading up get absorbed low in the ionosphere by the D layer. Without sunlight, that layer fades away at night. Now, signals bounce off the ionosphere, landing hundreds of miles away. Try it. Scan the AM dial after dark for far away stations. Download MeshLine for private nearby messages, even offline.",
+ "wer_normalized": 0.058,
+ "audio_pcm_sha256_prefix": "4ce97f60b93fd7f3"
+}

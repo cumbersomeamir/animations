@@ -1,0 +1,42 @@
+{
+ "reference": "After dark, a faraway station plays. At noon, it's gone. By day, AM signals mostly hug the ground. Signals heading up get absorbed low in the ionosphere, by the D layer. Without sunlight, that layer fades away at night. Now signals bounce off the ionosphere, landing hundreds of miles away. Try it: scan the AM dial after dark for faraway stations. Download Meshline for private nearby messages, even offline.",
+ "asr": "After dark, a faraway station plays. At noon, it's gone. By day, AM signals mostly hug the ground. Signals heading up get absorbed low in the ionosphere by the D-layer. Without sunlight, that layer fades away at night. Now signals bounce off the ionosphere, landing hundreds of miles away. Try it, scan the AM dial after dark for faraway stations. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.0,
+ "segments": [
+  [
+   0.0,
+   4.24,
+   "After dark, a faraway station plays. At noon, it's gone."
+  ],
+  [
+   4.24,
+   7.52,
+   "By day, AM signals mostly hug the ground."
+  ],
+  [
+   7.52,
+   12.2,
+   "Signals heading up get absorbed low in the ionosphere by the D-layer."
+  ],
+  [
+   12.2,
+   15.4,
+   "Without sunlight, that layer fades away at night."
+  ],
+  [
+   15.4,
+   20.6,
+   "Now signals bounce off the ionosphere, landing hundreds of miles away."
+  ],
+  [
+   20.6,
+   25.2,
+   "Try it, scan the AM dial after dark for faraway stations."
+  ],
+  [
+   25.2,
+   29.8,
+   "Download Meshline for private nearby messages, even offline."
+  ]
+ ]
+}

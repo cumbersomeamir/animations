@@ -291,6 +291,7 @@ This is reference for later rounds. **No automation has been created.** Each rou
 | 36 | 2026-12-09-english-34 | Why squelch makes weak calls disappear (receive threshold: squelch mutes the speaker unless the signal is strong enough, ATIS/NTIA; hiss between calls stays muted; too high and weak calls vanish too, too low and hiss returns; set it by turning down until hiss, then up until it stops, Garmin owner's manuals), **English** + thumbnail | `production/30s/2026-12-09-english-34/meshline-30s-english34-01.mp4` |
 | 37 | 2026-12-11-english-35 | How a gap between hills brings a radio call back (terrain shielding: handheld radio signals radiate in straight lines and an obstruction blocks them, Garmin Rino 120 FRS guide; terrain can shield a terminal, NTIA Report 86-200; shadow loss = obstruction in the path, ATIS; a gap leaves a strip of direct signal; move sideways until the gap lines up with your friend), **English** + thumbnail | `production/30s/2026-12-11-english-35/meshline-30s-english35-01.mp4` |
 | 38 | 2026-12-12-english-36 | Why a running microwave can break up a nearby voice (ovens run at 2450 MHz, FCC OET 56; Bluetooth/Wi-Fi share 2.400–2.4835 GHz, NIST; metal walls reflect, a small leak is allowed, 21 CFR 1030.10; 10× farther ≈ 1/100, FDA; step away or wait till it stops, Apple Support; requested multipath topic replaced as a repeat of 16), **English** + thumbnail | `production/30s/2026-12-12-english-36/meshline-30s-english36-01.mp4` |
+| 39 | 2026-12-13-english-37 | Why a faraway AM station comes in after dark (by day AM mostly travels as a ground wave and the D layer absorbs signals heading up; at night the D layer fades and signals bounce off the ionosphere, landing hundreds of miles away, NOAA JetStream + NOAA SWPC; AM band 535–1705 kHz and skywave service, 47 CFR 73.14; try it: scan the AM dial after dark; requested corner-diffraction topic replaced as a repeat of 30), **English** + thumbnail | `production/30s/2026-12-13-english-37/meshline-30s-english37-01.mp4` |
 
 ## Production notes 2026-11-15, batch english-18 (specific adjustments only; the standing briefs still apply)
 - **Topics now taken:** route breaks and rediscovery under mobility (20). Still unused planned titles: what 5G changes; how a phone picks a tower.
@@ -392,3 +393,11 @@ This is reference for later rounds. **No automation has been created.** Each rou
 - **Hold confounders fixed:** when a walk demonstrates one cause, keep the other factor constant on screen (here the friend sits equally far from both ends of the walk).
 - **Full-frame edge scan:** check the right-edge rule on every decoded frame, not just key stills. Camera zooms push labels past x 880 between keys; fade them across the move.
 - **Cover scale:** a small appliance needs camera z ≈ 2.4 to read at 160 px.
+
+## Production notes 2026-12-13, batch english-37 (specific adjustments only; the standing briefs still apply)
+- **Repeat handled (third request):** "a signal reaches a street around a corner through diffraction" is diffraction at an edge (30). It was already replaced in 31 and is now replaced again, this time with sky-wave propagation.
+- **Topics now taken:** sky waves, the ionosphere, the D layer forming by day and fading at night, AM reaching hundreds of miles after dark, scanning the AM dial (39). Avoid repeating them; ground-wave vs sky-wave is part of this one.
+- **One state variable:** drive every element that shows a state (sky, bands, rays, speaker, readout) from a single function so frames never disagree.
+- **Long strokes and the edge scan:** a line that spans the whole sheet (here the curved ground) must stay under the luminance threshold (≈ 50 % ink) or it fails the right-edge scan on every frame.
+- **Cover words:** keep each title line short (≤ 6–7 characters) so the frame-zero title is not shrunk; add a glow at the single focal point when the subject is thin lines.
+

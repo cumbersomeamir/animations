@@ -1,0 +1,10 @@
+{
+ "script_words": 69,
+ "normalisation": "lowercase, punctuation stripped, \"far away\"=\"faraway\", \"D-layer\"=\"D layer\"",
+ "whisper_base_en": {
+  "wer": 0.0
+ },
+ "whisper_small": {
+  "wer": 0.0
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "After dark, a faraway station plays. At noon, it's gone.",
+   "file": "l1.wav",
+   "sr": 24000,
+   "duration": 3.799,
+   "end": 4.049
+  },
+  {
+   "id": "l2",
+   "start": 4.593,
+   "text": "By day, AM signals mostly hug the ground.",
+   "file": "l2.wav",
+   "sr": 24000,
+   "duration": 2.726,
+   "end": 7.319
+  },
+  {
+   "id": "l3",
+   "start": 7.863,
+   "text": "Signals heading up get absorbed low in the ionosphere, by the D layer.",
+   "file": "l3.wav",
+   "sr": 24000,
+   "duration": 4.169,
+   "end": 12.032
+  },
+  {
+   "id": "l4",
+   "start": 12.577,
+   "text": "Without sunlight, that layer fades away at night.",
+   "file": "l4.wav",
+   "sr": 24000,
+   "duration": 2.755,
+   "end": 15.332
+  },
+  {
+   "id": "l5",
+   "start": 15.876,
+   "text": "Now signals bounce off the ionosphere, landing hundreds of miles away.",
+   "file": "l5.wav",
+   "sr": 24000,
+   "duration": 4.539,
+   "end": 20.415
+  },
+  {
+   "id": "l6",
+   "start": 20.959,
+   "text": "Try it: scan the AM dial after dark for faraway stations.",
+   "file": "l6.wav",
+   "sr": 24000,
+   "duration": 4.051,
+   "end": 25.01
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline.",
+   "file": "l7.wav",
+   "sr": 24000,
+   "duration": 3.936,
+   "end": 29.55
+  }
+ ]
+}

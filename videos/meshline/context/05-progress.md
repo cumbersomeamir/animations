@@ -133,3 +133,8 @@
 
 ## Production 2026-12-12-english-36 (English, microwave-oven leakage in the 2.4 GHz band: walk away and the voice clears; requested multipath topic replaced as a repeat of 16, third time)
 - Done. Output `production/30s/2026-12-12-english-36/meshline-30s-english36-01.mp4`, sha256 `9b5e7872…e988`, plus a thumbnail equal to frame zero (candidate B "BREAKING UP?", chosen at 160 px over A, `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `49-production-30s-english36-01.md`.
+
+## Production 2026-12-13-english-37 (English, sky waves: why a faraway AM station comes in after dark; requested corner-diffraction topic replaced as a repeat of 30, already swapped once in 31)
+- Done. Output `production/30s/2026-12-13-english-37/meshline-30s-english37-01.mp4`, sha256 `ef14a95b…64e4`, plus a thumbnail equal to frame zero (candidate B "SKY BOUNCE", chosen at 160 px over A "SILENT AT NOON?", `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `50-production-30s-english37-01.md`.
+- Checks: 30.000 s, 900 frames, full decode OK, −15.3 LUFS / −4.3 dBTP, voice/bed +20.4 to +24.7 dB, normalised WER 0.0 (base.en and small), captions ALL MATCH (12 chunks, plate y 306–458, x 144–856), bright x 7–871 on all 900 frames, 0 camera-edge violations.
+- Next: await the next batch brief. `/st33` (stray stills outside the repo) is still pending deletion by the user.
