@@ -1,0 +1,597 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1-hook",
+      "from": 0,
+      "to": 54,
+      "name": "Close: the duck boat's worried figurehead faces down the river — against the parade arrows; drums float by — \"WRONG WAY!\""
+    },
+    {
+      "id": "S2-drums",
+      "from": 54,
+      "to": 144,
+      "name": "Full page: the parade waits by the bridge; four otters pop up and each grabs three floating drums"
+    },
+    {
+      "id": "S3-boom1",
+      "from": 144,
+      "to": 234,
+      "name": "\"Drum it around!\" Pink BOOMs: the boat makes a quarter turn (the dial fills its first quarter)"
+    },
+    {
+      "id": "S4-boom2",
+      "from": 234,
+      "to": 306,
+      "name": "Orange BOOMs: a half turn — the duck faces the parade, everyone cheers"
+    },
+    {
+      "id": "S5-boom34",
+      "from": 306,
+      "to": 360,
+      "name": "Teal and purple are too excited: BOOM … \"Stop!\" … BOOM — a whole turn"
+    },
+    {
+      "id": "S6-dizzy",
+      "from": 360,
+      "to": 432,
+      "name": "Close: the dizzy duck, back where it started; the otters' jaws drop"
+    },
+    {
+      "id": "S7-whole",
+      "from": 432,
+      "to": 576,
+      "name": "The turn dial: 1, 2, 3, 4 quarter turns — the pointer goes all the way round: a whole turn"
+    },
+    {
+      "id": "S8-half",
+      "from": 576,
+      "to": 630,
+      "name": "Half the dial: just two quarter turns — the pointer points at the parade"
+    },
+    {
+      "id": "S9-fix",
+      "from": 630,
+      "to": 684,
+      "name": "Pink and orange BOOM once each; teal and purple sit on their paws — the duck faces the parade"
+    },
+    {
+      "id": "S10-parade",
+      "from": 684,
+      "to": 810,
+      "name": "The parade sets off under the bridge, confetti; the payoff card: two quarters = a half turn, four = a whole turn"
+    },
+    {
+      "id": "S11-cta",
+      "from": 810,
+      "to": 900,
+      "name": "Page turns to the TableVerse card"
+    }
+  ],
+  "vo": {
+    "v01": 2,
+    "v02": 62,
+    "v03": 144,
+    "v04": 198,
+    "v05": 244,
+    "v06": 312,
+    "v07": 356,
+    "q1": 432,
+    "q2": 450,
+    "q3": 468,
+    "q4": 486,
+    "v08": 504,
+    "v09": 570,
+    "v10": 666,
+    "v11": 712,
+    "v12": 838
+  },
+  "vo_clip": {},
+  "captions": [
+    [
+      [
+        "4 otters grab 3",
+        "floating drums each."
+      ],
+      62,
+      136
+    ],
+    [
+      [
+        "Drum it around!"
+      ],
+      144,
+      178
+    ],
+    [
+      [
+        "A quarter turn!"
+      ],
+      198,
+      232
+    ],
+    [
+      [
+        "A half turn!",
+        "It faces the parade!"
+      ],
+      244,
+      306
+    ],
+    [
+      [
+        "Stop!"
+      ],
+      312,
+      340
+    ],
+    [
+      [
+        "Oh no! A whole turn.",
+        "Back where we started!"
+      ],
+      356,
+      428
+    ],
+    [
+      [
+        "1"
+      ],
+      432,
+      450
+    ],
+    [
+      [
+        "1, 2"
+      ],
+      450,
+      468
+    ],
+    [
+      [
+        "1, 2, 3"
+      ],
+      468,
+      486
+    ],
+    [
+      [
+        "1, 2, 3, 4"
+      ],
+      486,
+      502
+    ],
+    [
+      [
+        "4 quarter turns make",
+        "a whole turn."
+      ],
+      504,
+      566
+    ],
+    [
+      [
+        "A half turn is just",
+        "2 quarter turns."
+      ],
+      570,
+      630
+    ],
+    [
+      [
+        "Hooray! Off to",
+        "the parade!"
+      ],
+      666,
+      708
+    ],
+    [
+      [
+        "2 quarters make a half turn.",
+        "4 make a whole turn!"
+      ],
+      712,
+      806
+    ],
+    [
+      [
+        "Play and learn tables",
+        "with TableVerse."
+      ],
+      838,
+      900
+    ]
+  ],
+  "sfx": [
+    [
+      "river",
+      0,
+      {
+        "dur": 806
+      }
+    ],
+    [
+      "birds",
+      4,
+      {
+        "dur": 300
+      }
+    ],
+    [
+      "horn",
+      8,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "flap",
+      26,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "whoosh",
+      54,
+      {}
+    ],
+    [
+      "splash",
+      64,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "plop",
+      81,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "plop",
+      87,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "plop",
+      93,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "splash",
+      72,
+      {
+        "pitch": 1.08
+      }
+    ],
+    [
+      "plop",
+      89,
+      {
+        "pitch": 1.05
+      }
+    ],
+    [
+      "plop",
+      95,
+      {
+        "pitch": 1.1500000000000001
+      }
+    ],
+    [
+      "plop",
+      101,
+      {
+        "pitch": 1.25
+      }
+    ],
+    [
+      "splash",
+      80,
+      {
+        "pitch": 1.16
+      }
+    ],
+    [
+      "plop",
+      97,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "plop",
+      103,
+      {
+        "pitch": 1.2000000000000002
+      }
+    ],
+    [
+      "plop",
+      109,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "splash",
+      88,
+      {
+        "pitch": 1.24
+      }
+    ],
+    [
+      "plop",
+      105,
+      {
+        "pitch": 1.15
+      }
+    ],
+    [
+      "plop",
+      111,
+      {
+        "pitch": 1.25
+      }
+    ],
+    [
+      "plop",
+      117,
+      {
+        "pitch": 1.35
+      }
+    ],
+    [
+      "bigdrum",
+      180,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "whirl",
+      181,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "bigdrum",
+      234,
+      {
+        "pitch": 0.95
+      }
+    ],
+    [
+      "whirl",
+      235,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "bigdrum",
+      306,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "whirl",
+      307,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "bigdrum",
+      342,
+      {
+        "pitch": 0.85
+      }
+    ],
+    [
+      "whirl",
+      343,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "jingle",
+      254,
+      {}
+    ],
+    [
+      "wahwah",
+      358,
+      {}
+    ],
+    [
+      "tick",
+      432,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      433,
+      {
+        "step": 0
+      }
+    ],
+    [
+      "tick",
+      450,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      451,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "tick",
+      468,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      469,
+      {
+        "step": 2
+      }
+    ],
+    [
+      "tick",
+      486,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      487,
+      {
+        "step": 3
+      }
+    ],
+    [
+      "sparkle",
+      506,
+      {}
+    ],
+    [
+      "page",
+      586,
+      {
+        "dur": 10
+      }
+    ],
+    [
+      "chime",
+      598,
+      {
+        "step": 0
+      }
+    ],
+    [
+      "chime",
+      610,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "glint",
+      612,
+      {}
+    ],
+    [
+      "bigdrum",
+      630,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "whirl",
+      631,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "bigdrum",
+      648,
+      {
+        "pitch": 0.95
+      }
+    ],
+    [
+      "whirl",
+      649,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "ding",
+      663,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "jackpot",
+      666,
+      {}
+    ],
+    [
+      "confetti",
+      668,
+      {
+        "dur": 60
+      }
+    ],
+    [
+      "horn",
+      694,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "pop",
+      716,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "sparkle",
+      722,
+      {}
+    ],
+    [
+      "page",
+      810,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      822,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "sparkle",
+      826,
+      {}
+    ]
+  ],
+  "pause": [
+    0,
+    0
+  ]
+}

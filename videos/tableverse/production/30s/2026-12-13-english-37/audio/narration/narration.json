@@ -1,0 +1,88 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "The duck boat is facing the wrong way!",
+      "seconds": 1.757,
+      "frames": 52.7
+    },
+    "v02": {
+      "text": "Four otters grab three floating drums each.",
+      "seconds": 2.227,
+      "frames": 66.8
+    },
+    "v03": {
+      "text": "Drum it around!",
+      "seconds": 0.857,
+      "frames": 25.7
+    },
+    "v04": {
+      "text": "A quarter turn!",
+      "seconds": 0.837,
+      "frames": 25.1
+    },
+    "v05": {
+      "text": "A half turn! It faces the parade!",
+      "seconds": 1.898,
+      "frames": 56.9
+    },
+    "v06": {
+      "text": "Stop!",
+      "seconds": 0.53,
+      "frames": 15.9
+    },
+    "v07": {
+      "text": "Oh no! A whole turn. Back where we started!",
+      "seconds": 2.357,
+      "frames": 70.7
+    },
+    "q1": {
+      "text": "One!",
+      "seconds": 0.41,
+      "frames": 12.3
+    },
+    "q2": {
+      "text": "Two!",
+      "seconds": 0.466,
+      "frames": 14.0
+    },
+    "q3": {
+      "text": "Three!",
+      "seconds": 0.502,
+      "frames": 15.1
+    },
+    "q4": {
+      "text": "Four!",
+      "seconds": 0.493,
+      "frames": 14.8
+    },
+    "v08": {
+      "text": "Four quarter turns make a whole turn.",
+      "seconds": 1.937,
+      "frames": 58.1
+    },
+    "v09": {
+      "text": "A half turn is just two quarter turns.",
+      "seconds": 1.935,
+      "frames": 58.1
+    },
+    "v10": {
+      "text": "Hooray! Off to the parade!",
+      "seconds": 1.321,
+      "frames": 39.6
+    },
+    "v11": {
+      "text": "Two quarters make a half turn. Four make a whole turn!",
+      "seconds": 3.077,
+      "frames": 92.3
+    },
+    "v12": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}

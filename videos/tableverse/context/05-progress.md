@@ -704,10 +704,55 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   clear of the fireflies — checked on contact sheet + 74 frames + stills. Machine-only listening; frame-based viewing;
   no OCR.
 
+## 2026-12-13 batch english-37 — "Drum It Around!" (delivered)
+Brief (verbatim), checks, topic decision, cover comparison, history table, script, sources:
+35-episode-drum-it-around.md.
+- Checks: batch 36 complete on the remote (bbc2983 = local HEAD = origin after a fetch); no 2026-12-13-english-37 path
+  on the remote. Delivery history verified on the branch: 25 tracked episode MP4s (feedback-01, english13-01 …
+  english36-01) + the unrelated first test output/tableverse-30s.mp4.
+- Topic decision: proposal "four otters each grab three floating drums" = "show four groups of three" (4 × 3 = 12) is
+  feedback-01's exact topic ("Four Groups of Three"); 3 × 4 = 12 was batch 22's fact; the equal-groups proposal was
+  replaced in batches 17, 22, 24, 25, 27, 31, 35; drums were batch 25's counters → substantially different verified
+  same-genre topic: quarter, half and whole turns — each drum BOOM turns the duck boat a quarter turn clockwise; two
+  quarter turns = a half turn (faces the parade), four = a whole turn (back where it started) (England NC Y1 statutory
+  whole/half/quarter/three-quarter turns; Y2 statutory quarter/half/three-quarter turns clockwise and anti-clockwise;
+  Y3 statutory "two right angles make a half-turn … four a complete turn"; CCSS 4.MD.C.5a). Never taught before
+  (searched quarter/half/whole turn, clockwise, rotation, right angle, compass, coordinate: only the baker's "pivot
+  rotations" style note matched). The four otters with three drums each stay on screen as the setup.
+- Cover: A (the worried duck figurehead facing down the river against the up-river arrows, "WRONG / WAY!") vs B (the
+  dizzy duck in the full dial, "TOO / FAR!") on a 160 px grid with english-33…36 + measured on the final code (subject
+  10.5 % vs 5.6 %; ΔE76 53.7 vs 35.4; luma Δ 21 vs 4) → A only (one focal point, visible tension; B is busy and needs
+  the story first).
+- Creative: new top-down cut-paper sea otters, drums, duck boat, swan/frog/fish mini boats and a turn dial
+  (src/otter.mjs); the river page seen from above with parade arrows and a stone bridge with a crowd (src/scene.mjs).
+  Gags: the worried duck, splash-and-plop drum catches, wind-up BOOMs with boom rings and a wobbling quarter turn, the
+  half-turn cheer, teal and purple too excited (BOOM … "Stop!" … BOOM), wah-wah, the dizzy spiral-eyed duck and the
+  otters' dropped jaws, the proof dial, teal and purple sitting on their paws, hooray, confetti, the parade departing
+  under the bridge, the payoff card with half/whole mini dials. G-major score at 100 bpm (E-minor worried figure, a
+  round-and-home figure for the whole turn, a half-way figure, a bare count bar, a parade march). The daytime window
+  replaces the night one. sfx_horn and sfx_bigdrum now read a `pitch` param.
+- Fixes during the batch: muddy dial wedge colours (cream underlay + stronger colour); "wide" brows read as a mouth when
+  the boat faced up (brows only for "worried"); the duck tail looked like a crown (feather fan); the live dial flashed
+  a sliver of the next wedge during each outBack wobble (`dialFill` eases without overshoot); v05 ran into teal's BOOM
+  (VO + caption moved f250 → f244); the rejected payoff take v11b removed from tts.py, narration.json and the clips.
+- Commands: see production/30s/2026-12-13-english-37/README.md (run_qa.sh, cut_check.py with cuts
+  54,144,234,306,360,432,576,630,684,810 and beat 18, asr_windows.py, stems_check.py). Render ≈ 70 s (4 workers).
+- Paths: production/30s/2026-12-13-english-37/ — tableverse-30s-english37-01.mp4 (sha256 65c5e0788aa9babf4fabe6423df6c1b44d4c1164a7b323e1c2bca7c58454ce1a, 30 132 815 bytes) +
+  tableverse-30s-english37-01-thumbnail.png (= frame 0, candidate A; sha256 6eaac807…f17d); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p (BT.709 tags), AAC 48 kHz stereo, full decode of the final file 0
+  errors, −16.1 LUFS, −2.1 dBTP, LRA 1.8 LU; stems VO −16.9 / SFX −25.3 / music −29.4 LUFS, VO 15.4–24.7 dB above the
+  music in every clip; all 16 clips + whole-file ASR + VO-stem ASR match the script word for word (no gap
+  hallucination this time); VO-stem onsets +0.007…+0.033 s after plan; no clip overlaps; VO stem silent in every gap;
+  captions x 127–873 / y 294–450; 9 hard cuts on the 18-frame grid (15.4–78.3×), f54 a continuous pull-back (0.8×);
+  thumbnail = decoded frame 0 (PSNR 37.5 dB); headings down → left → up → right → down per BOOM, proof dial 1–4 back to
+  the start star, half dial 2 quarters pointing at the parade, payoff card half/whole — checked on contact sheet + 65
+  frames + stills. Machine-only listening; frame-based viewing; no OCR.
+
 ## Unresolved / next
-- Await user review of english20-01 … english36-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–36 each repeated covered maths; replacements are documented in context/18–34. Any next brief must also differ
-  from batch 36's line-symmetry fold subject (lost moth, five fireflies, paper lanterns, moon festival, mirror twins,
+- Await user review of english20-01 … english37-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–37 each repeated covered maths; replacements are documented in context/18–35. Any next brief must also differ
+  from batch 37's quarter/half/whole-turn subject (duck boat facing the wrong way, four otters, drums as BOOM turns,
+  river parade, turn dial, 2 quarters = half, 4 = whole), batch 36's line-symmetry fold subject (lost moth, five fireflies, paper lanterns, moon festival, mirror twins,
   5 pairs = 10), batch 35's coin-value subject (three tiny dragons, glowstone vending machine, parade float, 4 × 2 / 4 × 5 /
   4 × 10), batch 34's jumps-vs-posts number line (fox, lantern bridge, night), batch 33's repeating-pattern /
   3-times-table kite-and-squirrel meadow subject and batch 32's fair-sharing / fractions-of-a-set croc subject (core
@@ -716,7 +761,7 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   equation text before the payoff.
 - "Uh-oh" transcribes as "Oh" in the english-34 full mix (clean in stems); if a human listen finds it unclear, re-time
   or re-voice v06 and remux (picture unaffected).
-- Start the next episode from english-36's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
+- Start the next episode from english-37's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
   a shot whose z crosses 1.06 must keep fx at 540, or the page clamp snaps the camera. Run QA cut_check with the actual
   SHOTS list; every hard cut must be a multiple of the beat. bookArt is only 1920 tall: keep fy + 960/z ≤ 1920.
 - The whole-file ASR can hallucinate words over long music-only gaps (english-36: "Five, four." at 25 s); confirm with
