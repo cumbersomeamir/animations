@@ -4,6 +4,99 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-13 (english-37, batch 37): "Can't find the cancel button?": subscription trap + the 24-hour autopay alert
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at b34d5cc
+  - **no batch-37 folder or file locally or remotely**; no render active
+- **Topic:**
+  - **Repeat:** the proposed "optional donation added to the basket by default" question repeats **episode 05**
+    (5 Nov, Hindi): same scenario, same CCPA Annexure 1(2) basket-sneaking clause, same consent answer.
+  - **Replacement:** a substantially different subject in the same genre (online dark patterns):
+    - the **subscription trap** (CCPA Dark Patterns Guidelines 2023, cl.4/cl.5 + Annexure 1(5))
+    - payoff: the **RBI E-mandate Framework 2026** pre-debit alert (at least 24 h) with an opt-out (paras 6(a), 6(c))
+  - Record: `context/episodes/2026-12-13-english37-subscription-trap-autopay-alert.md`.
+- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail.
+
+### Verified facts (details: `production/30s/2026-12-13-english-37/notes/LEGAL-SOURCES.md`)
+- **CCPA Guidelines 2023** (30 Nov 2023; DoCA PDF sha256 5961a07f…0472, identical to episode 05's copy):
+  - cl.4 "No person, including any platform, shall engage in any dark pattern practice"
+  - cl.5: any Annexure-1 practice is a dark pattern practice
+  - Annexure 1(5) subscription trap:
+    - (i) cancellation "impossible or a complex and lengthy process"
+    - (ii) "hiding the cancellation option"
+    - (iii) "forcing a user to provide payment details or authorization for auto debits for availing a free
+      subscription"
+    - (iv) ambiguous instructions
+  - The Annexure-1 preamble ("provide only guidance") caveat is recorded.
+- **RBI Digital Payments – E-mandate Framework, 2026** (RBI/DPSS/2026-27/396, 21 Apr 2026; RBI notification page
+  text, sha256 48ada9b4…b9f7; the rbidocs PDF is behind a captcha):
+  - para 2: cards / PPI / UPI recurring transactions
+  - 6(a): a pre-transaction notification "at least 24 hours prior to the actual charge / debit"
+  - 6(c): a facility "to opt-out of any particular transaction or the e-mandate" (AFA-validated)
+  - 4(b): withdraw the e-mandate at any time
+  - 6(d): FASTag/NCMC exempt
+  - 11: repeals the 2019–2024 circulars
+- **No later change found:** searches on 2026-12-13 found none to either instrument (SECONDARY sources only).
+
+### Creative decisions
+- **Thumbnail A/B at 160 px** (vs episodes 34–36):
+  - **A won:** a navy phone with "₹499 / month", a giant glowing KEEP PLAN button and a magnifier enlarging a tiny red
+    "cancel" (subject RMS contrast 0.243 vs 0.214; dark pixels 2581 vs 1141; headline 0.85 vs 0.85).
+  - B (a mousetrap mid-snap on a bank card with a FREE TRIAL bait) needed a beat to read, its wood blended into the
+    paper, and its lower half was empty.
+  - Fixed before the decision: A's phone collided with the chip; B's tag crossed x 900; B's bar had no tension.
+  - Only A is exported (the default variant). The grid is in scratch at
+    `/tmp/claude-0/-home-user-animations/26c71293-3026-5150-a819-735137bad454/scratchpad/cand37/grid.png`.
+- **Opening payoff:**
+  - rewind (the lens slides away, the screen flips to 7 DAYS FREE)
+  - flip to ₹499 / month with a red DEBITED banner on "paid"
+  - five numbered screens tapped deeper and deeper
+  - the magnifier finds the tiny "cancel" on screen 5
+- **Proof beats:**
+  - DARK PATTERN GUIDELINES stamp with SUBSCRIPTION TRAP and a trap snapping on "trap"
+  - three tiles: KEEP + hidden cancel with a crossed eye, a maze drawn on "lengthy", a card forced into a FREE box;
+    ✕ marks and a BANNED pill
+  - card / UPI / autopay icons; the AUTOPAY ALERT card; a 24-HRS ring on "at least a day" (pill AT LEAST 24 HRS);
+    OPT OUT glows
+- **Payoff:** the maze is ✕'d on "skip the maze"; a finger taps OPT OUT → ₹499 struck through, ✓ OPTED; pill OPT
+  OUT ✓. The CTA is unchanged.
+- **Narration:** 27.1 s of speech (drafts of 29.4 s and 25.8 s). Per-line ASR WER 0 except "Courtlens" →
+  "Courtlands".
+- **Mix:** gain 6.5 dB (5.8 gave −16.7 LUFS; 6.5 gives −16.1, true peak −2.4).
+- **Stills fixes:**
+  - the lens now fades as it leaves
+  - tiles and icons enlarged; tile 3 lifted clear of the pill
+  - the alert card is bigger; the skip-maze tile moved off the alert header
+  - the OPTED button is wider; the ₹ in the autopay icon stays upright
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-13-english-37/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand37 candA.png; VARIANT=B node render.cjs thumb $S/cand37 candB.png
+python3 -I $S/thumbcmp.py $S/cand37/grid.png $S/cand37/candA.png $S/cand37/candB.png <ep36 ep35 ep34 thumbs>
+node render.cjs thumb .. courtlens-30s-english37-01-thumbnail.png      # = A (default); cmp == candA.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build37 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english37-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english37-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english37-01.mp4 ../courtlens-30s-english37-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Unresolved (pending the render)
+- Listening will be ASR-only.
+- **Scope:**
+  - Opting out stops the debit but doesn't settle the contract.
+  - NACH / net-banking mandates are not covered.
+  - Whether a given flow is "complex and lengthy" is fact-specific.
+  - These points are in the notes and the publishing caption only.
+
+### Next
+- Full render, QA, delivery commit and push.
+
 ## Round 2026-12-12 (english-36, batch 36): "Too young for this film?": UA age labels are for parents; "A" is adults only
 
 ### Status

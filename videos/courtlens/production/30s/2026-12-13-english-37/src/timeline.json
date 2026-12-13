@@ -1,0 +1,252 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l1",
+   "start": 0.05,
+   "end": 1.445
+  },
+  {
+   "id": "l2",
+   "start": 1.6,
+   "end": 6.185
+  },
+  {
+   "id": "l3",
+   "start": 6.45,
+   "end": 9.769
+  },
+  {
+   "id": "l4",
+   "start": 10.0,
+   "end": 13.498
+  },
+  {
+   "id": "l5",
+   "start": 13.75,
+   "end": 16.981
+  },
+  {
+   "id": "l6",
+   "start": 17.2,
+   "end": 22.947
+  },
+  {
+   "id": "l7",
+   "start": 23.2,
+   "end": 25.596
+  },
+  {
+   "id": "l8",
+   "start": 26.95,
+   "end": 29.898
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 1.6,
+   "text": "CAN'T FIND THE CANCEL BUTTON?",
+   "hl": [
+    "CANCEL"
+   ],
+   "hook": true,
+   "big": true
+  },
+  {
+   "start": 1.6,
+   "end": 2.42,
+   "text": "Your free trial",
+   "hl": [
+    "free",
+    "trial"
+   ]
+  },
+  {
+   "start": 2.42,
+   "end": 3.95,
+   "text": "became a paid plan,",
+   "hl": [
+    "paid",
+    "plan,"
+   ]
+  },
+  {
+   "start": 3.95,
+   "end": 4.9,
+   "text": "and cancel is buried",
+   "hl": [
+    "cancel"
+   ]
+  },
+  {
+   "start": 4.9,
+   "end": 6.35,
+   "text": "five screens deep.",
+   "hl": [
+    "five",
+    "screens",
+    "deep."
+   ]
+  },
+  {
+   "start": 6.35,
+   "end": 8.4,
+   "text": "India's dark-pattern guidelines",
+   "hl": [
+    "dark-pattern"
+   ]
+  },
+  {
+   "start": 8.4,
+   "end": 9.95,
+   "text": "call it a subscription trap.",
+   "hl": [
+    "subscription",
+    "trap."
+   ]
+  },
+  {
+   "start": 9.95,
+   "end": 11.05,
+   "text": "Hiding cancel,",
+   "hl": [
+    "Hiding"
+   ]
+  },
+  {
+   "start": 11.05,
+   "end": 12.15,
+   "text": "or making it complex",
+   "hl": [
+    "complex"
+   ]
+  },
+  {
+   "start": 12.15,
+   "end": 13.65,
+   "text": "and lengthy, is banned.",
+   "hl": [
+    "banned."
+   ]
+  },
+  {
+   "start": 13.65,
+   "end": 15.2,
+   "text": "Even forcing card details",
+   "hl": [
+    "card",
+    "details"
+   ]
+  },
+  {
+   "start": 15.2,
+   "end": 17.1,
+   "text": "for free trials is banned.",
+   "hl": [
+    "banned."
+   ]
+  },
+  {
+   "start": 17.1,
+   "end": 19.6,
+   "text": "And for card or UPI autopay,",
+   "hl": [
+    "UPI",
+    "autopay,"
+   ]
+  },
+  {
+   "start": 19.6,
+   "end": 20.55,
+   "text": "you must get an alert",
+   "hl": [
+    "alert"
+   ]
+  },
+  {
+   "start": 20.55,
+   "end": 21.95,
+   "text": "at least a day ahead,",
+   "hl": [
+    "at",
+    "least",
+    "a",
+    "day"
+   ]
+  },
+  {
+   "start": 21.95,
+   "end": 23.1,
+   "text": "with an opt-out.",
+   "hl": [
+    "opt-out."
+   ]
+  },
+  {
+   "start": 23.1,
+   "end": 24.5,
+   "text": "So skip the maze:",
+   "hl": [
+    "skip"
+   ]
+  },
+  {
+   "start": 24.5,
+   "end": 26.75,
+   "text": "opt out from that alert.",
+   "hl": [
+    "opt",
+    "out"
+   ]
+  },
+  {
+   "start": 26.75,
+   "end": 30.0,
+   "text": "Follow Courtlens for everyday Indian law, explained.",
+   "hl": [
+    "Courtlens"
+   ]
+  }
+ ],
+ "events": {
+  "v2c": 1.55,
+  "trial": 1.95,
+  "paid": 2.98,
+  "cancel": 4.05,
+  "s1": 4.12,
+  "s2": 4.62,
+  "s3": 4.98,
+  "s4": 5.3,
+  "s5": 5.6,
+  "deep": 5.85,
+  "v3": 6.35,
+  "stamp": 7.0,
+  "title": 9.0,
+  "snap": 9.39,
+  "v4": 9.95,
+  "hide": 10.05,
+  "maze": 11.75,
+  "lengthy": 12.4,
+  "ban1": 13.1,
+  "cardT": 14.5,
+  "freeT": 15.55,
+  "ban2": 16.6,
+  "v6": 17.1,
+  "cardC": 17.62,
+  "upi": 18.25,
+  "autopay": 18.95,
+  "alert": 20.45,
+  "day": 21.05,
+  "opt": 22.45,
+  "v7": 23.1,
+  "skip": 23.45,
+  "tap": 24.62,
+  "okpill": 25.25,
+  "v9": 26.75
+ }
+}
