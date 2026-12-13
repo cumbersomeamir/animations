@@ -218,3 +218,10 @@ colour table, fonts Manrope / Space Grotesk, logo URL) is byte-identical to the 
 816c1761… unchanged and byte-identical to `assets/brand/app-werbens-logo.svg`. Live feedback "only color theme and logo needs to be
 changed, take from app.werbens.com" applied: dark-navy theme, app palette in the sketch studio (teal easels and curtain, mint rail and
 accents, the graphite in the app's ink navy on off-white paper), the unchanged logo SVG on the CTA tile and the thumbnail (context/52 §3).
+
+## Re-check for english-37 (batch37, 2026-12-13)
+Re-loaded with the batch-31 check script (HTTP 200 → /app, scratchpad `appweb-dl-1213`): the saved `app-info.json` (status, computed-
+colour table, fonts Manrope / Space Grotesk, logo URL) is byte-identical to the 2026-12-12 snapshot (`appweb-dl-1212`); logo SVG sha256
+816c1761… unchanged and byte-identical to `assets/brand/app-werbens-logo.svg`. Live feedback "only color theme and logo needs to be
+changed, take from app.werbens.com" applied: dark-navy theme, app palette in the showroom (teal / mint / white; the market cars grey,
+the hero car mint, the worry cloud slate), the unchanged logo SVG on the CTA tile and the thumbnail (context/53 §3).
