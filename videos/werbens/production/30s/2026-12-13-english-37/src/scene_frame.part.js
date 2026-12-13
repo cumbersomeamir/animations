@@ -65,7 +65,7 @@ function frame(t) {
     if (d.visible) { d.position.set(COL_X[i] + (j % 2 ? 0.05 : -0.05) * (0.4 + u), colH(t, i) + 0.02 + 0.03 * u, 0.05); d.quaternion.copy(camera.quaternion); } });
 
   // --- super hook: four buyers walk up, the worry cloud stops them, they turn and walk away
-  buyers.forEach((b, i) => { const [bx, bz] = BUY_AT[i], d0 = T.buyersIn[0] + 0.12 * i, wi = ramp(t, d0, d0 + 1.3, E.out), wo = ramp(t, T.buyersOut[0] + 0.08 * i, T.buyersOut[1], E.in);
+  buyers.forEach((b, i) => { const [bx, bz] = BUY_AT[i], d0 = T.buyersIn[0] + 0.08 * i, wi = ramp(t, d0, d0 + 1.2, E.out), wo = ramp(t, T.buyersOut[0] + 0.08 * i, T.buyersOut[1], E.in);
     const s = t < d0 || t > T.buyersOut[1] ? 0 : 0.8 * (1 - ramp(t, T.buyersOut[1] - 0.3, T.buyersOut[1]));
     show(b, s * (cl < 1 ? 1 : 0)); if (!b.visible) return;
     const z = lerp(1.2, bz, wi) + (1.35 - bz) * wo, x = bx * (1 + 0.25 * wo); b.position.set(x, 0.012 * Math.abs(Math.sin((t - d0) * 9)) * (wi < 1 || wo > 0 ? 1 : 0) + 0.012 * hop(t, T.cloud[0] + 0.03 * i, 0.22), z);
@@ -118,7 +118,7 @@ function frame(t) {
     show(cloudTok, gone ? 0 : s * (1 + 0.1 * wig(t, T.lens[1] - 0.05, 26, 5)));
     if (cloudTok.visible) { cloudTok.position.copy(TABLE).add(v3(0.13 + 0.13 * pu + 0.03 * fa, TOP_Y + 0.04 - 0.24 * fa * fa, 0.04)); cloudTok.quaternion.copy(camera.quaternion); cloudTok.rotateZ(-1.2 * fa); cloudTok.userData.bolt.visible = false; }
     const ls = E.outBack(ramp(t, T.lens[0], T.lens[0] + 0.25)) * (1 - E.in(ramp(t, T.push[0] - 0.1, T.push[0] + 0.15))); show(LENS, ls);
-    if (LENS.visible) { const u = ramp(t, T.lens[0], T.lens[1], E.inOut); LENS.position.copy(TABLE).add(v3(lerp(-0.2, 0.135, u) + 0.01, TOP_Y + 0.05 + 0.02 * Math.sin(Math.PI * u), 0.09)); LENS.quaternion.copy(camera.quaternion); }
+    if (LENS.visible) { const u = ramp(t, T.lens[0], T.lens[1], E.inOut); LENS.position.copy(TABLE).add(v3(lerp(-0.13, 0.135, u) + 0.01, TOP_Y + 0.05 + 0.02 * Math.sin(Math.PI * u), 0.09)); LENS.quaternion.copy(camera.quaternion); }
     puffs.forEach((pf, j) => { const u = ramp(t, T.fall[1] - 0.05, T.fall[1] + 0.4, E.out); show(pf, u > 0 && u < 1 ? 1.3 * (1 - u) : 0);
       if (pf.visible) { const a = (j / 8) * 2 * Math.PI; pf.position.copy(TABLE).add(v3(0.27 + 0.08 * u * Math.cos(a), TOP_Y - 0.17 + 0.08 * u * Math.sin(a), 0.04)); pf.quaternion.copy(camera.quaternion); } }); }
 

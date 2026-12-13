@@ -22,7 +22,7 @@ export const T = {
   // super hook: on "In January" the chart resets to level columns as the camera pulls back over the showroom floor; U.S. · JANUARY 2009
   // chip; four buyers walk up to the cars; a worry cloud (briefcase, lightning) pops over them on "job fears"; they turn and walk away on
   // "sent"; the grey columns sink on "down" (−37%)
-  reset: [3.2, 3.85], chipJan: 3.73, buyersIn: [3.6, 5.3], cloud: [5.34, 5.62], bolt: 5.72, buyersOut: [6.1, 7.3], sink: [7.32, 7.85],
+  reset: [3.2, 3.85], chipJan: 3.73, buyersIn: [3.85, 5.3], cloud: [5.34, 5.62], bolt: 5.72, buyersOut: [6.1, 7.3], sink: [7.32, 7.85],
   lab37: [7.62, 8.85], cloudOut: [8.55, 8.85],
   // build: a mint car on a turntable; the promise seal pops on "promise" (THE PROMISE); a buyer pops up on "Buy" and the car rolls to
   // them on "one"; the briefcase drops on "lose your job" and a worry cloud pops over the buyer; a 12-month ring fills on "within a
