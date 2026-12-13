@@ -1,0 +1,8 @@
+Spoken numbers: voice-to-background ratio in 50 ms windows on the pre-master stems (build/voice.wav, build/mix.wav - voice).
+Word spans = base.en take word timestamps + timeline voice offsets. Windows with voice above -40 dBFS; the weakest window is listed with its voice level.
+"40" (Per 40 grams)       5.77- 6.07s  median  24.8 dB; weakest   9.9 dB at 5.82 s (voice -34.6, background -44.5 dBFS); min over windows with voice > -32 dBFS:  24.4 dB
+"5" (about 5 grams)       8.59- 9.05s  median  23.3 dB; weakest  17.4 dB at 8.84 s (voice -23.6, background -41.0 dBFS); min over windows with voice > -32 dBFS:  17.4 dB
+"4" (and 4 of fibre)     10.31-10.55s  median  13.8 dB; weakest   9.1 dB at 10.36 s (voice -31.8, background -40.9 dBFS); min over windows with voice > -32 dBFS:   9.1 dB
+"a minute or two"        16.81-17.35s  median  15.7 dB; weakest   1.2 dB at 17.16 s (voice -39.2, background -40.4 dBFS); min over windows with voice > -32 dBFS:  14.9 dB
+"13" (about 13 grams)    21.32-21.80s  median  21.1 dB; weakest  13.5 dB at 21.72 s (voice -26.6, background -40.1 dBFS); min over windows with voice > -32 dBFS:  13.5 dB
+"one" (Under one)        24.37-24.79s  median  14.9 dB; weakest   5.0 dB at 24.72 s (voice -34.1, background -39.0 dBFS); min over windows with voice > -32 dBFS:   7.9 dB

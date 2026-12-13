@@ -1,0 +1,15 @@
+# Verbatim excerpts, fetched 2026-12-13 (page text after stripping HTML and collapsing whitespace; each sentence checked as an exact substring of the page text).
+
+## Harvard T.H. Chan School of Public Health, The Nutrition Source, "Oats". https://nutritionsource.hsph.harvard.edu/food-features/oats/
+Page sha256 (as fetched): 659bdd43075b0be2f85ea7f40d2bb889b030109a7b80568ac51cf22a19ab9f74
+- "Oats are available in a variety of forms, based on how they are processed." [FOUND]
+- "Although the nutritional content between steel-cut and instant oats is relatively similar, their effects on blood sugar are not." [FOUND]
+- "Oat groats that have been steamed, rolled and flattened into flakes, and then dried to remove moisture so they are shelf-stable." [FOUND]
+- "Oat groats that are steamed for a longer period and rolled into thinner pieces so that they can absorb water easily and cook very quickly." [FOUND]
+- "Be aware that many brands of instant oats come sweetened or flavored, so be sure to check the ingredients for no added sugar." [FOUND]
+- "Follow package directions for exact cooking times." [FOUND]
+- "Generally, less-processed oats such as steel-cut take 25-30 minutes to cook, whereas instant oats take 1-2 minutes." [FOUND]
+- "The glycemic load of less processed oats like steel-cut is low to medium, while highly processed instant oats have a high glycemic load." [FOUND]
+- "The least processed oats, like groats or steel-cut, generally take longer to digest so they have a lower glycemic index than rolled or instant oats." [FOUND]
+Context: the first two sentences open the page's "Types of oats" list; the next two are its entries "Rolled or Old-Fashioned" and "Quick or Instant" (quick and instant are one entry).
+Use: the video's mechanism (instant is steamed longer and rolled thinner), its cook time ("a minute or two") and the flavoured-packet caution come from here. The blood-sugar sentences are not used in the narration; they are disclosed in SOURCES.md (not claimed: that the oats are identical in every way).

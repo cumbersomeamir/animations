@@ -483,3 +483,56 @@ PAUSED (2026-11-02). Status: 30 s campaign source in progress (rig, props, phone
   - Visual: dense review of every 6th frame on the final encode, the USDA stretch again after the tube fix, plus contact sheet and transition strips.
   - No human watch/listen.
 - Unresolved: none blocking. Next step: none requested.
+
+## 44. Batch 37 (2026-12-13), english-37 oats, rolled vs plain instant, about the same protein and fibre per 40 g dry; the sugar in a flavoured packet, "SAME / OAT?" (CalMeter; English)
+- Pre-check: CLAUDE.md and this file reread; batch 36 complete and pushed (`3064e8e0`); no batch-37 folder.
+- Decision (topic): the requested frozen vs fresh peas (similar protein and fibre) repeats english-29 (frozen peas: "Nutrition barely changes … frozen or fresh") and english-14 (peas vs edamame, protein). Replaced by oats, rolled vs plain instant, never delivered: only idea 6 in `08` and the cancelled, unpublished 2026-11-02 oats round, from which nothing is used. Overlaps disclosed: english-13, english-14, english-15, english-29.
+  - Details: `context/52-production-30s-english37-oats-rolled-instant.md`.
+- Facts:
+  - USDA SR Legacy FDC 173904 (rolled: protein 13.15, fibre 10.1, sugars 0.99 g / 100 g) and FDC 171661 (plain instant, fortified: 11.92, 10.0, 1.50 g). Per 40 g dry: protein 5.26 vs 4.77 g, fibre 4.04 vs 4.00 g. SR28 rows and FDC JSON saved.
+  - FDC 173907 (maple and brown sugar instant, 43 g packet): sugars 30.02 g / 100 g → 12.9 g. Plain: 0.40 g (rolled 40 g), 0.42 g (28 g packet).
+  - Harvard Nutrition Source "Oats": instant is steamed longer and rolled thinner; 1–2 min; many instant brands are sweetened or flavoured (9 sentences verified as exact substrings).
+  - Whole Grains Council page 404 (not used).
+  - Not claimed: identical in every way (fortification, sodium, blood sugar), health effects, brands, steel-cut, calories.
+- Thumbnail: two frame-zero candidates compared at 160 px and in a 3×3 feed of english-29..36.
+  - A won: one oat flake pressed flat under a steel roller, "SAME / OAT?", leaf-green stage.
+  - B (thick vs thin flakes, "THICK / OR THIN?") measured slightly higher (spread 0.285 vs 0.269; subject band 0.286 vs 0.258) but has two subjects, and its thickness difference does not read at 160 px.
+  - Frame 0 equals the thumbnail below the headline (rows 900–1920 diff 0.000).
+- Commands, from `production/30s/2026-12-13-english-37/source/`:
+  - `python audio/voice_kokoro.py <onnx> <voices.bin> script.json audio/voice-takes` (T9 = cached CTA take, byte-identical to english-36's)
+  - `python3 assemble.py`
+  - `python audio/mix.py`
+  - `node render.mjs` (≈ 40 s)
+  - `./master.sh`
+  - `PY=<venv python> ASR=<asr_takes.py> ./qa_run.sh`
+  - `python3 qa_sync.py > ../qa/sync.txt`
+  - `python qa_stem.py "Rolled oats=0.0" "and 4 of fibre=9.66" "Instant is=13.3" "flavoured packets.=18.85" "Under one.=24.15"`
+  - `python qa_audio.py > ../qa/audio-balance.txt`
+  - `node render.mjs --thumb [--candB]`, then `python3 qa_bounds.py textlog-thumb.json`
+  - `python qa_thumbs.py` (decision appended to measures.txt)
+- Fixes:
+  - Bowl mounds no longer stack into towers (dome scatter).
+  - USDA, mill and catch scenes enlarged.
+  - Hook: rollers rest on the flake and lift fully out; the slam accelerates; the INSTANT chip waits for the roller to leave; drops land on their sound frame.
+  - Hook foley: ticks removed, drop and slam moved into the pause after "instant", creak and hop at −40 dB.
+  - Whooshes moved off "The catch" and "Pick your speed" (0 tight windows).
+  - Kinetic labels moved onto their words (tie 130, roll 452, k13 645); bowl thuds before "Per 40"; ding after "two".
+  - The packet pours over the bowl, and its torn strip flies sideways.
+  - Bounds: names and chips at x 760, USDA scales raised to y 1290, wide headlines capped at 720 → 0 out (from 1 185).
+  - Dense review: the "13 g" chip waits for the packet to leave, and the USDA names moved up 12 px; video re-rendered.
+- Verification:
+  - Streams and decode: 900 frames / 30.000 s / H.264 High yuv420p / AAC LC 48 kHz stereo; full decode clean.
+  - Loudness: −15.0 LUFS, −1.5 dBFS true peak, LRA 3.5.
+  - Black/freeze: 0 black; 0 freeze (default and strict).
+  - Bounds: captions 0 of 1 130 runs outside x 100–900 / y 280–460; labels 0 of 2 746 and CTA 0 of 106 outside x 100–940 / y 480–1450; thumbnail candidates 0 out.
+  - Sync: 28/28 caption lines within ±0.25 s (25 base.en + 3 voice-stem; 2 more stem-confirmed).
+  - ASR:
+    - base.en verbatim on the full file.
+    - small.en hears "or" as "are" in the full-file pass (verbatim on the 3.6 s hook excerpt), and in 2 of 3 runs invents a tail sentence over the music.
+    - The 29.2 s cut is otherwise verbatim.
+    - Takes verbatim on both models.
+  - Audio balance: voice-to-background median 19.6 dB; 0 tight windows; spoken numbers median 13.8–24.8 dB; no clipping.
+  - Visual: dense review of every 6th frame on the final encode (5 sheets), changed frames re-inspected, plus contact sheet and transition strips.
+  - No human watch/listen.
+- Output: `production/30s/2026-12-13-english-37/nutriai-30s-english37-01.mp4` (sha256 8b3af86c…, 18467348 bytes) and `nutriai-30s-english37-thumbnail.png` (sha256 1edffde3…).
+- Unresolved: none blocking. Next step: none requested.

@@ -1,0 +1,9 @@
+Voice-stem check (build/voice.wav, 10 ms RMS, speech = above -40 dBFS):
+  Rolled oats              caption  0.17s  stem onset  0.19s (silence 0.00-0.19s)  diff -0.02
+  and 4 of fibre           caption  9.83s  stem onset  9.73s (silence 9.66-9.73s)  diff +0.10
+  Instant is               caption 13.60s  stem onset 13.66s (silence 13.30-13.66s)  diff -0.06
+  flavoured packets.       caption 18.93s  stem onset 18.94s (silence 18.85-18.94s)  diff -0.01
+  Under one.               caption 24.27s  stem onset 24.26s (silence 24.15-24.26s)  diff +0.01
+Note: these five lines were checked on the voice stem because base.en word timestamps put their first word early or not at all
+("Instant is" -0.38 s, "Under one." +0.39 s, "flavoured packets." merged into "The catch flavored", "and 4 of fibre" -0.19 s, "Rolled oats" +0.17 s).
+Each search point is inside the pause before the line. On the stem every one of them starts within 0.10 s of its caption.

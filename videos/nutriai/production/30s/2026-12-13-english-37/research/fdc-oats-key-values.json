@@ -1,0 +1,168 @@
+{
+ "_source": "USDA FoodData Central SR Legacy JSON (FoodData_Central_sr_legacy_food_json_2021-10-28), extracted 2026-12-13",
+ "foods": [
+  {
+   "fdcId": 171661,
+   "ndbNumber": 8122,
+   "description": "Cereals, oats, instant, fortified, plain, dry",
+   "per_100_g": {
+    "Total lipid (fat)": {
+     "amount": 6.9,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Energy": {
+     "amount": 362,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 8.92,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Sugars, total including NLEA": {
+     "amount": 1.5,
+     "unit": "g",
+     "dataPoints": 2
+    },
+    "Protein": {
+     "amount": 11.9,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Iron, Fe": {
+     "amount": 24.7,
+     "unit": "mg",
+     "dataPoints": 4
+    },
+    "Sodium, Na": {
+     "amount": 220,
+     "unit": "mg",
+     "dataPoints": 4
+    },
+    "Fiber, total dietary": {
+     "amount": 10.0,
+     "unit": "g",
+     "dataPoints": 2
+    }
+   },
+   "portions": [
+    {
+     "modifier": "packet",
+     "gramWeight": 28.0
+    }
+   ]
+  },
+  {
+   "fdcId": 173904,
+   "ndbNumber": 8120,
+   "description": "Cereals, oats, regular and quick, not fortified, dry",
+   "per_100_g": {
+    "Fiber, total dietary": {
+     "amount": 10.1,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Iron, Fe": {
+     "amount": 4.25,
+     "unit": "mg",
+     "dataPoints": 4
+    },
+    "Sugars, total including NLEA": {
+     "amount": 0.99,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Water": {
+     "amount": 10.8,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Total lipid (fat)": {
+     "amount": 6.52,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Energy": {
+     "amount": 379,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Sodium, Na": {
+     "amount": 6.0,
+     "unit": "mg",
+     "dataPoints": 4
+    },
+    "Protein": {
+     "amount": 13.2,
+     "unit": "g",
+     "dataPoints": 4
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup",
+     "gramWeight": 81.0
+    },
+    {
+     "modifier": "cup",
+     "gramWeight": 27.0
+    }
+   ]
+  },
+  {
+   "fdcId": 173907,
+   "ndbNumber": 8130,
+   "description": "Cereals, QUAKER, Instant Oatmeal, maple and brown sugar, dry",
+   "per_100_g": {
+    "Total lipid (fat)": {
+     "amount": 4.63,
+     "unit": "g",
+     "dataPoints": 6
+    },
+    "Water": {
+     "amount": 6.28,
+     "unit": "g",
+     "dataPoints": 6
+    },
+    "Sugars, total including NLEA": {
+     "amount": 30.0,
+     "unit": "g",
+     "dataPoints": 3
+    },
+    "Protein": {
+     "amount": 9.2,
+     "unit": "g",
+     "dataPoints": 6
+    },
+    "Fiber, total dietary": {
+     "amount": 7.2,
+     "unit": "g",
+     "dataPoints": 2
+    },
+    "Iron, Fe": {
+     "amount": 8.22,
+     "unit": "mg",
+     "dataPoints": 6
+    },
+    "Sodium, Na": {
+     "amount": 506,
+     "unit": "mg",
+     "dataPoints": 6
+    },
+    "Energy": {
+     "amount": 368,
+     "unit": "kcal",
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "modifier": "packet",
+     "gramWeight": 43.0
+    }
+   ]
+  }
+ ]
+}

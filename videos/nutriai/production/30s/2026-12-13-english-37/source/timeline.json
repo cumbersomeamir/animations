@@ -1,0 +1,499 @@
+{
+ "_doc": "CalMeter english-37 (batch 37, 2026-12-13): rolled vs plain instant oats per 40 g dry (protein, fibre), the sugar in a flavoured packet. Frames at 30 fps.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 4.15
+  },
+  {
+   "id": "T2",
+   "at": 5.65
+  },
+  {
+   "id": "T3",
+   "at": 12.55
+  },
+  {
+   "id": "T4",
+   "at": 18.2
+  },
+  {
+   "id": "T5",
+   "at": 23.45
+  },
+  {
+   "id": "T6",
+   "at": 25.3
+  },
+  {
+   "id": "T9",
+   "at": 27.3
+  }
+ ],
+ "captions": [
+  {
+   "in": 3,
+   "out": 52,
+   "lines": [
+    [
+     "Rolled oats",
+     5
+    ],
+    [
+     "or instant:",
+     21
+    ]
+   ]
+  },
+  {
+   "in": 55,
+   "out": 116,
+   "lines": [
+    [
+     "which packs more",
+     57
+    ],
+    [
+     "protein and fibre?",
+     75
+    ]
+   ]
+  },
+  {
+   "in": 122,
+   "out": 160,
+   "lines": [
+    [
+     "It's nearly a tie.",
+     125
+    ]
+   ]
+  },
+  {
+   "in": 168,
+   "out": 218,
+   "lines": [
+    [
+     "Per 40 grams dry,",
+     171
+    ]
+   ]
+  },
+  {
+   "in": 220,
+   "out": 276,
+   "lines": [
+    [
+     "USDA lists",
+     223
+    ],
+    [
+     "about 5 grams",
+     250
+    ]
+   ]
+  },
+  {
+   "in": 278,
+   "out": 326,
+   "lines": [
+    [
+     "of protein",
+     280
+    ],
+    [
+     "and 4 of fibre",
+     295
+    ]
+   ]
+  },
+  {
+   "in": 328,
+   "out": 364,
+   "lines": [
+    [
+     "in each.",
+     331
+    ]
+   ]
+  },
+  {
+   "in": 374,
+   "out": 405,
+   "lines": [
+    [
+     "Same oat.",
+     378
+    ]
+   ]
+  },
+  {
+   "in": 407,
+   "out": 444,
+   "lines": [
+    [
+     "Instant is",
+     408
+    ],
+    [
+     "steamed longer",
+     426
+    ]
+   ]
+  },
+  {
+   "in": 446,
+   "out": 482,
+   "lines": [
+    [
+     "and rolled thinner,",
+     446
+    ]
+   ]
+  },
+  {
+   "in": 484,
+   "out": 535,
+   "lines": [
+    [
+     "so it cooks",
+     485
+    ],
+    [
+     "in a minute or two.",
+     496
+    ]
+   ]
+  },
+  {
+   "in": 543,
+   "out": 606,
+   "lines": [
+    [
+     "The catch:",
+     547
+    ],
+    [
+     "flavoured packets.",
+     568
+    ]
+   ]
+  },
+  {
+   "in": 608,
+   "out": 660,
+   "lines": [
+    [
+     "A maple one has",
+     611
+    ],
+    [
+     "about 13 grams",
+     634
+    ]
+   ]
+  },
+  {
+   "in": 662,
+   "out": 700,
+   "lines": [
+    [
+     "of sugar.",
+     664
+    ]
+   ]
+  },
+  {
+   "in": 702,
+   "out": 750,
+   "lines": [
+    [
+     "Plain oats?",
+     705
+    ],
+    [
+     "Under one.",
+     728
+    ]
+   ]
+  },
+  {
+   "in": 756,
+   "out": 808,
+   "lines": [
+    [
+     "Pick your speed,",
+     760
+    ],
+    [
+     "and keep it plain.",
+     773
+    ]
+   ]
+  },
+  {
+   "in": 817,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     819
+    ],
+    [
+     "with CalMeter",
+     836
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "lift": 8,
+  "aL": 12,
+  "bDrop": 40,
+  "slam": 47,
+  "iChip": 58,
+  "rOut": 54,
+  "hw0": 50,
+  "flex": 58,
+  "tie": 130,
+  "whipAB": 156,
+  "dropL": 158,
+  "dropR": 163,
+  "perG": 170,
+  "usda": 223,
+  "kP": 258,
+  "chipP": 286,
+  "kF": 306,
+  "chipF": 330,
+  "same": 341,
+  "whipBC": 368,
+  "twin": 378,
+  "steam": 410,
+  "steamL": 430,
+  "longer": 426,
+  "roll": 452,
+  "thin": 466,
+  "cook": 486,
+  "minL": 498,
+  "whipCD": 540,
+  "catchL": 547,
+  "pkt": 566,
+  "tear": 604,
+  "pour": 612,
+  "k13": 645,
+  "sugarL": 664,
+  "plain": 705,
+  "k1": 728,
+  "whipDE": 752,
+  "speed": 760,
+  "keep": 784,
+  "cta": 812,
+  "ctaWord": 850,
+  "sPress": 0,
+  "sLift": 8,
+  "sHopA": 14,
+  "sDropB": 40,
+  "sSlam": 47,
+  "sFlex": 60,
+  "sTie": 130,
+  "sThudL": 158,
+  "sThudR": 163,
+  "sTickP": 272,
+  "sTickF": 318,
+  "sChime": 341,
+  "sPop": 378,
+  "sHiss": 410,
+  "sCreak": 452,
+  "sThin": 466,
+  "sTick": 486,
+  "sDing": 520,
+  "sPkt": 568,
+  "sTear": 604,
+  "sSprinkle": 612,
+  "sSugar": 640,
+  "sPlain": 705,
+  "sChime2": 742,
+  "sBoing": 760,
+  "sChime3": 784,
+  "sCta": 810,
+  "sBoing5": 858,
+  "sW1": 155,
+  "sW2": 367,
+  "sW3": 534,
+  "sW4": 748
+ },
+ "sfx": [
+  {
+   "ev": "sPress",
+   "type": "creak",
+   "gain": -40,
+   "dur": 0.35
+  },
+  {
+   "ev": "sLift",
+   "type": "swish",
+   "gain": -38,
+   "dur": 0.3
+  },
+  {
+   "ev": "sHopA",
+   "type": "boing",
+   "gain": -40
+  },
+  {
+   "ev": "sDropB",
+   "type": "thud",
+   "gain": -37
+  },
+  {
+   "ev": "sSlam",
+   "type": "thud",
+   "gain": -35
+  },
+  {
+   "ev": "sFlex",
+   "type": "boing",
+   "gain": -38
+  },
+  {
+   "ev": "sTie",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "sW1",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.35
+  },
+  {
+   "ev": "sThudL",
+   "type": "thud",
+   "gain": -35
+  },
+  {
+   "ev": "sThudR",
+   "type": "thud",
+   "gain": -35
+  },
+  {
+   "ev": "sTickP",
+   "type": "ticks",
+   "gain": -38
+  },
+  {
+   "ev": "sTickF",
+   "type": "ticks",
+   "gain": -38
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "sW2",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.35
+  },
+  {
+   "ev": "sPop",
+   "type": "boing",
+   "gain": -38
+  },
+  {
+   "ev": "sHiss",
+   "type": "hiss",
+   "gain": -41,
+   "dur": 0.9
+  },
+  {
+   "ev": "sCreak",
+   "type": "creak",
+   "gain": -38,
+   "dur": 0.6
+  },
+  {
+   "ev": "sThin",
+   "type": "thud",
+   "gain": -36
+  },
+  {
+   "ev": "sTick",
+   "type": "tick",
+   "gain": -35
+  },
+  {
+   "ev": "sDing",
+   "type": "chime",
+   "gain": -36
+  },
+  {
+   "ev": "sW3",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.35
+  },
+  {
+   "ev": "sPkt",
+   "type": "thud",
+   "gain": -34
+  },
+  {
+   "ev": "sTear",
+   "type": "tear",
+   "gain": -34
+  },
+  {
+   "ev": "sSprinkle",
+   "type": "sprinkle",
+   "gain": -36,
+   "dur": 0.6
+  },
+  {
+   "ev": "sPlain",
+   "type": "boing",
+   "gain": -38
+  },
+  {
+   "ev": "sChime2",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "sW4",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.35
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -35
+  },
+  {
+   "ev": "sChime3",
+   "type": "chime",
+   "gain": -35
+  },
+  {
+   "ev": "sCta",
+   "type": "swish",
+   "gain": -32,
+   "dur": 0.6
+  },
+  {
+   "ev": "sBoing5",
+   "type": "boing",
+   "gain": -34
+  }
+ ],
+ "_sfx_note": "foley sits at least a few dB under speech; no foley on the spoken numbers"
+}
