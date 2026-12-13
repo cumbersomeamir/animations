@@ -17,8 +17,17 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
     - the **subscription trap** (CCPA Dark Patterns Guidelines 2023, cl.4/cl.5 + Annexure 1(5))
     - payoff: the **RBI E-mandate Framework 2026** pre-debit alert (at least 24 h) with an opt-out (paras 6(a), 6(c))
   - Record: `context/episodes/2026-12-13-english37-subscription-trap-autopay-alert.md`.
-- CHECKPOINT (before the full render): sources, narration, audio lines, timeline, scene, notes and the winning
-  thumbnail.
+- CHECKPOINT (before the full render, commit 93b72b2, pushed): sources, narration, audio lines, timeline, scene,
+  notes and the winning thumbnail.
+- HOOK FIT (commit 1448295, pushed): QA of the first full render found the long hook inked at x 58–940; added a
+  per-caption hook `minSize` (84 px) in `layoutCaption`, re-exported frame zero (A/B re-measured; A still wins) and
+  re-rendered the whole video.
+- DELIVERED:
+  - `production/30s/2026-12-13-english-37/courtlens-30s-english37-01.mp4`
+    sha256 `61f604244a64b58ac1964efc4a291e412e97c2695dc48b2e6b7af3e528f79256` (24154632 bytes)
+  - `courtlens-30s-english37-01-thumbnail.png`
+    sha256 `5b7560174174becea3f5a2ffd6431f626360119a85d49c5ef68ad8e1e0b75eac`
+  - QA: `production/30s/2026-12-13-english-37/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-13-english-37/notes/LEGAL-SOURCES.md`)
 - **CCPA Guidelines 2023** (30 Nov 2023; DoCA PDF sha256 5961a07f…0472, identical to episode 05's copy):
@@ -86,16 +95,32 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english37-01.mp4 ../courtlens-30s-english37-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
-### Unresolved (pending the render)
-- Listening will be ASR-only.
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.0 LUFS, LRA 2.9, true peak −2.4 dBFS; music bed present from frame 0 (−34.0 dB) and in the payoff→CTA gap
+  (−32.2 dB); 8/8 lines at +3 ms (similarity 0.947–0.978); CTA 26.95–29.90 s.
+- ASR WER 0.012 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Hook ink x 104–894, y 341–490 (intended large); regular captions x 112–888, y 305–450, with no ink at y 452–470 in
+  any frame; y<280 clear (darkest 178).
+- Frame 0 vs thumbnail mean abs diff 1.68/255 (p99 6.7); the thumbnail is byte-identical to the A render.
+- Render: 900/900 frames in one pass (126.7 s). Frame review (contact sheet, 34 transition frames, full-res strip)
+  found no defect needing another render; the breath cuts at ~6.5, ~10.0 and ~17.5 s are recorded in QA.md.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
 - **Scope:**
   - Opting out stops the debit but doesn't settle the contract.
   - NACH / net-banking mandates are not covered.
-  - Whether a given flow is "complex and lengthy" is fact-specific.
+  - Whether a given flow is "complex and lengthy" is fact-specific; the Annexure illustrations are guidance.
   - These points are in the notes and the publishing caption only.
+- **Not checked:** the RBI PDF on rbidocs is behind a captcha; the framework text is from the RBI notification page
+  (hashed in LEGAL-SOURCES.md). Any 2026 amendment to the E-Commerce Rules was not re-verified (not relied on).
+- **Hook size:** the large hook is kept (84 px floor for this long line), pending the user's view.
+- **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
 
 ### Next
-- Full render, QA, delivery commit and push.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build37/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-12 (english-36, batch 36): "Too young for this film?": UA age labels are for parents; "A" is adults only
 
