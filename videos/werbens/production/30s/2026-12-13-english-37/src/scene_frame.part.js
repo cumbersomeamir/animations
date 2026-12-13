@@ -90,7 +90,7 @@ function frame(t) {
     if (buyer.visible) { buyer.position.copy(BUYER_AT).add(v3(0, 0.018 * hop(t, T.driveOut[1] - 0.05, 0.25) + 0.022 * hop(t, T.relief, 0.3) - 0.01 * ramp(t, T.drop[0], T.drop[0] + 0.2) * (1 - ramp(t, T.relief - 0.1, T.relief)), 0)); face(buyer, -HALF + 0.35); } }
   { BRIEF.visible = buyer.visible; if (BRIEF.visible) { const s = buyer.scale.x / 0.8, d = ramp(t, ...T.drop, E.in), lie = ramp(t, T.drop[0] + 0.15, T.drop[1]);
       BRIEF.scale.setScalar(Math.max(0.001, s)); BRIEF.position.copy(BUYER_AT).add(v3(-0.02 + 0.03 * lie, lerp(0.05, 0.009, d) + 0.012 * hop(t, T.drop[1] - 0.05, 0.2), 0.06 + 0.02 * lie)); BRIEF.rotation.set(HALF * lie, 0.3, 0.15 * wig(t, T.drop[1] - 0.05, 30, 6)); } }
-  cloudShow(cloudB, T.cloud2, T.cloud2Out, [11.75, 12.6]); if (cloudB.visible) cloudB.position.copy(BUYER_AT).add(v3(-0.03, 0.28 + 0.006 * Math.sin(t * 3), 0));
+  cloudShow(cloudB, T.cloud2, T.cloud2Out, [11.75, 12.6]); if (cloudB.visible) cloudB.position.copy(BUYER_AT).add(v3(-0.02, 0.26 + 0.006 * Math.sin(t * 3), 0));
   { const s = E.outBack(ramp(t, T.year[0] - 0.1, T.year[0] + 0.15)) * (1 - E.in(ramp(t, 12.75, 13.0))); show(yearRing, s * (cl < 1 ? 1 : 0));
     if (yearRing.visible) { setYear(ramp(t, ...T.year, E.lin)); yearRing.position.copy(BUYER_AT).add(v3(-0.2, 0.24, -0.04)); yearRing.quaternion.copy(camera.quaternion); } }
   { const s = E.out(ramp(t, ...T.arrow)) * (1 - E.in(ramp(t, 13.9, 14.15))); FLOOR_ARROW.visible = s > 0.01 && cl < 1; FLOOR_ARROW.material.opacity = s; }
@@ -136,7 +136,7 @@ function frame(t) {
   // ------------------------------------------------------------------ HUD: frame-0 headline, then one big brief label at a time
   { const o = THUMB ? 1 : 1 - ramp(t, ...T.headline, E.in); $("thumb").style.display = o > 0.01 ? "block" : "none"; $("thumb").style.opacity = String(o); }
   const lab = (id, w, y = 630) => hudAt($(id), [500, y], THUMB ? 0 : win(t, ...w, 0.18, 0.15), 0.85 + 0.15 * Math.min(1, pop(t, w[0], 0.3)));
-  lab("l37", T.lab37); lab("lPromise", T.labPromise, 600); lab("lBack", T.labBack, 600); lab("l14", T.lab14); lab("lFew", T.labFew);
+  lab("l37", T.lab37); lab("lPromise", T.labPromise, 620); lab("lBack", T.labBack, 620); lab("l14", T.lab14); lab("lFew", T.labFew);
   { const n = Math.round((435000 * ramp(t, ...T.count, E.out)) / 1000) * 1000; $("l435").textContent = n.toLocaleString("en-US") + " SOLD"; } lab("l435", T.lab435); lab("lTable", T.labTable);
   const wd = THUMB ? 0 : ramp(t, T.lockup - 0.35, T.lockup + 0.15); $("lockup").style.opacity = String(wd); $("lockup").style.transform = `translate(-50%, ${(1 - E.out(wd)) * 20}px)`;
   const tgl = THUMB ? 0 : ramp(t, T.lockup + 0.1, T.lockup + 0.5); $("tagline").style.opacity = String(tgl); $("tagline").style.transform = `translate(-50%, ${(1 - E.out(tgl)) * 14}px)`;
