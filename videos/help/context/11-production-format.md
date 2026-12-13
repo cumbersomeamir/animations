@@ -495,3 +495,12 @@ icon should be taken from play store or app store"
 - A round skin-tone head on a grey swaddle reads as a ball at 160 px; a light hood behind the head and lighter swaddle fix it.
 - Medical-adjacent topics: narrate the main WHO rule, keep exceptions (e.g. 6 h where 24 h is not possible) and "not medical advice" in QA and the
   post copy.
+
+## Update 2026-12-13 (batch 37) — english-37 lessons
+- Topic gate: food-bank / pantry / community-fridge angles are saturated (records 15, 21, 25, 26, 42, 45) — replace "what a pantry can safely store
+  and distribute" proposals. ORS + zinc for child diarrhoea (WHO; MoHFW STOP Diarrhoea Campaign) now covered by english-37.
+- "Show one verified programme": name it in the narration when the TTS says it well, and put hard-to-say acronyms (ASHA → ASR "a shower") on screen only.
+- Kokoro reads "ORS" as the letters O-R-S; Vosk small-en hears "oh rs" (the caption aligner drops the extra token). "lost" may be heard as "last".
+- A translucent puppet in front of a dark doorway disappears; stand figures in front of a light wall and keep heads clear of roofs.
+- A two-line labelSwap plaque (y 645–795) collides with a card at y 860; place cards at y ≥ 905 in scenes that swap to two-line plaques.
+- A "body-water" drop meter that drains in the hook and refills on the answer gives a clear single-object tension at 160 px.

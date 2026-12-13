@@ -1,0 +1,88 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  3.5,
+  9.8,
+  12.1,
+  15.1,
+  21.0,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_sick": [
+   0.0,
+   3.2
+  ],
+  "B_who_ors": [
+   3.2,
+   9.5
+  ],
+  "C_zinc": [
+   9.5,
+   11.8
+  ],
+  "D_feed": [
+   11.8,
+   14.8
+  ],
+  "E_campaign": [
+   14.8,
+   20.7
+  ],
+  "G_payoff": [
+   20.7,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "child": 0.18,
+  "diarrhoea": 0.75,
+  "stop": 1.56,
+  "food": 1.95,
+  "drinks": 2.34,
+  "world": 3.6,
+  "says": 4.89,
+  "give": 5.58,
+  "ors": 5.88,
+  "replaces": 7.05,
+  "lost": 7.59,
+  "water": 8.01,
+  "salts": 8.52,
+  "zinc": 9.78,
+  "tablets": 10.05,
+  "shorten": 10.5,
+  "illness": 10.92,
+  "keep": 12.06,
+  "feeding": 12.33,
+  "breast": 13.65,
+  "milk": 13.95,
+  "india": 15.09,
+  "stopc": 15.63,
+  "campaign": 16.5,
+  "brings": 17.37,
+  "ors2": 17.76,
+  "zinc2": 18.57,
+  "homes": 19.02,
+  "young": 19.59,
+  "children": 19.8,
+  "giving": 20.97,
+  "family": 21.42,
+  "small": 22.08,
+  "children2": 22.41,
+  "add": 23.31,
+  "sealed": 23.55,
+  "ors3": 23.97,
+  "packets": 24.49,
+  "done": 25.6,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Replacement angle (proposal = a documented community pantry matching donated groceries to what can safely be stored and distributed: repeats the community fridge (record 25: what can safely go in and be shared), date labels (record 21), client-choice pantry (record 26), pull-tab cans (record 42: food banks ask for what people can use) and food-bank cash filling stock gaps (record 45)): ORS and zinc for a child with diarrhoea - WHO diarrhoeal disease fact sheet (7 Mar 2024): treat with ORS (clean water, sugar and salt; replaces the water and electrolytes lost), zinc tablets for 10-14 days shorten duration (25%), keep giving nutrient-rich foods including breast milk; verified programme: MoHFW STOP Diarrhoea Campaign (PIB 24 Jun 2024): ASHA workers distribute ORS and zinc co-packages to households with children under five (2 ORS packets + zinc pre-positioned). frame0 = winning thumbnail candidate (see QA.md); 0-3.2 hook (a child has diarrhoea: stop food and drinks?), 3.2-9.5 authority (WHO: give ORS; replaces lost water and salts), 9.5-20.7 proof (zinc shortens it; keep feeding; India's campaign brings ORS + zinc to homes), 20.7-26.9 payoff (giving to a family with small children: add sealed ORS packets), 26.9-30 CTA."
+}

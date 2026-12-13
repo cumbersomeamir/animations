@@ -1,0 +1,57 @@
+{
+ "engine": "kokoro-onnx 0.6.1 / kokoro-v1.0.onnx",
+ "voice": "af_bella*0.7+am_puck*0.3",
+ "speed": 0.98,
+ "lang": "en-us",
+ "sentences": [
+  {
+   "i": 0,
+   "say": "A child has diarrhoea. Stop food and drinks?",
+   "dur": 2.75,
+   "file": "audio/voice/s00.wav",
+   "sr": 24000
+  },
+  {
+   "i": 1,
+   "say": "The World Health Organization says: give ORS. It replaces lost water and salts.",
+   "dur": 5.574,
+   "file": "audio/voice/s01.wav",
+   "sr": 24000
+  },
+  {
+   "i": 2,
+   "say": "Zinc tablets shorten the illness.",
+   "dur": 1.623,
+   "file": "audio/voice/s02.wav",
+   "sr": 24000
+  },
+  {
+   "i": 3,
+   "say": "Keep feeding too, including breast milk.",
+   "dur": 2.233,
+   "file": "audio/voice/s03.wav",
+   "sr": 24000
+  },
+  {
+   "i": 4,
+   "say": "India's Stop Diarrhoea Campaign brings ORS and zinc to homes with young children.",
+   "dur": 5.233,
+   "file": "audio/voice/s04.wav",
+   "sr": 24000
+  },
+  {
+   "i": 5,
+   "say": "Giving to a family with small children? Add sealed ORS packets.",
+   "dur": 4.106,
+   "file": "audio/voice/s05.wav",
+   "sr": 24000
+  },
+  {
+   "i": 6,
+   "say": "To donate essentials in Lucknow, download Help.",
+   "dur": 2.568,
+   "file": "audio/voice/s06.wav",
+   "sr": 24000
+  }
+ ]
+}
