@@ -1,0 +1,198 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "Bendy beats stiff.",
+   "cues": [
+    [
+     "BENDY",
+     "BEATS STIFF"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 1.47,
+   "say": "Wave-powered robot boats bob; fins below turn that into thrust.",
+   "cues": [
+    [
+     "Wave-powered",
+     "robot boats bob;"
+    ],
+    [
+     "fins below turn",
+     "that into thrust."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 5.9,
+   "say": "Michigan engineers tried stiff and soft tails.",
+   "cues": [
+    [
+     "Michigan engineers tried",
+     "stiff and soft tails."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 8.83,
+   "say": "The soft one gave up to a hundred sixty-four percent more thrust per watt.",
+   "cues": [
+    [
+     "The soft one gave up to",
+     "164% more thrust per watt."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 13.34,
+   "say": "Each flap sheds whirlpools that form a jet.",
+   "cues": [
+    [
+     "Each flap sheds whirlpools",
+     "that form a jet."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 16.04,
+   "say": "Stiff tails bunch them; they collide. Soft tails lag, spacing them out, so the jet lasts.",
+   "cues": [
+    [
+     "Stiff tails bunch them;",
+     "they collide."
+    ],
+    [
+     "Soft tails lag, spacing them",
+     "out, so the jet lasts."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 22.16,
+   "say": "Still-water tests so far, but more push from the same waves.",
+   "cues": [
+    [
+     "Still-water tests so far, but",
+     "more push from the same waves."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 26.14,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 1.39,
+   "beat": "frame 0 / thumbnail (winning candidate)"
+  },
+  {
+   "id": "S2",
+   "in": 1.39,
+   "out": 5.82,
+   "beat": "cutaway slice of sea: a robot boat bobs on passing waves; two fins on struts below the hull flap; gold up/down arrow ('waves lift and drop the hull'), then green thrust arrows ('fins turn bobbing into thrust'); illustration chip"
+  },
+  {
+   "id": "S3",
+   "in": 5.82,
+   "out": 8.75,
+   "beat": "two still-water lab channels stacked on a shelf; the top foil (stiff grey tail) starts heaving, then the bottom foil (soft orange tail) starts and its tail bends; paper chip"
+  },
+  {
+   "id": "S4",
+   "in": 8.75,
+   "out": 13.26,
+   "beat": "bar card 'thrust per watt': stiff bar 1x, soft bar grows to 2.64x with '+164%' tag; counter label; journal chip"
+  },
+  {
+   "id": "S5",
+   "in": 13.26,
+   "out": 15.96,
+   "beat": "close on the soft-tail foil heaving in still water: each stroke sheds a swirl (alternating colours), the swirls line up and a jet of dots streams back"
+  },
+  {
+   "id": "S6",
+   "in": 15.96,
+   "out": 22.08,
+   "beat": "close on the stiff lane: swirls pile up and collide near the tail, short jet; camera pulls back to both lanes: the soft lane's swirls stay spaced and its jet runs far; journal chip"
+  },
+  {
+   "id": "S7",
+   "in": 22.08,
+   "out": 26.06,
+   "beat": "back on the robot boat, fins now soft orange: tails bend, longer green thrust arrows; 'tested in still water' then 'more push, same waves'; journal chip"
+  },
+  {
+   "id": "S8",
+   "in": 26.06,
+   "out": 30.0,
+   "beat": "Media Diet sign flips up (CTA)"
+  }
+ ],
+ "events": {
+  "bob": 2.95,
+  "fins": 3.77,
+  "thrust": 5.03,
+  "michigan": 5.9,
+  "stiff": 7.16,
+  "soft": 7.74,
+  "soft1": 9.09,
+  "n164": 10.23,
+  "pthrust": 11.95,
+  "watt": 12.59,
+  "flap": 13.68,
+  "whirl": 14.28,
+  "jet": 15.4,
+  "stiffT": 16.04,
+  "bunch": 16.66,
+  "collide": 17.62,
+  "softT": 18.74,
+  "lag": 19.26,
+  "spacing": 19.98,
+  "jet2": 21.02,
+  "still": 22.16,
+  "but": 23.96,
+  "push": 24.32,
+  "waves": 25.22,
+  "sign": 26.06
+ }
+}

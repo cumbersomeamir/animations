@@ -752,3 +752,19 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   → `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english36-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
 - Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
   Earlier outputs untouched.
+
+## Checkpoint 2026-12-13 — english-37 / batch 37 (topic + sources recorded; rendering on disk)
+- Start state: disk intact (checkout at remote tip a6ca28c; batch 36 complete); nothing rendering. Dependencies symlinked from episode 29.
+- Candidates: U-Michigan flexible-tail flapping foil for wave-powered boats (J. Fluids Eng. e70004, online 27 Nov 2026 per Crossref,
+  CC BY 4.0, ONR-funded; arXiv:2608.06561, 6 Aug 2026; New Atlas 12 Dec 2026 inside 72 h): fully flexible tail up to ~164 % higher
+  thrust-to-power in all conditions, mid-flexible up to ~66 % more thrust; wake: rigid vortices close and decaying within ~1 chord,
+  flexible wider spacing and longer jet → chosen. Discord client, Aurora data centre, iodine thruster, Tianju ship, Gemini, Quaise (repeat)
+  set aside. Wiley and U-M news pages refuse automated requests (not cited). Record context/52; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: A (robot boat on a wave, bent soft fins, thrust arrows) vs B (lab-fin macro + swirl wake), hook "BENDY" / "BEATS STIFF"
+  (125 px), 160-px grid → A (focal contrast 7.3 vs 7.1; hook contrast 19.2 vs 18.3; edges 0.11 vs 0.05; A recognisable as a boat).
+- Script 78 words / 26.41 s (Whisper-exact; "into push" → "into thrust"). Cuts 1.39 · 5.82 · 8.75 · 13.26 · 15.96 · 22.08 · 26.06.
+- Format rule re-checked mid-render (context/11: no decorative motion, no ambient particles): water specks and plant sway removed, sea
+  frozen behind the CTA; first ~200 frames discarded and the full render restarted.
+- Commands (in production/30s/2026-12-13-english-37): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
+  `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
+  build/render_chunks.sh …` (4 workers). Next: continuity/spike scans, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.

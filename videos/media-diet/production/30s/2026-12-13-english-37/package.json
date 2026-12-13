@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english37-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: a bendy fin beats a stiff one \u2014 wave-powered robot boats bob and fins below turn that into thrust; University of Michigan engineers heaved a small foil in still water with stiff and soft tails, and the fully flexible tail gave up to ~164% higher thrust per watt; each stroke sheds vortices that form a jet: stiff-tail vortices crowd together and decay, the lagging soft tail spaces them out so the jet lasts (J. Fluids Eng., online 27 Nov 2026; arXiv:2608.06561; New Atlas 12 Dec 2026)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}
