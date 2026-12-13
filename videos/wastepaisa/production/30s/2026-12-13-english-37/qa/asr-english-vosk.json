@@ -1,0 +1,130 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english37-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.874,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Why would furniture makers want a rice mill's husk?",
+   "heard": "why wood furniture makers one a rice mills husk",
+   "word_acc": 0.667,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 2.818,
+   "heard_off": 2.82,
+   "missed": [
+    [
+     "would"
+    ],
+    [
+     "want"
+    ],
+    [
+     "mill's"
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "ref": "About a fifth of paddy is husk.",
+   "heard": "about a fifth of patty is husk",
+   "word_acc": 0.857,
+   "plan_on": 3.27,
+   "heard_on": 3.27,
+   "plan_off": 4.794,
+   "heard_off": 4.8,
+   "missed": [
+    [
+     "paddy"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "It's coated with resin and hot-pressed into boards for doors and furniture.",
+   "heard": "it's coated with resin and hot pressed into boards for doors and furniture",
+   "word_acc": 1.0,
+   "plan_on": 5.24,
+   "heard_on": 5.24,
+   "plan_off": 9.39,
+   "heard_off": 9.41,
+   "missed": []
+  },
+  {
+   "id": "L4",
+   "ref": "Chennai's Indowud buys about three thousand tonnes a year.",
+   "heard": "chennai's into with buys about three thousand tons a year",
+   "word_acc": 0.889,
+   "plan_on": 9.83,
+   "heard_on": 9.8,
+   "plan_off": 12.976,
+   "heard_off": 12.98,
+   "missed": [
+    [
+     "indowud"
+    ]
+   ]
+  },
+  {
+   "id": "L5",
+   "ref": "An architect curved a staircase from its boards.",
+   "heard": "an architect curved a staircase from its boards",
+   "word_acc": 1.0,
+   "plan_on": 13.43,
+   "heard_on": 13.46,
+   "plan_off": 15.904,
+   "heard_off": 15.89,
+   "missed": []
+  },
+  {
+   "id": "L6",
+   "ref": "One government model: seventy-three point one lakh of first-year sales.",
+   "heard": "one government model seventy three point one lock of first year sales",
+   "word_acc": 0.917,
+   "plan_on": 16.35,
+   "heard_on": 16.32,
+   "plan_off": 20.743,
+   "heard_off": 20.73,
+   "missed": [
+    [
+     "lakh"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "Costs, interest, tax: sixty-nine point four lakh. Profit: three point seven lakh.",
+   "heard": "costs interest tax sixty nine point for lock profit three point seven lock",
+   "word_acc": 0.769,
+   "plan_on": 21.19,
+   "heard_on": 21.16,
+   "plan_off": 26.851,
+   "heard_off": 26.86,
+   "missed": [
+    [
+     "four",
+     "lakh"
+    ],
+    [
+     "lakh"
+    ]
+   ]
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

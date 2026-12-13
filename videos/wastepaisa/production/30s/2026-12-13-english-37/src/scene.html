@@ -1,0 +1,450 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-800-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+html,body{margin:0;background:#000} canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// WastePaisa english-37 episode 01 "Why would furniture makers want a rice mill's husk?" (about a fifth of paddy is husk -> coated with resin in a blender, spread as a mat and hot-pressed into boards for doors and furniture (UP MSME 1-Connect project report) -> maker: Indowud, Gummidipoondi near Chennai, buys about 3,000 tonnes of husk a year (Construction World 2022) -> buyer use: an architect's curved staircase in a Chennai home; revenue vs costs vs profit from the government (UP MSME 1-Connect) project report, year one at 30 % capacity)
+// Accepted 'Scrap Shop X-ray' renderer copied from 2026-12-12-english-36/src/scene.html (round-02 lineage, with the english-27 caption auto-shrink),
+// kept as-is (point-cloud shop, camera grammar, mascot, caption panel and CTA layout). Captions centred at x 500 in y ~290-460.
+// New: two frame-zero candidates (A dark stage: a rice-mill husk heap and a growing stack of husk boards, husk flies across and lands as boards; B orange disc: a glowing hot-press platen over loose husk slams down and a husk board rises; the winner is HERO_PICK),
+// husk grains and heap, paddy grain with X-ray kernel view, resin blender, hot press with heated platen, husk mat, husk board face/slab/stack, door, table, Indowud works, sacks, helical staircase of husk boards.
+// Every frame is a pure function of t.
+const W = 1080, H = 1920, BASE = '/production/30s/2026-12-13-english-37';
+const cv = document.getElementById('c'); const g = cv.getContext('2d');
+const C = { bg: '#07090b', dot: '233,241,242', cyan: '143,211,224', warm: '#f46d12', warmRGB: '244,109,18', cream: '#fef7ee', green: '#1a6535', ink: '#1d130e',
+  tin: '#c4c9cf', tinLight: '#dde1e5', tinDark: '#959ca4', copper: '#d9822b', copperDark: '#a85a1c', alu: '#cfd4da', aluDark: '#8f969e', glove: '#ee7a1e',
+  sheath: '#3a4048', panel: 'rgba(8,10,12,0.74)' };
+const timing = await (await fetch(`${BASE}/audio/narration/timing.json`)).json();
+const icon = new Image(); icon.src = '/assets/icon.png'; await icon.decode();
+await document.fonts.load('800 58px "Baloo 2"'); await document.fonts.load('700 30px "Baloo 2"');
+await document.fonts.load('800 62px "Baloo 2"', 'कबाड़ ₹'); await document.fonts.load('700 40px "Baloo 2"', 'कबाड़ ₹');
+if (!document.fonts.check('800 62px "Baloo 2"', 'कबाड़') || !document.fonts.check('700 40px "Baloo 2"', 'कबाड़')) throw new Error('Devanagari Baloo 2 face not loaded');
+
+// ---------- helpers ----------
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let r = Math.imul(a ^ (a >>> 15), 1 | a); r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r; return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; }
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const ease = (k) => k * k * (3 - 2 * k);
+const easeOut = (k) => 1 - Math.pow(1 - k, 3);
+const back = (k) => { const s = 1.6; return 1 + (s + 1) * Math.pow(k - 1, 3) + s * Math.pow(k - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function textC(s, x, y, size, col, weight = 800) { g.font = `${weight} ${size}px "Baloo 2"`; g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y); }
+function label(s, x, y, a, o = {}) { // short readable label on a dark chip, optional leader line to a point
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.font = `700 ${o.size || 32}px "Baloo 2"`; const w = g.measureText(s).width + 36, h = (o.size || 32) + 20;
+  if (o.to) { g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y); g.lineTo(o.to[0], o.to[1]); g.stroke(); g.beginPath(); g.arc(o.to[0], o.to[1], 7, 0, 7); g.fillStyle = o.warm ? C.warm : C.cream; g.fill(); }
+  rr(x - w / 2, y - h / 2, w, h, h / 2); g.fillStyle = o.warm ? C.warm : 'rgba(18,22,26,0.92)'; g.fill(); g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.35)'; g.lineWidth = 2; g.stroke();
+  g.fillStyle = o.warm ? '#1d130e' : C.cream; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y + 2); g.restore();
+}
+
+// ---------- point-cloud scrap shop (world space, seeded once, never re-randomised) ----------
+const PTS = [];
+function line3(a, b, step, warm = false, cyan = false) { const d = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]); const n = Math.max(2, Math.round(d / step));
+  for (let i = 0; i <= n; i++) { const u = i / n; PTS.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, warm ? 2 : cyan ? 1 : 0]); } }
+function box3(x0, y0, z0, x1, y1, z1, step, warm, cyan) { const P = [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]];
+  [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(([i, j]) => line3(P[i], P[j], step, warm, cyan)); }
+function coil3(cx, cy, z, r, step) { const n = Math.round(2 * Math.PI * r / step); for (let k = 0; k < 2; k++) for (let i = 0; i < n; i++) { const a = i / n * 6.283; PTS.push([cx + Math.cos(a) * (r - k * 0.05), cy + Math.sin(a) * (r - k * 0.05), z, 1]); } }
+(() => {
+  const S = 0.075;
+  for (let x = -4.5; x <= 4.5; x += 1.0) line3([x, 0, -1.5], [x, 0, -9], S * 1.4); // floor plan grid
+  for (let z = -1.5; z >= -9; z -= 1.0) line3([-4.5, 0, z], [4.5, 0, z], S * 1.4);
+  box3(-4.5, 0, -9, 4.5, 3.4, -9, S); // back wall outline
+  for (const side of [-1, 1]) { const xa = side * 1.7, xb = side * 4.2; // shelving units with scrap on them
+    for (const y of [0.05, 0.75, 1.45, 2.15, 2.85]) line3([Math.min(xa, xb), y, -7.6], [Math.max(xa, xb), y, -7.6], S), line3([Math.min(xa, xb), y, -6.9], [Math.max(xa, xb), y, -6.9], S);
+    for (const x of [xa, (xa + xb) / 2, xb]) line3([x, 0, -7.6], [x, 2.85, -7.6], S), line3([x, 0, -6.9], [x, 2.85, -6.9], S);
+    const r = rng(side > 0 ? 7 : 9);
+    for (const y of [0.05, 0.75, 1.45, 2.15]) for (let i = 0; i < 3; i++) { const x = Math.min(xa, xb) + 0.4 + i * 0.8 + r() * 0.2;
+      if (r() < 0.5) coil3(x, y + 0.28, -7.25, 0.24, S * 0.8); else box3(x - 0.25, y, -7.5, x + 0.25, y + 0.45, -7.0, S); } }
+  box3(-2.3, 0, -3.6, 2.3, 1.0, -2.6, S * 0.9); // the X-ray counter (warm top edge = the small accent)
+  line3([-2.3, 1.0, -2.6], [2.3, 1.0, -2.6], S * 0.5, true); line3([-2.3, 1.0, -3.6], [2.3, 1.0, -3.6], S * 0.5, true);
+  box3(-0.4, 3.0, -4.6, 0.4, 3.1, -4.2, S * 0.6, true); // hanging scan lamp
+})();
+const CAM = [[0, [0, 1.95, 3.6]], [3.12, [0, 1.6, 2.4]], [5.08, [0.2, 1.7, 2.6]], [9.70, [-0.25, 1.5, 2.0]], [13.30, [0.2, 1.85, 3.1]], [16.22, [0, 2.35, 3.7]], [21.2, [0.15, 2.0, 3.2]], [27.0, [0, 2.05, 5.0]], [30, [0, 2.05, 5.5]]]; // same moves, re-timed to this episode
+function camAt(t) { for (let i = 1; i < CAM.length; i++) if (t <= CAM[i][0]) { const [ta, a] = CAM[i - 1], [tb, b] = CAM[i]; const k = ease(clamp((t - ta) / (tb - ta))); return a.map((v, j) => lerp(v, b[j], k)); } return CAM[CAM.length - 1][1]; }
+function pointCloud(t, dim) {
+  const [cx, cy, cz] = camAt(t), f = 1050;
+  g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const vg = g.createRadialGradient(W / 2, H * 0.55, 100, W / 2, H * 0.55, 1200); vg.addColorStop(0, 'rgba(30,40,46,0.55)'); vg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  for (const [x, y, z, k] of PTS) {
+    const d = cz - z; if (d < 0.4) continue;
+    const sx = W / 2 + f * (x - cx) / d, sy = H * 0.56 - f * (y - cy) / d;
+    if (sx < -10 || sx > W + 10 || sy < -10 || sy > H + 10) continue;
+    const a = clamp(3.4 / d, 0.24, 0.85) * dim, r = clamp(4.2 / d + 0.9, 1.2, 2.7);
+    g.fillStyle = k === 2 ? `rgba(${C.warmRGB},${Math.min(1, a * 1.6)})` : k === 1 ? `rgba(${C.cyan},${a})` : `rgba(${C.dot},${a * 0.8})`;
+    g.beginPath(); g.arc(sx, sy, r, 0, 6.283); g.fill();
+  }
+}
+
+// ---------- the accepted simplified open-lid can mascot (cylinder, lid, two eyes, two arms) ----------
+function mascot(x, base, s, p) {
+  const bw = 170 * s, bh = 215 * s, X = x, Y = base - (p.hop || 0), top = Y - bh;
+  const shoulder = (side) => [X + side * bw / 2, top + bh * 0.56];
+  const hand = (side, a) => { const [sx, sy] = shoulder(side); return [sx + Math.cos(a[0]) * a[1] * s * side, sy + Math.sin(a[0]) * a[1] * s]; };
+  const arm = (side, a, white) => { const [sx, sy] = shoulder(side), [hx, hy] = hand(side, a); g.beginPath(); g.moveTo(sx, sy);
+    g.quadraticCurveTo(sx + side * 40 * s, (sy + hy) / 2 + 30 * s, hx, hy); g.strokeStyle = white ? '#fff6e8' : '#c47a42'; g.lineWidth = (white ? 24 : 11) * s; g.lineCap = 'round'; g.stroke();
+    g.beginPath(); g.arc(hx, hy, (white ? 25 : 17) * s, 0, 7); g.fillStyle = white ? '#fff6e8' : C.glove; g.fill(); };
+  const lidA = p.lid ?? -0.5;
+  const drawLid = (white) => { g.save(); g.translate(X - bw * 0.06, top - 4 * s); g.rotate(lidA); g.beginPath(); g.ellipse(0, -bw * 0.42, bw * 0.47 + (white ? 10 : 0), bw * 0.47 + (white ? 10 : 0), 0, 0, 7); g.fillStyle = white ? '#fff6e8' : C.tinLight; g.fill();
+    if (!white) { g.strokeStyle = C.tinDark; g.lineWidth = 6 * s; g.stroke(); } g.restore(); };
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 14 * s; g.shadowBlur = 24 * s;
+  drawLid(true); arm(-1, p.armR, true); arm(1, p.armL, true); rr(X - bw / 2 - 10 * s, top - 14 * s, bw + 20 * s, bh + 24 * s, 26 * s); g.fillStyle = '#fff6e8'; g.fill();
+  g.shadowColor = 'transparent'; drawLid(false);
+  rr(X - bw / 2, top, bw, bh, 18 * s); g.fillStyle = C.tin; g.fill();
+  g.fillStyle = C.tinLight; g.fillRect(X - bw / 2 + 12 * s, top + 6 * s, 22 * s, bh - 12 * s); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(X + bw / 2 - 30 * s, top + 6 * s, 22 * s, bh - 12 * s);
+  g.beginPath(); g.ellipse(X, top + 3 * s, bw / 2 - 4 * s, 13 * s, 0, 0, 7); g.fillStyle = C.tinDark; g.fill(); g.beginPath(); g.ellipse(X, top + 5 * s, bw / 2 - 16 * s, 8 * s, 0, 0, 7); g.fillStyle = '#5c6168'; g.fill();
+  const ly = top + bh * 0.52; g.fillStyle = C.cream; g.fillRect(X - bw / 2, ly, bw, bh * 0.34); g.fillStyle = C.warm; g.fillRect(X - bw / 2, ly, bw, 10 * s); g.fillStyle = C.green; g.fillRect(X - bw / 2, ly + bh * 0.34 - 7 * s, bw, 7 * s);
+  for (const side of [-1, 1]) { const ex = X + side * bw * 0.22, ey = top + bh * 0.3; g.beginPath(); g.ellipse(ex, ey, 27 * s, 30 * s, 0, 0, 7); g.fillStyle = '#fffaf0'; g.fill();
+    const [lx, lyy] = p.look || [0, 0]; g.beginPath(); g.arc(ex + lx * 9 * s, ey + lyy * 9 * s, 12 * s, 0, 7); g.fillStyle = C.ink; g.fill(); g.beginPath(); g.arc(ex + lx * 9 * s + 4 * s, ey + lyy * 9 * s - 5 * s, 3.5 * s, 0, 7); g.fillStyle = '#fff'; g.fill();
+    if (p.blink) { g.fillStyle = C.tin; g.fillRect(ex - 30 * s, ey - 32 * s, 60 * s, 62 * s * p.blink); }
+    if (p.stern) { g.strokeStyle = C.ink; g.lineWidth = 6 * s; g.beginPath(); g.moveTo(ex - 22 * s, ey - 38 * s - side * 6 * s); g.lineTo(ex + 22 * s, ey - 38 * s + side * 6 * s); g.stroke(); } }
+  arm(-1, p.armR, false); arm(1, p.armL, false);
+  g.restore();
+  return { hand: (side) => hand(side, side > 0 ? p.armL : p.armR) };
+}
+
+// ---------- shared props ----------
+function xrayClip(x0, y0, x1, y1, reveal, draw) { // draw() inside the part of the box the scan has passed, plus scan bar
+  if (reveal <= 0) return; const rx = x0 + (x1 - x0) * reveal; g.save(); g.beginPath(); g.rect(x0, y0, rx - x0, y1 - y0); g.clip(); draw(); g.restore();
+  if (reveal < 1) { g.fillStyle = 'rgba(143,211,224,0.35)'; g.fillRect(rx - 10, y0, 20, y1 - y0); g.fillStyle = 'rgba(200,240,250,0.95)'; g.fillRect(rx - 2, y0, 4, y1 - y0); }
+}
+function ticket(x, y, rot, title, value, a, w = 320) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(rot); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  rr(-w / 2, -96, w, 192, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -72, 9, 0, 7); g.fillStyle = '#07090b'; g.fill();
+  textC(title, 0, -26, 38, C.ink, 800); textC(value, 0, 40, 62, C.warm, 800); g.restore(); }
+function priceTag(x, y, line1, line2, a, sway = 0) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(sway); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; rr(-120, -60, 240, 120, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; textC(line1, 0, -20, 32, C.ink, 800); textC(line2, 0, 28, 50, C.warm, 800); g.restore(); }
+function stamp(x, y, text, k, rot = -0.12, size = 48) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 44;
+  rr(-w / 2, -size * 0.75, w, size * 1.5, 14); g.fillStyle = 'rgba(18,22,26,0.85)'; g.fill(); g.strokeStyle = C.warm; g.lineWidth = 5; g.stroke(); textC(text, 0, 4, size, C.warm, 800); g.restore(); }
+const fly = (x0, y0, x1, y1, k, arc = 120) => [lerp(x0, x1, k), lerp(y0, y1, k) - Math.sin(Math.PI * k) * arc];
+// ---------- rice husk board props (solid foreground objects): husk grains and heap, paddy grain and X-ray kernel, resin blender, hot press, husk mat, husk boards, door, table, sacks, helical staircase; scenes; thumbnail
+const TB = { body: '#141619', rub: '#1f2226', rubMid: '#2c3036', strip: ['#25282d', '#1d2024', '#2a2e33'], chrome: '#d9dee3', chromeLo: '#737b84', chromeHi: '#f7f9fb', brass: '#c9a24a', patch: '#e2562b', thread: '#f46d12', note: '#dfe6cf', card: '#f46d12', wood: '#7a5129', woodHi: '#9a6a3a' };
+function spot(x, y, r, a = 1) { // soft key light pooling behind the subject (depth + lighting)
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; const gr = g.createRadialGradient(x, y, 10, x, y, r); gr.addColorStop(0, 'rgba(255,236,214,0.16)'); gr.addColorStop(0.55, 'rgba(255,236,214,0.06)'); gr.addColorStop(1, 'rgba(255,236,214,0)');
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function shade(c, k) { const p = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return `rgb(${p.map((v) => Math.round(Math.min(255, v * k))).join(',')})`; }
+function mixc(a, b, k) { const p = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), q = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16)); return '#' + p.map((v, i) => Math.round(lerp(v, q[i], k)).toString(16).padStart(2, '0')).join(''); }
+function bez3(p0, p1, p2, p3, n = 48) { const P = []; for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u; P.push([v * v * v * p0[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * p3[0], v * v * v * p0[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * p3[1]]); } return P; }
+function dense(P, s = 4) { const O = [P[0]]; for (let i = 1; i < P.length; i++) { const [ax, ay] = P[i - 1], [bx, by] = P[i], d = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.round(d / s)); for (let j = 1; j <= n; j++) O.push([ax + (bx - ax) * j / n, ay + (by - ay) * j / n]); } return O; }
+function pathOf(P, close) { g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); if (close) g.closePath(); }
+function burst(x, y, k, r0 = 50) { if (k <= 0 || k >= 1) return; g.save(); g.globalAlpha *= 1 - k; g.strokeStyle = C.warm; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, r0 + k * 130, 0, 7); g.stroke();
+  for (let i = 0; i < 8; i++) { const an = i / 8 * 6.283 + 0.2, a0 = r0 + 30 + k * 70, a1 = a0 + 44; g.beginPath(); g.moveTo(x + Math.cos(an) * a0, y + Math.sin(an) * a0); g.lineTo(x + Math.cos(an) * a1, y + Math.sin(an) * a1); g.stroke(); } g.restore(); }
+function shopFront(x, base, s, o = {}) { /* small shop front: wall, sign, striped awning, window, door */
+  g.save(); g.globalAlpha *= o.a ?? 1; g.translate(x, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; rr(-170, -300, 340, 300, 10); g.fillStyle = o.col || '#34475a'; g.fill(); g.restore();
+  rr(-170, -300, 340, 46, 8); g.fillStyle = '#1f2b36'; g.fill(); if (o.sign) textC(o.sign, 0, -275, 30, C.cream, 800);
+  for (let i = 0; i < 7; i++) { const x0 = -185 + i * 52.86; g.beginPath(); g.moveTo(x0, -254); g.lineTo(x0 + 52.86, -254); g.lineTo(x0 + 52.86, -200); g.quadraticCurveTo(x0 + 26.4, -184, x0, -200); g.closePath(); g.fillStyle = i % 2 ? C.cream : C.warm; g.fill(); }
+  rr(-148, -172, 176, 132, 8); g.fillStyle = 'rgba(143,211,224,0.22)'; g.fill(); g.strokeStyle = 'rgba(254,247,238,0.5)'; g.lineWidth = 3; g.stroke();
+  if (o.bike) { g.strokeStyle = C.cream; g.lineWidth = 5; g.lineCap = 'round'; for (const cx of [-110, -22]) { g.beginPath(); g.arc(cx, -78, 25, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-110, -78); g.lineTo(-78, -118); g.lineTo(-36, -118); g.lineTo(-22, -78); g.moveTo(-78, -118); g.lineTo(-64, -78); g.lineTo(-36, -118); g.stroke(); }
+  rr(52, -172, 92, 172, 6); g.fillStyle = '#1a222b'; g.fill(); g.beginPath(); g.arc(126, -86, 5, 0, 7); g.fillStyle = TB.brass; g.fill();
+  g.restore(); }
+function scissors(x, y, s, open, ang) { /* blades point to local -x from the pivot; warm loop handles to +x */
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 6; g.shadowBlur = 10;
+  for (const sd of [-1, 1]) { g.save(); g.rotate(sd * open * 0.42); g.fillStyle = sd > 0 ? TB.chrome : TB.chromeHi; g.beginPath(); g.moveTo(8, -7); g.lineTo(-120, -1); g.lineTo(-120, 3); g.lineTo(8, 9); g.closePath(); g.fill(); g.strokeStyle = C.warm; g.lineWidth = 11; g.beginPath(); g.ellipse(44, sd * 20, 26, 15, 0, 0, 7); g.stroke(); g.restore(); }
+  g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, 0, 7, 0, 7); g.fillStyle = TB.chromeLo; g.fill(); g.restore(); }
+function washTub(TX, TY, k, t, inside) { if (k <= 0) return; g.save(); g.globalAlpha *= k;
+  g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, 7); g.fillStyle = '#2b3d4a'; g.fill();
+  if (inside) { g.save(); g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.clip(); inside(); g.restore(); }
+  g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.fillStyle = 'rgba(143,211,224,0.42)'; g.fill();
+  const R = rng(21), nb = inside ? 26 : 8; for (let i = 0; i < nb; i++) { const bx = TX + (R() - 0.5) * 320, by = TY - 6 - R() * 40 - ((t * 30 + R() * 40) % 30), br = 7 + R() * 12; g.beginPath(); g.arc(bx, by, br, 0, 7); g.fillStyle = 'rgba(250,252,255,0.75)'; g.fill(); g.strokeStyle = 'rgba(143,211,224,0.9)'; g.lineWidth = 2; g.stroke(); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 18; g.beginPath(); g.moveTo(TX - 190, TY); g.lineTo(TX + 190, TY); g.lineTo(TX + 148, TY + 175); g.lineTo(TX - 148, TY + 175); g.closePath();
+  const gr = g.createLinearGradient(TX - 190, 0, TX + 190, 0); gr.addColorStop(0, '#34495a'); gr.addColorStop(0.4, '#6b8ea8'); gr.addColorStop(1, '#2e4252'); g.fillStyle = gr; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 4; g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, Math.PI); g.stroke(); g.restore(); }
+function assumedTag(t, t0) { const k = back(prog(t, t0, t0 + 0.3)); if (k <= 0) return; g.save(); g.translate(260, 640); g.scale(k, k); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+function pill(text, x, y, k, size = 46, col = C.warm, ink = '#1d130e') { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 64; rr(-w / 2, -size, w, size * 2, size); g.fillStyle = col; g.fill(); textC(text, 0, 4, size, ink, 800); g.restore(); }
+function vignette(x, y) { g.save(); const vg = g.createRadialGradient(x, y, 220, x, y, 1150); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); g.restore(); }
+function halo(x, y, r, a = 0.32) { g.save(); const h = g.createRadialGradient(x, y, 40, x, y, r); h.addColorStop(0, `rgba(255,190,140,${a})`); h.addColorStop(0.6, `rgba(255,190,140,${a * 0.3})`); h.addColorStop(1, 'rgba(255,190,140,0)'); g.fillStyle = h; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function fitC(s, x, y, size, col, maxW = 990) { g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(s).width; textC(s, x, y, w > maxW ? Math.floor(size * maxW / w) : size, col, 800); }
+const CP = { stHi: '#5a646e', stMid: '#3b434b', stLo: '#1a1f24' };
+function steel(x, y, w, h, r = 6) { rr(x, y, w, h, r); const sg = g.createLinearGradient(x, 0, x + w, 0); sg.addColorStop(0, CP.stHi); sg.addColorStop(0.5, CP.stMid); sg.addColorStop(1, CP.stLo); g.fillStyle = sg; g.fill(); }
+function chromeV(x, y, w, h) { const cg = g.createLinearGradient(x, 0, x + w, 0); cg.addColorStop(0, '#e6ebef'); cg.addColorStop(0.5, '#9ca4ac'); cg.addColorStop(1, '#58606a'); g.fillStyle = cg; g.fillRect(x, y, w, h); }
+function sun(x, y, k, t) { if (k <= 0) return; g.save(); g.globalAlpha *= k; const sg = g.createRadialGradient(x, y, 10, x, y, 170); sg.addColorStop(0, 'rgba(255,220,140,0.5)'); sg.addColorStop(1, 'rgba(255,200,120,0)'); g.fillStyle = sg; g.fillRect(x - 170, y - 170, 340, 340);
+  g.strokeStyle = '#ffc861'; g.lineWidth = 8; g.lineCap = 'round'; for (let i = 0; i < 10; i++) { const an = i / 10 * 6.283 + t * 0.4; g.beginPath(); g.moveTo(x + Math.cos(an) * 74, y + Math.sin(an) * 74); g.lineTo(x + Math.cos(an) * 104, y + Math.sin(an) * 104); g.stroke(); }
+  g.beginPath(); g.arc(x, y, 58, 0, 7); g.fillStyle = '#ffd166'; g.fill(); g.restore(); }
+function wisps(x, y, t, a, w = 140) { if (a <= 0) return; g.save(); for (let i = 0; i < 5; i++) { const ph = (t * 0.6 + i / 5) % 1; g.beginPath(); g.arc(x + (i - 2) * w / 5 + Math.sin(t * 2 + i) * 10, y - ph * 120, 10 + ph * 18, 0, 7); g.fillStyle = `rgba(240,244,247,${0.35 * a * (1 - ph)})`; g.fill(); } g.restore(); }
+function sumBar(x, w, bot, val, px, rise, col) { const hh = val * px * rise; if (hh <= 0) return; g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(x, bot - hh, w, hh, Math.min(10, hh / 2)); g.fillStyle = col; g.fill(); g.restore(); }
+function cardF(x, y, k, w, h, l1, l2, l3) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-w / 2, -h / 2, w, h, 26); g.fillStyle = C.cream; g.fill(); g.restore();
+  fitC(l1, 0, -h / 2 + 40, 28, C.green, w - 60); fitC(l2, 0, 4, 52, C.ink, w - 60); fitC(l3, 0, h / 2 - 38, 27, C.ink, w - 60); g.restore(); }
+function source(s, y, a) { textC(s, 540, y, 28, `rgba(254,247,238,${0.8 * a})`, 700); }
+function bob(t, t0) { const dt = t - t0; return dt > 0 ? -16 * Math.abs(Math.sin(Math.min(Math.PI, dt * 10))) * Math.exp(-dt * 5) : 0; }
+function stream(x0, y0, x1, y1, t, t0, t1, col, arc = 120, n = 18, size = 7) { /* particles flowing along an arc while [t0, t1] is active */
+  for (let i = 0; i < n; i++) { const st = t0 + (i / n) * (t1 - t0), u = (t - st) / 0.32; if (u <= 0 || u >= 1) continue; const [x, y] = fly(x0, y0, x1, y1, u, arc); g.beginPath(); g.arc(x + Math.sin(i * 7.3) * 8, y + Math.cos(i * 3.1) * 5, size * (0.7 + (i % 3) * 0.25), 0, 7); g.fillStyle = col; g.fill(); } }
+function pour(x, y0, y1, t, k, w = 60, col = '106,68,36', n = 26, seed = 11) { /* a curtain of brown dust falling from y0 to y1 */ if (k <= 0 || y1 <= y0) return; const r = rng(seed); g.save();
+  for (let i = 0; i < n; i++) { const off = r(), ox = (r() - 0.5) * w, sz = 3 + r() * 5, ph = (t * 1.8 + off) % 1, y = lerp(y0, y1, ph * ph); g.fillStyle = `rgba(${col},${0.85 * k})`; g.fillRect(x + ox * (0.7 + ph * 0.5) - sz / 2, y, sz, sz); } g.restore(); }
+const HUSK = ['#d9b26a', '#c99a4e', '#e3c27f', '#b8873f'], HUSKD = ['#a77a3a', '#dcbc7c', '#8f6630', '#e8d098', '#b98d4c'];
+const BOARD = '#c9a466', BOARD_LO = '#a8834a', BOARD_EDGE = '#8a6a3a';
+function grainPath(L, Wd) { g.beginPath(); g.moveTo(-L / 2, 0); g.bezierCurveTo(-L * 0.3, -Wd * 0.62, L * 0.3, -Wd * 0.62, L / 2, 0); g.bezierCurveTo(L * 0.3, Wd * 0.62, -L * 0.3, Wd * 0.62, -L / 2, 0); g.closePath(); }
+function huskGrain(x, y, s, ang, col, o = {}) { /* one rice husk (hull): a narrow golden boat shape with a dark centre ridge */ g.save(); if (o.a != null) g.globalAlpha *= o.a; g.translate(x, y); g.rotate(ang); g.scale(s, s);
+  grainPath(34, 13); g.fillStyle = col; g.fill(); g.strokeStyle = shade(col, 0.68); g.lineWidth = 1.6; g.stroke();
+  g.beginPath(); g.moveTo(-14, 0); g.quadraticCurveTo(0, -2.2, 14, 0); g.strokeStyle = shade(col, 0.6); g.lineWidth = 1.4; g.stroke(); g.restore(); }
+function huskHeap(cx, base, w, h, o = {}) { /* mound of loose golden rice husk */ if (h <= 2) return; const R = rng(o.seed || 3); g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  g.beginPath(); g.ellipse(cx, base - 4, w * 0.52, 22, 0, 0, 7); g.fillStyle = 'rgba(0,0,0,0.35)'; g.fill();
+  g.beginPath(); g.moveTo(cx - w / 2, base); for (let i = 0; i <= 24; i++) { const u = i / 24, x = cx - w / 2 + w * u, b = Math.sin(u * Math.PI); g.lineTo(x, base - h * Math.pow(b, 0.8) + Math.sin(u * 37) * 3); } g.closePath();
+  const hg = g.createLinearGradient(0, base - h, 0, base); hg.addColorStop(0, '#dcb46b'); hg.addColorStop(1, '#9c7234'); g.fillStyle = hg; g.fill();
+  const n = Math.min(o.n || 120, Math.round(w * h / 260)); for (let i = 0; i < n; i++) { const u = R(), b = Math.sin(u * Math.PI), x = cx - w / 2 + w * u, top = base - h * Math.pow(b, 0.8), y = lerp(top + 8, base - 6, Math.pow(R(), 1.6)); huskGrain(x, y, (o.s || 1) * (0.8 + R() * 0.5), R() * 6.28, HUSK[Math.floor(R() * 4)]); }
+  g.restore(); }
+function boardTex(x, y, w, h, seed, o = {}) { /* speckled husk-board surface inside the current path: golden base with pressed husk flakes */ const R = rng(seed || 4);
+  g.fillStyle = o.col || BOARD; g.fillRect(x, y, w, h); const n = Math.min(520, Math.round(w * h / (o.dens || 520)));
+  for (let i = 0; i < n; i++) { const px = x + R() * w, py = y + R() * h, l = 5 + R() * 9; g.save(); g.translate(px, py); g.rotate(R() * 6.28); g.fillStyle = HUSKD[Math.floor(R() * HUSKD.length)]; g.globalAlpha *= 0.55 + R() * 0.35; g.fillRect(-l / 2, -1.5, l, 3); g.restore(); }
+  if (o.sheen) { const sg = g.createLinearGradient(x, y, x + w, y + h); sg.addColorStop(0, 'rgba(255,255,255,0.16)'); sg.addColorStop(0.5, 'rgba(255,255,255,0)'); sg.addColorStop(1, 'rgba(0,0,0,0.1)'); g.fillStyle = sg; g.fillRect(x, y, w, h); } }
+function boardFace(cx, cy, w, h, o = {}) { /* a husk board seen face-on (rounded corners, thin edge) */ if (w <= 2 || h <= 2) return; g.save(); if (o.a != null) g.globalAlpha *= o.a; g.translate(cx, cy); g.rotate(o.ang || 0);
+  g.save(); if (o.shadow !== false) { g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 22; } rr(-w / 2, -h / 2 + (o.th || 14), w, h, 8); g.fillStyle = BOARD_EDGE; g.fill(); g.restore();
+  g.save(); rr(-w / 2, -h / 2, w, h, 8); g.clip(); boardTex(-w / 2, -h / 2, w, h, o.seed || 4, { sheen: true }); g.restore();
+  rr(-w / 2, -h / 2, w, h, 8); g.strokeStyle = 'rgba(110,80,40,0.7)'; g.lineWidth = 2.5; g.stroke(); g.restore(); }
+function boardSlab(cx, cy, w, d, th, o = {}) { /* a board lying flat in perspective: top face (w x d squashed) and a front edge th thick */ g.save(); if (o.a != null) g.globalAlpha *= o.a; const sk = o.sk || 0.18;
+  const P = [[cx - w / 2 + d * sk, cy - d / 2], [cx + w / 2 + d * sk, cy - d / 2], [cx + w / 2, cy + d / 2], [cx - w / 2, cy + d / 2]];
+  if (o.shadow !== false) { g.save(); g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowOffsetY = 8; g.shadowBlur = 14; pathOf([P[3], P[2], [P[2][0], P[2][1] + th], [P[3][0], P[3][1] + th]], true); g.fillStyle = BOARD_EDGE; g.fill(); g.restore(); }
+  pathOf([P[3], P[2], [P[2][0], P[2][1] + th], [P[3][0], P[3][1] + th]], true); g.fillStyle = BOARD_EDGE; g.fill();
+  pathOf([P[2], P[1], [P[1][0], P[1][1] + th], [P[2][0], P[2][1] + th]], true); g.fillStyle = shade(BOARD_EDGE, 0.8); g.fill();
+  g.save(); pathOf(P, true); g.clip(); boardTex(cx - w / 2, cy - d / 2, w + d * sk, d, o.seed || 6, { dens: 700 }); g.restore(); g.restore(); }
+function boardStack(cx, base, w, n, o = {}) { if (n <= 0) return; const th = o.th || 12; g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 24; g.shadowOffsetY = 12; rr(cx - w / 2, base - n * th, w, n * th, 3); g.fillStyle = BOARD_EDGE; g.fill(); g.restore();
+  for (let i = 0; i < n; i++) { const y = base - (i + 1) * th; rr(cx - w / 2, y, w, th - 2, 2); g.fillStyle = i % 2 ? '#9c7a44' : BOARD_EDGE; g.fill(); }
+  boardSlab(cx, base - n * th - w * 0.12, w, w * 0.24, 0, { seed: o.seed || 8, shadow: false }); g.restore(); }
+function paddyGrain(cx, cy, L, ang, o = {}) { /* a big paddy grain: ridged golden hull; o.xray shows the rice kernel inside; o.split 0..1 opens the hull halves */ const Wd = L * 0.36, sp = o.split || 0; g.save(); g.translate(cx, cy); g.rotate(ang);
+  const half = (sd) => { g.beginPath(); g.moveTo(-L / 2, 0); g.bezierCurveTo(-L * 0.3, sd * Wd * 0.62, L * 0.3, sd * Wd * 0.62, L / 2, 0); g.closePath(); };
+  if (sp > 0 && !o.noKernel) { g.save(); g.beginPath(); g.ellipse(0, 0, L * 0.4, Wd * 0.36, 0, 0, 7); g.fillStyle = '#f2e8d2'; g.fill(); g.strokeStyle = '#cdbf9f'; g.lineWidth = 3; g.stroke(); g.restore(); }
+  for (const sd of [-1, 1]) { g.save(); g.translate(sp * L * 0.08 * sd, sd * sp * Wd * 0.9); g.rotate(sd * sp * 0.25);
+    g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 20; half(sd); g.fillStyle = '#d6aa5c'; g.fill(); g.restore();
+    g.save(); half(sd); g.clip(); const hg = g.createLinearGradient(0, -Wd / 2, 0, Wd / 2); hg.addColorStop(0, '#e9c983'); hg.addColorStop(1, '#b98a42'); g.fillStyle = hg; g.fillRect(-L / 2, -Wd, L, 2 * Wd);
+      g.strokeStyle = 'rgba(120,84,36,0.55)'; g.lineWidth = 3; for (let k = 1; k <= 4; k++) { g.beginPath(); g.moveTo(-L * 0.46, 0); g.quadraticCurveTo(0, sd * Wd * 0.14 * k, L * 0.46, 0); g.stroke(); }
+      g.fillStyle = 'rgba(120,84,36,0.35)'; const R = rng(9); for (let i = 0; i < 60; i++) g.fillRect((R() - 0.5) * L * 0.9, sd * R() * Wd * 0.45, 3, 3); g.restore();
+    half(sd); g.strokeStyle = '#8f6630'; g.lineWidth = 3; g.stroke(); g.restore(); }
+  if (sp <= 0) { g.beginPath(); g.moveTo(L / 2, 0); g.lineTo(L / 2 + L * 0.09, -Wd * 0.05); g.strokeStyle = '#a77a3a'; g.lineWidth = 5; g.lineCap = 'round'; g.stroke(); }
+  g.restore(); }
+function kernelView(cx, cy, L, ang) { /* X-ray inside the paddy grain: hull walls as two thin bands, the rice kernel (cream) in the middle */ const Wd = L * 0.36; g.save(); g.translate(cx, cy); g.rotate(ang);
+  grainPath(L, Wd); g.fillStyle = '#0d2233'; g.fill(); grainPath(L, Wd); g.strokeStyle = 'rgba(143,211,224,0.95)'; g.lineWidth = 10; g.stroke();
+  g.beginPath(); g.ellipse(0, 0, L * 0.4, Wd * 0.34, 0, 0, 7); g.fillStyle = 'rgba(236,248,250,0.92)'; g.fill(); g.beginPath(); g.ellipse(-L * 0.36, Wd * 0.05, L * 0.04, Wd * 0.12, 0, 0, 7); g.fillStyle = 'rgba(143,211,224,0.9)'; g.fill(); g.restore(); }
+function badge(x, y, k, big, small) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; g.beginPath(); g.arc(0, 0, 118, 0, 7); g.fillStyle = C.cream; g.fill(); g.restore();
+  g.strokeStyle = C.warm; g.lineWidth = 10; g.beginPath(); g.arc(0, 0, 104, 0, 7); g.stroke(); textC(big, 0, -16, 70, C.warm, 800); textC(small, 0, 42, 27, C.ink, 800); g.restore(); }
+function resinBlender(cx, base, s, t, o = {}) { /* resin blender: hopper on top, horizontal drum with turning paddles seen through a window, resin tank and nozzle; returns hopper mouth and outlet */
+  const on = o.on || 0; g.save(); g.translate(cx, base); g.scale(s, s);
+  steel(-30, -170, 24, 170, 4); steel(150, -170, 24, 170, 4);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 22; rr(-170, -390, 400, 230, 115); const dg = g.createLinearGradient(0, -390, 0, -160); dg.addColorStop(0, '#8d99a3'); dg.addColorStop(0.5, '#5b6670'); dg.addColorStop(1, '#3b434b'); g.fillStyle = dg; g.fill(); g.restore();
+  g.save(); rr(-110, -330, 280, 110, 50); g.clip(); g.fillStyle = '#1f252b'; g.fillRect(-110, -330, 280, 110); const fill = o.fill || 0; if (fill > 0) { g.fillStyle = mixc('#c99a4e', '#b07a2c', o.coat || 0); g.fillRect(-110, -220 - 70 * fill, 280, 70 * fill); }
+    g.strokeStyle = TB.chrome; g.lineWidth = 8; for (let i = 0; i < 5; i++) { const xx = -110 + ((i * 70 + t * 300 * on) % 350) - 20; g.beginPath(); g.moveTo(xx, -330); g.lineTo(xx + 30, -220); g.stroke(); } g.restore();
+  rr(-110, -330, 280, 110, 50); g.strokeStyle = '#9aa5ae'; g.lineWidth = 6; g.stroke();
+  pathOf([[-90, -520], [150, -520], [80, -385], [-20, -385]], true); g.fillStyle = '#6d7a84'; g.fill(); g.strokeStyle = '#4a5560'; g.lineWidth = 4; g.stroke();
+  rr(230, -600, 90, 170, 16); g.fillStyle = '#c88a2a'; g.fill(); textC('RESIN', 275, -515, 24, '#1d130e', 800); steel(250, -640, 50, 44, 6);
+  g.strokeStyle = '#5b6670'; g.lineWidth = 12; g.lineCap = 'round'; g.beginPath(); g.moveTo(275, -600); g.lineTo(275, -640); g.lineTo(60, -640); g.lineTo(60, -560); g.stroke(); chromeV(48, -566, 24, 20);
+  g.restore(); return { mouth: [cx + 30 * s, base - 520 * s], nozzle: [cx + 60 * s, base - 546 * s], out: [cx + 230 * s, base - 200 * s] }; }
+function hotPress(cx, base, s, t, o = {}) { /* hot hydraulic press: two columns, steel bottom platen, top platen with a glowing underside; o.close 0..1 lowers it onto the load; draws o.load(y) between */ const cl = o.close || 0, heat = o.heat == null ? 1 : o.heat;
+  g.save(); g.translate(cx, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 22; steel(-330, -90, 660, 90, 10); g.restore();
+  steel(-310, -720, 44, 640, 6); steel(266, -720, 44, 640, 6); steel(-350, -780, 700, 70, 14);
+  steel(-280, -150, 560, 60, 8); g.fillStyle = `rgba(255,120,40,${0.55 * heat})`; g.fillRect(-276, -152, 552, 8);
+  const top = lerp(-560, o.shut || -260, cl); chromeV(-30, -712, 60, top - 60 + 712);
+  if (o.load) { g.save(); g.scale(1 / s, 1 / s); g.translate(-cx, -base); o.load(base + top * s); g.restore(); }
+  g.save(); g.shadowColor = `rgba(255,110,30,${0.8 * heat})`; g.shadowBlur = 40 * heat; g.shadowOffsetY = 10; steel(-290, top - 70, 580, 70, 8); g.restore();
+  const hg = g.createLinearGradient(0, top - 16, 0, top + 4); hg.addColorStop(0, `rgba(255,140,50,${0.95 * heat})`); hg.addColorStop(1, `rgba(255,80,20,${0.2 * heat})`); g.fillStyle = hg; g.fillRect(-286, top - 16, 572, 16);
+  g.restore(); return top; }
+function steamPuffs(x, y, t, k, w = 260) { if (k <= 0) return; g.save(); for (let i = 0; i < 8; i++) { const ph = (t * 1.3 + i / 8) % 1, sd = i % 2 ? 1 : -1; g.beginPath(); g.arc(x + sd * (w / 2 + ph * 70) + Math.sin(t * 3 + i) * 8, y - ph * 150, 14 + ph * 26, 0, 7); g.fillStyle = `rgba(240,240,235,${0.5 * k * (1 - ph)})`; g.fill(); } g.restore(); }
+function huskMat(x0, x1, y, h, seed, o = {}) { /* an even mat of resin-coated husk on a caul plate, seen from the front */ if (x1 - x0 <= 2 || h <= 0) return; g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  rr(x0 - 8, y, x1 - x0 + 16, 10, 3); g.fillStyle = '#9aa5ae'; g.fill();
+  g.beginPath(); g.moveTo(x0, y); for (let i = 0; i <= 20; i++) { const x = lerp(x0, x1, i / 20); g.lineTo(x, y - h + Math.sin(i * 2.3 + seed) * h * 0.12); } g.lineTo(x1, y); g.closePath(); g.fillStyle = o.col || '#c08f45'; g.fill();
+  g.save(); g.clip(); const R = rng(seed); for (let i = 0; i < (x1 - x0) / 7; i++) huskGrain(x0 + R() * (x1 - x0), y - R() * h, 0.6 + R() * 0.3, R() * 6.28, HUSK[Math.floor(R() * 4)]); g.restore(); g.restore(); }
+function doorShape(cx, base, w, h, k, seed) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(cx, base); g.scale(kk, kk);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; rr(-w / 2, -h, w, h, 10); g.fillStyle = BOARD_EDGE; g.fill(); g.restore();
+  g.save(); rr(-w / 2, -h, w, h, 10); g.clip(); boardTex(-w / 2, -h, w, h, seed, { sheen: true }); g.restore();
+  g.strokeStyle = 'rgba(110,80,40,0.75)'; g.lineWidth = 6; rr(-w / 2 + 36, -h + 40, w - 72, h * 0.42, 6); g.stroke(); rr(-w / 2 + 36, -h * 0.5, w - 72, h * 0.42, 6); g.stroke();
+  g.beginPath(); g.arc(w / 2 - 34, -h * 0.5, 13, 0, 7); g.fillStyle = TB.chrome; g.fill(); g.restore(); }
+function tableShape(cx, base, w, h, k, seed) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(cx, base); g.scale(kk, kk);
+  for (const x of [-w / 2 + 26, w / 2 - 56]) { g.save(); g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowOffsetY = 10; g.shadowBlur = 16; rr(x, -h + 30, 30, h - 30, 4); g.fillStyle = BOARD_EDGE; g.fill(); g.restore(); g.save(); rr(x, -h + 30, 30, h - 30, 4); g.clip(); boardTex(x, -h + 30, 30, h - 30, seed + 3); g.restore(); }
+  boardSlab(0, -h, w, 70, 30, { seed, sk: 0.25 }); g.restore(); }
+function sack(x, y, s, o = {}) { /* jute sack of husk */ g.save(); if (o.a != null) g.globalAlpha *= o.a; g.translate(x, y); g.scale(s, s); g.save(); g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowOffsetY = 8; g.shadowBlur = 12;
+  g.beginPath(); g.moveTo(-58, 60); g.quadraticCurveTo(-74, -10, -46, -62); g.lineTo(46, -62); g.quadraticCurveTo(74, -10, 58, 60); g.closePath(); g.fillStyle = '#c4a26e'; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(110,80,40,0.35)'; g.lineWidth = 2; for (let i = -50; i <= 50; i += 10) { g.beginPath(); g.moveTo(i, -58); g.lineTo(i * 1.15, 58); g.stroke(); }
+  g.beginPath(); g.moveTo(-46, -62); g.quadraticCurveTo(0, -84, 46, -62); g.strokeStyle = '#8f6a3a'; g.lineWidth = 6; g.stroke(); textC('HUSK', 0, 8, 26, '#3a2a18', 800); g.restore(); }
+function helixStair(cx, base, t, o = {}) { /* a helical staircase assembled from husk boards: N wedge treads around a central column and a curved outer stringer; o.n treads shown (float), o.str 0..1 stringer drawn */
+  const N = 11, R0 = 46, R1 = 300, sq = 0.3, rise = 64, n = o.n || 0, str = o.str || 0, a0 = -2.2, da = 0.62;
+  const pt = (an, r, y) => [cx + Math.cos(an) * r, y + Math.sin(an) * r * sq];
+  const tread = (i, k) => { const an = a0 + i * da, y = base - 70 - i * rise - (1 - k) * 260, w = 0.29; g.save(); g.globalAlpha *= clamp(k * 1.6);
+    const P = [pt(an - w, R0, y), pt(an - w, R1, y), pt(an + w, R1, y), pt(an + w, R0, y)];
+    pathOf([P[1], P[2], [P[2][0], P[2][1] + 22], [P[1][0], P[1][1] + 22]], true); g.fillStyle = BOARD_EDGE; g.fill();
+    g.save(); pathOf(P, true); g.clip(); boardTex(cx - R1 - 10, y - R1 * sq - 10, 2 * R1 + 20, 2 * R1 * sq + 20, 40 + i, { dens: 600 }); g.restore();
+    pathOf(P, true); g.strokeStyle = 'rgba(90,64,30,0.6)'; g.lineWidth = 2; g.stroke(); g.restore(); };
+  const stringer = (front) => { if (str <= 0) return; const m = Math.floor(str * 80); g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
+    for (const [lw, col] of [[34, BOARD_EDGE], [24, '#d9b77a']]) { g.beginPath(); let on = false; for (let j = 0; j <= m; j++) { const u = j / 80, an = a0 - 0.3 + u * (N * da), y = base - 40 - u * N * rise, isF = Math.sin(an) > -0.05, [x, yy] = pt(an, R1 + 6, y); if (isF !== front) { on = false; continue; } on ? g.lineTo(x, yy) : g.moveTo(x, yy); on = true; } g.strokeStyle = col; g.lineWidth = lw; g.stroke(); }
+    g.restore(); };
+  const order = [...Array(N).keys()].sort((p, q) => Math.sin(a0 + p * da) - Math.sin(a0 + q * da));
+  stringer(false); order.filter((i) => Math.sin(a0 + i * da) < 0).forEach((i) => tread(i, clamp(n - i)));
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 20; steel(cx - 24, base - 70 - N * rise - 30, 48, N * rise + 70, 10); g.restore();
+  order.filter((i) => Math.sin(a0 + i * da) >= 0).forEach((i) => tread(i, clamp(n - i))); stringer(true);
+  const an = a0 + (N - 1) * da; return pt(an, (R0 + R1) / 2, base - 70 - (N - 1) * rise); }
+function heroA(t) { /* CANDIDATE A (dark stage): a rice-mill husk heap on the left, a growing stack of husk boards on the right; husk flies across and lands as boards */
+  vignette(540, 1250); halo(540, 1300, 760, 0.42);
+  const HX = 290, base = 1660, take = easeOut(prog(t, 0.35, 2.3)), add = Math.floor(prog(t, 0.75, 2.4) * 8 + 1e-6), SX = 790, n0 = 16, th = 16;
+  huskHeap(HX, base, 520, lerp(360, 290, take), { seed: 6, n: 140, s: 1.6 });
+  boardStack(SX, base, 340, n0 + add, { seed: 4, th });
+  const ak = 1 - prog(t, 0.3, 0.5); if (ak > 0) { g.save(); g.globalAlpha *= ak; g.setLineDash([24, 16]); g.lineDashOffset = -t * 80; g.strokeStyle = C.warm; g.lineWidth = 12; g.lineCap = 'round'; g.beginPath(); g.moveTo(400, 1240); g.quadraticCurveTo(560, 1020, 700, 1240); g.stroke(); g.setLineDash([]); g.fillStyle = C.warm; g.beginPath(); g.moveTo(722, 1272); g.lineTo(660, 1236); g.lineTo(716, 1200); g.closePath(); g.fill(); g.restore(); }
+  for (let i = 0; i < 8; i++) { const t0 = 0.35 + i * 0.25, k = prog(t, t0, t0 + 0.6); if (k <= 0 || k >= 1) continue; const [x, y] = fly(HX + 30, base - 300, SX, base - (n0 + i) * th - 60, ease(k), 280);
+    if (k < 0.5) { for (let j = 0; j < 7; j++) huskGrain(x + Math.cos(j * 2.4) * 26, y + Math.sin(j * 1.7) * 18, 1.6, j + k * 6, HUSK[j % 4]); } else { const u = (k - 0.5) / 0.5; boardSlab(x, y, lerp(120, 340, u), lerp(60, 80, u), 12, { seed: 20 + i, shadow: false }); } }
+  burst(SX, base - (n0 + add) * th - 120, prog(t, 2.4, 2.85), 110); }
+function heroB(t) { /* CANDIDATE B (bold orange disc): a glowing hot-press platen hangs over a heap of loose rice husk; it slams down, steams, lifts and a speckled husk board rises */
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 70; const dg = g.createRadialGradient(470, 1120, 60, 540, 1220, 480); dg.addColorStop(0, '#ff9a4d'); dg.addColorStop(0.7, '#f46d12'); dg.addColorStop(1, '#d8550a'); g.beginPath(); g.arc(540, 1220, 480, 0, 7); g.fillStyle = dg; g.fill(); g.restore();
+  const PB = 1470, down = ease(prog(t, 0.35, 0.6)), up = ease(prog(t, 1.3, 1.7)), cl = down * (1 - up), pressed = prog(t, 0.55, 0.62), rise = ease(prog(t, 1.75, 2.25)), lift = bob(t, 2.25);
+  const top = lerp(980, PB - 48, cl);
+  for (const sd of [-1, 1]) { const k = easeOut(prog(t, 2.4 + (sd > 0 ? 0.15 : 0), 2.85 + (sd > 0 ? 0.15 : 0))); if (k > 0) boardFace(540 + sd * k * 170, 1200 + k * 40, 560, 380, { seed: 30 + sd, ang: -0.06 + sd * k * 0.2 }); }
+  if (rise < 1) { g.save(); g.globalAlpha *= 1 - prog(t, 1.75, 2.0);
+    g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; steel(170, PB, 740, 70, 10); g.restore();
+    if (pressed < 1) huskHeap(540, PB, 660, lerp(300, 40, pressed), { seed: 8, n: 140, s: 1.9 }); else boardSlab(540, PB - 46, 640, 70, 26, { seed: 12, shadow: false });
+    steamPuffs(540, PB - 40, t, prog(t, 0.6, 0.75) * (1 - prog(t, 1.5, 1.8)), 640);
+    steel(196, 760, 34, PB - 760, 6); steel(850, 760, 34, PB - 760, 6); chromeV(520, 760, 40, top - 90 - 760);
+    g.save(); g.shadowColor = 'rgba(255,110,30,0.85)'; g.shadowBlur = 50; g.shadowOffsetY = 14; steel(160, top - 100, 760, 100, 12); g.restore();
+    const hg = g.createLinearGradient(0, top - 22, 0, top + 6); hg.addColorStop(0, 'rgba(255,150,60,1)'); hg.addColorStop(1, 'rgba(255,80,20,0.15)'); g.fillStyle = hg; g.fillRect(166, top - 22, 748, 22);
+    g.restore(); }
+  if (rise > 0) { g.save(); g.translate(540, lerp(PB - 46, 1210, rise) + lift); boardFace(0, 0, lerp(640, 640, rise), lerp(70, 420, rise), { seed: 12, ang: -0.06 * rise, th: lerp(26, 16, rise) }); g.restore(); }
+  burst(540, 1220, prog(t, 2.2, 2.65), 150); stamp(540, 1225 + lift, 'HUSK BOARD', prog(t, 2.25, 2.45), -0.1, 84); }
+const HEROES = { A: heroA, B: heroB }; let HERO_PICK = 'B';
+function hero(t) { (HEROES[window.__heroPick || HERO_PICK])(t); }
+
+// ---------- scenes ----------
+function sHook(t, a) { g.save(); g.globalAlpha = a; hero(t); g.restore(); } // 0 - 3.10: thumbnail promise paid off (see HERO_PICK)
+function sMill(t, a) { // 3.10 - 5.05: a paddy grain: X-ray shows the rice kernel inside the hull; the hull is about a fifth of the paddy's weight (UP MSME 1-Connect project report: 'Around 20% of the paddy weight is husk'); the hull halves fall away as husk
+  g.save(); g.globalAlpha = a; spot(540, 1250, 820);
+  const GX = 540, GY = 1180, GL = 760, GA = -0.32, pk = back(prog(t, 3.12, 3.42)), rev = prog(t, 3.35, 3.7), sp = ease(prog(t, 3.95, 4.35)), fall = prog(t, 4.3, 4.9), hp = easeOut(prog(t, 4.35, 4.85));
+  huskHeap(540, 1700, 560, lerp(0, 190, hp), { seed: 14, n: 90, s: 1.5 });
+  if (pk > 0 && fall < 1) { g.save(); g.globalAlpha *= 1 - prog(fall, 0.5, 1); g.translate(GX, GY); g.scale(pk, pk); g.translate(-GX, -GY);
+    if (sp <= 0) { paddyGrain(GX, GY, GL, GA); if (rev > 0) { const W2 = GL * 0.55, H2 = GL * 0.32; xrayClip(GX - W2, GY - H2, GX + W2, GY + H2, rev, () => kernelView(GX, GY, GL, GA)); } }
+    else { const kf = 1 - prog(t, 4.45, 4.8); if (kf > 0) { g.save(); g.globalAlpha *= kf; g.translate(GX, GY); g.rotate(GA); g.beginPath(); g.ellipse(0, 0, GL * 0.4, GL * 0.36 * 0.36, 0, 0, 7); g.fillStyle = '#f2e8d2'; g.fill(); g.strokeStyle = '#cdbf9f'; g.lineWidth = 3; g.stroke(); g.restore(); }
+      g.save(); g.translate(0, fall * 380); paddyGrain(GX, GY, GL, GA, { split: sp, noKernel: true }); g.restore(); } g.restore(); }
+  for (let i = 0; i < 26; i++) { const t0 = 4.3 + (i % 13) * 0.03, k = prog(t, t0, t0 + 0.5); if (k <= 0 || k >= 1) continue; const sd = i < 13 ? -1 : 1, [x, y] = fly(GX + sd * 120 + (i % 5 - 2) * 40, GY + sd * 90, 340 + (i * 37) % 400, 1640 - (i % 4) * 30, ease(k), 120); huskGrain(x, y, 1.8, k * 8 + i, HUSK[i % 4]); }
+  label('X-RAY: RICE INSIDE THE HUSK', 540, 790, prog(t, 3.4, 3.55) * (1 - prog(t, 4.25, 4.4)), { size: 34, warm: t < 3.9 });
+  badge(860, 880, prog(t, 3.55, 3.8) * (1 - prog(t, 4.75, 4.95)), '≈20%', 'OF PADDY');
+  stamp(540, 1520, 'HUSK', prog(t, 4.4, 4.6), -0.08, 70);
+  source('UP MSME 1-Connect · rice husk board project report', 1800, prog(t, 4.45, 4.7));
+  g.restore(); }
+function sPress(t, a) { // 5.05 - 9.62: husk is coated with resin in a blender, spread as a mat, hot-pressed into a board; boards become doors and furniture (UP MSME 1-Connect report: cleaning and winnowing, resin blender, mat forming on caul sheets, hot hydraulic press, edge trimming and sanding; uses: wall panelling, doors, furniture, windows, table tops)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 860);
+  const p1 = 1 - prog(t, 7.95, 8.15), bk = easeOut(prog(t, 5.07, 5.35)), fill = ease(prog(t, 5.25, 5.85)), coat = ease(prog(t, 5.95, 6.5)), mat = ease(prog(t, 6.3, 6.85)), close = ease(prog(t, 6.88, 7.12)) * (1 - ease(prog(t, 7.45, 7.65)));
+  const done = prog(t, 7.05, 7.15), PX = 772, PB = 1700, PS = 0.74;
+  if (p1 > 0) { g.save(); g.globalAlpha *= p1;
+    g.save(); g.translate(205, 1700); g.scale(bk, bk); g.translate(-205, -1700); const RB = resinBlender(205, 1700, 0.92, t, { on: prog(t, 5.3, 5.4), fill: fill * (1 - mat * 0.8), coat }); g.restore();
+    for (let i = 0; i < 22; i++) { const st = 5.2 + i * 0.028, u = (t - st) / 0.38; if (u <= 0 || u >= 1) continue; const [x, y] = fly(110 + (i % 5) * 18, 760, RB.mouth[0] + (i % 3 - 1) * 20, RB.mouth[1] + 30, u, 60); huskGrain(x, y, 1.5, u * 5 + i, HUSK[i % 4]); }
+    const rk = prog(t, 5.9, 6.0) * (1 - prog(t, 6.45, 6.55)); if (rk > 0) { g.save(); g.globalAlpha *= rk; for (let i = 0; i < 10; i++) { const ph = (t * 2.2 + i / 10) % 1, [nx, ny] = RB.nozzle; g.beginPath(); g.ellipse(nx + Math.sin(i * 2.1) * 3, ny + 8 + ph * 26, 5, 8, 0, 0, 7); g.fillStyle = 'rgba(214,150,52,0.95)'; g.fill(); } g.restore(); }
+    const MX1 = lerp(420, PX + 170, mat), MY = PB - 150 * PS; if (mat > 0 && mat < 1) huskMat(Math.max(420, MX1 - 340), MX1, MY, 28, 5, { col: '#b8822f' });
+    const pk = easeOut(prog(t, 5.15, 5.45)); g.save(); g.translate(PX, PB); g.scale(pk, pk); g.translate(-PX, -PB);
+    hotPress(PX, PB, PS, t, { close, shut: -150 - 16, heat: 0.5 + 0.5 * prog(t, 6.6, 6.9), load: (top) => { if (done > 0 && mat > 0) boardSlab(PX, PB - 150 * PS - 10, 340, 20, 10, { seed: 31, shadow: false }); else if (mat >= 1) huskMat(PX - 170, PX + 170, PB - 150 * PS, lerp(28, 10, close), 5, { col: '#b8822f' }); } });
+    steamPuffs(PX, PB - 220 * PS, t, prog(t, 7.05, 7.2) * (1 - prog(t, 7.5, 7.7)), 380); g.restore();
+    label('RESIN', 205, 780, prog(t, 5.92, 6.06) * (1 - prog(t, 6.6, 6.7)), { size: 36, warm: true });
+    label('HOT PRESS', PX, 780, prog(t, 6.86, 7.0) * (1 - prog(t, 7.6, 7.7)), { size: 36, warm: true });
+    g.restore(); }
+  const ok = prog(t, 7.62, 8.0); if (ok > 0 && t < 8.3) { const k = ease(ok), [x, y] = fly(PX, PB - 160, 540, 1180, k, 140); g.save(); g.globalAlpha *= 1 - prog(t, 8.1, 8.3); boardFace(x, y, lerp(300, 620, k), lerp(16, 400, k), { seed: 31, ang: -0.04 * k }); g.restore(); }
+  stamp(540, 1180, 'BOARD', prog(t, 7.85, 8.02) * (1 - prog(t, 8.15, 8.3)), -0.08, 80);
+  doorShape(330, 1700, 300, 620, prog(t, 8.12, 8.42), 51); tableShape(770, 1700, 380, 330, prog(t, 8.7, 9.0), 53);
+  const sk = prog(t, 8.12, 8.3); if (sk > 0 && t < 8.6) { for (let i = 0; i < 6; i++) { const k = prog(t, 8.12 + i * 0.02, 8.5); if (k > 0 && k < 1) { const [x, y] = fly(540, 1180, 330 + (i % 3 - 1) * 90, 1300 + (i >> 1) * 100, ease(k), 60); boardSlab(x, y, 90, 40, 8, { seed: 60 + i, shadow: false, a: 1 - k }); } } }
+  label('DOORS', 330, 980, prog(t, 8.15, 8.3), { size: 38, warm: t < 8.7 });
+  label('FURNITURE', 770, 1250, prog(t, 8.75, 8.9), { size: 38, warm: true });
+  burst(770, 1400, prog(t, 8.9, 9.35), 120);
+  source('UP MSME 1-Connect · project report · process and uses', 1800, prog(t, 8.9, 9.15));
+  g.restore(); }
+function sMaker(t, a) { // 9.62 - 13.25: maker: Indowud NFC Pvt Ltd, Gummidipoondi near Chennai, 'procures about 3,000 tonnes of husks yearly' (Construction World, 23 Jun 2022; capacity 5,000 tonnes, about 2 lakh sheets); 8 x 4 ft sheets (EPD-IES-0012055, 2025)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 860);
+  const fk = back(prog(t, 9.72, 10.05)), FX = 500;
+  if (fk > 0) { g.save(); g.translate(FX, 1700); g.scale(fk, fk); g.translate(-FX, -1700); shopFront(FX, 1470, 1.4, { sign: 'INDOWUD', col: '#2f4a3a' }); textC('GUMMIDIPOONDI · CHENNAI', FX, 1022, 30, 'rgba(254,247,238,0.88)', 800); g.restore(); }
+  for (let i = 0; i < 9; i++) { const t0 = 10.0 + i * 0.22, k = prog(t, t0, t0 + 0.8); if (k <= 0 || k >= 1) continue; const e = ease(k), x = lerp(-110, FX + 140, e), y = lerp(1680, 1420, e * e) - Math.abs(Math.sin(k * 9)) * 10; sack(x, y, lerp(1.2, 0.6, e * e), { a: 1 - prog(k, 0.82, 1) }); }
+  const ck = back(prog(t, 11.55, 11.8)); if (ck > 0) { g.save(); g.translate(540, 900); g.scale(ck, ck); rr(-330, -70, 660, 140, 30); g.fillStyle = C.cream; g.fill(); textC('≈3,000 T', 0, -12, 74, C.warm, 800); textC('OF HUSK A YEAR', 0, 44, 30, C.ink, 800); g.restore(); }
+  const sk = prog(t, 12.0, 12.6), nb = Math.round(lerp(0, 16, easeOut(sk))); boardStack(915, 1700, 230, nb, { seed: 22, th: 16, a: clamp(sk * 3) });
+  label('8 × 4 FT SHEETS', 915, 1752, prog(t, 12.35, 12.5), { size: 30, warm: t < 12.9 });
+  const cheer = t > 11.6; mascot(915, 1730 - (nb > 0 ? nb * 16 + 26 : 0), 0.6, { armL: cheer ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.9, 60], armR: cheer ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [-0.4, 80], look: cheer ? [-0.3, -0.8] : [-0.9, -0.2], lid: cheer ? -0.9 : -0.5, hop: cheer ? Math.max(0, Math.sin((t - 11.6) * 9)) * 10 * (t < 12.6 ? 1 : 0) : 0 });
+  label('MAKER', FX, 780, prog(t, 9.9, 10.05) * (1 - prog(t, 11.4, 11.5)), { size: 36, warm: true });
+  source('Construction World, Jun 2022 · Indowud EPD, 2025', 1820, prog(t, 12.4, 12.65));
+  g.restore(); }
+function sBuyer(t, a) { // 13.25 - 16.15: a buyer's use: architect Kishore Panikkar (architectureRED) 'used Indowud panels to reach the seamless sinuous form of the central helical staircase' in a Chennai residential project (Construction World, 23 Jun 2022)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 860);
+  for (let i = 0; i < 5; i++) { const t0 = 13.3 + i * 0.08, k = prog(t, t0, t0 + 0.45); if (k <= 0 || k >= 1) continue; const [x, y] = fly(1100, 1500 - i * 60, 540 + (i - 2) * 80, 1300 - i * 70, ease(k), 120); boardFace(x, y, 170, 90, { seed: 70 + i, ang: k * 3, a: 1 - prog(k, 0.8, 1), shadow: false }); }
+  const n = lerp(0, 11, ease(prog(t, 13.5, 14.9))), str = ease(prog(t, 14.15, 15.2));
+  const TOP = helixStair(540, 1700, t, { n, str });
+  const up = t > 15.3; if (t > 15.0) { const mk = back(prog(t, 15.0, 15.3)); g.save(); g.translate(TOP[0], TOP[1]); g.scale(mk, mk); g.translate(-TOP[0], -TOP[1]); mascot(TOP[0], TOP[1] + 6, 0.42, { armL: up ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.6, 60], armR: up ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [-0.6, 60], look: [0, -0.6], lid: -0.9, hop: up ? Math.max(0, Math.sin((t - 15.3) * 9)) * 10 : 0 }); g.restore(); }
+  label('ARCHITECT · CHENNAI HOME', 540, 780, prog(t, 13.58, 13.72) * (1 - prog(t, 14.45, 14.55)), { size: 34, warm: true });
+  label('CURVED HUSK-BOARD STAIRCASE', 540, 780, prog(t, 14.55, 14.7), { size: 34, warm: t < 15.6 });
+  burst(TOP[0], TOP[1] - 60, prog(t, 15.35, 15.8), 110);
+  source('Construction World, Jun 2022 · architectureRED, Chennai', 1800, prog(t, 15.1, 15.35));
+  g.restore(); }
+function sMoney(t, a) { // 16.15 - 27.0: UP MSME 1-Connect (Govt of Uttar Pradesh) project report, rice husk particle board manufacturing unit, projected profitability statement (Rs lakh), year one at 30 % capacity utilisation: sales 73.08; raw material consumed (rice husk, adhesive resins) 34.20; wages & labour 12.96 + salary to staff 6.36 = 19.32; electricity 1.89 + repair & maintenance 1.53 + consumables 1.46 + packaging 1.61 = 6.49; depreciation 4.83 + rent 2.40 + interest on term loan 2.87 + interest on working capital 0.44 + selling & administrative 0.73 + tax 0.06 - closing stock 1.95 = 9.38; all costs, interest and tax 69.40; profit after tax 3.68 (5.0 % of sales)
+  g.save(); g.globalAlpha = a; spot(560, 1250, 860);
+  cardF(540, 700, back(prog(t, 16.3, 16.6)), 860, 200, 'UP MSME 1-CONNECT · PROJECT REPORT', 'RICE HUSK BOARD UNIT', 'government model · year one at 30% capacity');
+  const px = 10.5, bot = 1700, SXb = 150, CXb = 390, BW = 170, sales = 73.1, cost = 69.4, sTop = bot - sales * px, cTop = bot - cost * px;
+  const PL = 810, PB = 1700, sold = (i) => 17.9 + i * 0.1, pk = easeOut(prog(t, 16.6, 16.9)), pos = (i) => [PL + (i % 3 - 1) * 140, PB - 30 - Math.floor(i / 3) * 56];
+  if (pk > 0) { g.save(); g.globalAlpha *= pk; for (let i = 0; i < 9; i++) if (t < sold(8 - i)) { const [x, y] = pos(i); boardSlab(x, y, 124, 40, 14, { seed: 80 + i, shadow: i < 3 }); } g.restore(); }
+  for (let i = 0; i < 9; i++) { const k = prog(t, sold(8 - i), sold(8 - i) + 0.38); if (k <= 0 || k >= 1) continue; const [x0, y0] = pos(i), [x, y] = fly(x0, y0, SXb + BW / 2, bot - sales * px * clamp(prog(t, 17.9, 19.0)), easeOut(k), 140); boardSlab(x, y, lerp(124, 80, k), lerp(40, 26, k), 10, { seed: 80 + i, a: 1 - k * 0.3, shadow: false }); }
+  sumBar(SXb, BW, bot, sales, px, easeOut(prog(t, 17.9, 19.0)), C.cream);
+  const vk = back(prog(t, 19.05, 19.3)); if (vk > 0) { g.save(); g.translate(SXb + BW / 2, sTop - 50); g.scale(vk, vk); textC('₹73.1 L', 0, 0, 50, C.cream, 800); g.restore(); }
+  textC('SALES', SXb + BW / 2, bot + 40, 32, `rgba(254,247,238,${0.85 * prog(t, 17.95, 18.25)})`, 800);
+  pill('YEAR ONE · 30% CAPACITY', 740, 1200, prog(t, 19.6, 19.8) * (1 - prog(t, 20.8, 20.95)), 38);
+  const SEG = [[34.2, '#6b737b', 21.22, 21.6, 'HUSK & RESIN ₹34.2 L', 1560], [19.3, '#80888f', 21.65, 22.0, 'WAGES & SALARIES ₹19.3 L', 1370], [6.5, '#959ca3', 21.95, 22.25, 'POWER & SUPPLIES ₹6.5 L', 1250], [9.4, '#aab0b6', 22.15, 22.5, 'RENT, INTEREST & MORE ₹9.4 L', 1140]]; let acc = 0;
+  SEG.forEach(([v, col, t0, t1, lab, ly], i) => { const k = easeOut(prog(t, t0, t1)); if (k > 0) { g.save(); if (i === 0) { g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; } rr(CXb, bot - (acc + v * k) * px, BW, v * k * px, i === 0 ? [0, 0, 10, 10] : i === SEG.length - 1 ? [10, 10, 0, 0] : 0); g.fillStyle = col; g.fill(); g.restore();
+      if (i > 0) { g.strokeStyle = 'rgba(0,0,0,0.3)'; g.lineWidth = 2; g.beginPath(); g.moveTo(CXb, bot - acc * px); g.lineTo(CXb + BW, bot - acc * px); g.stroke(); } }
+    label(lab, 820, ly, prog(t, t0 + 0.08, t0 + 0.24), { size: 30, warm: t > t0 + 0.08 && t < t1 + 0.2, to: [CXb + BW - 6, bot - (acc + v / 2) * px] }); acc += v; });
+  textC('COSTS', CXb + BW / 2, bot + 40, 32, `rgba(254,247,238,${0.85 * prog(t, 21.22, 21.52)})`, 800);
+  const ck = back(prog(t, 22.7, 22.95)); if (ck > 0) { g.save(); g.translate(CXb + BW / 2, cTop + 40); g.scale(ck, ck); textC('₹69.4 L', 0, 0, 42, C.ink, 800); g.restore(); }
+  const gk = prog(t, 24.3, 24.7); if (gk > 0) { g.save(); g.setLineDash([12, 8]); g.strokeStyle = `rgba(244,109,18,${gk})`; g.lineWidth = 4; g.beginPath(); g.moveTo(SXb + BW, sTop); g.lineTo(SXb + BW + (CXb + BW + 40 - SXb - BW) * gk, sTop); g.stroke(); g.restore();
+    g.save(); g.globalAlpha *= gk; rr(CXb, sTop, BW, cTop - sTop - 3, 4); g.fillStyle = C.warm; g.fill(); g.restore(); }
+  const pp = back(prog(t, 25.3, 25.6)); if (pp > 0) { g.save(); g.translate(820, 930); g.scale(pp, pp); rr(-215, -48, 430, 96, 48); g.fillStyle = C.warm; g.fill(); textC('PROFIT ≈ ₹3.7 L', 0, 4, 48, '#1d130e', 800); g.restore();
+    g.save(); g.globalAlpha *= clamp(pp); g.strokeStyle = C.warm; g.lineWidth = 4; g.beginPath(); g.moveTo(640, 966); g.lineTo(CXb + BW + 6, (sTop + cTop) / 2); g.stroke(); g.restore(); }
+  textC('about 5% of sales · year one', 820, 1012, 28, `rgba(254,247,238,${0.9 * prog(t, 25.9, 26.15)})`, 800);
+  source('UP MSME 1-Connect · rice husk board project report, year one', 1800, prog(t, 16.6, 16.85));
+  g.restore(); }
+// ---------- thumbnail (separate vertical image = the frame-zero composition + a short hook sized for a 160 px-wide feed tile) ----------
+window.__thumbFor = (v) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent'; g.filter = 'none'; pointCloud(0, 1); HEROES[v](0);
+  g.save(); const tg = g.createLinearGradient(0, 140, 0, 660); tg.addColorStop(0, 'rgba(7,9,11,0.88)'); tg.addColorStop(1, 'rgba(7,9,11,0)'); g.fillStyle = tg; g.fillRect(0, 140, W, 520); g.restore();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.75)'; g.shadowBlur = 26; g.shadowOffsetY = 6; fitC('RICE HUSK', 540, 300, 190, C.cream); fitC('INTO BOARDS?', 540, 486, 200, C.warm); g.restore();
+};
+window.renderThumb = () => window.__thumbFor(HERO_PICK);
+function sCTA(t, a) { // 27.0 - 30: accepted English CTA card
+  g.save(); g.globalAlpha = a;
+  const k = back(prog(t, 27.05, 27.5));
+  g.save(); g.translate(540, 900); g.scale(k, k); g.shadowColor = 'rgba(244,109,18,0.45)'; g.shadowBlur = 60; rr(-130, -130, 260, 260, 56); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent';
+  g.save(); rr(-120, -120, 240, 240, 50); g.clip(); g.drawImage(icon, -120, -120, 240, 240); g.restore(); g.restore();
+  textC('WastePaisa', 540, 1110, 80, C.cream, 800);
+  textC('Put your scrap to use', 540, 1190, 46, C.warm, 700);
+  mascot(895, 1465, 0.85, { armL: [-1.15 + Math.sin(t * 6) * 0.22, 95], armR: [1.2, 65], look: [-0.5, -0.3], lid: -0.5, hop: Math.max(0, Math.sin((t - 27) * 5)) * 8 * (t > 27 && t < 28.3 ? 1 : 0) });
+  g.restore();
+}
+const SCENES = [[sHook, 0, 3.12], [sMill, 3.12, 5.08], [sPress, 5.08, 9.70], [sMaker, 9.70, 13.30], [sBuyer, 13.30, 16.22], [sMoney, 16.22, 27.0], [sCTA, 27.0, 30.1]];
+const XF = 0.35; // dissolve plus a depth push between scenes (incoming grows from 94 %, outgoing grows past 100 %), camera travel carries the move
+
+// ---------- captions (English): centred at x 500 so ink stays inside x 100-900 (clear of the right-side action rail), y ~350-520, max 2 lines ----------
+// A group is 'text' (onset by character share) or ['text', onset-in-seconds-from-line-start] taken from English ASR word times.
+const GROUPS = {
+  L1: ['Why would [furniture makers]|want a [rice mill\'s husk?]'],
+  L2: ['About [a fifth]|of [paddy is husk.]'],
+  L3: ['It\'s [coated with resin]|and [hot-pressed]', ['into [boards] for|[doors and furniture.]', 2.2]],
+  L4: ['Chennai\'s [Indowud] buys|[about 3,000 tonnes] a year.'],
+  L5: ['An [architect] curved|a [staircase] from its boards.'],
+  L6: ['One [government model:]', ['[₹73.1 lakh] of|[first-year sales.]', 1.4]],
+  L7: ['[Costs, interest, tax:]|[₹69.4 lakh.]', ['Profit:|[₹3.7 lakh.]', 3.5]],
+  L8: ['Join [WastePaisa]|and put your scrap to use.'],
+};
+const plain = (s) => s.replace(/[\[\]|]/g, ' ').replace(/\s+/g, ' ').trim();
+const CAPS = [];
+timing.lines.forEach((L) => { const gs = GROUPS[L.id].map((e) => (Array.isArray(e) ? e : [e, null])), tot = gs.reduce((a, [s]) => a + plain(s).length, 0); let acc = 0;
+  gs.forEach(([s, at], gi) => { const a = gi === 0 ? L.start - 0.1 : at != null ? L.start + at - 0.06 : L.start + L.duration * (acc / tot) - 0.06; acc += plain(s).length; CAPS.push({ id: `${L.id}.${gi}`, text: s, a, L }); }); });
+CAPS.forEach((c, i) => { const n = CAPS[i + 1]; c.b = n ? (n.L.id === c.L.id ? n.a : Math.min(n.a - 0.08, c.L.end + 0.9)) : 29.85; });
+CAPS[0].a = -0.2; // english-15..18: the hook words are fully visible at frame 0
+function caption(c, t) {
+  const big = c.L.id === 'L1', CX = 500, lines = c.text.split('|'); let fs = big ? 86 : 62; g.font = `800 ${fs}px "Baloo 2"`; const w0 = Math.max(...lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')).width)); if (w0 > 790) { fs = Math.floor(fs * 790 / w0); g.font = `800 ${fs}px "Baloo 2"`; } /* english-27: auto-shrink keeps ink inside x 100-900 */
+  const lh = Math.round((big ? 94 : 70) * fs / (big ? 86 : 62)), ms = lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')));
+  const asc = Math.max(...ms.map((m) => m.actualBoundingBoxAscent)), desc = Math.max(...ms.map((m) => m.actualBoundingBoxDescent));
+  const inkH = asc + desc + (lines.length - 1) * lh, top = 375 - inkH / 2, wMax = Math.max(...ms.map((m) => m.width));
+  const a = Math.min(clamp((t - c.a) / 0.12), clamp((c.b - t) / 0.1));
+  g.save(); g.globalAlpha = a; rr(CX - wMax / 2 - 30, top - 20, wMax + 60, inkH + 40, 26); g.fillStyle = C.panel; g.fill();
+  lines.forEach((l, i) => { const parts = l.split(/(\[[^\]]+\])/).filter(Boolean); let x = CX - ms[i].width / 2; const y = top + asc + i * lh; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    for (const p of parts) { const hl = p.startsWith('['); const s = p.replace(/[\[\]]/g, ''); g.fillStyle = hl ? C.warm : C.cream; g.fillText(s, x, y); x += g.measureText(s).width; } });
+  g.restore();
+  return { id: c.id, inkTop: +top.toFixed(1), inkBottom: +(top + inkH).toFixed(1), x0: +(CX - wMax / 2).toFixed(1), x1: +(CX + wMax / 2).toFixed(1), lines: lines.length };
+}
+
+window.renderAt = (t) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent';
+  const dim = t < 26.9 ? 1 : lerp(1, 0.5, prog(t, 26.9, 27.6));
+  pointCloud(t, dim);
+  const active = [];
+  for (const [f, a, b] of SCENES) { const fadeIn = a === 0 ? 1 : clamp((t - a) / XF), fadeOut = clamp((b + XF - t) / XF); const al = Math.min(fadeIn, fadeOut); if (t >= a - 0.001 && t < b + XF && al > 0) { const sc = fadeIn < 1 ? lerp(0.94, 1, ease(fadeIn)) : fadeOut < 1 ? lerp(1.06, 1, ease(fadeOut)) : 1; g.save(); g.translate(540, 1100); g.scale(sc, sc); g.translate(-540, -1100); f(t, al); g.restore(); active.push(f.name); } }
+  let cap = null; for (const c of CAPS) if (t >= c.a && t < c.b) cap = caption(c, t);
+  return { cap, scenes: active };
+};
+window.__ready = true;
+</script></body></html>

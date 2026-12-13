@@ -206,6 +206,10 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     (english-36; replaced the brief's fabric offcuts into industrial wiping rags, a repeat of english-09's cotton wiping rags; NIRDPR 2017
     project report for year-one planned sales vs costs vs profit, World Bank WITS 2024 export buyers, IJFMR 2026 and IPPTA for the raw
     material).
+    Rice husk from rice mills coated with resin and hot-pressed into boards for doors and furniture; Indowud near Chennai buys about
+    3,000 tonnes a year and an architect curved a staircase from its boards (english-37; replaced the brief's cardboard offcuts into
+    corner protectors for furniture shipments, a repeat of english-10's cardboard sold as shipping packaging; UP MSME 1-Connect project
+    report for year-one projected sales vs costs vs profit, Construction World 2022 and the Indowud EPD for maker and use).
   - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
     recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
     palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.

@@ -1,0 +1,49 @@
+{
+ "sfx_cues": [
+  [
+   0.58,
+   "hot-press platen closes on the husk (short and low: it lands inside line 1)"
+  ],
+  [
+   3.02,
+   "to the paddy grain (between lines 1 and 2)"
+  ],
+  [
+   4.92,
+   "to the resin blender and hot press (between lines 2 and 3)"
+  ],
+  [
+   9.48,
+   "to the maker (between lines 3 and 4)"
+  ],
+  [
+   13.08,
+   "to the staircase (between lines 4 and 5)"
+  ],
+  [
+   16.02,
+   "to the project-report card (between lines 5 and 6)"
+  ],
+  [
+   20.92,
+   "cost bar starts (between lines 6 and 7)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.21",
+  "input_tp": "-3.09",
+  "input_lra": "2.00",
+  "input_thresh": "-27.80",
+  "output_i": "-15.11",
+  "output_tp": "-1.50",
+  "output_lra": "2.10",
+  "output_thresh": "-25.70",
+  "normalization_type": "dynamic",
+  "target_offset": "0.11"
+ }
+}

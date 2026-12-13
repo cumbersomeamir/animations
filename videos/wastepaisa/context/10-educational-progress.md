@@ -1074,6 +1074,45 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   Sanganer); Singh & Chauhan, IPPTA (hosiery cuttings 80% of a unit's raw material).
   - Episode record: `context/49-english-36-01.md`. No automation.
 
+## english-37 (2026-12-13-english-37) episode 01: COMPLETE (English)
+- **Topic (repeat replaced):** the brief proposed clean cardboard offcuts turned into corrugated corner protectors for furniture
+  shipments, which repeats english-10 (clean corrugated cardboard is worth more sold to movers and online sellers as shipping packaging
+  than by the kilo); cardboard is also covered by feedback-05 and english-24, and cardboard briefs were rejected in english-07, -13 and
+  -15. Replaced with a same-genre, fresh, verified processing leftover sold to a maker: rice husk from rice mills, coated with resin and
+  hot-pressed into boards for doors and furniture (keeps the brief's furniture link). No delivered episode covers rice husk, husk board,
+  particle board or Indowud.
+  - Spine: why would furniture makers want a rice mill's husk? About a fifth of paddy is husk. It's coated with resin and hot-pressed
+    into boards for doors and furniture. Chennai's Indowud buys about 3,000 tonnes a year (Construction World 2022); an architect curved
+    a staircase from its boards.
+  - Grounded money (Government of Uttar Pradesh MSME 1-Connect project report, rice husk particle board unit, year one at 30%
+    capacity): ₹73.1 lakh sales; costs, interest and tax ₹69.4 lakh (husk and resin ₹34.2 L, wages and salaries ₹19.3 L, power and
+    supplies ₹6.5 L, depreciation, rent, interest, selling costs and tax net of closing stock ₹9.4 L); about ₹3.7 lakh profit after tax
+    (about 5% of sales). A projection on general assumptions, not a survey or a promise.
+- **Start state:** english-36 pushed (35c7b50); no active render; scratchpad toolchain still present; 56 GB free.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates: A, a husk heap and a growing board stack on the dark stage; B, a hot press with a glowing raised platen
+    over a heap of golden husk on a vivid orange disc. Hook "RICE HUSK / INTO BOARDS?".
+  - Compared at 160 px in a phone grid with e33–e36. B won: one focal point (press frame around a golden heap) with built-in tension
+    (the platen is about to press); at 160 px A split into two small objects on dark.
+  - Only B was exported. The opening shot pays it off: the platen slams down, steam escapes, a husk board rises, a "HUSK BOARD" stamp
+    lands and two more boards fan out.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-13-english-37/wastepaisa-30s-english37-01.mp4`,
+  SHA-256 `228888905bf8c50d1ee5d3811c59e93fd82c66a567e2481597302106ac578dd0`; thumbnail `wastepaisa-30s-english37-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.4 dBTP (0.1 dB over the target after AAC) · no clipping.
+- **Checks:**
+  - Caption ink x 110.6–889.4, y 311.5–438.5; hook caption at frame 0; frame 0 matches the thumbnail (subject-region diff ≈ 1.7/255).
+  - Vosk mean 0.874 (misses: "wood", "one", "mills" for "would", "want", "mill's" in L1, identical on the clean WAV and without the one
+    in-line cue; "patty" for "paddy"; "into with" for Indowud; "tons"; "lock" for the Indian "lakh"; "for" for "four"; the brand);
+    Whisper matches the script apart from "Patty", "Indowood", "tons", "lock", numerals and the brand. Every "lakh" is heard.
+  - 51 decoded frames across every cut. Every figure pops at its final value (no counting up).
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:** Government of Uttar Pradesh, MSME 1-Connect, "Project Report of Rice Husk Particle Board Manufacturing Unit" (husk ≈20%
+  of paddy; process; uses; year-one profitability); Construction World, 23 Jun 2022 (Indowud, Gummidipoondi near Chennai, about 3,000
+  tonnes of husk a year; architectureRED's helical staircase); EPD-IES-0012055 (Indowud NFC board, 8 × 4 ft sheets); IWST/ICFRE (IPIRTI
+  rice husk board technology).
+  - Episode record: `context/50-english-37-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts
