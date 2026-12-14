@@ -419,6 +419,19 @@ Practical system design · useful new GitHub tools · research explained through
     - **Split one face, not two copies.** A broken cube reads as broken only if each half keeps its half of the same texture (half-outline `pts` with the full-width texture).
     - **Run the heavy QA scripts one at a time** (they share one memory limit).
   - Notes: `51-production-30s-english37-01.md`.
+- **2026-12-14 brief (batch38) — english-38:**
+  - **Topic replaced** after the history check. The proposal ("how image editors keep undo history using snapshots and changes") repeats english-13 (undo: "a reversible history entry (or snapshot)", history limit). Its "store changes, checkpoint later" angle repeats english-15 (write-ahead log) and english-29 (send only the changes). Batch 29 had declined undo on the same grounds.
+  - **Chosen instead:** seam carving (Avidan & Shamir, ACM SIGGRAPH 2007), the image-editing method ImageMagick documents as `-liquid-rescale`. An explained paper that apps ship; no episode covers resizing, energy maps or seams.
+  - **Story:** normal resizing squeezes the lighthouse thin; score each pixel (flat sky cheap, edges costly); the cheapest top-to-bottom path is a seam; remove it and repeat 32 times (40 % narrower); the lighthouse is still 8 px wide where scaling left 5. Payoff: cut what nobody will miss; ImageMagick calls it liquid rescale.
+  - **Branding re-checked on tensorblue.com (14 Dec):** the homepage, all three stylesheets and the logo are byte-identical to the 13 Dec fetch.
+  - **Test (Node built-ins only, no new packages):** our own 80 × 60 picture and our own implementation of the paper's e1 energy plus dynamic-programming seam, 32 seams. Result: 1,920 pixels removed, all sky or sea; lighthouse/boat/rock 0; lighthouse 8 / 8 / 5 px (original / carved / scaled). The scene recomputes the carve and stops if any number or picture hash differs.
+  - **Frame zero:** **SHRINK IT / KEEP THE TOWER** with the picture split open along the real first seam, its 60 pixels as blue cubes in the gap, the intact lighthouse beside it. Candidate A beat B (carved vs scaled tiles with tags: two competing focal points at 160 px).
+  - **Practices added:**
+    - **Split along a real path with a stair-stepped outline.** `toy3d.extrude` takes `ccw: true` to set wall normals from the outline's winding. The old centre test mis-culls the cut walls of concave outlines.
+    - **Mind the camera side when lifting objects off a face.** Seen from the left, the lifted seam cubes projected across the lighthouse, which contradicted the story. Look from the side where the parallax keeps them clear of the subject.
+    - **Drop removed objects down, never up past the headline.** Cubes flying up put 371 prop pixels into "REMOVE. REPEAT."; pixel QA caught it.
+    - **Rerun the 160 px comparison after any change to frame zero.** A camera refit for the x 920 edge changed frame zero, so both candidates were re-rendered and compared again.
+  - Notes: `52-production-30s-english38-01.md`.
 
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/

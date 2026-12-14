@@ -1,0 +1,147 @@
+{
+ "picture": {
+  "width": 80,
+  "height": 60,
+  "note": "our own synthetic dusk picture: sky, sea, a lighthouse on a rock, a sailing boat"
+ },
+ "energy": {
+  "definition": "e1 = |dI/dx| + |dI/dy| (sum over R,G,B)",
+  "skyMean": 7.19,
+  "towerMax": 682
+ },
+ "seamsRemoved": 32,
+ "widthAfter": 48,
+ "narrowerPercent": 40,
+ "pixelsRemoved": 1920,
+ "firstSeam": {
+  "cost": 345.5,
+  "path": [
+   12,
+   13,
+   13,
+   14,
+   14,
+   13,
+   12,
+   13,
+   13,
+   12,
+   11,
+   11,
+   12,
+   13,
+   13,
+   14,
+   15,
+   15,
+   14,
+   15,
+   15,
+   14,
+   13,
+   12,
+   11,
+   12,
+   12,
+   11,
+   10,
+   9,
+   9,
+   10,
+   10,
+   10,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9,
+   8,
+   9,
+   10,
+   11,
+   11,
+   10,
+   9,
+   9,
+   10,
+   10,
+   9,
+   9,
+   8,
+   8,
+   7,
+   7,
+   8,
+   9,
+   10,
+   10
+  ],
+  "minX": 7,
+  "maxX": 15,
+  "labelsCrossed": [
+   "sky",
+   "sea"
+  ],
+  "onePixelPerRow": true,
+  "eightConnected": true
+ },
+ "removedPixelsByLabel": {
+  "sky": 1280,
+  "sea": 640,
+  "lighthouse": 0,
+  "boat": 0,
+  "rock": 0
+ },
+ "rows": {
+  "tower": 30,
+  "hull": 45,
+  "sail": 38
+ },
+ "widths": {
+  "original": {
+   "lighthouse": 8,
+   "boatHull": 10,
+   "sail": 6
+  },
+  "seamCarved": {
+   "lighthouse": 8,
+   "boatHull": 10,
+   "sail": 6
+  },
+  "plainScaled": {
+   "lighthouse": 5,
+   "boatHull": 6,
+   "sail": 4
+  }
+ },
+ "pixelCounts": {
+  "original": {
+   "sky": 2895,
+   "sea": 1383,
+   "lighthouse": 306,
+   "boat": 104,
+   "rock": 112
+  },
+  "seamCarved": {
+   "sky": 1615,
+   "sea": 743,
+   "lighthouse": 306,
+   "boat": 104,
+   "rock": 112
+  },
+  "plainScaled": {
+   "sky": 1725,
+   "sea": 827,
+   "lighthouse": 191,
+   "boat": 71,
+   "rock": 66
+  }
+ },
+ "sha256": {
+  "original": "76d2abf2715d7a498884d2d7e7ffa5752873504b40bd37ac3ddf1b2d2b1d6ca7",
+  "seamCarved": "55ecdaaba9a1ca6c7ed75bbbd46a9ce753c22a7c19ab954237dc7c9c695de5ad",
+  "plainScaled": "c17f91b914ad86fef1fbfa8997630af5fe2ad4408e84263a97a6d9a05a96a663"
+ },
+ "deterministic": true
+}

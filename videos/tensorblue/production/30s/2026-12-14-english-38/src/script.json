@@ -1,0 +1,69 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Shrink this photo, but keep the lighthouse.",
+   "after": 0.22,
+   "at": 0.1
+  },
+  {
+   "id": "L2",
+   "text": "Normal resizing squeezes everything thin.",
+   "after": 0.22
+  },
+  {
+   "id": "L3",
+   "text": "A twenty oh seven paper cut smarter: seam carving.",
+   "after": 0.22
+  },
+  {
+   "id": "L4",
+   "text": "Score each pixel: flat sky is cheap, edges are costly.",
+   "after": 0.22
+  },
+  {
+   "id": "L5",
+   "text": "The cheapest path from top to bottom is a seam.",
+   "after": 0.22
+  },
+  {
+   "id": "L6",
+   "text": "Remove it. Repeat. Thirty-two seams: forty percent narrower.",
+   "after": 0.22
+  },
+  {
+   "id": "L7",
+   "text": "The lighthouse is still eight pixels wide; scaling left five.",
+   "after": 0.22
+  },
+  {
+   "id": "L8",
+   "text": "Cut what nobody will miss. ImageMagick calls it liquid rescale.",
+   "after": 0.22
+  },
+  {
+   "id": "L9",
+   "at": 27.0,
+   "text": "Follow [Tensorblue](/tˈɛnsəɹblˌu/) for software explained simply.",
+   "after": 0.0
+  }
+ ]
+}

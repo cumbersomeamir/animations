@@ -1,0 +1,269 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 0.087,
+   "type": "pop"
+  },
+  {
+   "t": 1.427,
+   "type": "confirm"
+  },
+  {
+   "t": 2.103,
+   "type": "wipe"
+  },
+  {
+   "t": 2.473,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 3.202,
+   "type": "slide"
+  },
+  {
+   "t": 4.3,
+   "type": "reject"
+  },
+  {
+   "t": 4.846,
+   "type": "unpop"
+  },
+  {
+   "t": 4.944,
+   "type": "paper"
+  },
+  {
+   "t": 7.219,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 8.211,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 8.302,
+   "type": "swish2"
+  },
+  {
+   "t": 9.568,
+   "type": "pop"
+  },
+  {
+   "t": 10.682,
+   "type": "pop"
+  },
+  {
+   "t": 12.052,
+   "type": "tick"
+  },
+  {
+   "t": 12.286,
+   "type": "tick"
+  },
+  {
+   "t": 12.519,
+   "type": "tick"
+  },
+  {
+   "t": 12.753,
+   "type": "tick"
+  },
+  {
+   "t": 12.987,
+   "type": "tick"
+  },
+  {
+   "t": 13.22,
+   "type": "tick"
+  },
+  {
+   "t": 13.507,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 13.852,
+   "type": "pop"
+  },
+  {
+   "t": 13.972,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 14.504,
+   "type": "carve"
+  },
+  {
+   "t": 14.794,
+   "type": "slot"
+  },
+  {
+   "t": 15.167,
+   "type": "tick"
+  },
+  {
+   "t": 15.287,
+   "type": "tick"
+  },
+  {
+   "t": 15.407,
+   "type": "tick"
+  },
+  {
+   "t": 15.526,
+   "type": "tick"
+  },
+  {
+   "t": 15.646,
+   "type": "tick"
+  },
+  {
+   "t": 15.766,
+   "type": "tick"
+  },
+  {
+   "t": 15.886,
+   "type": "tick"
+  },
+  {
+   "t": 15.9,
+   "type": "clack"
+  },
+  {
+   "t": 16.006,
+   "type": "tick"
+  },
+  {
+   "t": 16.125,
+   "type": "tick"
+  },
+  {
+   "t": 16.245,
+   "type": "tick"
+  },
+  {
+   "t": 16.365,
+   "type": "tick"
+  },
+  {
+   "t": 16.845,
+   "type": "confirm"
+  },
+  {
+   "t": 18.434,
+   "type": "pop"
+  },
+  {
+   "t": 19.204,
+   "type": "confirm"
+  },
+  {
+   "t": 20.536,
+   "type": "reject"
+  },
+  {
+   "t": 21.822,
+   "type": "wipe"
+  },
+  {
+   "t": 22.062,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 22.851,
+   "type": "confirm"
+  },
+  {
+   "t": 23.544,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 24.801,
+   "type": "blip"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.179,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "shrink": 0.137,
+  "photo": 0.562,
+  "keep": 1.187,
+  "lighthouse1": 1.487,
+  "normal": 2.352,
+  "squeezes": 3.252,
+  "everything": 3.865,
+  "thin": 4.34,
+  "twenty": 5.044,
+  "paper": 5.894,
+  "cut3": 6.269,
+  "seam3": 7.269,
+  "carving": 7.569,
+  "score": 8.342,
+  "pixel": 8.842,
+  "flat": 9.628,
+  "cheap": 10.354,
+  "edges": 10.742,
+  "costly": 11.142,
+  "cheapest": 12.092,
+  "top": 12.879,
+  "bottom": 13.254,
+  "is5": 13.667,
+  "seam5": 13.892,
+  "remove": 14.544,
+  "repeat": 15.087,
+  "thirty": 15.95,
+  "seams6": 16.425,
+  "forty": 16.925,
+  "narrower": 17.575,
+  "lighthouse7": 18.41,
+  "still": 19.01,
+  "eight": 19.284,
+  "wide": 19.884,
+  "scaling": 20.596,
+  "five": 21.36,
+  "cut8": 22.062,
+  "nobody": 22.376,
+  "miss": 22.901,
+  "magick": 23.664,
+  "liquid": 24.851,
+  "rescale": 25.176,
+  "follow": 27,
+  "tb": 27.279,
+  "scenes": [
+   0,
+   2.223,
+   4.866,
+   8.211,
+   11.883000000000001,
+   14.424000000000001,
+   18.233999999999998,
+   21.942,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

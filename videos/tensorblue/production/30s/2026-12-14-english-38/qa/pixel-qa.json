@@ -1,0 +1,289 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "Shrink this photo,"
+   ],
+   "t0": 0.04,
+   "tEnd": 0.98,
+   "frame": 19,
+   "box": {
+    "x0": 272,
+    "x1": 725,
+    "y0": 344,
+    "y1": 396,
+    "n": 7640
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "but keep the lighthouse."
+   ],
+   "t0": 0.98,
+   "tEnd": 2.28,
+   "frame": 47,
+   "box": {
+    "x0": 188,
+    "x1": 810,
+    "y0": 343,
+    "y1": 396,
+    "n": 10765
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Normal resizing squeezes",
+    "everything thin."
+   ],
+   "t0": 2.28,
+   "tEnd": 4.93,
+   "frame": 86,
+   "box": {
+    "x0": 166,
+    "x1": 835,
+    "y0": 311,
+    "y1": 428,
+    "n": 18359
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "A 2007 paper cut smarter:"
+   ],
+   "t0": 4.93,
+   "tEnd": 7.21,
+   "frame": 166,
+   "box": {
+    "x0": 158,
+    "x1": 838,
+    "y0": 345,
+    "y1": 394,
+    "n": 10904
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "seam carving."
+   ],
+   "t0": 7.21,
+   "tEnd": 8.27,
+   "frame": 234,
+   "box": {
+    "x0": 317,
+    "x1": 680,
+    "y0": 343,
+    "y1": 396,
+    "n": 5942
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Score each pixel:"
+   ],
+   "t0": 8.27,
+   "tEnd": 9.57,
+   "frame": 266,
+   "box": {
+    "x0": 278,
+    "x1": 719,
+    "y0": 344,
+    "y1": 396,
+    "n": 7182
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "flat sky is cheap,"
+   ],
+   "t0": 9.57,
+   "tEnd": 10.68,
+   "frame": 305,
+   "box": {
+    "x0": 280,
+    "x1": 715,
+    "y0": 344,
+    "y1": 396,
+    "n": 7142
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "edges are costly."
+   ],
+   "t0": 10.68,
+   "tEnd": 11.94,
+   "frame": 338,
+   "box": {
+    "x0": 279,
+    "x1": 718,
+    "y0": 345,
+    "y1": 395,
+    "n": 7334
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The cheapest path",
+    "from top to bottom"
+   ],
+   "t0": 11.94,
+   "tEnd": 13.61,
+   "frame": 376,
+   "box": {
+    "x0": 258,
+    "x1": 740,
+    "y0": 315,
+    "y1": 428,
+    "n": 16133
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "is a seam."
+   ],
+   "t0": 13.61,
+   "tEnd": 14.48,
+   "frame": 426,
+   "box": {
+    "x0": 372,
+    "x1": 626,
+    "y0": 349,
+    "y1": 390,
+    "n": 3869
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Remove it. Repeat."
+   ],
+   "t0": 14.48,
+   "tEnd": 15.89,
+   "frame": 453,
+   "box": {
+    "x0": 260,
+    "x1": 739,
+    "y0": 344,
+    "y1": 396,
+    "n": 8033
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "32 seams:",
+    "40% narrower."
+   ],
+   "t0": 15.89,
+   "tEnd": 18.29,
+   "frame": 495,
+   "box": {
+    "x0": 308,
+    "x1": 690,
+    "y0": 318,
+    "y1": 421,
+    "n": 10345
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The lighthouse is still",
+    "8 pixels wide;"
+   ],
+   "t0": 18.29,
+   "tEnd": 20.54,
+   "frame": 567,
+   "box": {
+    "x0": 226,
+    "x1": 771,
+    "y0": 311,
+    "y1": 427,
+    "n": 15432
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "scaling left 5."
+   ],
+   "t0": 20.54,
+   "tEnd": 22,
+   "frame": 634,
+   "box": {
+    "x0": 327,
+    "x1": 670,
+    "y0": 343,
+    "y1": 396,
+    "n": 5856
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Cut what nobody will miss."
+   ],
+   "t0": 22,
+   "tEnd": 23.6,
+   "frame": 678,
+   "box": {
+    "x0": 152,
+    "x1": 845,
+    "y0": 344,
+    "y1": 396,
+    "n": 11288
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "ImageMagick calls it",
+    "liquid rescale."
+   ],
+   "t0": 23.6,
+   "tEnd": 26.95,
+   "frame": 726,
+   "box": {
+    "x0": 237,
+    "x1": 765,
+    "y0": 311,
+    "y1": 427,
+    "n": 15872
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}
