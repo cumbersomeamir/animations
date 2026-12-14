@@ -132,3 +132,28 @@ Draft changes:
 ## Operational
 - Dependencies are symlinked from episode 29; frames and the encode are on disk; scratch is in the session scratchpad.
 - The Energy Singularity release (energysingularity.cn) and the Interesting Engineering article were saved and read directly.
+- Script and build sequence: voice → starts (V1 at 0.05 s; gaps 0.30–0.40 s) → cues → audio → film.js (header + english-29 renderer
+  core + episode body) → render with 4 resumable chunk workers (all 900 frames in one pass).
+- QA: `SKIP_FRAMES=1 bash build/build.sh`, run twice (the second after one pad chord was lowered) → thumbnail → JPEG.
+
+## QA / limits (final export; details in the output folder's QA.md)
+- **File:** SHA-256 9781276200b726892484739242ee2d275c1b42a219573d556741415a29f934e0 (15.2 MB, CRF 20).
+- **Stream:** 900 frames; video, audio and container all 30.000 s; H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng).
+- **Decode and loudness:** full decode clean; −15.0 LUFS / −2.0 dBTP.
+- **Layout:** caption ink y 352–596, x 185–893; labels x 202–877, y 1341–1476; 0 violations.
+- **Captions and speech:** caption↔speech 12/12; Whisper word recall 1.0 on the full pass and per line.
+- **Audio levels:** music 13.2–16.6 dB under speech.
+- **Motion:** 15 chunk starts continuous; full 900-frame spike scan clean.
+- **Thumbnail:** frame 0 = candidate B as JPEG (SHA-256 ded0a7bd…55a83f). Mean abs diff vs the encoded frame 0 = 1.95/255.
+- **Cuts:** 2.11 · 6.59 · 10.09 · 14.05 · 17.31 · 21.90 · 25.79 s.
+
+**Fixes:**
+- One pad chord lowered after the stem check (V4 music 10.1 → 13.4 dB under speech).
+- Preview passes, listed in QA.md: wide shots pulled back, a layered plasma core, depth-tested atoms, the monitor re-placed, the
+  bulb/cable/clock reframed, candidate B switched to the cross-section.
+
+**Limits:**
+- The run was about 74 h old at research time (the "clearly dated recent story" fallback).
+- The figures are the company's own. There was no electricity or net gain.
+- The tokamak, atoms, arrows, trace and props are illustrative.
+- Not yet watched or listened to by a human.

@@ -795,3 +795,16 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
 - Commands (in production/30s/2026-12-14-english-38): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
   starts set → `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
   build/render_chunks.sh …` (4 workers). Next: continuity/spike scans, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.
+
+## Checkpoint 2026-12-14 — english-38 / batch 38 delivered (produced on disk)
+- production/30s/2026-12-14-english-38/media-diet-30s-english38-01.mp4 (SHA-256 9781276200b726892484739242ee2d275c1b42a219573d556741415a29f934e0,
+  15.2 MB, CRF 20) + thumbnail-english38-01.jpg (= frame 0 = frame-zero candidate B; A not exported); record context/53; context/11 log
+  row → delivered; QA.md and BRIEF-SCRIPT-STORYBOARD.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.0 LUFS /
+  −2.0 dBTP; captions y 352–596, x 185–893; labels x 202–877, y 1341–1476; 0 violations; caption↔speech 12/12; Whisper recall 1.0 full +
+  per line; music 13.2–16.6 dB under speech (after lowering the chord under V4: was 10.1 dB); 15 chunk starts continuous; spike scan clean;
+  contact sheets inspected (JPEG previews).
+- Commands (in production/30s/2026-12-14-english-38): `TMPDIR=<scratch>/tmp bash build/render_chunks.sh …` (4 workers) →
+  `SKIP_FRAMES=1 bash build/build.sh` (twice) → `node build/thumb.mjs <scratch>/thumbnail-english38-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
+- Unresolved: not yet watched or listened to by a human; the run was ~74 h old at research time (fallback stated). Dependencies live in
+  ../2026-12-02-english-29 (git-ignored), symlinked. Earlier outputs untouched.

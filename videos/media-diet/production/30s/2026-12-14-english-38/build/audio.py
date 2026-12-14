@@ -39,8 +39,8 @@ def pad(notes, t0, t1, gain, bright=1800):
     n = int((t1 - t0) * SR); tt = tax(n); e = np.minimum(1, tt / 1.2) * np.minimum(1, (t1 - t0 - tt) / 1.2)
     x = sum(np.sin(2 * np.pi * midi(m) * tt + 0.7 * k) + 0.35 * np.sin(2 * np.pi * midi(m) * 1.004 * tt) for k, m in enumerate(notes)) / len(notes)
     return lp(x * e, bright) * gain
-for (t0, t1, notes, *g) in [(0.0, 6.9, [45, 52, 57, 60]), (6.4, 10.5, [41, 48, 55, 57]), (9.9, 14.4, [43, 50, 55, 59]), (13.85, 17.7, [40, 47, 52, 55]), (17.1, 22.3, [45, 52, 57, 62]), (21.7, 26.2, [41, 48, 53, 57]), (25.6, 30.0, [45, 52, 57, 60, 64])]:
-    gain = g[0] if g else 0.11   # optional per-chord gain (english-37)
+for (t0, t1, notes, *g) in [(0.0, 6.9, [45, 52, 57, 60]), (6.4, 10.5, [41, 48, 55, 57]), (9.9, 14.4, [43, 50, 55, 59], 0.075), (13.85, 17.7, [40, 47, 52, 55]), (17.1, 22.3, [45, 52, 57, 62]), (21.7, 26.2, [41, 48, 53, 57]), (25.6, 30.0, [45, 52, 57, 60, 64])]:
+    gain = g[0] if g else 0.11   # english-38: the chord under V4 (the wall line) is quieter after the stem check (10.1 dB → see QA.md)
     x = pad(notes, t0, t1, gain); place(mus, x, t0, 1.0, 0.45); place(mus, lp(x, 900), t0 + 0.02, 0.6, 0.6)
 for i, m in enumerate([74, 78, 81]):          # one gentle bell figure on the brand sign (not a loop)
     n = int(1.6 * SR); tt = tax(n); f = midi(m); place(mus, (np.sin(2 * np.pi * f * tt) + 0.2 * np.sin(2 * np.pi * 3 * f * tt) * np.exp(-tt / 0.2)) * env(n, 0.004, 0.6), E['sign'] + 0.15 + i * 0.22, 0.05, 0.4 + 0.1 * i)
