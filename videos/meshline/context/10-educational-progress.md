@@ -173,3 +173,7 @@
 
 ## Production 2026-12-13-english-37 (English, why a faraway AM station comes in after dark): complete
 - See `50-production-30s-english37-01.md`; output sha256 `ef14a95b621115e767586c4b1e482684b74ffabdd31e95064296a6f9870a64e4`; thumbnail = frame-zero composition (candidate B of two).
+
+## Production 2026-12-14-english-38 (English, why rain fades a satellite dish but barely touches nearby radio): complete
+- See `51-production-30s-english38-01.md`; output sha256 `6b40936e6b9f82b55d785e0d1d6003059ba8832b9ea7dae6a721e6948d9b4d0a`; thumbnail = frame-zero composition (candidate A of two).
+

@@ -1,0 +1,51 @@
+[
+ {
+  "id": "l1",
+  "start": 0.25,
+  "end": 5.307,
+  "text": "A downpour can fade a satellite dish. Nearby phone radio barely notices.",
+  "speech_band_db": 24.3
+ },
+ {
+  "id": "l2",
+  "start": 5.688,
+  "end": 8.691,
+  "text": "Rain soaks up radio, most at high frequencies.",
+  "speech_band_db": 25.7
+ },
+ {
+  "id": "l3",
+  "start": 9.072,
+  "end": 13.938,
+  "text": "Satellite TV rides twelve gigahertz waves, two and a half centimeters long.",
+  "speech_band_db": 26.2
+ },
+ {
+  "id": "l4",
+  "start": 14.319,
+  "end": 18.034,
+  "text": "Bluetooth's two point four gigahertz waves are five times longer.",
+  "speech_band_db": 24.0
+ },
+ {
+  "id": "l5",
+  "start": 18.415,
+  "end": 22.167,
+  "text": "In a downpour, satellite waves lose over two hundred times more.",
+  "speech_band_db": 21.5
+ },
+ {
+  "id": "l6",
+  "start": 22.548,
+  "end": 25.01,
+  "text": "So rain alone won't stop a short nearby link.",
+  "speech_band_db": 23.6
+ },
+ {
+  "id": "l7",
+  "start": 25.614,
+  "end": 29.55,
+  "text": "Download Meshline for private nearby messages, even offline.",
+  "speech_band_db": 22.0
+ }
+]

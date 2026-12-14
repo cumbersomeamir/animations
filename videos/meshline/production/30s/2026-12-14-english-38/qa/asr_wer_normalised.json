@@ -1,0 +1,11 @@
+{
+ "script_words": 70,
+ "normalisation": "lowercase; punctuation and possessive 's stripped; numerals and units = spoken words (12 = twelve, 2.4 = two point four, 2.5 cm = two and a half centimeters, 5 = five, 200 = two hundred, GHz = gigahertz, cm = centimeters)",
+ "whisper_base_en": {
+  "wer": 0.0
+ },
+ "whisper_small": {
+  "wer": 0.0
+ },
+ "audio_pcm_sha256_prefix": "c7074da4feb35870"
+}
