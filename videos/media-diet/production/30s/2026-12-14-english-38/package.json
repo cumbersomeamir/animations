@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english38-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: 5.5 hours, nonstop \u2014 on 11 Dec 2026 Energy Singularity's HH70 all-high-temperature-superconducting tokamak in Shanghai held a steady plasma for 19,835 s, beating the 18,974 s record Japan's TRIAM-1M had held since 2003 by about 14 minutes; over long pulses atoms released from the wall build up in the plasma, radiate its heat away and can make it collapse, and an AI real-time diagnostic and control system gives early warning and adjusts; no electricity or net energy gain yet (Energy Singularity release, 11 Dec 2026; Interesting Engineering, 13 Dec 2026)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}

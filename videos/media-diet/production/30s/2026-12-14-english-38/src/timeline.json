@@ -1,0 +1,197 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "Five and a half hours, nonstop.",
+   "cues": [
+    [
+     "5.5 HOURS,",
+     "NONSTOP"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 2.19,
+   "say": "On December eleventh, a Shanghai fusion machine held plasma that long,",
+   "cues": [
+    [
+     "On December 11,"
+    ],
+    [
+     "a Shanghai fusion machine",
+     "held plasma that long,"
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 6.67,
+   "say": "beating a twenty-three-year-old record by fourteen minutes.",
+   "cues": [
+    [
+     "beating a 23-year-old",
+     "record by 14 minutes."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 10.17,
+   "say": "The wall is the enemy: atoms it sheds build up in the plasma.",
+   "cues": [
+    [
+     "The wall is the enemy:"
+    ],
+    [
+     "atoms it sheds build up",
+     "in the plasma."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 14.13,
+   "say": "They glow, radiating heat away, and can collapse it.",
+   "cues": [
+    [
+     "They glow,",
+     "radiating heat away,"
+    ],
+    [
+     "and can collapse it."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 17.39,
+   "say": "An AI controller spots warning signs and adjusts in real time.",
+   "cues": [
+    [
+     "An AI controller spots",
+     "warning signs"
+    ],
+    [
+     "and adjusts in real time."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 21.98,
+   "say": "No electricity yet, but power plants must run for hours.",
+   "cues": [
+    [
+     "No electricity yet, but power",
+     "plants must run for hours."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 25.87,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 2.11,
+   "beat": "frame 0 / thumbnail (winning candidate)"
+  },
+  {
+   "id": "S2",
+   "in": 2.11,
+   "out": 6.59,
+   "beat": "cutaway tokamak on the desk: a quarter of the steel vessel removed so the glowing plasma ring shows between the D-shaped coils; date label, then 'HH70 · Shanghai', then a seconds counter runs to 19,835 s; source chip"
+  },
+  {
+   "id": "S3",
+   "in": 6.59,
+   "out": 10.09,
+   "beat": "record card: TRIAM-1M (2003) bar grows to 18,974 s, then the HH70 (2026) bar grows past it to 19,835 s, the 14-minute margin lit gold; 'record held since 2003' then 'beaten by 14 min'"
+  },
+  {
+   "id": "S4",
+   "in": 10.09,
+   "out": 14.05,
+   "beat": "close on the cut face of the vessel: steel wall ring with its tile lining around the glowing plasma cross-section; the wall lights on 'wall', then wall atoms break off and drift into the plasma, building up"
+  },
+  {
+   "id": "S5",
+   "in": 14.05,
+   "out": 17.31,
+   "beat": "tighter on the plasma: the trapped atoms glow, orange arrows carry heat out to the wall, the plasma dims, then shrinks on 'collapse'"
+  },
+  {
+   "id": "S6",
+   "in": 17.31,
+   "out": 21.9,
+   "beat": "a control monitor on the desk in front of the cut face: the trace dips and a warning mark appears as the plasma starts to dim; on 'adjusts' the trace recovers and the plasma returns to full size and brightness"
+  },
+  {
+   "id": "S7",
+   "in": 21.9,
+   "out": 25.79,
+   "beat": "wide on the machine: a dark bulb pops up ('no electricity yet'), then a clock dial fills to 5.5 hours ('plants must run for hours'); source chip"
+  },
+  {
+   "id": "S8",
+   "in": 25.79,
+   "out": 30.0,
+   "beat": "Media Diet sign flips up (CTA)"
+  }
+ ],
+ "events": {
+  "dec": 2.41,
+  "shanghai": 3.83,
+  "held": 4.97,
+  "long": 6.05,
+  "n23": 7.31,
+  "record": 8.31,
+  "n14": 8.95,
+  "wall": 10.39,
+  "atoms": 11.87,
+  "build": 12.59,
+  "glow": 14.39,
+  "radiating": 14.95,
+  "collapse": 16.49,
+  "ai": 17.65,
+  "warning": 18.89,
+  "adjusts": 20.29,
+  "noelec": 22.32,
+  "power": 23.62,
+  "run": 24.54,
+  "sign": 25.79
+ }
+}

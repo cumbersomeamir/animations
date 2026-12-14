@@ -781,3 +781,17 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   `SKIP_FRAMES=1 bash build/build.sh` (twice) → `node build/thumb.mjs <scratch>/thumbnail-english37-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
 - Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
   Earlier outputs untouched.
+
+## Checkpoint 2026-12-14 — english-38 / batch 38 (topic + sources recorded; rendering on disk)
+- Start state: disk intact (checkout at remote tip 5c568b9; batch 37 complete); nothing rendering. Dependencies symlinked from episode 29.
+- Topic: Energy Singularity's HH70 all-HTS tokamak held 19,835 s of steady plasma on 11 Dec 2026 (17:23 Beijing; company release dated
+  11 Dec), beating TRIAM-1M's 18,974 s record from 2003 by 861 s (~14 min); IE coverage 13 Dec 2026 (no electricity / net gain). About
+  74 h old at research time → "clearly dated recent story" fallback, stated in SOURCES.md. Repeat check: only fusion episode is
+  english-26 (ITER assembly logistics) — different subject. Perovskite 35.5 % (no primary), Kodak microfilm, spiderweb sensors, offshore
+  wind-solar set aside. Record context/53; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: B (glowing plasma cross-section in the tiled wall ring, amber coil) vs A (whole cutaway machine), hook "5.5 HOURS," /
+  "NONSTOP" (136 px), 160-px grid → B (focal contrast 4.0 vs 2.4; hook contrast 19.8 vs 18.4; edges 0.14 vs 0.18). HOOKV default 'B'.
+- Script 76 words / 26.32 s (Whisper-exact after reordering V2). Cuts 2.11 · 6.59 · 10.09 · 14.05 · 17.31 · 21.90 · 25.79.
+- Commands (in production/30s/2026-12-14-english-38): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
+  starts set → `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
+  build/render_chunks.sh …` (4 workers). Next: continuity/spike scans, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.
