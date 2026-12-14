@@ -210,6 +210,11 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     3,000 tonnes a year and an architect curved a staircase from its boards (english-37; replaced the brief's cardboard offcuts into
     corner protectors for furniture shipments, a repeat of english-10's cardboard sold as shipping packaging; UP MSME 1-Connect project
     report for year-one projected sales vs costs vs profit, Construction World 2022 and the Indowud EPD for maker and use).
+    Dried palmyra leaves hand-woven into mangrove nursery bags by Kollukkadu weavers (OMCAR) for the Thanjavur district administration's
+    nursery (english-38; replaced the brief's surplus jute cloth into reusable plant-pot sleeves, which was not a strict repeat but could not
+    be verified: no maker or buyer of reusable jute sleeves was found and the readable nursery buyers called jute bags too expensive;
+    Mongabay India 2023 for maker, buyer, ₹15 a bag, 40 minutes a bag and 20 bags a leaf, Restoration Ecology 2023 for the tidal trial;
+    weaver revenue vs costs with no profit figure published, none invented).
   - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
     recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
     palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.

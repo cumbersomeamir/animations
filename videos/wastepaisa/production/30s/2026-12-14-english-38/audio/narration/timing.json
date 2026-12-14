@@ -1,0 +1,97 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 26.195,
+  "words": 68,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "One palmyra leaf makes up to 20 nursery bags.",
+      "tts": "One palmyra leaf makes up to twenty nursery bags.",
+      "ph_sub": [
+        [
+          "pɑːmˈaɪɹə",
+          "pælmˈaɪɹə"
+        ]
+      ],
+      "start": 0.1,
+      "phonemes": "wˈʌn pælmˈaɪɹə lˈiːf mˌeɪks ˌʌp tə twˈɛnti nˈɜːsɚɹi bˈæɡz.",
+      "duration": 3.093,
+      "end": 3.193
+    },
+    {
+      "id": "L2",
+      "text": "Mangrove nurseries generally use plastic bags.",
+      "start": 3.68,
+      "phonemes": "mˈæŋɡɹoʊv nˈɜːsɚɹiz dʒˈɛnɚɹəli jˈuːs plˈæstɪk bˈæɡz.",
+      "duration": 3.076,
+      "end": 6.756
+    },
+    {
+      "id": "L3",
+      "text": "In Kollukkadu, Tamil Nadu, weavers make them by hand.",
+      "start": 7.25,
+      "ph_sub": [
+        [
+          "kˌɑːləkˈɑːduː",
+          "kˈoʊlʊkkˌɑːduː"
+        ]
+      ],
+      "phonemes": "ɪn kˈoʊlʊkkˌɑːduː, tˈæmɪl nˈɑːduː, wˈiːvɚz mˌeɪk ðˌɛm baɪ hˈænd.",
+      "duration": 3.446,
+      "end": 10.696
+    },
+    {
+      "id": "L4",
+      "text": "They lasted 6 months in tidal mud, and roots spread better.",
+      "tts": "They lasted six months in tidal mud, and roots spread better.",
+      "start": 11.18,
+      "phonemes": "ðeɪ lˈæstᵻd sˈɪks mˈʌnθs ɪn tˈaɪdəl mˈʌd, ænd ɹˈuːts spɹˈɛd bˈɛɾɚ.",
+      "duration": 3.442,
+      "end": 14.622
+    },
+    {
+      "id": "L5",
+      "text": "Thanjavur's district administration asked for 6,000.",
+      "tts": "Thanjavur's district administration asked for six thousand.",
+      "ph_sub": [
+        [
+          "θˈændʒɐvˌɜːz",
+          "tˈændʒɑːvˌʊɹz"
+        ]
+      ],
+      "start": 15.12,
+      "phonemes": "tˈændʒɑːvˌʊɹz dˈɪstɹɪkt ɐdmˌɪnɪstɹˈeɪʃən ˈæskt fɔːɹ sˈɪks θˈaʊzənd.",
+      "duration": 3.769,
+      "end": 18.889
+    },
+    {
+      "id": "L6",
+      "text": "A weaver gets ₹15 a bag: ₹300 per leaf.",
+      "tts": "A weaver gets fifteen rupees a bag: three hundred per leaf.",
+      "start": 19.38,
+      "phonemes": "ɐ wˈiːvɚ ɡˈɛts fˈɪftiːn ɹˈuːpiːz ɐ bˈæɡ: θɹˈiː hˈʌndɹɪd pɜː lˈiːf.",
+      "duration": 3.618,
+      "end": 22.998
+    },
+    {
+      "id": "L7",
+      "text": "Costs: the leaf, plus 40 minutes of weaving per bag.",
+      "tts": "Costs: the leaf, plus forty minutes of weaving per bag.",
+      "start": 23.48,
+      "phonemes": "kˈɔsts: ðə lˈiːf, plˈʌs fˈɔːɹɾi mˈɪnɪts ʌv wˈiːvɪŋ pɜː bˈæɡ.",
+      "duration": 3.266,
+      "end": 26.746
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

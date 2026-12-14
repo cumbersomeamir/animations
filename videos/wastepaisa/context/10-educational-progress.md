@@ -1113,6 +1113,52 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   rice husk board technology).
   - Episode record: `context/50-english-37-01.md`. No automation.
 
+## english-38 (2026-12-14-english-38) episode 01: COMPLETE (English)
+- **Topic (unverifiable brief replaced):**
+  - The brief proposed surplus jute cloth made into reusable plant-pot sleeves for nurseries. That is not a strict repeat: no episode is
+    about jute, and the nursery-adjacent ones are english-22's coconut shell planters and english-35's coir pith blocks.
+  - It could not be verified. No readable source names a maker or a buyer of reusable jute sleeves. Jute mills sell new biodegradable
+    jute pots and grow bags (Ludlow Jute, IPM Essen listing), not reused cloth, and a Sundarbans restoration team called jute bags "very
+    expensive" (Mongabay India 2023).
+  - Replaced with a verified, fresh, same-genre subject: dried palmyra leaves hand-woven into mangrove nursery bags. The maker is
+    Kollukkadu weavers working with OMCAR, and the buyer is the Thanjavur district administration. No delivered episode covers palmyra,
+    nursery bags or mangroves; english-34's areca leaf plates differ in input, process, product and buyer.
+  - Spine:
+    - One palmyra leaf makes up to 20 nursery bags. Mangrove nurseries generally use plastic bags. In Kollukkadu, Tamil Nadu, weavers
+      make them by hand.
+    - They lasted 6 months in tidal mud and roots spread better (Restoration Ecology 2023).
+    - Thanjavur's district administration asked for 6,000 in 2022 (over 5,500 supplied).
+  - Money (Mongabay India 2023), revenue kept apart from costs:
+    - Revenue: ₹15 a bag, so up to ₹300 of weaving pay per leaf (our arithmetic).
+    - Costs: the leaf (no price published) and 40 minutes of weaving per bag, about 13 h for 20 bags (our arithmetic).
+    - No profit figure is published, and the video says so. No assumed prices were invented.
+- **Start state:** english-37 pushed (a448b28); no active render; scratchpad toolchain still present.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates, both with the hook "ONE LEAF / 20 BAGS?":
+    - A: one big dried palmyra fan leaf on the dark stage.
+    - B: a woven bag with a mangrove seedling in front of the fan leaf on the orange disc.
+  - Compared at 160 px in a phone grid with e34–e37. A won: one striking focal point (a pale radiating fan on dark) that stands apart from
+    four recent orange-disc covers. B was busier at 160 px and looked like english-34's palm leaf on an orange disc.
+  - Only A was exported. The opening shot pays it off: the leaf's 20 segments peel off and land as 20 small woven bags with seedlings,
+    and "20 BAGS" stamps in.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-14-english-38/wastepaisa-30s-english38-01.mp4`,
+  SHA-256 `6190f0687207a9ac47519262aa0f5eb172fb17f4f05fa4848a632add27acc90c`; thumbnail `wastepaisa-30s-english38-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.5 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 106.2–893.8, y 303.5–446.5; hook caption at frame 0; frame 0 matches the thumbnail (subject-region diff ≈ 1.6–2.2/255).
+  - Vosk mean 0.881 (misses: "my relief" for "palmyra leaf" in L1, the same with the one in-line cue removed; "the", "title", "route" for
+    "they", "tidal", "roots" in L4, identical on the clean WAV; the place names and the brand). Whisper matches the script apart from
+    "Kolokadu", "Tanjavur's", numerals and the brand.
+  - 53 decoded frames across every cut. Every figure pops at its final value (no counting up).
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - Mongabay India, 18 Jul 2023: Kollukkadu weavers, ₹15 a bag, 40 minutes a bag, up to 20 bags per leaf; the 2022 order for 6,000
+    bags with over 5,500 supplied (OMCAR); jute bags found too expensive in the Sundarbans.
+  - Thampi, Vedharajan et al., Restoration Ecology 31(7) e13957, 2023: up to 6 months in tidal inundation, growth like plastic bags,
+    better-spread roots, planted with the bag, made by local fishing-community members.
+  - Episode record: `context/51-english-38-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

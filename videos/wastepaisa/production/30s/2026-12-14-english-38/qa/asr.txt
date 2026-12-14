@@ -1,0 +1,36 @@
+English intelligibility and timing evidence: wastepaisa-30s-english38-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 0.78 | onset plan 0.10 heard 0.09 | offset plan 3.19 heard 3.18 | heard: one my relief makes up to twenty nursery bags
+   L2 word acc 1.00 | onset plan 3.68 heard 3.65 | offset plan 6.76 heard 6.77 | heard: mangrove nurseries generally use plastic bags
+   L3 word acc 0.89 | onset plan 7.25 heard 7.25 | offset plan 10.70 heard 10.67 | heard: in call lucado tamil nadu weavers make them by hand
+   L4 word acc 0.64 | onset plan 11.18 heard 11.18 | offset plan 14.62 heard 14.60 | heard: the lasted six months and title mud and route spread better
+   L5 word acc 0.86 | onset plan 15.12 heard 15.12 | offset plan 18.89 heard 18.87 | heard: tangier wars district administration asked for six thousand
+   L6 word acc 1.00 | onset plan 19.38 heard 19.41 | offset plan 23.00 heard 22.98 | heard: a weaver gets fifteen rupees a bag three hundred per leaf
+   L7 word acc 1.00 | onset plan 23.48 heard 23.45 | offset plan 26.75 heard 26.75 | heard: costs the leaf plus forty minutes of weaving per bag
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.881; every onset and offset within 0.03 s of plan. Full record in qa/asr-english-vosk.json.
+   Misses (near-homophones and out-of-vocabulary names; the second engine hears each of these words):
+   - L1 "palmyra leaf" is written "my relief". On the clean L1 narration WAV Vosk hears "palmyra" but still writes "my relief" for
+     "leaf" (one@0.10 palmyra@0.37 my@0.78 relief@0.88 makes@1.39). Test: muxing the same video with the one low in-line cue (the leaf
+     rustle at 0.5 s) removed gave the same L1 score (0.78, "one pile my relief"), so the cue does not cause it, and the cue was kept.
+     The uncommon word "palmyra" is lost under the soft music pad for this small-vocabulary model.
+   - L4 "they", "tidal", "roots" are written "the", "title", "route". The clean WAV gives the same words (the@11.24 lasted six months and
+     title mud and route spread better), so the mix does not cause them.
+   - Names: "Kollukkadu" is written "call lucado" and "Thanjavur's" "tangier wars"; the app's brand is out of vocabulary.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   One palmyra leaf makes up to 20 nursery bags. Mangrove nurseries generally use plastic bags. In Kolokadu, Tamil Nadu, weavers make them by hand. They lasted six months in tidal mud and roots spread better. Tanjavur's district administration asked for 6,000. A weaver gets 15 rupees a bag, 300 per leaf. Costs the leaf plus 40 minutes of weaving per bag. Join Waste Pisa and put your scrap to use.
+   Differences: "Kolokadu" for "Kollukkadu" and "Tanjavur's" (a common English spelling of the same city) for "Thanjavur's", numerals
+   for spoken numbers, punctuation and the app's brand spelling. Every other word matches the script, including "palmyra leaf",
+   "they", "tidal" and "roots".
+
+3) Draft-stage checks on the narration WAVs:
+   - "palmyra" uses /pælmˈaɪɹə/ instead of the G2P's /pɑːmˈaɪɹə/.
+   - "Kollukkadu": Whisper heard the G2P's /kˌɑːləkˈɑːduː/ as "Kalakadu" and three alternatives as "Kolokadu"; /kˈoʊlʊkkˌɑːduː/
+     (first-syllable stress, as in Tamil) was kept.
+   - "Thanjavur's": Whisper heard the G2P's /θˈændʒɐvˌɜːz/ as "Thangever's", /tˈʌndʒəvˌʊɹz/ as "Tungivore's" and /tˈæn dʒəvˈʊɹz/ as
+     "Tanjivore's"; /tˈɑndʒəvˌuːɹz/ and /tˈændʒɑːvˌʊɹz/ were both heard as "Tanjavur's", and the latter was kept.
+   - The phonemes of every line were compared with the caption text: every caption word is spoken.

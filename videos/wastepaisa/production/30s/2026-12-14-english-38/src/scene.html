@@ -1,0 +1,410 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-800-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+html,body{margin:0;background:#000} canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// WastePaisa english-38 episode 01 "One palmyra leaf makes up to 20 nursery bags" (mangrove nurseries generally use plastic bags -> weavers in Kollukkadu, Thanjavur district, Tamil Nadu, hand-weave nursery bags from dried palmyra leaves (Mongabay India, Jul 2023) -> Palk Bay trial: the bags held up in tidal mud for up to 6 months and roots spread better (Restoration Ecology, 2023) -> buyer: Thanjavur district administration asked for 6,000 bags in 2022, over 5,500 supplied (OMCAR) -> weaver revenue: Rs 15 a bag, up to Rs 300 of weaving pay per leaf (our arithmetic) vs costs: the leaf (no price published) and 40 minutes of weaving per bag; no profit figure is published)
+// Accepted 'Scrap Shop X-ray' renderer copied from 2026-12-13-english-37/src/scene.html (round-02 lineage, with the english-27 caption auto-shrink),
+// kept as-is (point-cloud shop, camera grammar, mascot, caption panel and CTA layout). Captions centred at x 500 in y ~290-460.
+// New: two frame-zero candidates (A dark stage: one big dried palmyra fan leaf whose 20 segments fly down into 20 small woven bags; B orange disc: a big woven bag with a mangrove seedling in front of the fan leaf, the leaf's segments fly into 20 small bags; the winner is HERO_PICK),
+// palmyra fan leaf and cut strips, hand-woven bag (row-by-row weave), black plastic nursery bag, mangrove seedling, shade net, intertidal mud and tide water, X-ray roots, hand cart, coin and clock.
+// Every frame is a pure function of t.
+const W = 1080, H = 1920, BASE = '/production/30s/2026-12-14-english-38';
+const cv = document.getElementById('c'); const g = cv.getContext('2d');
+const C = { bg: '#07090b', dot: '233,241,242', cyan: '143,211,224', warm: '#f46d12', warmRGB: '244,109,18', cream: '#fef7ee', green: '#1a6535', ink: '#1d130e',
+  tin: '#c4c9cf', tinLight: '#dde1e5', tinDark: '#959ca4', copper: '#d9822b', copperDark: '#a85a1c', alu: '#cfd4da', aluDark: '#8f969e', glove: '#ee7a1e',
+  sheath: '#3a4048', panel: 'rgba(8,10,12,0.74)' };
+const timing = await (await fetch(`${BASE}/audio/narration/timing.json`)).json();
+const icon = new Image(); icon.src = '/assets/icon.png'; await icon.decode();
+await document.fonts.load('800 58px "Baloo 2"'); await document.fonts.load('700 30px "Baloo 2"');
+await document.fonts.load('800 62px "Baloo 2"', 'कबाड़ ₹'); await document.fonts.load('700 40px "Baloo 2"', 'कबाड़ ₹');
+if (!document.fonts.check('800 62px "Baloo 2"', 'कबाड़') || !document.fonts.check('700 40px "Baloo 2"', 'कबाड़')) throw new Error('Devanagari Baloo 2 face not loaded');
+
+// ---------- helpers ----------
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let r = Math.imul(a ^ (a >>> 15), 1 | a); r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r; return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; }
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const ease = (k) => k * k * (3 - 2 * k);
+const easeOut = (k) => 1 - Math.pow(1 - k, 3);
+const back = (k) => { const s = 1.6; return 1 + (s + 1) * Math.pow(k - 1, 3) + s * Math.pow(k - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function textC(s, x, y, size, col, weight = 800) { g.font = `${weight} ${size}px "Baloo 2"`; g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y); }
+function label(s, x, y, a, o = {}) { // short readable label on a dark chip, optional leader line to a point
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.font = `700 ${o.size || 32}px "Baloo 2"`; const w = g.measureText(s).width + 36, h = (o.size || 32) + 20;
+  if (o.to) { g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y); g.lineTo(o.to[0], o.to[1]); g.stroke(); g.beginPath(); g.arc(o.to[0], o.to[1], 7, 0, 7); g.fillStyle = o.warm ? C.warm : C.cream; g.fill(); }
+  rr(x - w / 2, y - h / 2, w, h, h / 2); g.fillStyle = o.warm ? C.warm : 'rgba(18,22,26,0.92)'; g.fill(); g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.35)'; g.lineWidth = 2; g.stroke();
+  g.fillStyle = o.warm ? '#1d130e' : C.cream; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y + 2); g.restore();
+}
+
+// ---------- point-cloud scrap shop (world space, seeded once, never re-randomised) ----------
+const PTS = [];
+function line3(a, b, step, warm = false, cyan = false) { const d = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]); const n = Math.max(2, Math.round(d / step));
+  for (let i = 0; i <= n; i++) { const u = i / n; PTS.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, warm ? 2 : cyan ? 1 : 0]); } }
+function box3(x0, y0, z0, x1, y1, z1, step, warm, cyan) { const P = [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]];
+  [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(([i, j]) => line3(P[i], P[j], step, warm, cyan)); }
+function coil3(cx, cy, z, r, step) { const n = Math.round(2 * Math.PI * r / step); for (let k = 0; k < 2; k++) for (let i = 0; i < n; i++) { const a = i / n * 6.283; PTS.push([cx + Math.cos(a) * (r - k * 0.05), cy + Math.sin(a) * (r - k * 0.05), z, 1]); } }
+(() => {
+  const S = 0.075;
+  for (let x = -4.5; x <= 4.5; x += 1.0) line3([x, 0, -1.5], [x, 0, -9], S * 1.4); // floor plan grid
+  for (let z = -1.5; z >= -9; z -= 1.0) line3([-4.5, 0, z], [4.5, 0, z], S * 1.4);
+  box3(-4.5, 0, -9, 4.5, 3.4, -9, S); // back wall outline
+  for (const side of [-1, 1]) { const xa = side * 1.7, xb = side * 4.2; // shelving units with scrap on them
+    for (const y of [0.05, 0.75, 1.45, 2.15, 2.85]) line3([Math.min(xa, xb), y, -7.6], [Math.max(xa, xb), y, -7.6], S), line3([Math.min(xa, xb), y, -6.9], [Math.max(xa, xb), y, -6.9], S);
+    for (const x of [xa, (xa + xb) / 2, xb]) line3([x, 0, -7.6], [x, 2.85, -7.6], S), line3([x, 0, -6.9], [x, 2.85, -6.9], S);
+    const r = rng(side > 0 ? 7 : 9);
+    for (const y of [0.05, 0.75, 1.45, 2.15]) for (let i = 0; i < 3; i++) { const x = Math.min(xa, xb) + 0.4 + i * 0.8 + r() * 0.2;
+      if (r() < 0.5) coil3(x, y + 0.28, -7.25, 0.24, S * 0.8); else box3(x - 0.25, y, -7.5, x + 0.25, y + 0.45, -7.0, S); } }
+  box3(-2.3, 0, -3.6, 2.3, 1.0, -2.6, S * 0.9); // the X-ray counter (warm top edge = the small accent)
+  line3([-2.3, 1.0, -2.6], [2.3, 1.0, -2.6], S * 0.5, true); line3([-2.3, 1.0, -3.6], [2.3, 1.0, -3.6], S * 0.5, true);
+  box3(-0.4, 3.0, -4.6, 0.4, 3.1, -4.2, S * 0.6, true); // hanging scan lamp
+})();
+const CAM = [[0, [0, 1.95, 3.6]], [3.43, [0, 1.6, 2.4]], [7.0, [0.2, 1.7, 2.6]], [10.94, [-0.25, 1.5, 2.0]], [14.87, [0.2, 1.85, 3.1]], [19.13, [0, 2.35, 3.7]], [23.4, [0.15, 2.0, 3.2]], [27.0, [0, 2.05, 5.0]], [30, [0, 2.05, 5.5]]]; // same moves, re-timed to this episode
+function camAt(t) { for (let i = 1; i < CAM.length; i++) if (t <= CAM[i][0]) { const [ta, a] = CAM[i - 1], [tb, b] = CAM[i]; const k = ease(clamp((t - ta) / (tb - ta))); return a.map((v, j) => lerp(v, b[j], k)); } return CAM[CAM.length - 1][1]; }
+function pointCloud(t, dim) {
+  const [cx, cy, cz] = camAt(t), f = 1050;
+  g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const vg = g.createRadialGradient(W / 2, H * 0.55, 100, W / 2, H * 0.55, 1200); vg.addColorStop(0, 'rgba(30,40,46,0.55)'); vg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  for (const [x, y, z, k] of PTS) {
+    const d = cz - z; if (d < 0.4) continue;
+    const sx = W / 2 + f * (x - cx) / d, sy = H * 0.56 - f * (y - cy) / d;
+    if (sx < -10 || sx > W + 10 || sy < -10 || sy > H + 10) continue;
+    const a = clamp(3.4 / d, 0.24, 0.85) * dim, r = clamp(4.2 / d + 0.9, 1.2, 2.7);
+    g.fillStyle = k === 2 ? `rgba(${C.warmRGB},${Math.min(1, a * 1.6)})` : k === 1 ? `rgba(${C.cyan},${a})` : `rgba(${C.dot},${a * 0.8})`;
+    g.beginPath(); g.arc(sx, sy, r, 0, 6.283); g.fill();
+  }
+}
+
+// ---------- the accepted simplified open-lid can mascot (cylinder, lid, two eyes, two arms) ----------
+function mascot(x, base, s, p) {
+  const bw = 170 * s, bh = 215 * s, X = x, Y = base - (p.hop || 0), top = Y - bh;
+  const shoulder = (side) => [X + side * bw / 2, top + bh * 0.56];
+  const hand = (side, a) => { const [sx, sy] = shoulder(side); return [sx + Math.cos(a[0]) * a[1] * s * side, sy + Math.sin(a[0]) * a[1] * s]; };
+  const arm = (side, a, white) => { const [sx, sy] = shoulder(side), [hx, hy] = hand(side, a); g.beginPath(); g.moveTo(sx, sy);
+    g.quadraticCurveTo(sx + side * 40 * s, (sy + hy) / 2 + 30 * s, hx, hy); g.strokeStyle = white ? '#fff6e8' : '#c47a42'; g.lineWidth = (white ? 24 : 11) * s; g.lineCap = 'round'; g.stroke();
+    g.beginPath(); g.arc(hx, hy, (white ? 25 : 17) * s, 0, 7); g.fillStyle = white ? '#fff6e8' : C.glove; g.fill(); };
+  const lidA = p.lid ?? -0.5;
+  const drawLid = (white) => { g.save(); g.translate(X - bw * 0.06, top - 4 * s); g.rotate(lidA); g.beginPath(); g.ellipse(0, -bw * 0.42, bw * 0.47 + (white ? 10 : 0), bw * 0.47 + (white ? 10 : 0), 0, 0, 7); g.fillStyle = white ? '#fff6e8' : C.tinLight; g.fill();
+    if (!white) { g.strokeStyle = C.tinDark; g.lineWidth = 6 * s; g.stroke(); } g.restore(); };
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 14 * s; g.shadowBlur = 24 * s;
+  drawLid(true); arm(-1, p.armR, true); arm(1, p.armL, true); rr(X - bw / 2 - 10 * s, top - 14 * s, bw + 20 * s, bh + 24 * s, 26 * s); g.fillStyle = '#fff6e8'; g.fill();
+  g.shadowColor = 'transparent'; drawLid(false);
+  rr(X - bw / 2, top, bw, bh, 18 * s); g.fillStyle = C.tin; g.fill();
+  g.fillStyle = C.tinLight; g.fillRect(X - bw / 2 + 12 * s, top + 6 * s, 22 * s, bh - 12 * s); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(X + bw / 2 - 30 * s, top + 6 * s, 22 * s, bh - 12 * s);
+  g.beginPath(); g.ellipse(X, top + 3 * s, bw / 2 - 4 * s, 13 * s, 0, 0, 7); g.fillStyle = C.tinDark; g.fill(); g.beginPath(); g.ellipse(X, top + 5 * s, bw / 2 - 16 * s, 8 * s, 0, 0, 7); g.fillStyle = '#5c6168'; g.fill();
+  const ly = top + bh * 0.52; g.fillStyle = C.cream; g.fillRect(X - bw / 2, ly, bw, bh * 0.34); g.fillStyle = C.warm; g.fillRect(X - bw / 2, ly, bw, 10 * s); g.fillStyle = C.green; g.fillRect(X - bw / 2, ly + bh * 0.34 - 7 * s, bw, 7 * s);
+  for (const side of [-1, 1]) { const ex = X + side * bw * 0.22, ey = top + bh * 0.3; g.beginPath(); g.ellipse(ex, ey, 27 * s, 30 * s, 0, 0, 7); g.fillStyle = '#fffaf0'; g.fill();
+    const [lx, lyy] = p.look || [0, 0]; g.beginPath(); g.arc(ex + lx * 9 * s, ey + lyy * 9 * s, 12 * s, 0, 7); g.fillStyle = C.ink; g.fill(); g.beginPath(); g.arc(ex + lx * 9 * s + 4 * s, ey + lyy * 9 * s - 5 * s, 3.5 * s, 0, 7); g.fillStyle = '#fff'; g.fill();
+    if (p.blink) { g.fillStyle = C.tin; g.fillRect(ex - 30 * s, ey - 32 * s, 60 * s, 62 * s * p.blink); }
+    if (p.stern) { g.strokeStyle = C.ink; g.lineWidth = 6 * s; g.beginPath(); g.moveTo(ex - 22 * s, ey - 38 * s - side * 6 * s); g.lineTo(ex + 22 * s, ey - 38 * s + side * 6 * s); g.stroke(); } }
+  arm(-1, p.armR, false); arm(1, p.armL, false);
+  g.restore();
+  return { hand: (side) => hand(side, side > 0 ? p.armL : p.armR) };
+}
+
+// ---------- shared props ----------
+function xrayClip(x0, y0, x1, y1, reveal, draw) { // draw() inside the part of the box the scan has passed, plus scan bar
+  if (reveal <= 0) return; const rx = x0 + (x1 - x0) * reveal; g.save(); g.beginPath(); g.rect(x0, y0, rx - x0, y1 - y0); g.clip(); draw(); g.restore();
+  if (reveal < 1) { g.fillStyle = 'rgba(143,211,224,0.35)'; g.fillRect(rx - 10, y0, 20, y1 - y0); g.fillStyle = 'rgba(200,240,250,0.95)'; g.fillRect(rx - 2, y0, 4, y1 - y0); }
+}
+function ticket(x, y, rot, title, value, a, w = 320) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(rot); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  rr(-w / 2, -96, w, 192, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -72, 9, 0, 7); g.fillStyle = '#07090b'; g.fill();
+  textC(title, 0, -26, 38, C.ink, 800); textC(value, 0, 40, 62, C.warm, 800); g.restore(); }
+function priceTag(x, y, line1, line2, a, sway = 0) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(sway); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; rr(-120, -60, 240, 120, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; textC(line1, 0, -20, 32, C.ink, 800); textC(line2, 0, 28, 50, C.warm, 800); g.restore(); }
+function stamp(x, y, text, k, rot = -0.12, size = 48) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 44;
+  rr(-w / 2, -size * 0.75, w, size * 1.5, 14); g.fillStyle = 'rgba(18,22,26,0.85)'; g.fill(); g.strokeStyle = C.warm; g.lineWidth = 5; g.stroke(); textC(text, 0, 4, size, C.warm, 800); g.restore(); }
+const fly = (x0, y0, x1, y1, k, arc = 120) => [lerp(x0, x1, k), lerp(y0, y1, k) - Math.sin(Math.PI * k) * arc];
+// ---------- palmyra nursery bag props (solid foreground objects): palmyra fan leaf and strips, woven bag, plastic bag, seedling, mud, tide, roots, shade net, cart, coin, clock ----------
+const TB = { body: '#141619', rub: '#1f2226', rubMid: '#2c3036', strip: ['#25282d', '#1d2024', '#2a2e33'], chrome: '#d9dee3', chromeLo: '#737b84', chromeHi: '#f7f9fb', brass: '#c9a24a', patch: '#e2562b', thread: '#f46d12', note: '#dfe6cf', card: '#f46d12', wood: '#7a5129', woodHi: '#9a6a3a' };
+function spot(x, y, r, a = 1) { // soft key light pooling behind the subject (depth + lighting)
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; const gr = g.createRadialGradient(x, y, 10, x, y, r); gr.addColorStop(0, 'rgba(255,236,214,0.16)'); gr.addColorStop(0.55, 'rgba(255,236,214,0.06)'); gr.addColorStop(1, 'rgba(255,236,214,0)');
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function shade(c, k) { const p = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return `rgb(${p.map((v) => Math.round(Math.min(255, v * k))).join(',')})`; }
+function mixc(a, b, k) { const p = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), q = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16)); return '#' + p.map((v, i) => Math.round(lerp(v, q[i], k)).toString(16).padStart(2, '0')).join(''); }
+function bez3(p0, p1, p2, p3, n = 48) { const P = []; for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u; P.push([v * v * v * p0[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * p3[0], v * v * v * p0[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * p3[1]]); } return P; }
+function dense(P, s = 4) { const O = [P[0]]; for (let i = 1; i < P.length; i++) { const [ax, ay] = P[i - 1], [bx, by] = P[i], d = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.round(d / s)); for (let j = 1; j <= n; j++) O.push([ax + (bx - ax) * j / n, ay + (by - ay) * j / n]); } return O; }
+function pathOf(P, close) { g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); if (close) g.closePath(); }
+function burst(x, y, k, r0 = 50) { if (k <= 0 || k >= 1) return; g.save(); g.globalAlpha *= 1 - k; g.strokeStyle = C.warm; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, r0 + k * 130, 0, 7); g.stroke();
+  for (let i = 0; i < 8; i++) { const an = i / 8 * 6.283 + 0.2, a0 = r0 + 30 + k * 70, a1 = a0 + 44; g.beginPath(); g.moveTo(x + Math.cos(an) * a0, y + Math.sin(an) * a0); g.lineTo(x + Math.cos(an) * a1, y + Math.sin(an) * a1); g.stroke(); } g.restore(); }
+function shopFront(x, base, s, o = {}) { /* small shop front: wall, sign, striped awning, window, door */
+  g.save(); g.globalAlpha *= o.a ?? 1; g.translate(x, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; rr(-170, -300, 340, 300, 10); g.fillStyle = o.col || '#34475a'; g.fill(); g.restore();
+  rr(-170, -300, 340, 46, 8); g.fillStyle = '#1f2b36'; g.fill(); if (o.sign) textC(o.sign, 0, -275, 30, C.cream, 800);
+  for (let i = 0; i < 7; i++) { const x0 = -185 + i * 52.86; g.beginPath(); g.moveTo(x0, -254); g.lineTo(x0 + 52.86, -254); g.lineTo(x0 + 52.86, -200); g.quadraticCurveTo(x0 + 26.4, -184, x0, -200); g.closePath(); g.fillStyle = i % 2 ? C.cream : C.warm; g.fill(); }
+  rr(-148, -172, 176, 132, 8); g.fillStyle = 'rgba(143,211,224,0.22)'; g.fill(); g.strokeStyle = 'rgba(254,247,238,0.5)'; g.lineWidth = 3; g.stroke();
+  if (o.bike) { g.strokeStyle = C.cream; g.lineWidth = 5; g.lineCap = 'round'; for (const cx of [-110, -22]) { g.beginPath(); g.arc(cx, -78, 25, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-110, -78); g.lineTo(-78, -118); g.lineTo(-36, -118); g.lineTo(-22, -78); g.moveTo(-78, -118); g.lineTo(-64, -78); g.lineTo(-36, -118); g.stroke(); }
+  rr(52, -172, 92, 172, 6); g.fillStyle = '#1a222b'; g.fill(); g.beginPath(); g.arc(126, -86, 5, 0, 7); g.fillStyle = TB.brass; g.fill();
+  g.restore(); }
+function scissors(x, y, s, open, ang) { /* blades point to local -x from the pivot; warm loop handles to +x */
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 6; g.shadowBlur = 10;
+  for (const sd of [-1, 1]) { g.save(); g.rotate(sd * open * 0.42); g.fillStyle = sd > 0 ? TB.chrome : TB.chromeHi; g.beginPath(); g.moveTo(8, -7); g.lineTo(-120, -1); g.lineTo(-120, 3); g.lineTo(8, 9); g.closePath(); g.fill(); g.strokeStyle = C.warm; g.lineWidth = 11; g.beginPath(); g.ellipse(44, sd * 20, 26, 15, 0, 0, 7); g.stroke(); g.restore(); }
+  g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, 0, 7, 0, 7); g.fillStyle = TB.chromeLo; g.fill(); g.restore(); }
+function washTub(TX, TY, k, t, inside) { if (k <= 0) return; g.save(); g.globalAlpha *= k;
+  g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, 7); g.fillStyle = '#2b3d4a'; g.fill();
+  if (inside) { g.save(); g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.clip(); inside(); g.restore(); }
+  g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.fillStyle = 'rgba(143,211,224,0.42)'; g.fill();
+  const R = rng(21), nb = inside ? 26 : 8; for (let i = 0; i < nb; i++) { const bx = TX + (R() - 0.5) * 320, by = TY - 6 - R() * 40 - ((t * 30 + R() * 40) % 30), br = 7 + R() * 12; g.beginPath(); g.arc(bx, by, br, 0, 7); g.fillStyle = 'rgba(250,252,255,0.75)'; g.fill(); g.strokeStyle = 'rgba(143,211,224,0.9)'; g.lineWidth = 2; g.stroke(); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 18; g.beginPath(); g.moveTo(TX - 190, TY); g.lineTo(TX + 190, TY); g.lineTo(TX + 148, TY + 175); g.lineTo(TX - 148, TY + 175); g.closePath();
+  const gr = g.createLinearGradient(TX - 190, 0, TX + 190, 0); gr.addColorStop(0, '#34495a'); gr.addColorStop(0.4, '#6b8ea8'); gr.addColorStop(1, '#2e4252'); g.fillStyle = gr; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 4; g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, Math.PI); g.stroke(); g.restore(); }
+function assumedTag(t, t0) { const k = back(prog(t, t0, t0 + 0.3)); if (k <= 0) return; g.save(); g.translate(260, 640); g.scale(k, k); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+function pill(text, x, y, k, size = 46, col = C.warm, ink = '#1d130e') { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 64; rr(-w / 2, -size, w, size * 2, size); g.fillStyle = col; g.fill(); textC(text, 0, 4, size, ink, 800); g.restore(); }
+function vignette(x, y) { g.save(); const vg = g.createRadialGradient(x, y, 220, x, y, 1150); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); g.restore(); }
+function halo(x, y, r, a = 0.32) { g.save(); const h = g.createRadialGradient(x, y, 40, x, y, r); h.addColorStop(0, `rgba(255,190,140,${a})`); h.addColorStop(0.6, `rgba(255,190,140,${a * 0.3})`); h.addColorStop(1, 'rgba(255,190,140,0)'); g.fillStyle = h; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function fitC(s, x, y, size, col, maxW = 990) { g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(s).width; textC(s, x, y, w > maxW ? Math.floor(size * maxW / w) : size, col, 800); }
+const CP = { stHi: '#5a646e', stMid: '#3b434b', stLo: '#1a1f24' };
+function steel(x, y, w, h, r = 6) { rr(x, y, w, h, r); const sg = g.createLinearGradient(x, 0, x + w, 0); sg.addColorStop(0, CP.stHi); sg.addColorStop(0.5, CP.stMid); sg.addColorStop(1, CP.stLo); g.fillStyle = sg; g.fill(); }
+function chromeV(x, y, w, h) { const cg = g.createLinearGradient(x, 0, x + w, 0); cg.addColorStop(0, '#e6ebef'); cg.addColorStop(0.5, '#9ca4ac'); cg.addColorStop(1, '#58606a'); g.fillStyle = cg; g.fillRect(x, y, w, h); }
+function sun(x, y, k, t) { if (k <= 0) return; g.save(); g.globalAlpha *= k; const sg = g.createRadialGradient(x, y, 10, x, y, 170); sg.addColorStop(0, 'rgba(255,220,140,0.5)'); sg.addColorStop(1, 'rgba(255,200,120,0)'); g.fillStyle = sg; g.fillRect(x - 170, y - 170, 340, 340);
+  g.strokeStyle = '#ffc861'; g.lineWidth = 8; g.lineCap = 'round'; for (let i = 0; i < 10; i++) { const an = i / 10 * 6.283 + t * 0.4; g.beginPath(); g.moveTo(x + Math.cos(an) * 74, y + Math.sin(an) * 74); g.lineTo(x + Math.cos(an) * 104, y + Math.sin(an) * 104); g.stroke(); }
+  g.beginPath(); g.arc(x, y, 58, 0, 7); g.fillStyle = '#ffd166'; g.fill(); g.restore(); }
+function wisps(x, y, t, a, w = 140) { if (a <= 0) return; g.save(); for (let i = 0; i < 5; i++) { const ph = (t * 0.6 + i / 5) % 1; g.beginPath(); g.arc(x + (i - 2) * w / 5 + Math.sin(t * 2 + i) * 10, y - ph * 120, 10 + ph * 18, 0, 7); g.fillStyle = `rgba(240,244,247,${0.35 * a * (1 - ph)})`; g.fill(); } g.restore(); }
+function sumBar(x, w, bot, val, px, rise, col) { const hh = val * px * rise; if (hh <= 0) return; g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(x, bot - hh, w, hh, Math.min(10, hh / 2)); g.fillStyle = col; g.fill(); g.restore(); }
+function cardF(x, y, k, w, h, l1, l2, l3) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-w / 2, -h / 2, w, h, 26); g.fillStyle = C.cream; g.fill(); g.restore();
+  fitC(l1, 0, -h / 2 + 40, 28, C.green, w - 60); fitC(l2, 0, 4, 52, C.ink, w - 60); fitC(l3, 0, h / 2 - 38, 27, C.ink, w - 60); g.restore(); }
+function source(s, y, a) { textC(s, 540, y, 28, `rgba(254,247,238,${0.8 * a})`, 700); }
+function bob(t, t0) { const dt = t - t0; return dt > 0 ? -16 * Math.abs(Math.sin(Math.min(Math.PI, dt * 10))) * Math.exp(-dt * 5) : 0; }
+function stream(x0, y0, x1, y1, t, t0, t1, col, arc = 120, n = 18, size = 7) { /* particles flowing along an arc while [t0, t1] is active */
+  for (let i = 0; i < n; i++) { const st = t0 + (i / n) * (t1 - t0), u = (t - st) / 0.32; if (u <= 0 || u >= 1) continue; const [x, y] = fly(x0, y0, x1, y1, u, arc); g.beginPath(); g.arc(x + Math.sin(i * 7.3) * 8, y + Math.cos(i * 3.1) * 5, size * (0.7 + (i % 3) * 0.25), 0, 7); g.fillStyle = col; g.fill(); } }
+function pour(x, y0, y1, t, k, w = 60, col = '106,68,36', n = 26, seed = 11) { /* a curtain of brown dust falling from y0 to y1 */ if (k <= 0 || y1 <= y0) return; const r = rng(seed); g.save();
+  for (let i = 0; i < n; i++) { const off = r(), ox = (r() - 0.5) * w, sz = 3 + r() * 5, ph = (t * 1.8 + off) % 1, y = lerp(y0, y1, ph * ph); g.fillStyle = `rgba(${col},${0.85 * k})`; g.fillRect(x + ox * (0.7 + ph * 0.5) - sz / 2, y, sz, sz); } g.restore(); }
+const PALM = { hi: '#efe0ae', mid: '#dcc58b', lo: '#b89f62', dk: '#8a7340', stalk: '#a98b55' };
+const LEAFG = ['#3f8f4a', '#2f7a3d', '#55a85c', '#367f40'];
+const MUDC = { top: '#5e4a37', mid: '#46372a', lo: '#2b221a' };
+function segGeom(cx, cy, R, i, N, a0, a1, jit) { const da = (a1 - a0) / N, a = a0 + (i + 0.5) * da, w = da * 0.5, len = R * (0.9 + 0.1 * jit), R0 = R * 0.13, P = (an, r) => [cx + Math.cos(an) * r, cy + Math.sin(an) * r];
+  return { a, len, pts: [P(a - w * 0.45, R0), P(a - w, len), P(a, len * 0.9), P(a + w, len), P(a + w * 0.45, R0)], mid: P(a, len * 0.55) }; }
+function palmLeaf(cx, cy, R, o = {}) { /* a dried palmyra (Borassus) fan leaf: N pleated segments radiating from the hastula, petiole running down; o.gone(i) hides taken segments */
+  const N = o.n || 20, a0 = o.a0 ?? -Math.PI * 1.06, a1 = o.a1 ?? Math.PI * 0.06, Rr = rng(o.seed || 5), J = [...Array(N)].map(() => Rr());
+  g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  const sA = o.stalkA ?? 1; if (o.stalk !== false && sA > 0) { const L = o.stalk || R * 1.05; g.save(); g.globalAlpha *= sA; g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowBlur = 16; g.shadowOffsetY = 8; g.beginPath(); g.moveTo(cx - R * 0.05, cy); g.lineTo(cx - R * 0.024, cy + L); g.lineTo(cx + R * 0.024, cy + L); g.lineTo(cx + R * 0.05, cy); g.closePath(); g.fillStyle = PALM.stalk; g.fill(); g.restore(); }
+  const S = []; for (let i = 0; i < N; i++) if (!(o.gone && o.gone(i))) S.push(segGeom(cx, cy, R, i, N, a0, a1, J[i]));
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 26; g.shadowOffsetY = 12; g.beginPath(); S.forEach((s) => { s.pts.forEach((p, j) => (j ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.closePath(); }); g.fillStyle = PALM.lo; g.fill(); g.restore();
+  S.forEach((s, k) => { const [b1, t1, n, t2, b2] = s.pts; pathOf(s.pts, true); g.fillStyle = k % 2 ? PALM.mid : PALM.hi; g.fill();
+    g.beginPath(); g.moveTo(b1[0], b1[1]); g.lineTo(t1[0], t1[1]); g.lineTo(n[0], n[1]); g.closePath(); g.fillStyle = 'rgba(120,96,50,0.28)'; g.fill();
+    g.strokeStyle = 'rgba(110,88,45,0.55)'; g.lineWidth = Math.max(1.5, R * 0.006); g.beginPath(); g.moveTo((b1[0] + b2[0]) / 2, (b1[1] + b2[1]) / 2); g.lineTo(n[0], n[1]); g.stroke(); });
+  if (sA > 0) { g.globalAlpha *= sA; g.beginPath(); g.arc(cx, cy, R * 0.12, 0, 7); g.fillStyle = PALM.stalk; g.fill(); g.strokeStyle = PALM.dk; g.lineWidth = Math.max(2, R * 0.01); g.stroke(); }
+  g.restore(); }
+function strip(x, y, L, Wd, ang, a = 1) { /* one cut leaf strip (a narrow pale blade) centred at x,y */ if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(ang); g.beginPath(); g.moveTo(-L / 2, -Wd * 0.3); g.lineTo(L / 2, -Wd / 2); g.lineTo(L / 2 - Wd * 0.4, 0); g.lineTo(L / 2, Wd / 2); g.lineTo(-L / 2, Wd * 0.3); g.closePath();
+  g.shadowColor = 'rgba(0,0,0,0.4)'; g.shadowBlur = 8; g.shadowOffsetY = 4; g.fillStyle = PALM.hi; g.fill(); g.shadowColor = 'transparent'; g.strokeStyle = 'rgba(110,88,45,0.6)'; g.lineWidth = 2; g.beginPath(); g.moveTo(-L / 2, 0); g.lineTo(L / 2 - Wd * 0.4, 0); g.stroke(); g.restore(); }
+function seedling(x, y, s, o = {}) { /* young mangrove seedling: a long green propagule stem with two pairs of glossy leaves (about 240 * s tall) */
+  if (s <= 0) return; g.save(); g.translate(x, y); g.rotate(o.sway || 0); g.scale(s, s); g.lineCap = 'round';
+  g.strokeStyle = '#5b7f33'; g.lineWidth = 13; g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(5, -80, 0, -150); g.stroke(); g.strokeStyle = '#86a852'; g.lineWidth = 4; g.beginPath(); g.moveTo(-3, -10); g.quadraticCurveTo(1, -80, -3, -140); g.stroke();
+  const leaf = (ang, L, Wd, col) => { g.save(); g.translate(0, -150); g.rotate(ang); g.beginPath(); g.ellipse(0, -L / 2, Wd / 2, L / 2, 0, 0, 7); g.fillStyle = col; g.fill(); g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 2.5; g.beginPath(); g.moveTo(0, -4); g.lineTo(0, -L + 8); g.stroke(); g.restore(); };
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.35)'; g.shadowBlur = 10; leaf(-1.15, 78, 34, LEAFG[1]); leaf(1.15, 78, 34, LEAFG[3]); g.restore(); leaf(-0.45, 92, 38, LEAFG[0]); leaf(0.45, 92, 38, LEAFG[2]);
+  g.restore(); }
+function wovenBag(cx, base, w, h, o = {}) { /* hand-woven palmyra nursery bag: a slightly flared cylinder of interlaced leaf strips; o.build 0..1 weaves rows up from the base; o.seedling plants one */
+  const rows = o.rows || 9, cols = o.cols || 6, b = o.build ?? 1, wT = w * 1.06, top = base - h, R = rng(o.seed || 7);
+  g.save(); if (o.a != null) g.globalAlpha *= o.a;
+  if (o.shadow !== false) { g.beginPath(); g.ellipse(cx, base, w * 0.62, w * 0.1, 0, 0, 7); g.fillStyle = 'rgba(0,0,0,0.38)'; g.fill(); }
+  const xAt = (y, u) => cx + (u - 0.5) * lerp(w, wT, (base - y) / h), yb = base - h * b;
+  if (b < 1) { g.lineCap = 'round'; for (let i = 0; i <= cols; i++) { const u = i / cols; g.beginPath(); g.moveTo(xAt(yb, u), yb); g.lineTo(xAt(top, u) + (u - 0.5) * w * 0.3, top - h * 0.1); g.strokeStyle = PALM.lo; g.lineWidth = Math.max(2, w / cols * 0.34); g.stroke(); } }
+  if (b > 0) { g.save(); g.beginPath(); g.moveTo(xAt(base, 0), base); g.lineTo(xAt(yb, 0), yb); g.lineTo(xAt(yb, 1), yb); g.lineTo(xAt(base, 1), base); g.closePath(); g.fillStyle = PALM.dk; g.fill(); g.clip();
+    const ch = h / rows; for (let r = 0; r < rows; r++) { const y1 = base - r * ch, y0 = y1 - ch; if (y1 <= yb) break;
+      for (let c = 0; c < cols; c++) { const over = (r + c) % 2 === 0, x0 = xAt(y1, c / cols), x1 = xAt(y1, (c + 1) / cols), n = R(); rr(x0 + 1.5, y0 + 1.5, x1 - x0 - 3, ch - 3, Math.min(6, ch * 0.3)); g.fillStyle = over ? (n > 0.5 ? PALM.hi : PALM.mid) : PALM.lo; g.fill();
+        if (over) { g.fillStyle = 'rgba(255,255,255,0.2)'; g.fillRect(x0 + 3, y0 + 3, Math.max(1, x1 - x0 - 6), Math.max(1, ch * 0.16)); } } }
+    const sg = g.createLinearGradient(cx - wT / 2, 0, cx + wT / 2, 0); sg.addColorStop(0, 'rgba(0,0,0,0.4)'); sg.addColorStop(0.35, 'rgba(0,0,0,0)'); sg.addColorStop(0.7, 'rgba(0,0,0,0.05)'); sg.addColorStop(1, 'rgba(0,0,0,0.45)'); g.fillStyle = sg; g.fillRect(cx - wT, top - 10, wT * 2, h + 20); g.restore(); }
+  if (b >= 1) { const ry = wT * 0.11; g.beginPath(); g.ellipse(cx, top, wT / 2, ry, 0, 0, 7); g.fillStyle = PALM.dk; g.fill(); g.beginPath(); g.ellipse(cx, top + 2, wT / 2 - Math.max(3, w * 0.03), ry * 0.7, 0, 0, 7); g.fillStyle = MUDC.mid; g.fill();
+    g.strokeStyle = PALM.hi; g.lineWidth = Math.max(2, w * 0.03); g.beginPath(); g.ellipse(cx, top, wT / 2, ry, 0, 0, Math.PI); g.stroke(); }
+  if (o.seedling && b >= 1) seedling(cx, top + 2, o.seedling, { sway: o.sway || 0 });
+  g.restore(); }
+function plasticBag(cx, base, w, h, o = {}) { /* black polythene nursery bag filled with mud, gently bulging, with fold creases */
+  g.save(); if (o.a != null) g.globalAlpha *= o.a; const top = base - h;
+  g.beginPath(); g.ellipse(cx, base, w * 0.62, w * 0.1, 0, 0, 7); g.fillStyle = 'rgba(0,0,0,0.38)'; g.fill();
+  g.beginPath(); g.moveTo(cx - w * 0.5, top); g.bezierCurveTo(cx - w * 0.6, top + h * 0.35, cx - w * 0.6, base - h * 0.1, cx - w * 0.46, base); g.lineTo(cx + w * 0.46, base); g.bezierCurveTo(cx + w * 0.6, base - h * 0.1, cx + w * 0.6, top + h * 0.35, cx + w * 0.5, top); g.closePath();
+  const pg = g.createLinearGradient(cx - w * 0.6, 0, cx + w * 0.6, 0); pg.addColorStop(0, '#0c0d0f'); pg.addColorStop(0.3, '#41464d'); pg.addColorStop(0.45, '#1d2024'); pg.addColorStop(1, '#08090a'); g.fillStyle = pg; g.fill();
+  g.strokeStyle = 'rgba(200,210,220,0.2)'; g.lineWidth = Math.max(1.5, w * 0.015); for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(cx - w * 0.33 + i * w * 0.3, top + h * 0.2); g.quadraticCurveTo(cx - w * 0.24 + i * w * 0.3, top + h * 0.55, cx - w * 0.36 + i * w * 0.32, base - h * 0.12); g.stroke(); }
+  g.beginPath(); g.ellipse(cx, top, w * 0.5, w * 0.1, 0, 0, 7); g.fillStyle = '#2a2e33'; g.fill(); g.beginPath(); g.ellipse(cx, top + 2, w * 0.44, w * 0.072, 0, 0, 7); g.fillStyle = MUDC.mid; g.fill();
+  if (o.seedling) seedling(cx, top + 2, o.seedling, { sway: o.sway || 0 });
+  g.restore(); }
+function mudFlat(y, y1) { /* wet intertidal mud band across the frame */ const mg = g.createLinearGradient(0, y, 0, y1); mg.addColorStop(0, MUDC.top); mg.addColorStop(0.3, MUDC.mid); mg.addColorStop(1, MUDC.lo); g.save(); g.beginPath(); g.moveTo(0, y); for (let x = 0; x <= 1080; x += 60) g.lineTo(x, y + Math.sin(x * 0.02) * 6); g.lineTo(1080, y1); g.lineTo(0, y1); g.closePath(); g.fillStyle = mg; g.fill();
+  const R = rng(17); for (let i = 0; i < 36; i++) { g.beginPath(); g.ellipse(R() * 1080, y + 16 + R() * (y1 - y - 24), 6 + R() * 14, 2 + R() * 3, 0, 0, 7); g.fillStyle = 'rgba(255,240,220,0.08)'; g.fill(); } g.restore(); }
+function tideWater(level, bot, t, a = 0.4) { /* tidal water over the flat: translucent body with a bright wavy surface */ if (a <= 0) return; const wy = (x) => level + Math.sin(x * 0.012 + t * 4) * 9; g.save(); g.beginPath(); g.moveTo(0, bot); for (let x = 0; x <= 1080; x += 20) g.lineTo(x, wy(x)); g.lineTo(1080, bot); g.closePath(); g.fillStyle = `rgba(96,170,196,${a})`; g.fill();
+  g.beginPath(); for (let x = 0; x <= 1080; x += 20) (x ? g.lineTo(x, wy(x)) : g.moveTo(x, wy(x))); g.strokeStyle = `rgba(220,245,250,${Math.min(1, a * 2.2)})`; g.lineWidth = 5; g.stroke(); g.restore(); }
+function rootNet(cx, y0, len, k) { /* X-ray roots: five main roots that branch and spread outward (deterministic angles) */
+  if (k <= 0) return; g.save(); g.lineCap = 'round'; g.strokeStyle = C.cream; g.shadowColor = 'rgba(143,211,224,0.95)'; g.shadowBlur = 12;
+  const grow = (x, y, ang, L0, wd, depth, k0, id) => { const kk = clamp((k - k0) / 0.42); if (kk <= 0) return; const L = L0 * kk, ex = x + Math.cos(ang) * L, ey = y + Math.sin(ang) * L;
+    g.lineWidth = wd; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + Math.cos(ang + 0.25) * L * 0.5, y + Math.sin(ang + 0.25) * L * 0.5, ex, ey); g.stroke();
+    if (depth > 0 && kk > 0.45) for (const sd of [-1, 1]) grow(x + (ex - x) * 0.55, y + (ey - y) * 0.55, ang + sd * (0.55 + 0.25 * Math.sin(id * 2.7 + sd)), L0 * 0.62, wd * 0.6, depth - 1, k0 + 0.2, id * 2 + (sd > 0 ? 1 : 0)); };
+  for (let i = 0; i < 5; i++) grow(cx + (i - 2) * 14, y0, Math.PI / 2 + (i - 2) * 0.48, len * (i % 2 ? 0.8 : 1), 9, 2, i * 0.05, i + 1);
+  g.restore(); }
+function shadeNet(x0, x1, y, base, k) { /* nursery shade-net canopy on four posts */ if (k <= 0) return; g.save(); g.globalAlpha *= k; for (const x of [x0, x1]) steel(x - 7, y, 14, base - y, 4);
+  const sag = (x) => y + 22 * Math.sin((x - x0) / (x1 - x0) * Math.PI); g.beginPath(); g.moveTo(x0, y); for (let x = x0; x <= x1; x += 20) g.lineTo(x, sag(x)); for (let x = x1; x >= x0; x -= 20) g.lineTo(x, sag(x) + 34); g.closePath(); g.fillStyle = 'rgba(46,120,70,0.72)'; g.fill();
+  g.strokeStyle = 'rgba(150,215,160,0.35)'; g.lineWidth = 2; for (let x = x0; x <= x1; x += 22) { g.beginPath(); g.moveTo(x, sag(x)); g.lineTo(x, sag(x) + 34); g.stroke(); } g.beginPath(); for (let x = x0; x <= x1; x += 20) (x === x0 ? g.moveTo(x, sag(x) + 17) : g.lineTo(x, sag(x) + 17)); g.stroke(); g.restore(); }
+function pin(x, y, k) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 14; g.shadowOffsetY = 6; g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(-36, -42, -36, -90, 0, -90); g.bezierCurveTo(36, -90, 36, -42, 0, 0); g.fillStyle = C.warm; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -60, 14, 0, 7); g.fillStyle = C.cream; g.fill(); g.restore(); }
+function coin(x, y, k, text, r = 70) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 18; g.shadowOffsetY = 8; g.beginPath(); g.arc(0, 0, r, 0, 7); g.fillStyle = '#d99a2b'; g.fill(); g.restore(); g.beginPath(); g.arc(0, 0, r * 0.84, 0, 7); g.fillStyle = '#f5c95a'; g.fill(); fitC(text, 0, 4, r * 0.66, '#4a2f08', r * 1.5); g.restore(); }
+function clockIcon(x, y, r, k, sweep) { /* a clock face; the warm wedge fills to the 40-minute mark */ if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 16; g.shadowOffsetY = 6; g.beginPath(); g.arc(0, 0, r, 0, 7); g.fillStyle = C.cream; g.fill(); g.restore();
+  const e = -Math.PI / 2 + sweep * Math.PI * 2 * (40 / 60); if (sweep > 0) { g.beginPath(); g.moveTo(0, 0); g.arc(0, 0, r * 0.84, -Math.PI / 2, e); g.closePath(); g.fillStyle = 'rgba(244,109,18,0.9)'; g.fill(); }
+  g.strokeStyle = C.ink; g.lineCap = 'round'; for (let i = 0; i < 12; i++) { const an = i / 12 * 6.283; g.lineWidth = i % 3 ? 2 : 4; g.beginPath(); g.moveTo(Math.cos(an) * r * 0.78, Math.sin(an) * r * 0.78); g.lineTo(Math.cos(an) * r * 0.9, Math.sin(an) * r * 0.9); g.stroke(); }
+  g.lineWidth = 5; g.beginPath(); g.moveTo(0, 0); g.lineTo(Math.cos(e) * r * 0.7, Math.sin(e) * r * 0.7); g.stroke(); g.beginPath(); g.arc(0, 0, 6, 0, 7); g.fillStyle = C.ink; g.fill(); g.restore(); }
+function cart(x, base, s, wob) { /* a flat hand cart (deck, two wheels, push handle on the left) */ g.save(); g.translate(x, base); g.scale(s, s);
+  for (const wx of [-120, 120]) { g.save(); g.translate(wx, -44); g.beginPath(); g.arc(0, 0, 44, 0, 7); g.fillStyle = '#20242a'; g.fill(); g.strokeStyle = '#59616a'; g.lineWidth = 8; g.stroke(); g.rotate(wob); g.strokeStyle = '#8a929b'; g.lineWidth = 4; for (let i = 0; i < 3; i++) { g.rotate(Math.PI / 3); g.beginPath(); g.moveTo(-36, 0); g.lineTo(36, 0); g.stroke(); } g.restore(); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 16; g.shadowOffsetY = 8; rr(-190, -118, 380, 30, 8); g.fillStyle = TB.wood; g.fill(); g.restore(); rr(-190, -118, 380, 8, 4); g.fillStyle = TB.woodHi; g.fill();
+  g.strokeStyle = '#59616a'; g.lineWidth = 10; g.lineCap = 'round'; g.beginPath(); g.moveTo(-180, -104); g.lineTo(-262, -112); g.stroke(); g.restore(); }
+// ---------- frame zero: one palmyra leaf flies apart into 20 small woven bags (two rows of ten) ----------
+const SLOT = (i, b0, b1) => [108 + Math.floor(i / 2) * 96, i % 2 ? b1 : b0];
+function leafToBags(t, LX, LY, R, b0, b1, bw, bh, o = {}) { const N = 20, a0 = -Math.PI * 1.06, a1 = Math.PI * 0.06, Rr = rng(5), J = [...Array(N)].map(() => Rr()), go = (i) => 0.45 + i * 0.075, dur = 0.45;
+  palmLeaf(LX, LY, R, { gone: (i) => t >= go(i), stalk: o.stalk, stalkA: 1 - prog(t, go(N - 1) + 0.1, go(N - 1) + 0.45) });
+  for (const row of [0, 1]) for (let i = row; i < N; i += 2) { const k = prog(t, go(i) + dur - 0.05, go(i) + dur + 0.25); if (k <= 0) continue; const [x, b] = SLOT(i, b0, b1), kk = back(k); g.save(); g.translate(x, b); g.scale(kk, kk); g.translate(-x, -b); wovenBag(x, b, bw, bh, { rows: 6, cols: 4, seed: 40 + i, seedling: 0.2, sway: Math.sin(t * 2 + i) * 0.05 }); g.restore(); }
+  for (let i = 0; i < N; i++) { const u = prog(t, go(i), go(i) + dur); if (u <= 0 || u >= 1) continue; const sg = segGeom(LX, LY, R, i, N, a0, a1, J[i]), [x1, b] = SLOT(i, b0, b1), [x, y] = fly(sg.mid[0], sg.mid[1], x1, b - bh * 0.6, ease(u), 160);
+    strip(x, y, lerp(sg.len * 0.85, bh * 0.9, u), lerp(R * 0.1, 18, u), lerp(sg.a, -Math.PI / 2, ease(u))); } }
+function heroA(t) { /* CANDIDATE A (dark stage): one big dried palmyra fan leaf is the whole frame; its 20 segments peel off and land as 20 woven nursery bags with seedlings */
+  vignette(540, 1200); halo(540, 1100, 760, 0.42);
+  leafToBags(t, 540, 1160, 450, 1600, 1735, 78, 100);
+  stamp(540, 1170, '20 BAGS', prog(t, 2.2, 2.4), -0.08, 96); burst(540, 1170, prog(t, 2.2, 2.65), 160); }
+function heroB(t) { /* CANDIDATE B (bold orange disc): a big hand-woven palmyra bag with a mangrove seedling in front of the fan leaf; the leaf's segments fly down into 20 small bags */
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 70; const dg = g.createRadialGradient(470, 1100, 60, 540, 1180, 480); dg.addColorStop(0, '#ff9a4d'); dg.addColorStop(0.7, '#f46d12'); dg.addColorStop(1, '#d8550a'); g.beginPath(); g.arc(540, 1180, 480, 0, 7); g.fillStyle = dg; g.fill(); g.restore();
+  leafToBags(t, 540, 1090, 420, 1640, 1765, 72, 92, { stalk: false });
+  const lift = bob(t, 2.2); wovenBag(540, 1500 + lift, 280, 360, { seed: 3, seedling: 0.95, sway: Math.sin(t * 1.8) * 0.04 });
+  stamp(540, 1340 + lift, '20 BAGS', prog(t, 2.2, 2.4), -0.08, 84); burst(540, 1320, prog(t, 2.2, 2.65), 160); }
+const HEROES = { A: heroA, B: heroB }; let HERO_PICK = 'A';
+function hero(t) { (HEROES[window.__heroPick || HERO_PICK])(t); }
+
+// ---------- scenes ----------
+function sHook(t, a) { g.save(); g.globalAlpha = a; hero(t); g.restore(); } // 0 - 3.43: thumbnail promise paid off: one palmyra leaf makes up to 20 nursery bags (Mongabay India, Jul 2023: 'a single palmyra leaf could be used to create as many as 20 nursery bags')
+function sNursery(t, a) { // 3.43 - 7.0: a mangrove nursery: rows of black plastic bags with seedlings under a shade net ('plastic bags that are generally used by nurseries to plant seedlings', Mongabay 2023; 50 % green shade net in the trial); the front bag turns into a woven palmyra bag
+  g.save(); g.globalAlpha = a; spot(540, 1300, 860);
+  mudFlat(1370, 1790); shadeNet(80, 1000, 1010, 1420, easeOut(prog(t, 3.5, 3.9)));
+  const ROWS = [[1430, 0.55, 7], [1575, 0.75, 6], [1735, 1.0, 5]], sw = prog(t, 6.2, 6.55);
+  ROWS.forEach(([base, s, n], r) => { for (let i = 0; i < n; i++) { const x = 540 + (i - (n - 1) / 2) * 201 * s, t0 = 3.6 + r * 0.3 + i * 0.05, k = prog(t, t0, t0 + 0.3); if (k <= 0) continue; const kk = back(k), front = r === 2 && i === 2, sy = Math.sin(t * 2 + i + r) * 0.04;
+    g.save(); g.translate(x, base); g.scale(kk, kk); g.translate(-x, -base);
+    if (front && sw > 0) { const sx = sw < 0.5 ? 1 - sw * 2 : (sw - 0.5) * 2; g.translate(x, 0); g.scale(Math.max(0.02, sx), 1); g.translate(-x, 0); if (sw < 0.5) plasticBag(x, base, 150 * s, 190 * s, { seedling: 0.6 * s, sway: sy }); else wovenBag(x, base, 150 * s, 190 * s, { seedling: 0.6 * s, seed: 3, sway: sy }); }
+    else plasticBag(x, base, 150 * s, 190 * s, { seedling: 0.6 * s, sway: sy });
+    g.restore(); } });
+  burst(540, 1640, prog(t, 6.45, 6.9), 120);
+  label('MANGROVE NURSERY', 540, 790, prog(t, 3.75, 3.9), { size: 38, warm: t < 4.6 });
+  label('PLASTIC BAGS', 540, 900, prog(t, 5.7, 5.85) * (1 - prog(t, 6.2, 6.3)), { size: 38, warm: true });
+  label('PALMYRA LEAF BAG', 540, 900, prog(t, 6.45, 6.6), { size: 38, warm: true });
+  source('Mongabay India, Jul 2023', 1835, prog(t, 4.0, 4.3));
+  g.restore(); }
+function sWeave(t, a) { // 7.0 - 10.94: maker: weavers in Kollukkadu, a coastal village in Thanjavur district, Tamil Nadu, cut dried palmyra leaves into equal parts and weave nursery bags by hand (Mongabay India, 18 Jul 2023; OMCAR workshop; the trial paper says local fishing-community members made the bags)
+  g.save(); g.globalAlpha = a; spot(560, 1300, 860);
+  pin(262, 812, prog(t, 7.2, 7.45)); label('KOLLUKKADU · TAMIL NADU', 590, 770, prog(t, 7.3, 7.45), { size: 38, warm: t < 8.6 });
+  const LX = 270, LY = 1250, LR = 280, N = 20, a0 = -Math.PI * 1.06, a1 = Math.PI * 0.06, Rr = rng(5), J = [...Array(N)].map(() => Rr()), ORD = [0, 19, 1, 18, 2, 17, 3, 16, 4, 15, 5, 14, 6, 13], go = (j) => 7.75 + j * 0.17;
+  const lk = easeOut(prog(t, 7.05, 7.4)); g.save(); g.globalAlpha *= lk; palmLeaf(LX, LY, LR, { gone: (i) => { const j = ORD.indexOf(i); return j >= 0 && t >= go(j); }, stalk: 300 }); g.restore();
+  const BX = 600, BB = 1700, BW = 300, BH = 400, bld = ease(prog(t, 7.8, 10.2)), done = prog(t, 10.2, 10.3);
+  wovenBag(BX, BB, BW, BH, { build: bld, seed: 11, seedling: done > 0 ? 0.85 * back(prog(t, 10.25, 10.55)) : 0, sway: Math.sin(t * 1.8) * 0.04 });
+  ORD.forEach((i, j) => { const u = prog(t, go(j), go(j) + 0.42); if (u <= 0 || u >= 1) return; const sg = segGeom(LX, LY, LR, i, N, a0, a1, J[i]), [x, y] = fly(sg.mid[0], sg.mid[1], BX + ((j % 3) - 1) * 60, BB - BH * Math.min(1, bld + 0.05), ease(u), 140); strip(x, y, lerp(sg.len * 0.8, 120, u), lerp(30, 20, u), lerp(sg.a, j % 2 ? 0 : Math.PI / 2, ease(u))); });
+  const wv = t > 7.8 && t < 10.25, sn = Math.sin(t * 10); mascot(870, 1710, 0.62, { armL: wv ? [Math.PI - 0.5 + sn * 0.2, 80] : [-1.9 + Math.sin(t * 7) * 0.15, 90], armR: wv ? [0.15 - sn * 0.25, 80] : [-1.9 - Math.sin(t * 7) * 0.15, 90], look: wv ? [-0.9, 0.3] : [-0.4, -0.7], lid: -0.6, hop: !wv && t > 10.3 ? Math.max(0, Math.sin((t - 10.3) * 9)) * 10 : 0 });
+  stamp(BX, 1500, 'HAND-WOVEN', prog(t, 10.05, 10.25), -0.08, 64); burst(BX, 1450, prog(t, 10.2, 10.65), 130);
+  source('Mongabay India, Jul 2023 · OMCAR, Palk Bay', 1835, prog(t, 7.6, 7.9));
+  g.restore(); }
+function sTide(t, a) { // 10.94 - 14.87: the Palk Bay trial (Thampi, Vedharajan et al., Restoration Ecology 31(7) e13957, 2023): hand-woven palmyra bags filled with intertidal mud withstood tidal inundation for up to 6 months; seedlings grew as in plastic bags and roots were better spread
+  g.save(); g.globalAlpha = a; spot(540, 1300, 860);
+  const X = [250, 540, 830], BB = 1610, ph = 2 * Math.PI / 0.95, tk = prog(t, 11.0, 11.25) * (1 - prog(t, 12.75, 12.95)), level = 1590 - 260 * tk * (0.5 - 0.5 * Math.cos((t - 11.0) * ph));
+  mudFlat(1560, 1790); X.forEach((x, i) => wovenBag(x, BB, 200, 260, { seedling: 0.75, seed: 20 + i, sway: Math.sin(t * 1.6 + i) * 0.05 + (tk > 0 ? Math.sin(t * 6.6) * 0.04 : 0) }));
+  g.save(); g.beginPath(); g.rect(0, 1588, 1080, 210); g.clip(); mudFlat(1588, 1790); g.restore();
+  tideWater(level, 1790, t, 0.42 * clamp(tk * 3));
+  stamp(540, 975, '6 MONTHS', prog(t, 11.66, 11.86) * (1 - prog(t, 12.95, 13.1)), -0.08, 92);
+  label('IN TIDAL MUD', 540, 1105, prog(t, 12.32, 12.46) * (1 - prog(t, 12.95, 13.1)), { size: 36 });
+  const rev = prog(t, 13.05, 13.45); xrayClip(330, 1130, 750, 1790, rev, () => { g.fillStyle = 'rgba(7,12,16,0.94)'; g.fillRect(330, 1130, 420, 660);
+    g.strokeStyle = 'rgba(143,211,224,0.35)'; g.lineWidth = 2; for (let y = 1150; y < 1790; y += 40) { g.beginPath(); g.moveTo(330, y); g.lineTo(750, y); g.stroke(); }
+    g.strokeStyle = 'rgba(143,211,224,0.9)'; g.lineWidth = 4; g.beginPath(); g.moveTo(440, BB); g.lineTo(434, BB - 260); g.lineTo(646, BB - 260); g.lineTo(640, BB); g.closePath(); g.stroke(); g.setLineDash([10, 8]); g.beginPath(); g.moveTo(330, 1590); g.lineTo(750, 1590); g.stroke(); g.setLineDash([]);
+    seedling(540, BB - 258, 0.75, { sway: Math.sin(t * 1.6 + 1) * 0.05 }); rootNet(540, BB - 250, 330, prog(t, 13.3, 14.3)); });
+  label('ROOTS SPREAD', 540, 1060, prog(t, 13.55, 13.7), { size: 38, warm: t < 14.4 });
+  source('Restoration Ecology, 2023 · Palk Bay nursery trial', 1835, prog(t, 11.4, 11.7));
+  g.restore(); }
+function sBuyer(t, a) { // 14.87 - 19.13: buyer: Thanjavur district administration: 'In 2022, the district collector had asked us to produce 6,000 palm leaf nursery bags ... We have supplied more than 5,500 bags to the district administration so far' (Balaji Vedharajan, OMCAR, Mongabay India, Jul 2023)
+  g.save(); g.globalAlpha = a; spot(560, 1300, 860);
+  const ck = back(prog(t, 15.0, 15.3)); if (ck > 0) { g.save(); g.translate(540, 830); g.scale(ck, ck); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-440, -150, 880, 300, 28); g.fillStyle = C.cream; g.fill(); g.restore();
+    fitC('THANJAVUR DISTRICT ADMINISTRATION', 0, -98, 34, C.green, 800); const nk = back(prog(t, 17.86, 18.1)), ok = 1 - prog(t, 17.8, 17.9);
+    if (ok > 0) textC('NURSERY BAG ORDER', 0, 0, 56, `rgba(29,19,14,${0.85 * ok})`, 800);
+    if (nk > 0) { g.save(); g.scale(nk, nk); textC('6,000 BAGS', 0, 4, 104, C.warm, 800); g.restore(); }
+    textC('asked for in 2022 · over 5,500 supplied', 0, 104, 30, `rgba(29,19,14,${0.85 * prog(t, 18.3, 18.55)})`, 800); g.restore(); }
+  const NX = 810, NB = 1700, cb = 1720, cx = lerp(-200, 420, easeOut(prog(t, 15.0, 16.6))), wob = cx / 44, hopT = (j) => 16.75 + j * 0.1;
+  const ON = (i) => [cx - 105 + (i % 4) * 70 + Math.floor(i / 4) * 12, cb - 106 - Math.floor(i / 4) * 70], DEST = (j) => { const row = Math.floor(j / 4), c = j % 4; return [NX - 150 + c * 100 + (row - 1) * 30, NB - 140 + row * 70, lerp(0.85, 1.15, row / 2)]; };
+  shadeNet(NX - 210, NX + 210, 1250, NB, easeOut(prog(t, 15.0, 15.4)));
+  for (let j = 0; j < 12; j++) { if (t < hopT(j) + 0.32) continue; const [x, b, s] = DEST(j); wovenBag(x, b, 58 * s, 74 * s, { rows: 5, cols: 4, seed: 60 + j, seedling: 0.18 * s, sway: Math.sin(t * 2 + j) * 0.04 }); }
+  cart(cx, cb, 0.9, wob);
+  for (let i = 11; i >= 0; i--) { const j = 11 - i; if (t >= hopT(j)) continue; const [x, b] = ON(i); wovenBag(x, b, 58, 74, { rows: 5, cols: 4, seed: 60 + j, seedling: 0.18, shadow: false }); }
+  for (let j = 0; j < 12; j++) { const k = prog(t, hopT(j), hopT(j) + 0.32); if (k <= 0 || k >= 1) continue; const [x0, b0] = ON(11 - j), [x1, b1, s] = DEST(j), [x, y] = fly(x0, b0, x1, b1, ease(k), 170), sc = lerp(1, s, k); wovenBag(x, y, 58 * sc, 74 * sc, { rows: 5, cols: 4, seed: 60 + j, seedling: 0.18 * sc, shadow: false }); }
+  const push = t > 15.0 && t < 16.6; mascot(cx - 320, 1720, 0.6, { armL: [-0.35 + (push ? Math.sin(t * 12) * 0.06 : 0), 84], armR: [0.6, 60], look: [0.9, -0.1], lid: -0.5, hop: push ? Math.abs(Math.sin(t * 9)) * 6 : t > 18.0 ? Math.max(0, Math.sin((t - 18.0) * 9)) * 9 * (t < 18.7 ? 1 : 0) : 0 });
+  label('MANGROVE NURSERY', NX, 1180, prog(t, 15.45, 15.6), { size: 32 });
+  burst(NX, 1520, prog(t, 17.9, 18.35), 130);
+  source('Mongabay India, Jul 2023 · OMCAR quote', 1835, prog(t, 15.4, 15.7));
+  g.restore(); }
+function sMoney(t, a) { // 19.13 - 27.0: weaver revenue vs costs (Mongabay India, Jul 2023): 'Achikkannu gets Rs. 15 for weaving one nursery bag'; 'a single palmyra leaf could be used to create as many as 20 nursery bags' -> up to 20 x Rs 15 = Rs 300 of weaving pay per leaf (our arithmetic); costs: the leaf itself (no price published; climbers are scarce and costly) and 40 minutes of weaving per bag -> about 13 h 20 min for 20 bags (our arithmetic); no profit figure is published
+  g.save(); g.globalAlpha = a; spot(560, 1250, 880);
+  label('REVENUE · ONE LEAF', 540, 655, prog(t, 19.3, 19.45), { size: 36, warm: t < 20.0 });
+  const lk = back(prog(t, 19.25, 19.55)); if (lk > 0) { g.save(); g.translate(165, 1065); g.scale(lk, lk); palmLeaf(0, 0, 130, { stalk: 120, seed: 5 }); g.restore(); }
+  const GX = (i) => 400 + (i % 5) * 120, GB = (i) => 910 + Math.floor(i / 5) * 105, bk = (i) => prog(t, 19.5 + i * 0.03, 19.8 + i * 0.03), hl = prog(t, 21.7, 21.9);
+  g.save(); if (t > 19.5) { g.strokeStyle = 'rgba(254,247,238,0.5)'; g.lineWidth = 4; g.setLineDash([12, 10]); g.lineDashOffset = -t * 60; g.beginPath(); g.moveTo(300, 1015); g.lineTo(352, 1015); g.stroke(); g.setLineDash([]); } g.restore();
+  for (let i = 0; i < 20; i++) { const k = bk(i); if (k <= 0) continue; const kk = back(k), x = GX(i), b = GB(i); g.save(); g.translate(x, b); g.scale(kk, kk); g.translate(-x, -b); if (hl > 0 && hl < 1) { g.save(); g.globalAlpha *= 0.5 * Math.sin(hl * Math.PI); g.beginPath(); g.arc(x, b - 40, 56, 0, 7); g.fillStyle = C.warm; g.fill(); g.restore(); } wovenBag(x, b, 62, 80, { rows: 5, cols: 4, seed: 80 + i, seedling: 0.16 }); g.restore(); }
+  coin(225, 775, prog(t, 20.1, 20.32), '₹15', 66); textC('A BAG', 225, 872, 34, `rgba(254,247,238,${0.9 * prog(t, 20.25, 20.45) * (1 - prog(t, 21.6, 21.7))})`, 800);
+  pill('₹300 PER LEAF', 520, 1322, prog(t, 21.72, 21.95), 64);
+  textC('up to 20 bags × ₹15 · weaving pay', 520, 1404, 32, `rgba(254,247,238,${0.9 * prog(t, 22.2, 22.45)})`, 800);
+  const up = t > 21.8; mascot(975, 1335, 0.5, { armL: up ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.9, 60], armR: up ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [-0.4, 80], look: up ? [-0.3, -0.8] : [-0.9, -0.2], lid: up ? -0.9 : -0.5, hop: up && t < 22.9 ? Math.max(0, Math.sin((t - 21.8) * 9)) * 10 : 0 });
+  const cA = prog(t, 23.5, 23.65); if (cA > 0) { g.save(); g.globalAlpha *= cA; g.strokeStyle = 'rgba(254,247,238,0.3)'; g.lineWidth = 2; g.beginPath(); g.moveTo(90, 1478); g.lineTo(990, 1478); g.stroke(); g.restore(); }
+  label('COSTS', 540, 1478, cA, { size: 36, warm: t < 24.2 });
+  const r1 = back(prog(t, 24.05, 24.3)); if (r1 > 0) { g.save(); g.translate(180, 1610); g.scale(r1, r1); palmLeaf(0, 0, 70, { stalk: 60, seed: 5 }); g.restore(); }
+  textC('THE LEAF', 440, 1575, 54, `rgba(254,247,238,${prog(t, 24.1, 24.3)})`, 800); textC('no price published', 440, 1630, 34, `rgba(254,247,238,${0.85 * prog(t, 24.3, 24.5)})`, 800);
+  clockIcon(810, 1590, 64, prog(t, 25.05, 25.3), ease(prog(t, 25.2, 25.75))); textC('40 MIN A BAG', 810, 1694, 46, `rgba(244,109,18,${prog(t, 25.35, 25.55)})`, 800);
+  textC('≈ 13 h for 20 bags', 810, 1740, 32, `rgba(254,247,238,${0.85 * prog(t, 25.9, 26.1)})`, 800);
+  textC('No profit figure published.', 540, 1792, 32, `rgba(254,247,238,${0.85 * prog(t, 26.2, 26.45)})`, 800);
+  source('Mongabay India, Jul 2023 · ₹300 and 13 h are our arithmetic', 1848, prog(t, 19.6, 19.9));
+  g.restore(); }
+// ---------- thumbnail (separate vertical image = the frame-zero composition + a short hook sized for a 160 px-wide feed tile) ----------
+window.__thumbFor = (v) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent'; g.filter = 'none'; pointCloud(0, 1); HEROES[v](0);
+  g.save(); const tg = g.createLinearGradient(0, 140, 0, 660); tg.addColorStop(0, 'rgba(7,9,11,0.88)'); tg.addColorStop(1, 'rgba(7,9,11,0)'); g.fillStyle = tg; g.fillRect(0, 140, W, 520); g.restore();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.75)'; g.shadowBlur = 26; g.shadowOffsetY = 6; fitC('ONE LEAF', 540, 300, 190, C.cream); fitC('20 BAGS?', 540, 486, 200, C.warm); g.restore();
+};
+window.renderThumb = () => window.__thumbFor(HERO_PICK);
+function sCTA(t, a) { // 27.0 - 30: accepted English CTA card
+  g.save(); g.globalAlpha = a;
+  const k = back(prog(t, 27.05, 27.5));
+  g.save(); g.translate(540, 900); g.scale(k, k); g.shadowColor = 'rgba(244,109,18,0.45)'; g.shadowBlur = 60; rr(-130, -130, 260, 260, 56); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent';
+  g.save(); rr(-120, -120, 240, 240, 50); g.clip(); g.drawImage(icon, -120, -120, 240, 240); g.restore(); g.restore();
+  textC('WastePaisa', 540, 1110, 80, C.cream, 800);
+  textC('Put your scrap to use', 540, 1190, 46, C.warm, 700);
+  mascot(895, 1465, 0.85, { armL: [-1.15 + Math.sin(t * 6) * 0.22, 95], armR: [1.2, 65], look: [-0.5, -0.3], lid: -0.5, hop: Math.max(0, Math.sin((t - 27) * 5)) * 8 * (t > 27 && t < 28.3 ? 1 : 0) });
+  g.restore();
+}
+const SCENES = [[sHook, 0, 3.43], [sNursery, 3.43, 7.0], [sWeave, 7.0, 10.94], [sTide, 10.94, 14.87], [sBuyer, 14.87, 19.13], [sMoney, 19.13, 27.0], [sCTA, 27.0, 30.1]];
+const XF = 0.35; // dissolve plus a depth push between scenes (incoming grows from 94 %, outgoing grows past 100 %), camera travel carries the move
+
+// ---------- captions (English): centred at x 500 so ink stays inside x 100-900 (clear of the right-side action rail), y ~350-520, max 2 lines ----------
+// A group is 'text' (onset by character share) or ['text', onset-in-seconds-from-line-start] taken from English ASR word times.
+const GROUPS = {
+  L1: ['One [palmyra leaf] makes|up to [20 nursery bags.]'],
+  L2: ['[Mangrove nurseries]|generally use [plastic bags.]'],
+  L3: ['In [Kollukkadu,]|Tamil Nadu,', ['[weavers] make them|[by hand.]', 1.9]],
+  L4: ['They lasted [6 months]|in [tidal mud,]', ['and [roots spread better.]', 2.22]],
+  L5: ['[Thanjavur\'s district]|[administration]', ['asked for [6,000.]', 2.25]],
+  L6: ['A weaver gets|[₹15 a bag:]', ['[₹300] per leaf.', 2.3]],
+  L7: ['[Costs:] the leaf,', ['plus [40 minutes]|of weaving per bag.', 1.25]],
+  L8: ['Join [WastePaisa]|and put your scrap to use.'],
+};
+const plain = (s) => s.replace(/[\[\]|]/g, ' ').replace(/\s+/g, ' ').trim();
+const CAPS = [];
+timing.lines.forEach((L) => { const gs = GROUPS[L.id].map((e) => (Array.isArray(e) ? e : [e, null])), tot = gs.reduce((a, [s]) => a + plain(s).length, 0); let acc = 0;
+  gs.forEach(([s, at], gi) => { const a = gi === 0 ? L.start - 0.1 : at != null ? L.start + at - 0.06 : L.start + L.duration * (acc / tot) - 0.06; acc += plain(s).length; CAPS.push({ id: `${L.id}.${gi}`, text: s, a, L }); }); });
+CAPS.forEach((c, i) => { const n = CAPS[i + 1]; c.b = n ? (n.L.id === c.L.id ? n.a : Math.min(n.a - 0.08, c.L.end + 0.9)) : 29.85; });
+CAPS[0].a = -0.2; // english-15..18: the hook words are fully visible at frame 0
+function caption(c, t) {
+  const big = c.L.id === 'L1', CX = 500, lines = c.text.split('|'); let fs = big ? 86 : 62; g.font = `800 ${fs}px "Baloo 2"`; const w0 = Math.max(...lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')).width)); if (w0 > 790) { fs = Math.floor(fs * 790 / w0); g.font = `800 ${fs}px "Baloo 2"`; } /* english-27: auto-shrink keeps ink inside x 100-900 */
+  const lh = Math.round((big ? 94 : 70) * fs / (big ? 86 : 62)), ms = lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')));
+  const asc = Math.max(...ms.map((m) => m.actualBoundingBoxAscent)), desc = Math.max(...ms.map((m) => m.actualBoundingBoxDescent));
+  const inkH = asc + desc + (lines.length - 1) * lh, top = 375 - inkH / 2, wMax = Math.max(...ms.map((m) => m.width));
+  const a = Math.min(clamp((t - c.a) / 0.12), clamp((c.b - t) / 0.1));
+  g.save(); g.globalAlpha = a; rr(CX - wMax / 2 - 30, top - 20, wMax + 60, inkH + 40, 26); g.fillStyle = C.panel; g.fill();
+  lines.forEach((l, i) => { const parts = l.split(/(\[[^\]]+\])/).filter(Boolean); let x = CX - ms[i].width / 2; const y = top + asc + i * lh; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    for (const p of parts) { const hl = p.startsWith('['); const s = p.replace(/[\[\]]/g, ''); g.fillStyle = hl ? C.warm : C.cream; g.fillText(s, x, y); x += g.measureText(s).width; } });
+  g.restore();
+  return { id: c.id, inkTop: +top.toFixed(1), inkBottom: +(top + inkH).toFixed(1), x0: +(CX - wMax / 2).toFixed(1), x1: +(CX + wMax / 2).toFixed(1), lines: lines.length };
+}
+
+window.renderAt = (t) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent';
+  const dim = t < 26.9 ? 1 : lerp(1, 0.5, prog(t, 26.9, 27.6));
+  pointCloud(t, dim);
+  const active = [];
+  for (const [f, a, b] of SCENES) { const fadeIn = a === 0 ? 1 : clamp((t - a) / XF), fadeOut = clamp((b + XF - t) / XF); const al = Math.min(fadeIn, fadeOut); if (t >= a - 0.001 && t < b + XF && al > 0) { const sc = fadeIn < 1 ? lerp(0.94, 1, ease(fadeIn)) : fadeOut < 1 ? lerp(1.06, 1, ease(fadeOut)) : 1; g.save(); g.translate(540, 1100); g.scale(sc, sc); g.translate(-540, -1100); f(t, al); g.restore(); active.push(f.name); } }
+  let cap = null; for (const c of CAPS) if (t >= c.a && t < c.b) cap = caption(c, t);
+  return { cap, scenes: active };
+};
+window.__ready = true;
+</script></body></html>

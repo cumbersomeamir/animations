@@ -1,0 +1,124 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english38-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.881,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "One palmyra leaf makes up to twenty nursery bags.",
+   "heard": "one my relief makes up to twenty nursery bags",
+   "word_acc": 0.778,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 3.193,
+   "heard_off": 3.18,
+   "missed": [
+    [
+     "palmyra",
+     "leaf"
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "ref": "Mangrove nurseries generally use plastic bags.",
+   "heard": "mangrove nurseries generally use plastic bags",
+   "word_acc": 1.0,
+   "plan_on": 3.68,
+   "heard_on": 3.65,
+   "plan_off": 6.756,
+   "heard_off": 6.77,
+   "missed": []
+  },
+  {
+   "id": "L3",
+   "ref": "In Kollukkadu, Tamil Nadu, weavers make them by hand.",
+   "heard": "in call lucado tamil nadu weavers make them by hand",
+   "word_acc": 0.889,
+   "plan_on": 7.25,
+   "heard_on": 7.25,
+   "plan_off": 10.696,
+   "heard_off": 10.67,
+   "missed": [
+    [
+     "kollukkadu"
+    ]
+   ]
+  },
+  {
+   "id": "L4",
+   "ref": "They lasted six months in tidal mud, and roots spread better.",
+   "heard": "the lasted six months and title mud and route spread better",
+   "word_acc": 0.636,
+   "plan_on": 11.18,
+   "heard_on": 11.18,
+   "plan_off": 14.622,
+   "heard_off": 14.6,
+   "missed": [
+    [
+     "they"
+    ],
+    [
+     "in",
+     "tidal"
+    ],
+    [
+     "roots"
+    ]
+   ]
+  },
+  {
+   "id": "L5",
+   "ref": "Thanjavur's district administration asked for six thousand.",
+   "heard": "tangier wars district administration asked for six thousand",
+   "word_acc": 0.857,
+   "plan_on": 15.12,
+   "heard_on": 15.12,
+   "plan_off": 18.889,
+   "heard_off": 18.87,
+   "missed": [
+    [
+     "thanjavur's"
+    ]
+   ]
+  },
+  {
+   "id": "L6",
+   "ref": "A weaver gets fifteen rupees a bag: three hundred per leaf.",
+   "heard": "a weaver gets fifteen rupees a bag three hundred per leaf",
+   "word_acc": 1.0,
+   "plan_on": 19.38,
+   "heard_on": 19.41,
+   "plan_off": 22.998,
+   "heard_off": 22.98,
+   "missed": []
+  },
+  {
+   "id": "L7",
+   "ref": "Costs: the leaf, plus forty minutes of weaving per bag.",
+   "heard": "costs the leaf plus forty minutes of weaving per bag",
+   "word_acc": 1.0,
+   "plan_on": 23.48,
+   "heard_on": 23.45,
+   "plan_off": 26.746,
+   "heard_off": 26.75,
+   "missed": []
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}
