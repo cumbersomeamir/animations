@@ -1,0 +1,461 @@
+{
+  "file": "production/30s/2026-12-14-english-38/recall-30s-english38-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "1609926"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "192948"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 6795619,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 2.1,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8362085223197937,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "Why won't it stay halfway? Press a light switch slowly, and it still jumps with a click. Under the button, a spring presses down on a rocking metal bar. Press, and the spring tilts toward the middle and squeezes tighter. Beyond the middle, the spring snaps the bar over. The contacts touch, and the light comes on. So the middle is a tipping point, and the switch won't rest there. And a fast snap keeps the spark short, so the contacts wear less. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "Why",
+        "t": 0.0
+      },
+      {
+        "w": "won't",
+        "t": 0.18
+      },
+      {
+        "w": "it",
+        "t": 0.34
+      },
+      {
+        "w": "stay",
+        "t": 0.44
+      },
+      {
+        "w": "halfway?",
+        "t": 0.6
+      },
+      {
+        "w": "Press",
+        "t": 2.1
+      },
+      {
+        "w": "a",
+        "t": 2.28
+      },
+      {
+        "w": "light",
+        "t": 2.44
+      },
+      {
+        "w": "switch",
+        "t": 2.6
+      },
+      {
+        "w": "slowly,",
+        "t": 2.84
+      },
+      {
+        "w": "and",
+        "t": 3.8
+      },
+      {
+        "w": "it",
+        "t": 3.94
+      },
+      {
+        "w": "still",
+        "t": 4.04
+      },
+      {
+        "w": "jumps",
+        "t": 4.22
+      },
+      {
+        "w": "with",
+        "t": 4.48
+      },
+      {
+        "w": "a",
+        "t": 4.8
+      },
+      {
+        "w": "click.",
+        "t": 4.86
+      },
+      {
+        "w": "Under",
+        "t": 5.66
+      },
+      {
+        "w": "the",
+        "t": 5.72
+      },
+      {
+        "w": "button,",
+        "t": 5.88
+      },
+      {
+        "w": "a",
+        "t": 6.5
+      },
+      {
+        "w": "spring",
+        "t": 6.66
+      },
+      {
+        "w": "presses",
+        "t": 6.9
+      },
+      {
+        "w": "down",
+        "t": 7.28
+      },
+      {
+        "w": "on",
+        "t": 7.66
+      },
+      {
+        "w": "a",
+        "t": 7.88
+      },
+      {
+        "w": "rocking",
+        "t": 7.96
+      },
+      {
+        "w": "metal",
+        "t": 8.24
+      },
+      {
+        "w": "bar.",
+        "t": 8.5
+      },
+      {
+        "w": "Press,",
+        "t": 9.18
+      },
+      {
+        "w": "and",
+        "t": 9.78
+      },
+      {
+        "w": "the",
+        "t": 9.92
+      },
+      {
+        "w": "spring",
+        "t": 10.02
+      },
+      {
+        "w": "tilts",
+        "t": 10.28
+      },
+      {
+        "w": "toward",
+        "t": 10.8
+      },
+      {
+        "w": "the",
+        "t": 11.0
+      },
+      {
+        "w": "middle",
+        "t": 11.16
+      },
+      {
+        "w": "and",
+        "t": 11.36
+      },
+      {
+        "w": "squeezes",
+        "t": 11.52
+      },
+      {
+        "w": "tighter.",
+        "t": 11.96
+      },
+      {
+        "w": "Beyond",
+        "t": 12.94
+      },
+      {
+        "w": "the",
+        "t": 13.06
+      },
+      {
+        "w": "middle,",
+        "t": 13.22
+      },
+      {
+        "w": "the",
+        "t": 13.54
+      },
+      {
+        "w": "spring",
+        "t": 13.56
+      },
+      {
+        "w": "snaps",
+        "t": 13.78
+      },
+      {
+        "w": "the",
+        "t": 14.14
+      },
+      {
+        "w": "bar",
+        "t": 14.5
+      },
+      {
+        "w": "over.",
+        "t": 14.64
+      },
+      {
+        "w": "The",
+        "t": 15.6
+      },
+      {
+        "w": "contacts",
+        "t": 15.68
+      },
+      {
+        "w": "touch,",
+        "t": 16.04
+      },
+      {
+        "w": "and",
+        "t": 16.92
+      },
+      {
+        "w": "the",
+        "t": 17.02
+      },
+      {
+        "w": "light",
+        "t": 17.12
+      },
+      {
+        "w": "comes",
+        "t": 17.28
+      },
+      {
+        "w": "on.",
+        "t": 17.56
+      },
+      {
+        "w": "So",
+        "t": 18.4
+      },
+      {
+        "w": "the",
+        "t": 18.52
+      },
+      {
+        "w": "middle",
+        "t": 18.62
+      },
+      {
+        "w": "is",
+        "t": 18.8
+      },
+      {
+        "w": "a",
+        "t": 18.98
+      },
+      {
+        "w": "tipping",
+        "t": 19.08
+      },
+      {
+        "w": "point,",
+        "t": 19.26
+      },
+      {
+        "w": "and",
+        "t": 20.12
+      },
+      {
+        "w": "the",
+        "t": 20.22
+      },
+      {
+        "w": "switch",
+        "t": 20.32
+      },
+      {
+        "w": "won't",
+        "t": 20.54
+      },
+      {
+        "w": "rest",
+        "t": 20.96
+      },
+      {
+        "w": "there.",
+        "t": 21.1
+      },
+      {
+        "w": "And",
+        "t": 21.94
+      },
+      {
+        "w": "a",
+        "t": 21.96
+      },
+      {
+        "w": "fast",
+        "t": 22.04
+      },
+      {
+        "w": "snap",
+        "t": 22.24
+      },
+      {
+        "w": "keeps",
+        "t": 22.6
+      },
+      {
+        "w": "the",
+        "t": 22.86
+      },
+      {
+        "w": "spark",
+        "t": 23.08
+      },
+      {
+        "w": "short,",
+        "t": 23.24
+      },
+      {
+        "w": "so",
+        "t": 24.12
+      },
+      {
+        "w": "the",
+        "t": 24.24
+      },
+      {
+        "w": "contacts",
+        "t": 24.34
+      },
+      {
+        "w": "wear",
+        "t": 24.66
+      },
+      {
+        "w": "less.",
+        "t": 25.08
+      },
+      {
+        "w": "Download",
+        "t": 25.36
+      },
+      {
+        "w": "Recall",
+        "t": 26.62
+      },
+      {
+        "w": "to",
+        "t": 27.14
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.9
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.6
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 211.517578125,
+    "right": 868.482421875,
+    "top": 341.5,
+    "bottom": 550.24
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 1.868,
+    "min_frame_diff": 0.0,
+    "longest_static_run_frames": 58,
+    "max_frame_diff": 134.35,
+    "max_diff_at_s": 5.5
+  },
+  "luma_min_mean_max": [
+    39.7,
+    74.9,
+    171.6
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}

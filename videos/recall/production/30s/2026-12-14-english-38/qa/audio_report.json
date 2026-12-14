@@ -1,0 +1,274 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.58,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.258,
+      "text": "Why won't it stay halfway?",
+      "words": 5,
+      "words_per_s": 4.14,
+      "voice_over_bed_db": 16.4
+    },
+    {
+      "id": "l02",
+      "start": 2.15,
+      "end": 5.337,
+      "text": "Press a light switch slowly, and it still jumps with a click.",
+      "words": 12,
+      "words_per_s": 3.77,
+      "voice_over_bed_db": 16.1
+    },
+    {
+      "id": "l03",
+      "start": 5.6,
+      "end": 9.065,
+      "text": "Under the button, a spring presses down on a rocking metal bar.",
+      "words": 12,
+      "words_per_s": 3.46,
+      "voice_over_bed_db": 17.4
+    },
+    {
+      "id": "l04",
+      "start": 9.3,
+      "end": 12.584,
+      "text": "Press, and the spring tilts toward the middle and squeezes tighter.",
+      "words": 11,
+      "words_per_s": 3.35,
+      "voice_over_bed_db": 15.8
+    },
+    {
+      "id": "l05",
+      "start": 12.85,
+      "end": 18.109,
+      "text": "Beyond the middle, the spring snaps the bar over. The contacts touch, and the light comes on.",
+      "words": 17,
+      "words_per_s": 3.23,
+      "voice_over_bed_db": 16.5
+    },
+    {
+      "id": "l06",
+      "start": 18.4,
+      "end": 21.602,
+      "text": "So the middle is a tipping point, and the switch won't rest there.",
+      "words": 13,
+      "words_per_s": 4.06,
+      "voice_over_bed_db": 16.8
+    },
+    {
+      "id": "l07",
+      "start": 21.9,
+      "end": 25.662,
+      "text": "And a fast snap keeps the spark short, so the contacts wear less.",
+      "words": 13,
+      "words_per_s": 3.46,
+      "voice_over_bed_db": 16.7
+    },
+    {
+      "id": "l08",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 92,
+  "speech_s": 26.65,
+  "overall_words_per_s": 3.07,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "beat": 0.0,
+      "sfx": "tension: the plunger creeps toward the middle"
+    },
+    {
+      "t": 0.0,
+      "beat": 0.0,
+      "sfx": "the spring squeezes"
+    },
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 1.62,
+      "beat": 3.24,
+      "sfx": "snap: the bar flips over"
+    },
+    {
+      "t": 1.64,
+      "beat": 3.28,
+      "sfx": "tiny spark as the contacts meet"
+    },
+    {
+      "t": 1.85,
+      "beat": 3.7,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.3,
+      "beat": 4.6,
+      "sfx": "slow press (faint creak)"
+    },
+    {
+      "t": 4.17,
+      "beat": 8.34,
+      "sfx": "the caf\u00e9 switch snaps with a click"
+    },
+    {
+      "t": 4.19,
+      "beat": 8.38,
+      "sfx": "the wall lamp comes on"
+    },
+    {
+      "t": 5.1,
+      "beat": 10.2,
+      "sfx": "surprised"
+    },
+    {
+      "t": 5.32,
+      "beat": 10.64,
+      "sfx": "cut to the cut-away"
+    },
+    {
+      "t": 6.58,
+      "beat": 13.16,
+      "sfx": "spring tag"
+    },
+    {
+      "t": 7.89,
+      "beat": 15.78,
+      "sfx": "rocking bar tag"
+    },
+    {
+      "t": 8.47,
+      "beat": 16.94,
+      "sfx": "pivot tag"
+    },
+    {
+      "t": 9.03,
+      "beat": 18.06,
+      "sfx": "cut to the press"
+    },
+    {
+      "t": 9.5,
+      "beat": 19.0,
+      "sfx": "the spring squeezes as the rocker is pressed"
+    },
+    {
+      "t": 9.5,
+      "beat": 19.0,
+      "sfx": "tension rises toward the middle"
+    },
+    {
+      "t": 11.06,
+      "beat": 22.12,
+      "sfx": "middle tag"
+    },
+    {
+      "t": 11.46,
+      "beat": 22.92,
+      "sfx": "squeezed tag"
+    },
+    {
+      "t": 13.73,
+      "beat": 27.46,
+      "sfx": "past the middle: snap, the bar flips"
+    },
+    {
+      "t": 13.75,
+      "beat": 27.5,
+      "sfx": "tiny spark as the contacts meet"
+    },
+    {
+      "t": 13.76,
+      "beat": 27.52,
+      "sfx": "contacts touch"
+    },
+    {
+      "t": 13.77,
+      "beat": 27.54,
+      "sfx": "the lamp comes on"
+    },
+    {
+      "t": 15.64,
+      "beat": 31.28,
+      "sfx": "contacts touch tag"
+    },
+    {
+      "t": 17.06,
+      "beat": 34.12,
+      "sfx": "light on"
+    },
+    {
+      "t": 18.12,
+      "beat": 36.24,
+      "sfx": "cut to the tipping point"
+    },
+    {
+      "t": 18.42,
+      "beat": 36.84,
+      "sfx": "pressed back toward the middle"
+    },
+    {
+      "t": 18.98,
+      "beat": 37.96,
+      "sfx": "tipping point tag"
+    },
+    {
+      "t": 19.01,
+      "beat": 38.02,
+      "sfx": "balanced on the tipping point"
+    },
+    {
+      "t": 20.92,
+      "beat": 41.84,
+      "sfx": "let go: it falls back"
+    },
+    {
+      "t": 21.6,
+      "beat": 43.2,
+      "sfx": "cut to the switch-off"
+    },
+    {
+      "t": 22.81,
+      "beat": 45.62,
+      "sfx": "snap off"
+    },
+    {
+      "t": 22.82,
+      "beat": 45.64,
+      "sfx": "short spark as the contacts part"
+    },
+    {
+      "t": 22.84,
+      "beat": 45.68,
+      "sfx": "the lamp goes off"
+    },
+    {
+      "t": 24.26,
+      "beat": 48.52,
+      "sfx": "less wear tag"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.432,
+  "voice_gain": 1.0
+}

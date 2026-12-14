@@ -1,0 +1,71 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why won't it stay halfway?",
+      "file": "l01.wav",
+      "duration": 1.208,
+      "sr": 24000,
+      "words_per_s": 4.14
+    },
+    {
+      "id": "l02",
+      "text": "Press a light switch slowly, and it still jumps with a click.",
+      "file": "l02.wav",
+      "duration": 3.187,
+      "sr": 24000,
+      "words_per_s": 3.77
+    },
+    {
+      "id": "l03",
+      "text": "Under the button, a spring presses down on a rocking metal bar.",
+      "file": "l03.wav",
+      "duration": 3.465,
+      "sr": 24000,
+      "words_per_s": 3.46
+    },
+    {
+      "id": "l04",
+      "text": "Press, and the spring tilts toward the middle and squeezes tighter.",
+      "file": "l04.wav",
+      "duration": 3.284,
+      "sr": 24000,
+      "words_per_s": 3.35
+    },
+    {
+      "id": "l05",
+      "text": "Beyond the middle, the spring snaps the bar over. The contacts touch, and the light comes on.",
+      "file": "l05.wav",
+      "duration": 5.259,
+      "sr": 24000,
+      "words_per_s": 3.23
+    },
+    {
+      "id": "l06",
+      "text": "So the middle is a tipping point, and the switch won't rest there.",
+      "file": "l06.wav",
+      "duration": 3.202,
+      "sr": 24000,
+      "words_per_s": 4.06
+    },
+    {
+      "id": "l07",
+      "text": "And a fast snap keeps the spark short, so the contacts wear less.",
+      "file": "l07.wav",
+      "duration": 3.763,
+      "sr": 24000,
+      "words_per_s": 3.46
+    },
+    {
+      "id": "l08",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l08.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}
