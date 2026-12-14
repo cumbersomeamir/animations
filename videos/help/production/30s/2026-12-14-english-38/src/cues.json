@@ -1,0 +1,91 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  3.6,
+  9.85,
+  12.0,
+  17.8,
+  23.1,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_box": [
+   0.0,
+   3.35
+  ],
+  "B_aser": [
+   3.35,
+   9.6
+  ],
+  "C_match": [
+   9.6,
+   11.75
+  ],
+  "D_bfa": [
+   11.75,
+   17.5
+  ],
+  "G_payoff": [
+   17.5,
+   22.8
+  ],
+  "H_reader": [
+   22.8,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "box": 0.18,
+  "books": 1.17,
+  "child": 2.1,
+  "read": 2.52,
+  "rural": 3.75,
+  "india": 4.14,
+  "govt": 4.65,
+  "schools": 5.1,
+  "most": 5.88,
+  "class": 6.24,
+  "three": 6.54,
+  "children": 6.84,
+  "cant": 7.32,
+  "read2": 7.86,
+  "class2": 8.1,
+  "two": 8.46,
+  "story": 8.7,
+  "so": 9.87,
+  "book": 10.08,
+  "match": 10.53,
+  "reader": 10.95,
+  "bfa": 12.12,
+  "volunteers": 13.47,
+  "sort": 14.28,
+  "donated": 14.55,
+  "subject": 15.6,
+  "reading": 16.29,
+  "level": 16.62,
+  "donating": 17.76,
+  "add": 19.08,
+  "easy": 19.35,
+  "readers": 19.65,
+  "give": 20.34,
+  "only": 20.52,
+  "good": 21.19,
+  "condition": 21.42,
+  "then": 23.07,
+  "right": 23.31,
+  "book3": 23.61,
+  "find": 23.97,
+  "reader2": 24.42,
+  "done": 25.3,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Topic kept (books and reading levels not covered in records 12-50; related but different: school bag english-06, school costs hindi-04, school meals english-15, reading glasses english-20). Verified programme: Books For Africa - volunteers sort donated books for quality and content, then organise them by subject and reading level (BFA brochure); BFA accepts gently used children's books 15 years old or newer (donate page). Why level matters: ASER 2024 - 23.4% of Std III children in rural government schools can read a Std II level text. frame0 = winning thumbnail candidate (see QA.md); 0-3.35 hook (a box of donated books: will a child read them?), 3.35-9.6 evidence (ASER: most Class 3 children in rural government schools can't yet read a Class 2 story), 9.6-11.75 rule (a book must match the reader), 11.75-17.5 programme (BFA volunteers sort by subject and reading level), 17.5-22.8 payoff (add easy readers; only books in good condition), 22.8-26.9 result (the right book finds its reader), 26.9-30 CTA."
+}

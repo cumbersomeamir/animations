@@ -1,0 +1,58 @@
+{
+ "engine": "kokoro-onnx 0.6.1 / kokoro-v1.0.onnx",
+ "voice": "af_bella*0.7+am_puck*0.3",
+ "speed": 0.98,
+ "lang": "en-us",
+ "sentences": [
+  {
+   "i": 0,
+   "say": "A box of donated books. Will a child read them?",
+   "dur": 2.995,
+   "file": "audio/voice/s00.wav",
+   "sr": 24000
+  },
+  {
+   "i": 1,
+   "say": "In rural India's government schools, most Class 3 children can't yet read a Class 2 story.",
+   "tts": "In rural India's government schools, most Class three children can't yet read a Class two story.",
+   "dur": 5.615,
+   "file": "audio/voice/s01.wav",
+   "sr": 24000
+  },
+  {
+   "i": 2,
+   "say": "So a book must match the reader.",
+   "dur": 1.516,
+   "file": "audio/voice/s02.wav",
+   "sr": 24000
+  },
+  {
+   "i": 3,
+   "say": "At Books For Africa, volunteers sort donated books by subject and reading level.",
+   "dur": 5.004,
+   "file": "audio/voice/s03.wav",
+   "sr": 24000
+  },
+  {
+   "i": 4,
+   "say": "Donating books? Add easy readers, and give only books in good condition.",
+   "dur": 4.228,
+   "file": "audio/voice/s04.wav",
+   "sr": 24000
+  },
+  {
+   "i": 5,
+   "say": "Then the right book can find its reader.",
+   "dur": 1.774,
+   "file": "audio/voice/s05.wav",
+   "sr": 24000
+  },
+  {
+   "i": 6,
+   "say": "To donate essentials in Lucknow, download Help.",
+   "dur": 2.568,
+   "file": "audio/voice/s06.wav",
+   "sr": 24000
+  }
+ ]
+}

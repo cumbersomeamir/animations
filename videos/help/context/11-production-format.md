@@ -504,3 +504,14 @@ icon should be taken from play store or app store"
 - A translucent puppet in front of a dark doorway disappears; stand figures in front of a light wall and keep heads clear of roofs.
 - A two-line labelSwap plaque (y 645–795) collides with a card at y 860; place cards at y ≥ 905 in scenes that swap to two-line plaques.
 - A "body-water" drop meter that drains in the hook and refills on the answer gives a clear single-object tension at 160 px.
+
+## Update 2026-12-14 (batch 38) — english-38 lessons
+- Topic gate: donated books and reading levels (ASER 2024: 23.4% of Std III children in rural government schools read a Std II text; Books For
+  Africa sorts by subject and reading level) now covered by english-38 — replace future "book drive / library / textbook sorting" proposals or change
+  the donor question substantially.
+- A face behind a held prop disappears at 160 px: keep the prop's top edge below the chin (the child's eyes alone read as a dark blob).
+- Downward-slanted inner brows read as anger; for "struggling / worried" raise the inner ends of the brows.
+- Cream icons on the cream stage vanish; use a brown base colour that fades, with the highlight colour (yellow) for the counted subset.
+- Right-edge rule for the stage, not only captions: keep text chips, tags and badges left of x 900 (platform buttons); account for the 1.06 hook
+  zoom. Check the final stills with a line at x 900 before the full render.
+- If the script ends > 2.5 s before the CTA, add a short result line with its own scene rather than holding a static payoff.
