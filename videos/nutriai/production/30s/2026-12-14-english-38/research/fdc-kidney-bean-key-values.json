@@ -1,0 +1,167 @@
+{
+ "_source": "USDA FoodData Central SR Legacy JSON (FoodData_Central_sr_legacy_food_json_2021-10-28), extracted 2026-12-14",
+ "foods": [
+  {
+   "fdcId": 175195,
+   "ndbNumber": 16034,
+   "description": "Beans, kidney, red, mature seeds, canned, solids and liquids",
+   "per_100_g": {
+    "Sugars, total including NLEA": {
+     "amount": 1.85,
+     "unit": "g",
+     "dataPoints": 1
+    },
+    "Potassium, K": {
+     "amount": 260,
+     "unit": "mg",
+     "dataPoints": 45
+    },
+    "Energy": {
+     "amount": 81.0,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 78.0,
+     "unit": "g",
+     "dataPoints": 48
+    },
+    "Protein": {
+     "amount": 5.22,
+     "unit": "g",
+     "dataPoints": 48
+    },
+    "Sodium, Na": {
+     "amount": 256,
+     "unit": "mg",
+     "dataPoints": 5
+    },
+    "Fiber, total dietary": {
+     "amount": 4.3,
+     "unit": "g",
+     "dataPoints": 0
+    },
+    "Total lipid (fat)": {
+     "amount": 0.36,
+     "unit": "g",
+     "dataPoints": 47
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup",
+     "gramWeight": 256.0
+    },
+    {
+     "modifier": "tbsp",
+     "gramWeight": 16.0
+    },
+    {
+     "modifier": "can",
+     "gramWeight": 436.0
+    }
+   ]
+  },
+  {
+   "fdcId": 174285,
+   "ndbNumber": 16145,
+   "description": "Beans, kidney, red, mature seeds, canned, drained solids",
+   "per_100_g": {
+    "Total lipid (fat)": {
+     "amount": 1.05,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Energy": {
+     "amount": 124,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 68.1,
+     "unit": "g",
+     "dataPoints": 8
+    },
+    "Sugars, total including NLEA": {
+     "amount": 3.8,
+     "unit": "g",
+     "dataPoints": 2
+    },
+    "Potassium, K": {
+     "amount": 277,
+     "unit": "mg",
+     "dataPoints": 4
+    },
+    "Sodium, Na": {
+     "amount": 231,
+     "unit": "mg",
+     "dataPoints": 4
+    },
+    "Protein": {
+     "amount": 7.98,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Fiber, total dietary": {
+     "amount": 5.5,
+     "unit": "g",
+     "dataPoints": 3
+    }
+   },
+   "portions": [
+    {
+     "modifier": "can drained solids",
+     "gramWeight": 266.0
+    }
+   ]
+  },
+  {
+   "fdcId": 175243,
+   "ndbNumber": 16335,
+   "description": "Beans, kidney, red, mature seeds, canned, drained solids, rinsed in tap water",
+   "per_100_g": {
+    "Protein": {
+     "amount": 8.12,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Sodium, Na": {
+     "amount": 208,
+     "unit": "mg",
+     "dataPoints": 4
+    },
+    "Total lipid (fat)": {
+     "amount": 0.93,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Energy": {
+     "amount": 121,
+     "unit": "kcal",
+     "dataPoints": 0
+    },
+    "Water": {
+     "amount": 68.9,
+     "unit": "g",
+     "dataPoints": 4
+    },
+    "Potassium, K": {
+     "amount": 250,
+     "unit": "mg",
+     "dataPoints": 4
+    },
+    "Fiber, total dietary": {
+     "amount": 6.0,
+     "unit": "g",
+     "dataPoints": 0
+    }
+   },
+   "portions": [
+    {
+     "modifier": "cup cup rinsed solids",
+     "gramWeight": 158.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+small.en on the first 29.2 s of the final MP4 (excludes the music-only tail):
+cut292.mp4 Canned beans? Where's the salt hiding? A lot of it is in the liquid. USDA lists a whole can of kidney beans, liquid included, at about 1,100 milligrams of sodium. Drained, the beans hold about 600, nearly half pours away. Rinse them, and USDA's number dips a little more. And most of the protein stays in the beans. So drain and rinse, same beans, less salt. Track your nutrition with calmeter.
+small.en on the first 2.4 s (hook line alone):
+head24.wav Canned beans, where's the salt hiding?
+small.en, then base.en, on 23.9-25.7 s of the voice stem (ex_less) and of the final mix (ex_less_mix): 'same beans, less salt' (word times from 23.9 s):
+ex_less.wav Same beans, less salt.
+    [('Same', 0.0, 0.5), ('beans,', 0.5, 0.88), ('less', 1.1, 1.14), ('salt.', 1.14, 1.46)]
+ex_less_mix.wav Same beans, less salt.
+    [('Same', 0.0, 0.52), ('beans,', 0.52, 0.9), ('less', 1.1, 1.14), ('salt.', 1.14, 1.46)]
+ex_less.wav Same beans, less salt.
+    [('Same', 0.0, 0.48), ('beans,', 0.48, 0.74), ('less', 1.02, 1.1), ('salt.', 1.1, 1.4)]
+ex_less_mix.wav Same beans, less salt.
+    [('Same', 0.0, 0.46), ('beans,', 0.46, 0.72), ('less', 1.04, 1.1), ('salt.', 1.1, 1.4)]

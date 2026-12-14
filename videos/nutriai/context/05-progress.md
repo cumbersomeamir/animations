@@ -536,3 +536,49 @@ PAUSED (2026-11-02). Status: 30 s campaign source in progress (rig, props, phone
   - No human watch/listen.
 - Output: `production/30s/2026-12-13-english-37/nutriai-30s-english37-01.mp4` (sha256 8b3af86c…, 18467348 bytes) and `nutriai-30s-english37-thumbnail.png` (sha256 1edffde3…).
 - Unresolved: none blocking. Next step: none requested.
+
+## 45. Batch 38 (2026-12-14), english-38 canned red kidney beans, whole can vs drained vs rinsed; nearly half the sodium pours away with the liquid, "DRAIN / THE SALT?" (CalMeter; English)
+- Pre-check: CLAUDE.md and this file reread; batch 37 complete and pushed (`a4baf145`); no batch-38 folder.
+- Decision (topic): the requested whole oats vs cooked oatmeal by dry-equivalent portion repeats english-13 (dry vs cooked rice by the same original portion, "water changed the number"), the lentils and pasta requests replaced in batches 27 and 36, and english-37 (oats). Replaced by canned red kidney beans, whole can vs drained vs rinsed: no kidney-bean, pinto-bean or rinsing topic in the history (`git grep`). Overlaps disclosed: english-27 (sodium), english-33 (canned fish), english-10 / Hindi #04 (chickpeas), english-13 (water and portion), english-35/36 (boiled, drained foods).
+  - Details: `context/53-production-30s-english38-kidney-beans-sodium.md`.
+- Facts:
+  - USDA SR Legacy FDC 175195 / NDB 16034 (solids and liquids: sodium 256 mg, protein 5.22 g / 100 g; can 436 g), FDC 174285 / 16145 (drained: 231 mg, 7.98 g; can drained 266 g), FDC 175243 / 16335 (rinsed: 208 mg, 8.12 g). SR28 rows and FDC JSON saved; values match.
+  - Per can: 1116 mg with liquid vs 614 mg drained → 45 % leaves with the liquid ("nearly half"). Rinse 231 → 208 mg per 100 g (−10 %, within the rows' SE 28.3 / 26.5) → spoken "a little more", no percentage. Protein 22.76 → 21.23 g (93 %).
+  - AHA "How to Reduce Sodium" ("Drain and rinse canned beans and vegetables. This can help cut the sodium by up to 40%.") and FDA "Sodium in Your Diet" ("… This removes some of the sodium."): exact substrings, page hashes saved; cross-checks only.
+  - Taylor & Francis and CDC 403, MyPlate no connection (not used).
+  - Not claimed: rinse %, all brands (low-sodium 117 mg / 100 g), health effects, fibre, liquid useless, other beans, calories.
+- Thumbnail: two frame-zero candidates compared at 160 px and in a 3×3 feed of english-30..37.
+  - A won: a tipped can pouring brine through a yellow colander, salt cubes riding the stream, "DRAIN / THE SALT?", cobalt stage.
+  - B ("RINSE / IT OFF?", beans under a tap) measured almost the same (spread 0.263 vs 0.259; subject band 0.227 vs 0.228) but would lead with the small rinse effect.
+  - Feed check: "WHERE'S / THE SALT?" echoed english-32's cover and was changed to "DRAIN / THE SALT?"; colander instead of bowl.
+  - Frame 0 equals the thumbnail below the headline (rows 900–1920 diff 0.000).
+- Commands, from `production/30s/2026-12-14-english-38/source/`:
+  - `python audio/voice_kokoro.py <onnx> <voices.bin> script.json audio/voice-takes` (T9 = cached CTA take, byte-identical to english-37's)
+  - `python3 assemble.py`
+  - `python audio/mix.py`
+  - `node render.mjs` (≈ 38 s)
+  - `./master.sh`
+  - `PY=<venv python> ASR=<asr_takes.py> ./qa_run.sh` (set both as shell variables)
+  - `python3 qa_sync.py > ../qa/sync.txt`
+  - `python qa_stem.py "Nearly half=14.5" "Track your nutrition=26.0"`
+  - `python qa_audio.py > ../qa/audio-balance.txt`
+  - `node render.mjs --thumb [--candB]`, then `python3 qa_bounds.py textlog-thumb.json`
+  - `python qa_thumbs.py` (feed check and decision appended to measures.txt)
+- Fixes:
+  - Cover: bean faces enlarged, stream widened with 3 cubes; headline changed after the feed check.
+  - Scenes enlarged; "PER 100 g" moved off the tap.
+  - Bounds: 285 runs out on the first render (legend, scale readout, bar names and values) → scale at y 1270, bars at x 620/800, names at y 1408, legend capped → 0 out. After the hook push-in, "IN THE LIQUID!" moved to y 705.
+  - Sync: "Nearly half" and "less salt." were early (take timestamps wrong); retimed to frames 445 and 748 from the voice stem and excerpt ASR.
+  - Dense review: hook push-in; USDA can hop, bean pop and splash; drain bowl fills from empty; rinse number counts down; payoff bowl enlarged.
+- Verification:
+  - Streams and decode: 900 frames / 30.000 s / H.264 High yuv420p / AAC LC 48 kHz stereo; full decode clean.
+  - Loudness: −15.1 LUFS, −1.4 dBFS true peak (0.1 dB above the −1.5 target), LRA 2.8.
+  - Black/freeze: 0 black; 0 freeze (default and strict).
+  - Bounds: captions 0 of 1 028 runs outside x 100–900 / y 280–460; labels 0 of 1 574 and CTA 0 of 130 outside x 100–940 / y 480–1450; thumbnail candidates 0 out.
+  - Sync: 29/29 caption lines within ±0.25 s (28 base.en + "Track your nutrition" by voice stem, −0.04 s).
+  - ASR: small.en verbatim on the full file including "CalMeter", no tail hallucination; base.en verbatim apart from "calmetre"; the 29.2 s cut, the hook excerpt and the "same beans, less salt" excerpt verbatim; takes verbatim on both models.
+  - Audio balance: voice-to-background median 20.6 dB; 0 tight windows; spoken numbers median 16.7–27.2 dB (min 12.9 dB); no clipping.
+  - Visual: every 6th frame reviewed (5 sheets) on the pre-refinement encode; changed frames re-checked as stills; contact sheet and transition strip on the final encode.
+  - No human watch/listen.
+- Output: `production/30s/2026-12-14-english-38/nutriai-30s-english38-01.mp4` (sha256 fe93ab81…, 17785141 bytes) and `nutriai-30s-english38-thumbnail.png` (sha256 30cadc68…).
+- Unresolved: none blocking. Next step: none requested.

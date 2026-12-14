@@ -1,0 +1,22 @@
+Canned red kidney beans: whole can vs drained vs rinsed, sodium and protein (calculations for english-38, 2026-12-14)
+
+USDA SR Legacy / SR28 (research/sr28-kidney-bean-rows.txt, research/fdc-kidney-bean-key-values.json), per 100 g:
+  NDB 16034 / FDC 175195 canned, solids and liquids: sodium 256 mg (n 5, SE 27.1, range 202-339), protein 5.22 g (n 48), water 77.96 g; 1 can = 436 g (n 4)
+  NDB 16145 / FDC 174285 canned, drained solids: sodium 231 mg (n 4, SE 28.3, range 179-298), protein 7.98 g (n 4), water 68.11 g; 1 can drained solids = 266 g (n 4)
+  NDB 16335 / FDC 175243 canned, drained solids, rinsed in tap water: sodium 208 mg (n 4, SE 26.5, range 164-274), protein 8.12 g (n 4); 1 cup rinsed solids = 158 g
+  (no can weight is listed for rinsed solids)
+
+Whole can, liquid included: 436 g x 256 mg/100 g = 1116.2 mg sodium -> spoken 'about eleven hundred milligrams' (scale chip '≈ 1,100 mg'; 11 salt cubes, 1 cube ≈ 100 mg)
+Drained beans from one can: 266 g x 231 mg/100 g = 614.5 mg -> spoken 'about six hundred' (chip '≈ 600 mg'; 6 cubes stay)
+Liquid poured off: 170 g carrying 501.7 mg = 44.9% of the can's sodium -> spoken 'Nearly half pours away' (5 cubes leave)
+  implied sodium in the liquid: 295 mg per 100 g of liquid (not claimed)
+Rinsed vs drained, per 100 g of beans: 231 -> 208 mg = -10.0% -> spoken 'USDA's number dips a little more' (screen: 'PER 100 g  231 → 208 mg')
+  the 23 mg gap is smaller than either row's standard error (28.3 / 26.5 mg), so the narration says 'a little' and quotes no rinse percentage
+Protein: whole can 436 g x 5.22% = 22.76 g; drained beans 266 g x 7.98% = 21.23 g = 93% kept -> spoken 'most of the protein stays in the beans' (bars 22.8 g → 21.2 g)
+  per 100 g of beans: drained 7.98 g, rinsed 8.12 g (rinsing does not lower it in USDA's rows)
+
+Cross-check (research/sodium-rinse-excerpts-2026-12-14.txt): AHA says draining and rinsing canned beans 'can help cut the sodium by up to 40%'; FDA says rinsing 'removes some of the sodium'.
+USDA's split (45% of the whole can's sodium leaves with the liquid) uses a different baseline (whole can incl. liquid, separate samples per row), so it is reported beside AHA's figure, not as confirmation of it.
+
+Not claimed: an exact rinse percentage; that every can or brand has these values (low-sodium cans exist: NDB 16337 solids and liquid lists 117 mg/100 g); any health effect;
+fibre changes (the fibre values for 16034 and 16335 are calculated, n 0); that the liquid is useless (it is used in some recipes); other beans (pinto rows 16044/16146/16345 show the same pattern: 268 / 239 / 212 mg per 100 g, not used on screen).

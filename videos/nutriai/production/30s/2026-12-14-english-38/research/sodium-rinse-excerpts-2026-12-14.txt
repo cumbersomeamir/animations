@@ -1,0 +1,18 @@
+# Verbatim excerpts, fetched 2026-12-14 (page text after stripping HTML and collapsing whitespace; each sentence checked as an exact substring of the page text).
+
+## American Heart Association, "How to Reduce Sodium". https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sodium/how-to-reduce-sodium
+Page sha256 (as fetched): fc312d8b80ad08fc436ea6cb31fc723799176d4044d29c67b9da371d7c906ed5
+- "Drain and rinse canned beans and vegetables." [FOUND]
+- "This can help cut the sodium by up to 40%." [FOUND]
+- "Last Reviewed: Jan 5, 2024" [FOUND]
+
+## U.S. Food and Drug Administration, "Sodium in Your Diet". https://www.fda.gov/food/nutrition-education-resources-materials/sodium-your-diet
+Page sha256 (as fetched): 8f5dd29a8210e3c30dfbff1329219076f03a053ad035c3b7f6a4de536eec50cc
+- "Rinse sodium-containing canned foods, such as beans, tuna, and vegetables before eating." [FOUND]
+- "This removes some of the sodium." [FOUND]
+- "Content current as of:" [FOUND]
+  (date shown on the page: 03/05/2024)
+
+Use: the drain-and-rinse tip in the video is general advice that both pages give. The AHA 'up to 40%' figure is per serving for draining plus rinsing and is not quoted in the narration;
+the video's own numbers come only from USDA SR Legacy (research/sr28-kidney-bean-rows.txt). USDA's whole-can vs drained-can split (about 45% of the can's sodium in the liquid) is a separate
+calculation with a different baseline, so the two figures are cross-checks, not the same measurement.

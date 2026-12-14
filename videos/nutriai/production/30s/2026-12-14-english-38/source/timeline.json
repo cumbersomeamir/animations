@@ -1,0 +1,440 @@
+{
+ "_doc": "CalMeter english-38 (batch 38, 2026-12-14): canned red kidney beans, whole can vs drained vs rinsed (USDA SR Legacy): sodium in the liquid, protein kept. Frames at 30 fps.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 2.6
+  },
+  {
+   "id": "T2",
+   "at": 4.5
+  },
+  {
+   "id": "T3",
+   "at": 12.2
+  },
+  {
+   "id": "T4",
+   "at": 16.9
+  },
+  {
+   "id": "T5",
+   "at": 20.2
+  },
+  {
+   "id": "T6",
+   "at": 22.9
+  },
+  {
+   "id": "T9",
+   "at": 27.3
+  }
+ ],
+ "captions": [
+  {
+   "in": 2,
+   "out": 26,
+   "lines": [
+    [
+     "Canned beans:",
+     4
+    ]
+   ]
+  },
+  {
+   "in": 29,
+   "out": 72,
+   "lines": [
+    [
+     "Where's the salt",
+     32
+    ],
+    [
+     "hiding?",
+     48
+    ]
+   ]
+  },
+  {
+   "in": 76,
+   "out": 124,
+   "lines": [
+    [
+     "A lot of it is",
+     78
+    ],
+    [
+     "in the liquid.",
+     98
+    ]
+   ]
+  },
+  {
+   "in": 132,
+   "out": 184,
+   "lines": [
+    [
+     "USDA lists",
+     135
+    ],
+    [
+     "a whole can",
+     165
+    ]
+   ]
+  },
+  {
+   "in": 186,
+   "out": 258,
+   "lines": [
+    [
+     "of kidney beans,",
+     187
+    ],
+    [
+     "liquid included,",
+     228
+    ]
+   ]
+  },
+  {
+   "in": 263,
+   "out": 314,
+   "lines": [
+    [
+     "at about 1,100",
+     266
+    ],
+    [
+     "milligrams",
+     300
+    ]
+   ]
+  },
+  {
+   "in": 316,
+   "out": 352,
+   "lines": [
+    [
+     "of sodium.",
+     318
+    ]
+   ]
+  },
+  {
+   "in": 364,
+   "out": 398,
+   "lines": [
+    [
+     "Drained,",
+     366
+    ],
+    [
+     "the beans hold",
+     372
+    ]
+   ]
+  },
+  {
+   "in": 399,
+   "out": 434,
+   "lines": [
+    [
+     "about 600.",
+     401
+    ]
+   ]
+  },
+  {
+   "in": 443,
+   "out": 492,
+   "lines": [
+    [
+     "Nearly half",
+     445
+    ],
+    [
+     "pours away.",
+     458
+    ]
+   ]
+  },
+  {
+   "in": 505,
+   "out": 556,
+   "lines": [
+    [
+     "Rinse them,",
+     507
+    ],
+    [
+     "and USDA's number",
+     530
+    ]
+   ]
+  },
+  {
+   "in": 558,
+   "out": 596,
+   "lines": [
+    [
+     "dips a little more.",
+     560
+    ]
+   ]
+  },
+  {
+   "in": 604,
+   "out": 627,
+   "lines": [
+    [
+     "And most of",
+     606
+    ],
+    [
+     "the protein",
+     620
+    ]
+   ]
+  },
+  {
+   "in": 628,
+   "out": 672,
+   "lines": [
+    [
+     "stays in the beans.",
+     629
+    ]
+   ]
+  },
+  {
+   "in": 685,
+   "out": 719,
+   "lines": [
+    [
+     "So drain",
+     687
+    ],
+    [
+     "and rinse:",
+     697
+    ]
+   ]
+  },
+  {
+   "in": 720,
+   "out": 776,
+   "lines": [
+    [
+     "same beans,",
+     722
+    ],
+    [
+     "less salt.",
+     748
+    ]
+   ]
+  },
+  {
+   "in": 817,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     819
+    ],
+    [
+     "with CalMeter.",
+     837
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "saltR": 44,
+  "hw0": 60,
+  "lot": 80,
+  "liq": 106,
+  "whipAB": 124,
+  "canLand": 131,
+  "usda": 135,
+  "whole": 170,
+  "liqL": 228,
+  "cubes": 234,
+  "k1100": 277,
+  "sodL": 322,
+  "whipBC": 354,
+  "drain": 366,
+  "beansIn": 374,
+  "split": 384,
+  "k600": 409,
+  "half": 446,
+  "away": 458,
+  "bowlOut": 466,
+  "whipCD": 494,
+  "tapIn": 496,
+  "rinse": 507,
+  "per100": 533,
+  "dips": 558,
+  "tapOff": 592,
+  "tapOut": 598,
+  "prot": 618,
+  "bars": 612,
+  "stays": 630,
+  "whipDE": 674,
+  "dr": 690,
+  "same": 722,
+  "less": 748,
+  "cta": 788,
+  "hi5": 852,
+  "ctaWord": 846,
+  "sPour0": 0,
+  "sLiq": 114,
+  "sW1": 123,
+  "sThudCan": 131,
+  "sClack": 254,
+  "sChimeK": 336,
+  "sW2": 352,
+  "sPour1": 362,
+  "sPatter": 376,
+  "sDing": 424,
+  "sPour2": 478,
+  "sW3": 492,
+  "sWater": 504,
+  "sTick": 588,
+  "sCreak": 593,
+  "sBoing": 660,
+  "sW4": 672,
+  "sChime2": 711,
+  "sBoing2": 768,
+  "sCta": 786,
+  "sBoing5": 862,
+  "kid": 194
+ },
+ "sfx": [
+  {
+   "ev": "sPour0",
+   "type": "pour",
+   "gain": -41,
+   "dur": 2.0
+  },
+  {
+   "ev": "sLiq",
+   "type": "chime",
+   "gain": -37
+  },
+  {
+   "ev": "sW1",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.35
+  },
+  {
+   "ev": "sThudCan",
+   "type": "thud",
+   "gain": -36
+  },
+  {
+   "ev": "sClack",
+   "type": "clack",
+   "gain": -38,
+   "dur": 0.45
+  },
+  {
+   "ev": "sChimeK",
+   "type": "chime",
+   "gain": -36
+  },
+  {
+   "ev": "sW2",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.35
+  },
+  {
+   "ev": "sPour1",
+   "type": "pour",
+   "gain": -40,
+   "dur": 1.0
+  },
+  {
+   "ev": "sPatter",
+   "type": "patter",
+   "gain": -39,
+   "dur": 0.35
+  },
+  {
+   "ev": "sDing",
+   "type": "chime",
+   "gain": -37
+  },
+  {
+   "ev": "sPour2",
+   "type": "pour",
+   "gain": -41,
+   "dur": 0.6
+  },
+  {
+   "ev": "sW3",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.35
+  },
+  {
+   "ev": "sWater",
+   "type": "hiss",
+   "gain": -42,
+   "dur": 2.8
+  },
+  {
+   "ev": "sTick",
+   "type": "tick",
+   "gain": -37
+  },
+  {
+   "ev": "sCreak",
+   "type": "creak",
+   "gain": -40,
+   "dur": 0.3
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -38
+  },
+  {
+   "ev": "sW4",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.35
+  },
+  {
+   "ev": "sChime2",
+   "type": "chime",
+   "gain": -37
+  },
+  {
+   "ev": "sBoing2",
+   "type": "boing",
+   "gain": -36
+  },
+  {
+   "ev": "sCta",
+   "type": "swish",
+   "gain": -32,
+   "dur": 0.6
+  },
+  {
+   "ev": "sBoing5",
+   "type": "boing",
+   "gain": -34
+  }
+ ],
+ "_sfx_note": "foley sits at least a few dB under speech; no foley on the spoken numbers; whooshes end before the next line starts"
+}

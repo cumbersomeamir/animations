@@ -1,0 +1,8 @@
+Spoken numbers: voice-to-background ratio in 50 ms windows on the pre-master stems (build/voice.wav, build/mix.wav - voice).
+Word spans = base.en take word timestamps + timeline voice offsets ("nearly" from the voice-stem onset, 14.83 s). Windows with voice above -40 dBFS.
+"1,100" (about eleven hundred)    9.24-10.02s  median  27.2 dB; weakest  17.7 dB at 9.79 s (voice -30.9, background -48.6 dBFS); min over windows with voice > -32 dBFS:  17.7 dB
+"milligrams of sodium"           10.02-11.12s  median  20.7 dB; weakest   2.1 dB at 10.37 s (voice -40.0, background -42.1 dBFS); min over windows with voice > -32 dBFS:  13.0 dB
+"600" (about six hundred)        13.64-14.00s  median  16.7 dB; weakest   9.3 dB at 13.94 s (voice -32.5, background -41.9 dBFS); min over windows with voice > -32 dBFS:  12.9 dB
+"nearly half"                    14.83-15.26s  median  27.2 dB; weakest  19.0 dB at 15.13 s (voice -26.8, background -45.9 dBFS); min over windows with voice > -32 dBFS:  19.0 dB
+"a little more"                  18.92-19.48s  median  19.4 dB; weakest  14.7 dB at 19.42 s (voice -30.3, background -45.0 dBFS); min over windows with voice > -32 dBFS:  14.7 dB
+No foley event is placed on a spoken number (timeline.json sfx); the nearest are the chime at 11.20 s (after "sodium") and the chime at 14.13 s (after "six hundred").
