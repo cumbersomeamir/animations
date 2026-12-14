@@ -4,6 +4,67 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-14 (english-38, batch 38): "No cover, no phone?": a forced add-on is a restrictive trade practice
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at b5438f2
+  - **no batch-38 folder or file locally or remotely**; no render active
+- **Topic:**
+  - **Repeat:** the proposed "no-refunds sign for defective goods" question repeats **episode 04** (4 Nov, Hindi: a
+    shop's "no refund" bill, CPA 2019 s.2(47)(viii), 30 days) and **episode 01** (2 Nov: the online version).
+  - **Replacement:** a substantially different subject in the same genre (unfair conditions at the shop counter):
+    - a **forced add-on / tie-in** (a phone sold only with the shop's ₹999 cover)
+    - CPA 2019 **s.2(41)(ii)** (restrictive trade practice) + **s.39(1)(g)** (order to discontinue)
+    - payoff: ask for the item alone; if refused, the National Consumer Helpline **1915**
+  - Record: `context/episodes/2026-12-14-english38-forced-add-on-tie-in.md`.
+- CHECKPOINT (before the full render is verified): sources, narration, audio lines, timeline, scene, notes and the
+  winning thumbnail.
+
+### Verified facts (details: `production/30s/2026-12-14-english-38/notes/LEGAL-SOURCES.md`)
+- **CPA 2019** (DoCA official PDF, sha256 0ae7f82a…0756, identical to episodes 04/16/35):
+  - s.2(41): a restrictive trade practice "shall include … (ii) any trade practice which requires a consumer to buy …
+    any goods … as condition precedent for buying … other goods"
+  - s.2(6)(i): a complaint may allege a restrictive trade practice; s.2(9)(v): the right to seek redressal against it
+  - s.35(1): who may file with a District Commission; s.39(1)(g): order "to discontinue the … restrictive trade
+    practice and not to repeat them"
+  - in force since 20/24 July 2020 (episode 35's notes); no amending Act found on 2026-12-14
+- **NCH contact page** (sha256 a0738e0c…4a06): toll free 1915 (8 AM–8 PM), 1800-11-4000, SMS/WhatsApp 8800001915.
+- **Interpretation (labelled):** "an optional combo is fine" = a combo you may decline is not a condition precedent.
+
+### Creative decisions
+- **Hook:** "No cover, no phone?" (replaced "No phone without the cover?" so the two-line headline fits x 100–900 large).
+- **One concrete example** carries every beat: the blue phone, the orange ₹999 cover, the chain and the padlock.
+- **Thumbnail A/B at 160 px** (vs episodes 35–37): A = phone and cover chained with a padlock and a ₹999 tag (winner);
+  B = the cover slammed in front of the phone with a ₹999 tag and a hand reaching. Contrast nearly equal (RMS 0.32 vs
+  0.33; headline 0.89 each); A wins on message (it shows the tie-in itself). Exported PNG == A render.
+- **Beats:** frame zero → rewind → awning / phone / hand → cover slams, chains, padlock + ₹999 tag → CONSUMER
+  PROTECTION ACT / RESTRICTIVE TRADE PRACTICE → clause 2(41)(ii) pictogram + SECTION 2(41) → optional ✓ vs forced ✕
+  + FORCED COMBO → commission building, gavel, ORDER TO STOP, chain bursts → phone alone ✓, "NO" → 1915 → CTA.
+- **Sound:** original pad (chords on v2c, only, v3, v4, v5, v6, v7, v9) + synthesized SFX; mix gain 6.0 dB.
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-14-english-38/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand38 candA.png; VARIANT=B node render.cjs thumb $S/cand38 candB.png
+python3 -I $S/thumbcmp.py $S/cand38/grid.png $S/cand38/candA.png $S/cand38/candB.png <ep37 ep36 ep35 thumbs>
+node render.cjs thumb .. courtlens-30s-english38-01-thumbnail.png      # = A (default); cmp == candA.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build38 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english38-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english38-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english38-01.mp4 ../courtlens-30s-english38-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Unresolved (pending the render)
+- Listening will be ASR-only.
+- **Scope:** optional bundles, one-product-vs-two, who may complain and the Competition Act tie-in provisions are in
+  the notes only.
+
+### Next
+- Full render, QA, delivery commit and push.
+
 ## Round 2026-12-13 (english-37, batch 37): "Can't find the cancel button?": subscription trap + the 24-hour autopay alert
 
 ### Status
