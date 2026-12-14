@@ -138,7 +138,7 @@ function frame(t) {
   // ------------------------------------------------------------------ HUD: frame-0 headline, then one big brief label at a time
   { const o = THUMB ? 1 : 1 - ramp(t, ...T.headline, E.in); $("thumb").style.display = o > 0.01 ? "block" : "none"; $("thumb").style.opacity = String(o); }
   const lab = (id, w, y = 630) => hudAt($(id), [500, y], THUMB ? 0 : win(t, ...w, 0.18, 0.15), 0.85 + 0.15 * Math.min(1, pop(t, w[0], 0.3)));
-  lab("l18", T.lab18, 1350); lab("lRec", T.labRec); lab("lNew", T.labNew); lab("lAnyway", T.labAnyway); lab("lNumber", T.labNumber, 1440); lab("lCheer", T.labCheer, 1440); lab("lReward", T.labReward, 1440);
+  lab("l18", T.lab18, 1350); lab("lRec", T.labRec); lab("lNew", T.labNew); lab("lAnyway", T.labAnyway); lab("lNumber", T.labNumber, 1426); lab("lCheer", T.labCheer, 1426); lab("lReward", T.labReward, 1426);
   const wd = THUMB ? 0 : ramp(t, T.lockup - 0.35, T.lockup + 0.15); $("lockup").style.opacity = String(wd); $("lockup").style.transform = `translate(-50%, ${(1 - E.out(wd)) * 20}px)`;
   const tgl = THUMB ? 0 : ramp(t, T.lockup + 0.1, T.lockup + 0.5); $("tagline").style.opacity = String(tgl); $("tagline").style.transform = `translate(-50%, ${(1 - E.out(tgl)) * 14}px)`;
   captions(t);

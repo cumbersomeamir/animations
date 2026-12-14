@@ -343,7 +343,7 @@
   DOM bounds rule (y ≥ 560) in mind, since a label at y 630 with a tall font can still top out above it.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
 
-- 2026-12-14 English-38 IN PROGRESS (`production/30s/2026-12-14-english-38/`; record context/54). Facts: the brief's topic "How the Old
+- 2026-12-14 English-38 DELIVERED (`production/30s/2026-12-14-english-38/`; record context/54). Facts: the brief's topic "How the Old
   Spice response campaign used personalized video replies" repeats #29 English-27 (context/43: writers picked comments, the ad's star
   read the answers on camera, 186 replies in 2½ days) → replaced, per the brief, by a same-genre case not covered before (no Wendy's,
   nugget or retweet record in any file): Wendy's "18 million" (Twitter, April–May 2017). Sources (scratchpad `e38/dl-*`, quoted in
@@ -355,7 +355,21 @@
   re-check 2026-12-14: appweb-dl-1214 = 1213, logo sha256 816c1761 identical. Narration (9 lines, 76 words, ends 29.27 s); new
   override "retweets" `ɹˌiːtwˈiːts`; WORD_FIX pins for L2, L4, L8, L9.
   Decisions: camera grammar "the goal meter"; the teen is a generic pawn, never named (the hashtag contains his name, so it is not on
-  screen or in the narration); the pass margin drawn as 0.09M so it is visible (noted in the record and post caption). Frame 0 = A
-  (whole meter, fill at the crowned record line far below the 18M flag) over B (close on a big mint drum that reads "full") at 160 px.
-  Status: render 1 running (`build/render1.log`); then mux, thumbnail export, QA (qa.sh, caption coverage, DOM, ASR, NaN, PSNR, frame
-  review, earlier-MP4 check), QA.md, record §9–10, commit and push.
+  screen or in the narration); the pass margin drawn as 0.09M so it is visible (noted in the record and post caption); the flag folds
+  whenever the camera leaves it and pops with the story (`flagVis`). Frame 0 = A (whole meter, fill at the crowned record line far
+  below the 18M flag) over B (close on a big mint drum that reads "full") at 160 px (`qa/thumbnail-phone-grid.png`).
+  Render 3 is the delivered file `werbens-30s-english38-01.mp4`, sha256 6beeb0a2, 10,265,180 bytes (render 1 superseded after the
+  frame review: the flag crossed the caption pill on every camera move past it and sank through the CTA move, 18 MILLION faded in
+  over the leaving bubbles; render 2 superseded after the DOM check: CHEER / REWARD reached y 1508 → payoff labels at y 1426).
+  30.000000 s, 900 frames, H.264 High 1080×1920 yuv420p, AAC 48 kHz stereo; 0 decode errors; −15.0 LUFS / −1.9 dBFS / LRA 2.2; 0
+  NaN/Inf in mix and stems; DOM every frame 0 issues; caption coverage complete (13 groups); ASR full-mix pass hears every word (the
+  app name "Warbins", known). Render 3 vs 2 differs only in frames 702–792; audio stream byte-identical. Thumbnail byte-identical to
+  candidate A; frame 0 PSNR 41.6 dB above the logo row. Frame review: transition, contact and dense cut sheets (`qa/cuts*.png`). All
+  40 earlier MP4s match their committed blobs. Not done: human listening, real-time viewing, phone playback.
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `CAND=A|B node src/render.mjs --thumb --stills 0 --out build/thumb`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_caption_cover.mjs`, `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english38-01.mp4` (see build.sh).
+  Lessons: a tall prop that sits high in the frame crosses the caption band on every crane past it — fold it away when the camera
+  leaves and pop it once the camera has arrived; time labels to start after objects leaving the frame have cleared the label's
+  position; a big label's pop overshoot adds ~70 px below its centre, so keep big labels' centres at y ≤ 1426.
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
