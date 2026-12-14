@@ -748,10 +748,54 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   the start star, half dial 2 quarters pointing at the parade, payoff card half/whole — checked on contact sheet + 65
   frames + stills. Machine-only listening; frame-based viewing; no OCR.
 
+## 2026-12-14 batch english-38 — "Level the Feast!" (delivered)
+Brief (verbatim), checks, topic decision, cover comparison, history table, script, sources:
+36-episode-level-the-feast.md.
+- Checks: batch 37 complete on the remote (6463a61 = local HEAD = origin after a fetch); no 2026-12-14-english-38 path
+  on the remote. Delivery history verified on the branch: 26 tracked episode MP4s (feedback-01, english13-01 …
+  english37-01) + the unrelated first test output/tableverse-30s.mp4.
+- Topic decision: proposal "three hedgehogs load five berries each … grouping solves the problem" (3 × 5 = 15 equal
+  groups) = feedback-01's equal-groups model; 3 × 5 = 15 was batch 23's and batch 32's fact; the equal-groups proposal
+  was replaced in batches 17, 22, 24, 25, 27, 31, 35, 37; other grouping ideas taken too (bundling in tens 17, making
+  ten 30, sharing 32, pairs 18) → new verified same-genre topic: the meaning of the equals sign — "=" means "the same on
+  both sides"; 5 + 3 = 4 + 4 (England NC Y1 statutory "read, write and interpret mathematical statements involving
+  addition (+), subtraction (–) and equals (=) signs"; Y5 statutory "… understanding the meaning of the equals sign",
+  non-statutory "equals sign to indicate equivalence … 13 + 24 = 12 + 25"; CCSS 1.OA.D.7; CCSS Table 1 note "always does
+  mean is the same number as"). Never taught before (searched equal sign, equals sign, balance, seesaw, number bond,
+  hedgehog, berr: no hits). Three hedgehogs, berries in visible groups and the lantern feast stay on screen.
+- Cover: A (the table tipped hard down on the left, a steep deep-violet diagonal, worried hedgehogs, "IT'S /
+  TIPPING!") vs B (Sprout hanging from the high end, "HANG ON, / SPROUT!") on a 160 px grid with english-34…37 +
+  measured on the final code (subject 8.4 % vs 7.9 %; ΔE76 26.4 vs 19.0; luma Δ 44 vs 28) → A only. The first
+  measurement (cream cloth: ΔE76 9.6 / 11.8) led to the deep-violet cloth and a tighter cover framing.
+- Creative: new cut-paper hedgehogs (Bramble, Hazel, Sprout), berries, trays, lanterns, mice (src/hedgehog.mjs); the
+  dusk clearing page, oak branch, berry bush and the hanging feast table that tilts like a balance (src/scene.mjs:
+  target tilt 4° per berry of difference through a precomputed damped swing; Sprout hanging = a bigger load). Gags:
+  the tipping table, Sprout hanging on and riding it over (slide whistle), "Sprout, you're not a berry!", the counts
+  glowing on the trays, the wah-wah, Sprout rolling into the berry bush and back with berries on his spines, four
+  flicks stepping the table level, the lanterns lighting, 5 + 3 = 4 + 4 with a big "=", confetti. D-major score at
+  100 bpm (B-minor worried figure, a figure that climbs one step per berry, a palindrome under the "="). The small
+  hedgehog was renamed Pip → Sprout (ASR heard "Pipped"/"Pips"; Pip was also batch 27's character).
+- Fixes during the batch: Sprout's paws now stretch to the plank when hanging; one sitting position after his fall;
+  Bramble and Hazel no longer nose to nose; cream cloth → deep violet (cover ΔE76 9.6 → 26.4); cover framing tightened
+  and the starting tilt steepened (−22°); the flick shot widened so both trays and tags stay in frame; docs corrected
+  after measuring the swing (the hook table bobs −22° → −13° → −16° rather than swinging further down).
+- Commands: see production/30s/2026-12-14-english-38/README.md (run_qa.sh, cut_check.py with cuts
+  54,144,252,360,414,504,594,684,810 and beat 18, asr_windows.py, stems_check.py). Render ≈ 74 s (4 workers).
+- Paths: production/30s/2026-12-14-english-38/ — tableverse-30s-english38-01.mp4 (sha256 27612c666eea21eb7598060c6a6a506d232bd994acd56e1b43eff2db17864097, 24 942 632 bytes) +
+  tableverse-30s-english38-01-thumbnail.png (= frame 0, candidate A; sha256 aa2a1c0b…6a37); src/, audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p (BT.709 tags), AAC 48 kHz stereo 192 kb/s, full decode of the
+  final file 0 errors, −16.7 LUFS, −2.2 dBTP, LRA 3.1 LU; stems VO −16.8 / SFX −27.8 / music −27.4 LUFS, VO 14.9–24.0 dB
+  above the music in every clip; all 15 clips + whole-file ASR + VO-stem ASR match the script word for word; VO-stem
+  onsets +0.013…+0.034 s after plan; no clip overlaps; VO stem silent in every gap; captions x 119–881 / y 294–450;
+  8 hard cuts on the 18-frame grid (12.3–157.4×), f54 a continuous pull-back (0.7×); thumbnail = decoded frame 0 (PSNR
+  35.6 dB); tilt −16° for 8 vs 4, steps to level per berry, within ±0.6° from f620 before "5 + 3" (f632) — checked on
+  contact sheet + 60 frames + stills + the tilt model. Machine-only listening; frame-based viewing; no OCR.
+
 ## Unresolved / next
-- Await user review of english20-01 … english37-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–37 each repeated covered maths; replacements are documented in context/18–35. Any next brief must also differ
-  from batch 37's quarter/half/whole-turn subject (duck boat facing the wrong way, four otters, drums as BOOM turns,
+- Await user review of english20-01 … english38-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–38 each repeated covered maths; replacements are documented in context/18–36. Any next brief must also differ
+  from batch 38's equals-sign / balance subject (three hedgehogs, berries, a hanging feast table as a balance, lantern
+  feast at dusk, 8 vs 4 not the same, 5 + 3 = 4 + 4), batch 37's quarter/half/whole-turn subject (duck boat facing the wrong way, four otters, drums as BOOM turns,
   river parade, turn dial, 2 quarters = half, 4 = whole), batch 36's line-symmetry fold subject (lost moth, five fireflies, paper lanterns, moon festival, mirror twins,
   5 pairs = 10), batch 35's coin-value subject (three tiny dragons, glowstone vending machine, parade float, 4 × 2 / 4 × 5 /
   4 × 10), batch 34's jumps-vs-posts number line (fox, lantern bridge, night), batch 33's repeating-pattern /
@@ -761,7 +805,7 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   equation text before the payoff.
 - "Uh-oh" transcribes as "Oh" in the english-34 full mix (clean in stems); if a human listen finds it unclear, re-time
   or re-voice v06 and remux (picture unaffected).
-- Start the next episode from english-37's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
+- Start the next episode from english-38's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
   a shot whose z crosses 1.06 must keep fx at 540, or the page clamp snaps the camera. Run QA cut_check with the actual
   SHOTS list; every hard cut must be a multiple of the beat. bookArt is only 1920 tall: keep fy + 960/z ≤ 1920.
 - The whole-file ASR can hallucinate words over long music-only gaps (english-36: "Five, four." at 25 s); confirm with

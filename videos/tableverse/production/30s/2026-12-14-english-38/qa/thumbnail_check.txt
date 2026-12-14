@@ -1,0 +1,5 @@
+thumbnail: tableverse-30s-english38-01-thumbnail.png = node src/render.mjs --thumb (= drawFrame(0), cover candidate A, the default)
+sha256 aa2a1c0b94fdb85414f73daba8d77b837f44628661a5f7af4f12caf2a50c6a37, 2493705 bytes, 1080,1920
+identical bytes to the candidate-A frame-0 still (cmp)
+vs decoded frame 0 of the MP4 (rgb24): PSNR average:35.550180 dB (difference = H.264 + 4:2:0 chroma only)
+cover comparison (final code, HIDE_SUBJECT measurement): A subject 8.4 %, luma delta 44/255, dE76 26.4; B subject 7.9 %, luma delta 28/255, dE76 19.0 -> A (first measurement with the cream tablecloth: A dE76 9.6, B 11.8 -> cloth recoloured deep violet before the choice)

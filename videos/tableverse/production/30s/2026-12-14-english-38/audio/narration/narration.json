@@ -1,0 +1,83 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "Oh no! The feast table is tipping!",
+      "seconds": 1.871,
+      "frames": 56.1
+    },
+    "v02": {
+      "text": "Three hedgehogs brought berries for the lantern feast.",
+      "seconds": 2.496,
+      "frames": 74.9
+    },
+    "v03": {
+      "text": "Sprout, you're not a berry!",
+      "seconds": 1.16,
+      "frames": 34.8
+    },
+    "v04": {
+      "text": "Count each side!",
+      "seconds": 0.853,
+      "frames": 25.6
+    },
+    "c5": {
+      "text": "Five!",
+      "seconds": 0.5,
+      "frames": 15.0
+    },
+    "c6": {
+      "text": "Six!",
+      "seconds": 0.524,
+      "frames": 15.7
+    },
+    "c7": {
+      "text": "Seven!",
+      "seconds": 0.534,
+      "frames": 16.0
+    },
+    "c8": {
+      "text": "Eight!",
+      "seconds": 0.47,
+      "frames": 14.1
+    },
+    "c4": {
+      "text": "Four!",
+      "seconds": 0.493,
+      "frames": 14.8
+    },
+    "v05": {
+      "text": "Eight and four are not the same!",
+      "seconds": 1.42,
+      "frames": 42.6
+    },
+    "v06": {
+      "text": "Sprout needs four more berries!",
+      "seconds": 1.529,
+      "frames": 45.9
+    },
+    "v07": {
+      "text": "Four and four make eight.",
+      "seconds": 1.12,
+      "frames": 33.6
+    },
+    "v08": {
+      "text": "Level! Five plus three is the same as four plus four!",
+      "seconds": 3.149,
+      "frames": 94.5
+    },
+    "v09": {
+      "text": "Equals means the same on both sides.",
+      "seconds": 2.003,
+      "frames": 60.1
+    },
+    "v10": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}

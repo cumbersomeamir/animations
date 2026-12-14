@@ -1,0 +1,19 @@
+{
+  "name": "tableverse-30s-english38",
+  "private": true,
+  "version": "1.0.0",
+  "description": "TableVerse 'Level the Feast!' (the lantern-feast table hangs from an oak branch like a balance; 5 + 3 berries on one tray and 4 on the other tip it; Sprout brings 4 more and it levels: 5 + 3 = 4 + 4, the equals sign means the same on both sides) - Pop-up Counting Storybook, 30 s portrait. Own cut-paper renderer with perspective hinges and a swinging balance, piping frames to FFmpeg.",
+  "type": "module",
+  "scripts": {
+    "timeline": "node src/render.mjs --timeline",
+    "stills": "node src/render.mjs --still 0,30,120,200,260,330,400,486,600,666,760,860,899",
+    "video": "node src/render.mjs --video --workers 3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "5.2.10",
+    "@napi-rs/canvas": "1.1.0"
+  }
+}

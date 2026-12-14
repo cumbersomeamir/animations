@@ -1,0 +1,574 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1-hook",
+      "from": 0,
+      "to": 54,
+      "name": "Close: the hanging feast table, tipped hard down on the left and bobbing — 5 + 3 berries one side, 4 the other — \"IT'S TIPPING!\""
+    },
+    {
+      "id": "S2-setup",
+      "from": 54,
+      "to": 144,
+      "name": "Full page: the lantern-feast clearing at dusk; three hedgehogs, their berries on the tilted table, unlit lanterns"
+    },
+    {
+      "id": "S3-sprout",
+      "from": 144,
+      "to": 252,
+      "name": "Sprout jumps and hangs on the high end: the table swings the other way … he lets go, it swings back"
+    },
+    {
+      "id": "S4-count-left",
+      "from": 252,
+      "to": 360,
+      "name": "Close on the left tray: \"Count each side!\" — five (a dice five) … six, seven, eight"
+    },
+    {
+      "id": "S5-count-right",
+      "from": 360,
+      "to": 414,
+      "name": "Close on the right tray: four (a square)"
+    },
+    {
+      "id": "S6-not-same",
+      "from": 414,
+      "to": 504,
+      "name": "Tags 8 and 4: not the same; Sprout curls into a ball and rolls off to the berry bush"
+    },
+    {
+      "id": "S7-refill",
+      "from": 504,
+      "to": 594,
+      "name": "Sprout rolls out with four berries stuck on his spines and flicks them onto the tray: every berry tips the table closer to level"
+    },
+    {
+      "id": "S8-equal",
+      "from": 594,
+      "to": 684,
+      "name": "Level! The tags turn into 5 + 3 and 4 + 4 and the = pops at the middle of the balance; the lanterns light"
+    },
+    {
+      "id": "S9-feast",
+      "from": 684,
+      "to": 810,
+      "name": "The lantern feast: \"Equals means the same on both sides\""
+    },
+    {
+      "id": "S10-cta",
+      "from": 810,
+      "to": 900,
+      "name": "Page turns to the TableVerse card"
+    }
+  ],
+  "vo": {
+    "v01": 2,
+    "v02": 64,
+    "v03": 218,
+    "v04": 256,
+    "c5": 288,
+    "c6": 306,
+    "c7": 324,
+    "c8": 342,
+    "c4": 362,
+    "v05": 418,
+    "v06": 466,
+    "v07": 580,
+    "v08": 618,
+    "v09": 734,
+    "v10": 838
+  },
+  "vo_clip": {},
+  "captions": [
+    [
+      [
+        "3 hedgehogs brought berries",
+        "for the lantern feast."
+      ],
+      64,
+      142
+    ],
+    [
+      [
+        "Sprout, you're not a berry!"
+      ],
+      218,
+      252
+    ],
+    [
+      [
+        "Count each side!"
+      ],
+      256,
+      284
+    ],
+    [
+      [
+        "5"
+      ],
+      288,
+      306
+    ],
+    [
+      [
+        "5, 6"
+      ],
+      306,
+      324
+    ],
+    [
+      [
+        "5, 6, 7"
+      ],
+      324,
+      342
+    ],
+    [
+      [
+        "5, 6, 7, 8"
+      ],
+      342,
+      360
+    ],
+    [
+      [
+        "4"
+      ],
+      362,
+      410
+    ],
+    [
+      [
+        "8 and 4 are not the same!"
+      ],
+      418,
+      462
+    ],
+    [
+      [
+        "Sprout needs 4 more berries!"
+      ],
+      466,
+      514
+    ],
+    [
+      [
+        "4 and 4 make 8."
+      ],
+      580,
+      616
+    ],
+    [
+      [
+        "Level! 5 plus 3 is the same",
+        "as 4 plus 4!"
+      ],
+      618,
+      716
+    ],
+    [
+      [
+        "Equals means the same",
+        "on both sides."
+      ],
+      734,
+      806
+    ],
+    [
+      [
+        "Play and learn tables",
+        "with TableVerse."
+      ],
+      838,
+      900
+    ]
+  ],
+  "sfx": [
+    [
+      "crickets",
+      0,
+      {
+        "dur": 806
+      }
+    ],
+    [
+      "birds",
+      4,
+      {
+        "dur": 260
+      }
+    ],
+    [
+      "creak",
+      0,
+      {}
+    ],
+    [
+      "swing",
+      2,
+      {}
+    ],
+    [
+      "flap",
+      26,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "whoosh",
+      54,
+      {}
+    ],
+    [
+      "squeak",
+      146,
+      {}
+    ],
+    [
+      "boing",
+      152,
+      {}
+    ],
+    [
+      "clack",
+      162,
+      {}
+    ],
+    [
+      "creak",
+      164,
+      {}
+    ],
+    [
+      "whistle",
+      166,
+      {}
+    ],
+    [
+      "swing",
+      198,
+      {}
+    ],
+    [
+      "creak",
+      200,
+      {}
+    ],
+    [
+      "bonk",
+      212,
+      {}
+    ],
+    [
+      "tick",
+      288,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      289,
+      {
+        "step": 0
+      }
+    ],
+    [
+      "tick",
+      306,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      307,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "tick",
+      324,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      325,
+      {
+        "step": 2
+      }
+    ],
+    [
+      "tick",
+      342,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      343,
+      {
+        "step": 3
+      }
+    ],
+    [
+      "tick",
+      362,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "chime",
+      363,
+      {
+        "step": 0
+      }
+    ],
+    [
+      "pop",
+      346,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "pop",
+      366,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "wahwah",
+      444,
+      {}
+    ],
+    [
+      "squish",
+      476,
+      {}
+    ],
+    [
+      "roll",
+      482,
+      {
+        "dur": 22
+      }
+    ],
+    [
+      "crunch",
+      504,
+      {}
+    ],
+    [
+      "crunch",
+      513,
+      {}
+    ],
+    [
+      "roll",
+      520,
+      {
+        "dur": 16
+      }
+    ],
+    [
+      "pop",
+      538,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "twang",
+      546,
+      {}
+    ],
+    [
+      "plop",
+      554,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "creak",
+      555,
+      {}
+    ],
+    [
+      "twang",
+      552,
+      {}
+    ],
+    [
+      "plop",
+      560,
+      {
+        "pitch": 1.1
+      }
+    ],
+    [
+      "creak",
+      561,
+      {}
+    ],
+    [
+      "twang",
+      558,
+      {}
+    ],
+    [
+      "plop",
+      566,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "creak",
+      567,
+      {}
+    ],
+    [
+      "twang",
+      564,
+      {}
+    ],
+    [
+      "plop",
+      572,
+      {
+        "pitch": 1.3
+      }
+    ],
+    [
+      "creak",
+      573,
+      {}
+    ],
+    [
+      "ding",
+      582,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "sparkle",
+      584,
+      {}
+    ],
+    [
+      "glow",
+      620,
+      {}
+    ],
+    [
+      "glow",
+      626,
+      {}
+    ],
+    [
+      "glow",
+      632,
+      {}
+    ],
+    [
+      "glow",
+      638,
+      {}
+    ],
+    [
+      "glow",
+      644,
+      {}
+    ],
+    [
+      "glow",
+      650,
+      {}
+    ],
+    [
+      "glow",
+      656,
+      {}
+    ],
+    [
+      "glow",
+      662,
+      {}
+    ],
+    [
+      "pop",
+      632,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "jackpot",
+      672,
+      {}
+    ],
+    [
+      "pop",
+      686,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "jingle",
+      694,
+      {
+        "n": 7
+      }
+    ],
+    [
+      "confetti",
+      696,
+      {
+        "dur": 60
+      }
+    ],
+    [
+      "giggle",
+      760,
+      {}
+    ],
+    [
+      "page",
+      810,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      822,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "sparkle",
+      826,
+      {}
+    ]
+  ],
+  "pause": [
+    0,
+    0
+  ]
+}
