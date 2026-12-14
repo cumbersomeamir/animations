@@ -18,8 +18,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
     - CPA 2019 **s.2(41)(ii)** (restrictive trade practice) + **s.39(1)(g)** (order to discontinue)
     - payoff: ask for the item alone; if refused, the National Consumer Helpline **1915**
   - Record: `context/episodes/2026-12-14-english38-forced-add-on-tie-in.md`.
-- CHECKPOINT (before the full render is verified): sources, narration, audio lines, timeline, scene, notes and the
-  winning thumbnail.
+- CHECKPOINT (commit 1322f34, pushed): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail.
+- DELIVERED:
+  - `production/30s/2026-12-14-english-38/courtlens-30s-english38-01.mp4`
+    sha256 `2eacedfcb8666039b5b706767e2e48346625f47a20f3bd8ce32f2be9ffaa685f` (27415713 bytes)
+  - `courtlens-30s-english38-01-thumbnail.png`
+    sha256 `7e3116c41a8618cc19fe120ca610a70080350c59702997db10431f2560dbd998`
+  - QA: `production/30s/2026-12-14-english-38/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-14-english-38/notes/LEGAL-SOURCES.md`)
 - **CPA 2019** (DoCA official PDF, sha256 0ae7f82a…0756, identical to episodes 04/16/35):
@@ -57,13 +63,29 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english38-01.mp4 ../courtlens-30s-english38-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
-### Unresolved (pending the render)
-- Listening will be ASR-only.
-- **Scope:** optional bundles, one-product-vs-two, who may complain and the Competition Act tie-in provisions are in
-  the notes only.
+### Verification (final MP4, all PASS)
+- 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- −16.0 LUFS, LRA 2.5, true peak −2.4 dBFS; music bed present from frame 0 (−34.5 dB) and in the payoff→CTA gap
+  (−33.1 dB); 8/8 lines at +3 ms (similarity 0.950–0.986); CTA 26.95–29.90 s.
+- ASR WER 0.013 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- Hook ink x 111–889, y 306–538 (intended large); regular captions x 108–891, y 305–450, with no ink at y 452–470 in
+  any frame; y<280 clear (darkest 205).
+- Frame 0 vs thumbnail mean abs diff 1.69/255 (p99 7.3); the thumbnail is byte-identical to the A render.
+- Render: 900/900 frames in one pass (120.0 s). Frame review (contact sheet, 39 transition frames) found no defect
+  needing a re-render; the breath cuts at ~6.5, ~11.0, ~15.0 and ~18.3 s are recorded in QA.md.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Scope:** optional bundles, one-product-vs-two, who may complain and the CCPA route are in the notes only.
+- **Not checked:** the Competition Act 2002 tie-in provisions (not relied on).
+- **Interpretation:** "an optional combo is fine" is our reading of "requires … as condition precedent" (labelled in
+  LEGAL-SOURCES.md).
+- **Hook size:** the large hook is kept, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
 
 ### Next
-- Full render, QA, delivery commit and push.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build38/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-13 (english-37, batch 37): "Can't find the cancel button?": subscription trap + the 24-hour autopay alert
 
