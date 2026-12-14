@@ -333,3 +333,16 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; archival crops via `python -I tools/cutouts.py <download dir>`.
 - **Open:** a human listen (her name).
 - **Read first next time:** 25 (incl. both addenda), then 11 and 51.
+
+## 2026-12-14: english-38 #01 (English; nineteenth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 37 was complete and pushed (`5c5c02b`; record 51); no batch-38 folder existed; 56 GB free disk; the environment survived (CTA md5 unchanged).
+- **Topic check:** Garrett Morgan's traffic signal (briefed) is episode 09 and had been re-suggested once before (episode 13), so it was replaced with Elijah McCoy and U.S. Patent 129,843 (1872), same genre, verified on NIHF and in the patent text. Reasoning and claim map in 52.
+- **Accuracy decisions:** "improved the oil cup" (the patent's "Improvement"); "the real McCoy" omitted (hedged); the mechanism told in the patent's own sentence, shown as a print.
+- **Thumbnail:** two frame-0 candidates (A a stopped engine with an oil can "STOPPED / TO OIL?", B his glowing cup in section beside his portrait "OIL WHILE / IT RUNS") were compared at phone-grid size beside the last four episodes; B won (A stayed murky after three revisions) and only B was exported (`qa/thumbnail_candidates.txt`); A's art is the problem shot.
+- `videos/aarambh/production/30s/2026-12-14-english-38/aarambh-30s-english38-01.mp4` (sha256 `2901c0afadf83355beff9f3bad7572ced94dc1248916bcc642addab44e1e9ca2`) and thumbnail = frame 0 (sha256 `d01c6f6e0146a51ca711d340ed27e684e7695cd579765d0a8f1f2037895f0aa3`).
+  - Story: glowing cup, OIL WHILE IT RUNS → oil-drop match cut to a stopped engine, STOPPED → steam wipe to his portrait, TRAINED ENGINEER → slide to the firebox, ENGINEER struck, FIREMAN, oil can → page turn to U.S. 129,843, date and "Improvement" → dive into the cut-away: steam, piston, valve, oil, his sentence highlighted; spring shuts it → whoosh to the running engine, OILED WHILE RUNNING → slide to the lesson, MANUAL → AUTO → CTA.
+- **QA:** 30.000 s, 900/900 frames decoded, no decode errors, −15.0 LUFS / −2.0 dBTP, frame 0 = thumbnail (1.50/255); tiny.en and small.en word for word apart from the app name without a prompt; sync table 25 events; caption plates x 120–880, y 300–460.
+- **Fixes from the stills review:** steam redrawn as cloud puffs (blurred blobs looked like a smear); cut-away moved below the caption band; quote strip cleaned of neighbouring-line fragments.
+- **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; archival crops via `python -I tools/cutouts.py <download dir>`.
+- **Open:** a human listen.
+- **Read first next time:** 25 (incl. both addenda), then 11 and 52.

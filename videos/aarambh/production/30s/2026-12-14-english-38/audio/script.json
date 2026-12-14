@@ -1,0 +1,61 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {},
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Why did steam trains keep stopping?",
+   "tts": "Why did steam trains keep stopping?"
+  },
+  {
+   "id": "S2",
+   "start": 2.25,
+   "text": "To be oiled.",
+   "tts": "To be oiled."
+  },
+  {
+   "id": "S3",
+   "start": 3.6,
+   "text": "Elijah McCoy trained as an engineer in Scotland, but discrimination kept him a railroad fireman, oiling engines.",
+   "tts": "Elijah McCoy trained as an engineer in Scotland, but discrimination kept him a railroad fireman, oiling engines."
+  },
+  {
+   "id": "S4",
+   "start": 11.85,
+   "text": "His 1872 patent improved the oil cup.",
+   "tts": "His eighteen seventy-two patent improved the oil cup."
+  },
+  {
+   "id": "S5",
+   "start": 15.45,
+   "text": "Steam pushes a piston, the valve lifts, and oil flows.",
+   "tts": "Steam pushes a piston, the valve lifts, and oil flows."
+  },
+  {
+   "id": "S6",
+   "start": 19.1,
+   "text": "No steam? A spring shuts it.",
+   "tts": "No steam? A spring shuts it."
+  },
+  {
+   "id": "S7",
+   "start": 21.45,
+   "text": "Engines could be oiled while they ran.",
+   "tts": "Engines could be oiled while they ran."
+  },
+  {
+   "id": "S8",
+   "start": 23.75,
+   "text": "Lesson: automate the chore that stops the work.",
+   "tts": "Lesson: automate the chore that stops the work."
+  },
+  {
+   "id": "S9",
+   "start": 27.05,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

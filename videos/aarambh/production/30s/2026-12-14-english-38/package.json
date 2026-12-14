@@ -1,0 +1,13 @@
+{
+  "name": "aarambh-30s-english38-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Aarambh English 30 s english-38 #01: Elijah McCoy and the 1872 oil cup that let steam engines be oiled while they ran.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@fontsource/fraunces": "5.3.0",
+    "@fontsource/inter": "5.3.0",
+    "@napi-rs/canvas": "1.0.11"
+  }
+}

@@ -1,0 +1,29 @@
+Frame-0 / thumbnail candidates, english-38 #01 (Elijah McCoy and his 1872 lubricator, U.S. Patent 129,843 - replacing a third Garrett Morgan
+traffic-signal suggestion; see context/52). Both rendered by `node src/render.mjs --candidates` (build/cand, not committed); compared at
+phone-grid size (160 px wide) beside the last four episodes' covers (ep37, ep36, ep35, ep34): qa/thumbnail_phone_grid.png (grid38.py in the
+session scratchpad).
+
+A - "STOPPED / TO OIL?": a close side view of a 4-4-0 steam locomotive standing still at dusk (original illustration), an oil can tilted at
+    the running gear with a drop at its spout, a vignette around the can.
+B - "OIL WHILE / IT RUNS": his oil cup in section (original illustration after his 1872 drawing: brass cup, tube, rod, spring, piston),
+    glowing, steam puffing in the chest below and oil dripping into it, beside his c. 1895 portrait print.
+Both truthful: the National Inventors Hall of Fame says "Previously, engines had to be stopped before necessary lubrication could be applied"
+and that McCoy's lubricator "made it possible to lubricate engines while they ran"; the patent itself (July 23, 1872) says "When the steam
+presses upon the piston the valve rises and allows the oil or other lubricating material used to pass out."
+
+Measured at 160 px (subject-region luminance, x 20..140, y 60..200), A was revised three times before the decision:
+  first render           A mean 63.7 sd 44.8   B mean 87.3 sd 46.1
+  larger, re-aimed can   A mean 56.9 sd 42.9
+  shorter spout          A mean 59.1 sd 44.8
+  silhouetted engine     A mean 52.3 sd 48.7   (A's final)
+  B final (steam drawn as cloud puffs instead of blurred blobs after the stills review): mean 88.9 sd 46.6
+
+Decision: B.
+- One bold focal point: the lit gold cup with its drip is the brightest object in the frame and reads as a single shape at 160 px; A's
+  engine detail (wheels, rods, boiler bands) turns to dark murk at that size and the can is lost against it.
+- It shows the answer, not only the problem: a face (his portrait) and the object he improved, with "OIL WHILE IT RUNS" as the promise.
+- Spare large text: two short lines, nothing in the caption zone (y 300..460).
+- Distinct from the last four covers (ep37 lit glass + nuclei, ep36 portrait + pen tip, ep35 portrait + map, ep34 Petri dish): a vertical
+  brass machine as the hero, the portrait small at the side.
+A is not wasted: its art is the problem shot at 2.3 s ("To be oiled."), reached by an oil-drop match cut from B's drip, with a pull-back to
+the whole stopped engine.
