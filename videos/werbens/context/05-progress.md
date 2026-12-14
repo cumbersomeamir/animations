@@ -342,3 +342,20 @@
   walk in during a camera pull back they pass close to the lens and loom — start them after the camera settles; place labels with the
   DOM bounds rule (y ≥ 560) in mind, since a label at y 630 with a tall font can still top out above it.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
+
+- 2026-12-14 English-38 IN PROGRESS (`production/30s/2026-12-14-english-38/`; record context/54). Facts: the brief's topic "How the Old
+  Spice response campaign used personalized video replies" repeats #29 English-27 (context/43: writers picked comments, the ad's star
+  read the answers on camera, 186 replies in 2½ days) → replaced, per the brief, by a same-genre case not covered before (no Wendy's,
+  nugget or retweet record in any file): Wendy's "18 million" (Twitter, April–May 2017). Sources (scratchpad `e38/dl-*`, quoted in
+  context/54 §4): Guinness World Records news 9 May 2017 ("18 million" reply to a 16-year-old from Reno; 3,430,500 vs Ellen's
+  3,430,249); wendys.com page (the tweet "how many retweets for a year of chicken nuggets?"; didn't reach 18M; rewarded with a year's
+  supply; $100,000 to the Dave Thomas Foundation for Adoption); NRN 14 Apr 2017 (April 5 start; "18 Million" 6 Apr; Wendy's urging
+  tweet 14 Apr; Amazon, Apple Music, Microsoft, LinkedIn joined); NRN 9 May 2017 (Wendy's stands by the request); TechCrunch and
+  Fortune 9 May 2017 (3.42M / 3.4M, by about 2,000). Twitter blog (403), CNBC (403), CNN Money (503) not readable, not retried. Brand
+  re-check 2026-12-14: appweb-dl-1214 = 1213, logo sha256 816c1761 identical. Narration (9 lines, 76 words, ends 29.27 s); new
+  override "retweets" `ɹˌiːtwˈiːts`; WORD_FIX pins for L2, L4, L8, L9.
+  Decisions: camera grammar "the goal meter"; the teen is a generic pawn, never named (the hashtag contains his name, so it is not on
+  screen or in the narration); the pass margin drawn as 0.09M so it is visible (noted in the record and post caption). Frame 0 = A
+  (whole meter, fill at the crowned record line far below the 18M flag) over B (close on a big mint drum that reads "full") at 160 px.
+  Status: render 1 running (`build/render1.log`); then mux, thumbnail export, QA (qa.sh, caption coverage, DOM, ASR, NaN, PSNR, frame
+  review, earlier-MP4 check), QA.md, record §9–10, commit and push.
