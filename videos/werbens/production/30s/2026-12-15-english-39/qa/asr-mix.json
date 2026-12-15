@@ -1,0 +1,86 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        3.73
+      ],
+      "script": "Can 10,000 fans turn an idea into a real set?",
+      "heard": "Content, 10,000 fans turn an idea into a real set.",
+      "words": "8/9"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        3.7,
+        7.37
+      ],
+      "script": "On LEGO Ideas, fans post their own set designs.",
+      "heard": "On LEGO Ideas, fans post their own set designs.",
+      "words": "9/9"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7.3,
+        10.27
+      ],
+      "script": "Other fans vote to support the ones they want.",
+      "heard": "Other fans vote to support the ones they want.",
+      "words": "9/9"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        10.2,
+        14.27
+      ],
+      "script": "At 10,000 supporters, the idea goes to LEGO review.",
+      "heard": "At 10,000 supporters, the idea goes to Lego Review.",
+      "words": "8/8"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        14.25,
+        18.69
+      ],
+      "script": "Few get picked: in one recent round, 3 of 75 passed.",
+      "heard": "Few get picked in one recent round, 3 of 75 passed.",
+      "words": "9/9"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        18.65,
+        22.85
+      ],
+      "script": "LEGO designers finish the winners, and the fan earns a royalty.",
+      "heard": "Lego designers finish the winners, and the fan earns a royalty.",
+      "words": "11/11"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        22.8,
+        26.76
+      ],
+      "script": "Let fans pitch and prove demand, but keep the final call.",
+      "heard": "Let fans pitch and prove demand, but keep the final call.",
+      "words": "11/11"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        26.8,
+        29.57
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Can 10,000 fans turn an idea into a real set? On LEGO Ideas, fans post their own set designs. Other fans vote to support the ones they want. At 10,000 supporters, the idea goes to LEGO Review. If you get picked in one recent round, three of 75 passed, LEGO designers finish the winners, and the fan earns a royalty. Let fans pitch and prove demand, but keep the final call. Follow Warbans to decode how brands sell."
+}

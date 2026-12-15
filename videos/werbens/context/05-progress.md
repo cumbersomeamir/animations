@@ -374,9 +374,35 @@
   position; a big label's pop overshoot adds ~70 px below its centre, so keep big labels' centres at y ≤ 1426.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
 
-- 2026-12-15 English-39 IN PROGRESS (`production/30s/2026-12-15-english-39/`; record context/55). Topic (brief's own, not a repeat):
-  LEGO Ideas — fans post designs, other fans support them, 10,000 supporters → LEGO review, 3 of 75 passed in the third 2025 review,
-  LEGO designers finish the winners and the fan earns a royalty. Brand: app.werbens.com returned HTTP 402 today; 2026-12-14 snapshot +
-  committed logo used. Frame 0 = B (160 px comparison). Render 1 reviewed: the ♥ counter sign crossed the caption pill three times →
-  `signVis` fold/pop + shorter hook pull back; the scan foley moved after "Few". Render 2 restarted after a container restart killed it
-  at frame ~390. Next: finish render 2, mux, QA (qa.sh, DOM, ASR, PSNR, earlier-MP4 integrity), fill QA.md + context/55 §9, commit, push.
+- 2026-12-15 English-39 DELIVERED (`production/30s/2026-12-15-english-39/`; record context/55). Facts: the brief's topic "How the
+  LEGO Ideas vote threshold turns fans into participants in product development" is not a repeat (no LEGO Ideas, crowdsourced idea,
+  supporter threshold or fan designer in any record; "lego" only as an IKEA-effect stimulus in English-13), so it was kept. Sources
+  (scratchpad `e39/dl-*`, quoted in context/55 §4): Wikipedia "Lego Ideas" (10,000 supporters → eligible for review; staged limits;
+  reviews; LEGO designers develop; 1% royalty, ten copies, credit — citing LEGO's guidelines); LEGO help page via web-search summary
+  ("considered to be in LEGO review"); Brickset 14 Jul 2026 (3 of the 75 that qualified in the third 2025 review passed); Brickset
+  27 Apr 2026 (146 qualified; context); Brickset 23 Jun 2025 (a fan designer's royalty payments). ideas.lego.com (202, empty),
+  lego.com (403), help.ideas.lego.com (no response), brickfanatics.com (403), gizmodo.com (403) not readable, not retried; one request
+  for archived copies was refused by the permission check and not attempted again. Brand: app.werbens.com returned HTTP 402
+  (DEPLOYMENT_DISABLED) on 2026-12-15 → the 2026-12-14 snapshot and the committed logo (sha256 816c1761) were used. Narration (8
+  lines, 77 words, ends 29.27 s); spoken forms only ("Lego", "ten thousand", "three of seventy-five"); WORD_FIX pins in all lines.
+  Decisions: camera grammar "the turntable" (four stations POST / SUPPORT / REVIEW / PRODUCTION round a pillar with divider walls);
+  generic brick models (no LEGO logo, minifigure, set or box art); the review desk shows exactly 75 models and 3 pass; the 1% figure in
+  the post caption only. Frame 0 = B (low and close on the fan's brick house, the crowd behind) over A (the whole support station with
+  the sign under the headline) at 160 px (`qa/thumbnail-phone-grid.png`).
+  Render 2 is the delivered file `werbens-30s-english39-01.mp4`, sha256 9ec8f224, 16,107,816 bytes (render 1 superseded after the
+  frame review: the ♥ counter sign's digits passed behind the caption pill at 0.53–1.2 s, 3.47–3.6 s and 13.33–13.47 s → `signVis`
+  fold/pop, hook pull back 0.25–0.95 s, hook hearts from 0.5 s; frame 0 unchanged). A container restart killed the first attempt at
+  render 2 at frame ~390; a WIP commit (65f6ffe) was pushed and render 2 was run again from the start.
+  30.000000 s, 900 frames, H.264 High 1080×1920 yuv420p, AAC 48 kHz stereo; 0 decode errors; −15.0 LUFS / −1.7 dBFS / LRA 2.0; 0
+  NaN/Inf in mix and stems; DOM every frame 0 issues; caption coverage complete (16 groups); ASR: every word heard by at least one of
+  the two passes (full pass "If you get picked" for "Few get picked", also on the voice stem alone; per-line "Content," for "Can";
+  app name "Warbins", known). Thumbnail byte-identical to candidate B; frame 0 PSNR 40.4 dB above the logo row. All 41 earlier MP4s
+  match their committed blobs. Not done: human listening, real-time viewing, phone playback.
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `CAND=A|B node src/render.mjs --thumb --stills 0 --out build/candX`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_caption_cover.mjs`, `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english39-01.mp4` (see build.sh).
+  Lessons: the English-38 rule (fold a tall prop away when the camera leaves it) applies to any high object with text — check every
+  camera move past a sign in the first frame review, including the hook pull back from frame 0; Whisper can hear a sentence-initial
+  "Few" as "If you" even on the clean voice stem — check per-line and full passes before blaming the mix; push a WIP commit before a
+  long render, since a container restart can kill it.
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
