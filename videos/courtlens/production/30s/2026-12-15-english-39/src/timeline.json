@@ -1,0 +1,178 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l1",
+   "start": 0.05,
+   "end": 0.977
+  },
+  {
+   "id": "l2",
+   "start": 1.35,
+   "end": 6.545
+  },
+  {
+   "id": "l3",
+   "start": 7.0,
+   "end": 11.716
+  },
+  {
+   "id": "l4",
+   "start": 12.2,
+   "end": 16.765
+  },
+  {
+   "id": "l5",
+   "start": 17.25,
+   "end": 20.474
+  },
+  {
+   "id": "l6",
+   "start": 21.0,
+   "end": 25.229
+  },
+  {
+   "id": "l7",
+   "start": 26.95,
+   "end": 29.898
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 1.3,
+   "text": "NO REFUND, EVER?",
+   "hl": [
+    "REFUND,"
+   ],
+   "hook": true,
+   "big": true
+  },
+  {
+   "start": 1.3,
+   "end": 3.05,
+   "text": "You prepaid a year of gym,",
+   "hl": [
+    "year"
+   ]
+  },
+  {
+   "start": 3.05,
+   "end": 4.5,
+   "text": "moved cities in month two,"
+  },
+  {
+   "start": 4.5,
+   "end": 6.75,
+   "text": "and the contract says no refunds.",
+   "hl": [
+    "no",
+    "refunds."
+   ]
+  },
+  {
+   "start": 6.75,
+   "end": 8.85,
+   "text": "India's Consumer Protection Act"
+  },
+  {
+   "start": 8.85,
+   "end": 11.95,
+   "text": "calls one-sided terms an unfair contract.",
+   "hl": [
+    "unfair",
+    "contract."
+   ]
+  },
+  {
+   "start": 11.95,
+   "end": 14.55,
+   "text": "Like a penalty far bigger than the gym's loss,"
+  },
+  {
+   "start": 14.55,
+   "end": 16.95,
+   "text": "or an unreasonable condition.",
+   "hl": [
+    "unreasonable"
+   ]
+  },
+  {
+   "start": 16.95,
+   "end": 18.62,
+   "text": "A State Consumer Commission"
+  },
+  {
+   "start": 18.62,
+   "end": 20.75,
+   "text": "can declare such terms void.",
+   "hl": [
+    "void."
+   ]
+  },
+  {
+   "start": 20.75,
+   "end": 22.2,
+   "text": "So before you pay,"
+  },
+  {
+   "start": 22.2,
+   "end": 23.95,
+   "text": "ask for the full terms in writing,",
+   "hl": [
+    "writing,"
+   ]
+  },
+  {
+   "start": 23.95,
+   "end": 26.75,
+   "text": "and keep every receipt.",
+   "hl": [
+    "receipt."
+   ]
+  },
+  {
+   "start": 26.75,
+   "end": 30.0,
+   "text": "Follow Courtlens for everyday Indian law, explained.",
+   "hl": [
+    "Courtlens"
+   ]
+  }
+ ],
+ "events": {
+  "v2c": 1.3,
+  "prepaid": 1.59,
+  "year": 2.09,
+  "gym": 2.47,
+  "moved": 3.23,
+  "month": 3.91,
+  "two": 4.13,
+  "contract": 4.99,
+  "norefund": 5.65,
+  "v3": 6.75,
+  "stamp": 7.0,
+  "tilt": 9.34,
+  "title": 10.64,
+  "v4": 11.95,
+  "penalty": 12.5,
+  "bigger": 13.26,
+  "loss": 14.26,
+  "cond": 15.48,
+  "v5": 16.95,
+  "comm": 17.73,
+  "declare": 19.05,
+  "void": 19.97,
+  "v6": 20.75,
+  "pay": 21.7,
+  "ask": 22.4,
+  "writing": 23.54,
+  "keep": 24.2,
+  "receipt": 24.8,
+  "v9": 26.75
+ }
+}

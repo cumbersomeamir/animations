@@ -4,6 +4,99 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-15 (english-39, batch 39): "No refund, ever?": a one-sided gym contract can be an unfair contract
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at ff5c9ae
+  - **no batch-39 folder or file locally or remotely**; no render active
+- **Topic:**
+  - **Not a repeat:** episodes 01–38 never cover gyms, memberships, unfair contract terms or CPA 2019 s.2(46).
+  - **The brief's literal question** ("Can an Indian gym refuse a copy of the membership agreement?"): no primary
+    provision was found either way, so the video makes no claim about a right to a copy (recorded in LEGAL-SOURCES.md
+    §0).
+  - **Closely related, clearly supported scenario used:** the same agreement's one-sided "no refund, ever" term.
+    - CPA 2019 **s.2(46)(ii)/(vi)** (unfair contract) + **s.49(2)** (a State Commission may declare it null and void)
+    - payoff: get the full terms in writing before paying; keep every receipt
+  - Record: `context/episodes/2026-12-15-english39-gym-no-refund-unfair-contract.md`.
+- CHECKPOINT: pending (sources, narration, audio lines, timeline, scene, notes and the winning thumbnail).
+- DELIVERED: pending (render and QA in progress).
+
+### Verified facts (details: `production/30s/2026-12-15-english-39/notes/LEGAL-SOURCES.md`)
+- **CPA 2019** (DoCA official PDF, sha256 0ae7f82a…0756, identical to episodes 04/16/35/38):
+  - s.2(46): an "unfair contract" has terms which "cause significant change in the rights of such consumer",
+    including (ii) a penalty "wholly disproportionate to the loss occurred due to such breach to the other party" and
+    (vi) "any unreasonable charge, obligation or condition which puts such consumer to disadvantage"
+  - s.2(6)(i): a complaint may allege an unfair contract
+  - s.47(1)(a)(ii): State Commission, unfair-contract complaints up to ₹10 crore; s.58(1)(a)(ii): National Commission
+    above that
+  - s.49(2): the State Commission "may also declare any terms of contract, which is unfair to any consumer, to be null
+    and void" (s.59(2): the same for the National Commission)
+  - s.69(1): two-year limitation (episode 16's notes)
+- **Interpretation (labelled):** the 2021 Jurisdiction Rules revise only the general limits under the provisos, not
+  the unfair-contract clauses.
+- **NOT FOUND:** a primary rule obliging a gym to give a copy of its agreement.
+- **SECONDARY only, not narrated:**
+  - LiveLaw (10 Nov 2026): the NCDRC held a holiday-membership "no refund" clause one-sided and unfair (Country Club v.
+    Sangeeth Bhadran)
+  - news reports of gym refund orders by District Commissions
+
+### Creative decisions
+- **Hook:** "No refund, ever?" (large two-line headline; ink x 106–887 on the thumbnail).
+- **One concrete example** carries every beat: a ₹18,000 prepaid 12-month gym membership card, a 12-month calendar
+  (2 months used), a move to another city, and a NO REFUND stamp.
+- **Script fix:** "the fine print says" was heard by ASR as "fine prints as", so it became "the contract says". All
+  lines are word-perfect except the brand ("Courtlands").
+- **Thumbnail A/B at 160 px** (vs episodes 37–38):
+  - A = the red NO REFUND stamp on the gym card (winner)
+  - B = a dumbbell pinning the ₹18,000 receipt
+  - A wins on subject contrast (RMS 0.293 vs 0.251), red accent (702 vs 0 px) and message; headline contrast 0.87
+    each. Exported PNG == A render.
+  - The first A draft had the stamp over the price row; the card was redesigned with a clear lower half first.
+- **Beats:** frame zero → rewind (stamp lifts, PAID ✓) → 12-month calendar, months 1–2 ✓ → the pin hops to a new city,
+  ten months grey out → card back, fine print red, the stamp slams NO REFUND → CONSUMER PROTECTION ACT + a balance
+  tipping to one side + UNFAIR CONTRACT → PENALTY bar vs tiny LOSS bar; a TERMS clause squiggled ✕ + ONE-SIDED →
+  commission building, stamp strikes VOID + NULL AND VOID → PAY ₹18,000 held off, TERMS photographed ✓, RECEIPT ✓ →
+  CTA.
+- **Stills review fixes (before the full render):**
+  - the stamp tool no longer passes through the caption band (it fades in at hover height)
+  - the balance moved down and grew so it no longer touches the Act card
+  - the VOID stamp has an opaque backing, and the tool swings in from the right instead of crossing the building
+  - the payoff phone is larger, the flash is a radial glow instead of a hard-edged rectangle, and the finger exits
+    fully off-screen
+  - the LOSS / PENALTY labels were spaced apart
+- **Sound:** original pad (chords on v2c, contract, v3, v4, v5, v6, writing, v9) + synthesized SFX. Mix gain 7.0 dB
+  (a 6.0 dB test measured −17.0 LUFS; 7.0 dB measured −16.1).
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-15-english-39/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand39 candA.png; VARIANT=B node render.cjs thumb $S/cand39 candB.png
+python3 -I $S/thumbcmp.py $S/cand39/grid.png $S/cand39/candA.png $S/cand39/candB.png <ep38 ep37 thumbs>
+node render.cjs stills $S/st39 <times>; python3 -I $S/sheet38.py $S/st39 $S/st39/sheet.png
+node render.cjs thumb .. courtlens-30s-english39-01-thumbnail.png      # = A (default); cmp == candA.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build39 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english39-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english39-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english39-01.mp4 ../courtlens-30s-english39-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Verification
+- Pending (render in progress).
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Brief:** the literal "copy of the agreement" question has no primary rule found either way; the video states none.
+- **Scope:** forum choice (District Commission for deficiency or UTP), fact-specific weighing and limitation are in
+  the notes and caption only.
+- **Hook size:** the large hook is kept, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
+
+### Next
+- Finish QA, then commit and push the delivery.
+
 ## Round 2026-12-14 (english-38, batch 38): "No cover, no phone?": a forced add-on is a restrictive trade practice
 
 ### Status
