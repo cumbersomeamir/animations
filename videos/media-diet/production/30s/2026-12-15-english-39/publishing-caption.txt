@@ -1,0 +1,13 @@
+This battery is built with no anode. Charging plates bare copper with lithium. But it piles up unevenly, and the lumps waste lithium. On December 14, Korean researchers showed a fix that starts before charging. An added salt's ions grip the copper first, like primer on a wall, so lithium lands flat and dense. After 100 cycles, their pouch cell delivered 2.6 times the standard cell's capacity.
+
+Follow Media Diet for the physics behind the headlines.
+
+On 14 Dec 2026, KAIST (South Korea) announced how to make "anode-free" lithium-metal batteries last longer. These cells are assembled without lithium metal in the negative electrode: on the first charge, lithium from the cathode is deposited on a thin copper current collector, which saves the weight and space of a conventional anode. When that lithium piles up unevenly, it reacts with the electrolyte and usable lithium is lost, so capacity fades.
+
+The team of Profs. Choi Nam-soon and Hong Seung-bum found that in the baseline electrolyte a solvent sticks to the copper first and its layer changes once charging starts, leaving an uneven protective film. Adding the salt LiBF4 changes that: its BF4 anions bind the copper more strongly (predicted by DFT calculations) and form a thin, even layer before the first charge, which hinders electron transfer into the electrolyte. KAIST compares it to priming a wall before painting. Lithium then deposited evenly and densely.
+
+Results (KAIST): a 1.29 Ah multilayer pouch cell with 1.5 g of electrolyte per Ah delivered 160% more discharge capacity (2.6 times) than the baseline-electrolyte cell after 100 cycles, with an energy density of 496.1 Wh/kg; a coin cell with a 90%-nickel cathode kept 80% of its capacity after 200 cycles. These are lab cells, not a product.
+
+Sources: KAIST release, 14 Dec 2026; Lee, Song, Cho et al., Nature Communications (online 15 Nov 2026), doi 10.1038/s41467-026-79429-1; Interesting Engineering, 15 Dec 2026. Illustration: generic paper models, not to scale.
+
+#Batteries #EV #Engineering #Physics #MediaDiet

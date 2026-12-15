@@ -1,0 +1,212 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "This battery is built with no anode.",
+   "cues": [
+    [
+     "BUILT WITH",
+     "NO ANODE"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 2.18,
+   "say": "Charging plates bare copper with lithium.",
+   "cues": [
+    [
+     "Charging plates bare copper",
+     "with lithium."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 4.55,
+   "say": "But it piles up unevenly, and the lumps waste lithium.",
+   "cues": [
+    [
+     "But it piles up unevenly,"
+    ],
+    [
+     "and the lumps waste lithium."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 7.9,
+   "say": "On December fourteenth, Korean researchers showed a fix that starts before charging.",
+   "cues": [
+    [
+     "On December 14,",
+     "Korean researchers showed"
+    ],
+    [
+     "a fix that starts",
+     "before charging."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 13.07,
+   "say": "An added salt's ions grip the copper first, like primer on a wall,",
+   "cues": [
+    [
+     "An added salt's ions",
+     "grip the copper first,"
+    ],
+    [
+     "like primer on a wall,"
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 17.45,
+   "say": "so lithium lands flat and dense.",
+   "cues": [
+    [
+     "so lithium lands",
+     "flat and dense."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 19.48,
+   "say": "After a hundred cycles, their pouch cell delivered two point six times the standard cell's capacity.",
+   "cues": [
+    [
+     "After 100 cycles,",
+     "their pouch cell delivered"
+    ],
+    [
+     "2.6 times the standard",
+     "cell's capacity."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 25.6,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 2.1,
+   "beat": "frame 0 / thumbnail (winning candidate): cross-section of an anode-free cell, a gold dashed outline marking the empty place where an anode would sit above bare copper"
+  },
+  {
+   "id": "S2",
+   "in": 2.1,
+   "out": 4.47,
+   "beat": "three-quarter view of the cell: on 'Charging' lithium dots leave the cathode, cross the separator and land on the copper; a thin first layer of lithium appears"
+  },
+  {
+   "id": "S3",
+   "in": 4.47,
+   "out": 7.82,
+   "beat": "close on the copper: new lithium lands on the tips and the deposit piles up in uneven lumps; on 'waste lithium' lump tips flash and turn grey (lithium lost to reactions)"
+  },
+  {
+   "id": "S4",
+   "in": 7.82,
+   "out": 10.91,
+   "beat": "a desk calendar flips up to 14 DEC 2026; 'KAIST \u00b7 South Korea' label; source chip"
+  },
+  {
+   "id": "S5",
+   "in": 10.91,
+   "out": 12.99,
+   "beat": "a second, fresh cell (bare copper, full cathode); on 'before charging' the bare copper lights and 'before the first charge' appears"
+  },
+  {
+   "id": "S6",
+   "in": 12.99,
+   "out": 17.37,
+   "beat": "close on the fresh copper: on 'salt' BF4 anions appear in the electrolyte, on 'grip' they settle onto the copper first; on 'primer' a sweep turns them into one even layer"
+  },
+  {
+   "id": "S7",
+   "in": 17.37,
+   "out": 19.4,
+   "beat": "wide on both cells: the standard cell keeps its grey lumps; on 'lands' lithium crosses to the primed copper and grows as a flat, dense layer"
+  },
+  {
+   "id": "S8",
+   "in": 19.4,
+   "out": 25.52,
+   "beat": "capacity card: cycle counter runs 0 to 100, then bars rise for the two 1.29 Ah pouch cells, standard 1x and LiBF4-added 2.6x"
+  },
+  {
+   "id": "S9",
+   "in": 25.52,
+   "out": 30.0,
+   "beat": "Media Diet sign flips up (CTA)"
+  }
+ ],
+ "events": {
+  "charging": 2.18,
+  "plates": 2.72,
+  "copper": 3.26,
+  "lithium": 3.82,
+  "piles": 4.83,
+  "uneven": 5.41,
+  "lumps": 6.57,
+  "waste": 6.77,
+  "dec": 8.12,
+  "korean": 9.48,
+  "fix": 11.06,
+  "before": 11.82,
+  "salt": 13.35,
+  "ions": 13.95,
+  "grip": 14.47,
+  "first": 15.19,
+  "primer": 16.21,
+  "wall": 16.91,
+  "lands": 17.73,
+  "flat": 18.31,
+  "dense": 18.87,
+  "cycles": 19.8,
+  "pouch": 21.24,
+  "delivered": 21.86,
+  "times": 22.3,
+  "standard": 23.94,
+  "capacity": 24.7,
+  "sign": 25.52
+ }
+}

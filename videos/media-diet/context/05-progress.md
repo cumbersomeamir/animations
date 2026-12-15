@@ -808,3 +808,22 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   `SKIP_FRAMES=1 bash build/build.sh` (twice) → `node build/thumb.mjs <scratch>/thumbnail-english38-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
 - Unresolved: not yet watched or listened to by a human; the run was ~74 h old at research time (fallback stated). Dependencies live in
   ../2026-12-02-english-29 (git-ignored), symlinked. Earlier outputs untouched.
+
+## Checkpoint 2026-12-15 — english-39 / batch 39 (topic + sources recorded; rendering on disk)
+- Start state: disk intact (checkout at remote tip 16bd9f7; batch 38 complete); nothing rendering. Dependencies symlinked from episode 29.
+- Topic: KAIST (release dated 14 Dec 2026; IE 15 Dec 2026 08:17 UTC) — anode-free lithium-metal cells: uneven lithium on the copper
+  collector reacts lithium away; added LiBF4's BF4 anions adsorb on the copper before the first charge (KAIST: like priming a wall), so
+  lithium deposits evenly and densely; 1.29 Ah pouch cell at 1.5 g/Ah: 160 % more discharge capacity (2.6x) than the baseline cell after
+  100 cycles (Nature Communications, doi 10.1038/s41467-026-79429-1, online 15 Nov 2026). ~1.5 days old at research time (inside 72 h).
+  Repeat check: no anode-free / electrolyte / SEI / KAIST episode; english-22 (BYD plating on graphite) is a different mechanism. GaN
+  59.8 W/mm, gallium e-waste gold, Kodiak trucks, NY offshore wind, BepiColombo (>72 h), Starship (repeat) set aside. Record context/54;
+  SOURCES.md; log row in context/11 (in progress).
+- Frame zero: A (whole cell cross-section, glowing gold dashed empty anode slot) vs B (three-quarter close on the slot), hook
+  "BUILT WITH" / "NO ANODE" (136 px), 160-px grid → A (focal contrast 8.1 vs 3.1; hook contrast 19.4 vs 17.2; edges 0.12 vs 0.09).
+  HOOKV default 'A'.
+- Script 79 words / 26.46 s (Whisper-exact after rewording V2 "onto" and replacing spoken "KAIST" with "Korean researchers").
+  Cuts 2.10 · 4.47 · 7.82 · 10.91 · 12.99 · 17.37 · 19.40 · 25.52. Stem check before render: chords under V3/V4/V5/V7 lowered → music
+  13.4–17.4 dB under speech.
+- Commands (in production/30s/2026-12-15-english-39): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
+  starts set → `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
+  build/render_chunks.sh …` (4 workers). Next: continuity/spike scans, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.

@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english39-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: built with no anode \u2014 an anode-free lithium-metal cell plates lithium straight onto bare copper on its first charge, but the deposit piles up unevenly and the lumps react away lithium; KAIST researchers (announced 14 Dec 2026) added LiBF4, whose BF4 anions grip the copper before the first charge like primer on a wall, so lithium lands flat and dense; after 100 cycles their 1.29 Ah pouch cell delivered 2.6 times the standard-electrolyte cell's capacity (KAIST release, 14 Dec 2026; Nature Communications, doi 10.1038/s41467-026-79429-1)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}
