@@ -1159,6 +1159,48 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
     better-spread roots, planted with the bag, made by local fishing-community members.
   - Episode record: `context/51-english-38-01.md`. No automation.
 
+## english-39 (2026-12-15-english-39) episode 01: COMPLETE (English)
+- **Topic (brief kept after the repeat check):**
+  - The brief asked how spent coffee grounds become a usable material for moulded planters. Coffee grounds were delivered once, in
+    english-27 (oyster mushrooms for restaurants). Here the product (a moulded plant pot), process (drying, granulating, moulding), buyers
+    (offices paying for the pickup; garden shoppers) and lesson differ, as with english-06/english-22 for coconut shells, so the brief
+    was kept rather than substituted.
+  - Maker: Coffee Based (Netherlands), whose Koffie Recycle Service places a grounds bin at an organisation, swaps it when full and turns
+    the grounds into a bio-based granulate for moulding. Buyers: the organisations that pay a fee per cup, and pot maker elho, which
+    partnered with Coffee Based on its Coffee Collection (each pot holds at least three cups of coffee waste).
+  - Spine:
+    - Three cups of used coffee, moulded into one plant pot. Dutch firm Coffee Based collects grounds from office bins and turns them into
+      granules, ready for moulding.
+    - Pot maker elho partnered with them on its Coffee Collection (press release, Jan 2024).
+  - Money, sales kept apart from costs:
+    - Money flows at both ends: offices pay a fee per cup for pickup (rate not published, part returned as shop credit); elho's UK shop
+      lists the 14 cm pot at £6.49 and the 22 cm at £13.99.
+    - Costs for pickup, drying and moulding aren't published; no profit figure is published, and the video says so. No assumed prices.
+- **Start state:** english-38 pushed (bc4f815); no active render; scratchpad toolchain still present.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates, both with the hook "3 CUPS / = 1 POT":
+    - A: three numbered paper cups pouring grounds into one moulded pot on the dark stage.
+    - B: one big moulded coffee-ground pot with a coffee plant on the orange disc, and a tipped cup marked "×3" pouring into it.
+  - Compared at 160 px in a phone grid with e35–e38. B won: one bold focal point (pot, plant and the ×3 cup) that reads at once; A's
+    cups and plain pot shrank to small, dull shapes.
+  - Only B was exported. The opening shot pays it off: grounds pour from the ×3 cup, an X-ray pass shows the grounds in the pot wall on
+    "moulded", and "3 CUPS INSIDE" stamps on.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-15-english-39/wastepaisa-30s-english39-01.mp4`,
+  SHA-256 `2c51694596c90e8ee5f8e45e2b87d2006d041c681d1ee2e627f330c565e24a75`; thumbnail `wastepaisa-30s-english39-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.1 LUFS / −1.5 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 110.0–890.0, y 311.0–439.0; hook caption at frame 0; frame 0 matches the thumbnail (subject-region diff ≈ 1.5–1.7/255).
+  - Vosk mean 0.885 (misses: American spellings of "moulded", "moulding", "centimetre"; "from" for "firm" and "in" for "and", the same on
+    the clean WAVs; the brands). Whisper matches the script apart from a numeral, spellings and the brand.
+  - 54 decoded frames across every cut. Every figure pops at its final value (no counting up).
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - coffeebased.nl (Koffie Recycle Service; Onze impact; bio-based plant pot "made with 3 cups of coffee").
+  - elho press release, 1 Jan 2024 (ace.media): partnership with Coffee Based; at least three cups of coffee waste per pot; 14–22 cm.
+  - elho UK shop: The Coffee Collection Round 14 £6.49, Round 22 £13.99 (list prices, sold out when read on 15 Dec 2026).
+  - Episode record: `context/52-english-39-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

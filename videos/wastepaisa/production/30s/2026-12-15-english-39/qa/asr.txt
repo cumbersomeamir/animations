@@ -1,0 +1,35 @@
+English intelligibility and timing evidence: wastepaisa-30s-english39-01.mp4 (all passes run on the exported AAC audio)
+Listening: not possible in this cloud session (no audio output); evidence is ASR plus level meters, from two independent engines.
+No watched or listened check was performed.
+
+1) Vosk vosk-model-en-us-0.22-lgraph (Apache-2.0), one pass per narration window [start-0.15 s, end+0.25 s]:
+   L1 word acc 0.90 | onset plan 0.10 heard 0.09 | offset plan 3.34 heard 3.33 | heard: three cups of used coffee molded into one plant pot
+   L2 word acc 0.89 | onset plan 3.90 heard 3.87 | offset plan 7.11 heard 7.11 | heard: dutch from coffee based collects grounds from office bins
+   L3 word acc 0.88 | onset plan 7.66 heard 7.69 | offset plan 10.21 heard 10.21 | heard: it turns them into granules ready for molding
+   L4 word acc 0.90 | onset plan 10.77 heard 10.74 | offset plan 14.03 heard 14.01 | heard: pot maker l whoa partnered with them on its coffee collection
+   L5 word acc 1.00 | onset plan 14.59 heard 14.56 | offset plan 18.70 heard 18.70 | heard: money flows at both ends offices pay a fee per cup for pickup
+   L6 word acc 0.75 | onset plan 19.25 heard 19.28 | offset plan 23.29 heard 23.27 | heard: in l whoa lists the fourteen centimeter pot at six pounds forty nine
+   L7 word acc 0.88 | onset plan 23.84 heard 23.84 | offset plan 26.75 heard 26.75 | heard: costs for pickup drying and molding aren't published
+   L8 word acc 0.89 | onset plan 27.20 heard 27.20 | offset plan 29.68 heard 29.69 | heard: join waste python and put your scrap to use
+   mean word accuracy 0.885; every onset and offset within 0.03 s of plan. Full record in qa/asr-english-vosk.json.
+   Misses (spelling, near-homophones and out-of-vocabulary names; the second engine hears each of these words):
+   - "moulded", "moulding" and "centimetre" are scored as misses only because Vosk writes the American spellings "molded", "molding" and
+     "centimeter"; the words are heard.
+   - L2 "firm" is written "from", and L6 "and" is written "in". The clean narration WAVs give the same words (dutch@3.96 from@4.17;
+     in@19.25), so the mix does not cause them. A rhotic "firm" /fˈɜːɹm/ is already used in place of the G2P's /fˈɜːm/.
+   - The brand "elho" is written "l whoa" and the app's brand is out of vocabulary.
+   - No in-line cue sits on a missed word (the only in-line cue is a low tap at 0.5 s, inside "cups of"; L1 scores 0.90 with "moulded"
+     as its only miss), so no no-cue test was needed.
+
+2) Second engine, faster-whisper 'small' (MIT), whole export, language=en:
+   3 cups of used coffee, molded into one plant pot. Dutch firm coffee based collects grounds from office bins. It turns them into granules, ready for molding. Pot maker Elho partnered with them on its coffee collection. Money flows at both ends. Offices pay a fee per cup for pickup. And Elho lists the 14 centimeter pot at £6.49. Costs for pickup, drying and molding aren't published. Join Waste Pisa and put your scrap to use.
+   Differences: a numeral for "Three", American spellings, capitalisation ("Elho", "coffee based"), punctuation and the app's brand
+   spelling. Every word of the script is heard, including "firm", "and", "fourteen centimetre" and "six pounds forty-nine" (written £6.49).
+
+3) Draft-stage checks on the narration WAVs:
+   - L2 "collects grounds from bins in offices" was heard by Whisper as "bins and offices" (also with "ˌɪn" stressed); the line became
+     "from office bins", which Whisper hears exactly.
+   - "firm": the G2P's non-rhotic /fˈɜːm/ was replaced by /fˈɜːɹm/; Whisper heard both as "firm".
+   - "elho": the default G2P /ˈɛlhoʊ/ is heard by Whisper as "Elho" in both lines.
+   - "fourteen-centimetre" written with a hyphen was phonemised as one word; the speech spelling uses "fourteen centimetre" as two words.
+   - The phonemes of every line were compared with the caption text: every caption word is spoken.

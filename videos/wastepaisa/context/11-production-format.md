@@ -215,6 +215,11 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     be verified: no maker or buyer of reusable jute sleeves was found and the readable nursery buyers called jute bags too expensive;
     Mongabay India 2023 for maker, buyer, ₹15 a bag, 40 minutes a bag and 20 bags a leaf, Restoration Ecology 2023 for the tidal trial;
     weaver revenue vs costs with no profit figure published, none invented).
+    Spent coffee grounds collected from office bins by Coffee Based (Netherlands), made into a bio-based granulate and moulded into plant
+    pots, with pot maker elho's Coffee Collection (english-39; brief kept: coffee grounds were english-27's mushroom substrate, but the
+    product, process, buyers and lesson differ; coffeebased.nl for the bin swap, fee per cup and granulate, the elho press release (Jan
+    2024) for the partnership and "at least three cups" per pot, elho's UK shop for £6.49 / £13.99 list prices; fee rate, costs and profit
+    not published, none invented).
   - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
     recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
     palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.

@@ -1,0 +1,81 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 25.807,
+  "words": 75,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "Three cups of used coffee, moulded into one plant pot.",
+      "start": 0.1,
+      "phonemes": "θɹˈiː kˈʌps ʌv jˈuːzd kˈɔfi, mˈoʊldᵻd ˌɪntʊ wˈʌn plˈænt pˈɑːt.",
+      "duration": 3.242,
+      "end": 3.342
+    },
+    {
+      "id": "L2",
+      "text": "Dutch firm Coffee Based collects grounds from office bins.",
+      "start": 3.9,
+      "ph_sub": [
+        [
+          "fˈɜːm",
+          "fˈɜːɹm"
+        ]
+      ],
+      "phonemes": "dˈʌtʃ fˈɜːɹm kˈɔfi bˈeɪst kəlˈɛkts ɡɹˈaʊndz fɹʌm ˈɑːfɪs bˈɪnz.",
+      "duration": 3.209,
+      "end": 7.109
+    },
+    {
+      "id": "L3",
+      "text": "It turns them into granules, ready for moulding.",
+      "start": 7.66,
+      "phonemes": "ɪt tˈɜːnz ðˌɛm ˌɪntʊ ɡɹˈænuːlz, ɹˈɛdi fɔːɹ mˈoʊldɪŋ.",
+      "duration": 2.553,
+      "end": 10.213
+    },
+    {
+      "id": "L4",
+      "text": "Pot maker elho partnered with them on its Coffee Collection.",
+      "start": 10.77,
+      "phonemes": "pˈɑːt mˈeɪkɚɹ ˈɛlhoʊ pˈɑːɹtnɚd wɪð ðˌɛm ˌɔn ɪts kˈɔfi kəlˈɛkʃən.",
+      "duration": 3.264,
+      "end": 14.034
+    },
+    {
+      "id": "L5",
+      "text": "Money flows at both ends: offices pay a fee per cup for pickup,",
+      "start": 14.59,
+      "phonemes": "mˈʌni flˈoʊz æt bˈoʊθ ˈɛndz: ˈɑːfɪsᵻz pˈeɪ ɐ fˈiː pɜː kˈʌp fɔːɹ pˈɪkʌp,",
+      "duration": 4.106,
+      "end": 18.696
+    },
+    {
+      "id": "L6",
+      "text": "and elho lists the 14 cm pot at £6.49.",
+      "tts": "and elho lists the fourteen centimetre pot at six pounds forty-nine.",
+      "start": 19.25,
+      "phonemes": "ænd ˈɛlhoʊ lˈɪsts ðə fˈɔːɹtiːn sˈɛntɪmˌiːɾɚ pˈɑːt æt sˈɪks pˈaʊndz fˈɔːɹtinˈaɪn.",
+      "duration": 4.038,
+      "end": 23.288
+    },
+    {
+      "id": "L7",
+      "text": "Costs for pickup, drying and moulding aren't published.",
+      "start": 23.84,
+      "phonemes": "kˈɔsts fɔːɹ pˈɪkʌp, dɹˈaɪɪŋ ænd mˈoʊldɪŋ ˌɑːɹnt pˈʌblɪʃt.",
+      "duration": 2.91,
+      "end": 26.75
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

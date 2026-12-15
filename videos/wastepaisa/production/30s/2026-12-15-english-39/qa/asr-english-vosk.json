@@ -1,0 +1,128 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english39-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.885,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "Three cups of used coffee, moulded into one plant pot.",
+   "heard": "three cups of used coffee molded into one plant pot",
+   "word_acc": 0.9,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 3.342,
+   "heard_off": 3.33,
+   "missed": [
+    [
+     "moulded"
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "ref": "Dutch firm Coffee Based collects grounds from office bins.",
+   "heard": "dutch from coffee based collects grounds from office bins",
+   "word_acc": 0.889,
+   "plan_on": 3.9,
+   "heard_on": 3.87,
+   "plan_off": 7.109,
+   "heard_off": 7.11,
+   "missed": [
+    [
+     "firm"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "It turns them into granules, ready for moulding.",
+   "heard": "it turns them into granules ready for molding",
+   "word_acc": 0.875,
+   "plan_on": 7.66,
+   "heard_on": 7.69,
+   "plan_off": 10.213,
+   "heard_off": 10.21,
+   "missed": [
+    [
+     "moulding"
+    ]
+   ]
+  },
+  {
+   "id": "L4",
+   "ref": "Pot maker elho partnered with them on its Coffee Collection.",
+   "heard": "pot maker l whoa partnered with them on its coffee collection",
+   "word_acc": 0.9,
+   "plan_on": 10.77,
+   "heard_on": 10.74,
+   "plan_off": 14.034,
+   "heard_off": 14.01,
+   "missed": [
+    [
+     "elho"
+    ]
+   ]
+  },
+  {
+   "id": "L5",
+   "ref": "Money flows at both ends: offices pay a fee per cup for pickup,",
+   "heard": "money flows at both ends offices pay a fee per cup for pickup",
+   "word_acc": 1.0,
+   "plan_on": 14.59,
+   "heard_on": 14.56,
+   "plan_off": 18.696,
+   "heard_off": 18.7,
+   "missed": []
+  },
+  {
+   "id": "L6",
+   "ref": "and elho lists the fourteen centimetre pot at six pounds forty-nine.",
+   "heard": "in l whoa lists the fourteen centimeter pot at six pounds forty nine",
+   "word_acc": 0.75,
+   "plan_on": 19.25,
+   "heard_on": 19.28,
+   "plan_off": 23.288,
+   "heard_off": 23.27,
+   "missed": [
+    [
+     "and",
+     "elho"
+    ],
+    [
+     "centimetre"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "Costs for pickup, drying and moulding aren't published.",
+   "heard": "costs for pickup drying and molding aren't published",
+   "word_acc": 0.875,
+   "plan_on": 23.84,
+   "heard_on": 23.84,
+   "plan_off": 26.75,
+   "heard_off": 26.75,
+   "missed": [
+    [
+     "moulding"
+    ]
+   ]
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}
