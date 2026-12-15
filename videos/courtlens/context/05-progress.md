@@ -19,8 +19,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
     - CPA 2019 **s.2(46)(ii)/(vi)** (unfair contract) + **s.49(2)** (a State Commission may declare it null and void)
     - payoff: get the full terms in writing before paying; keep every receipt
   - Record: `context/episodes/2026-12-15-english39-gym-no-refund-unfair-contract.md`.
-- CHECKPOINT: pending (sources, narration, audio lines, timeline, scene, notes and the winning thumbnail).
-- DELIVERED: pending (render and QA in progress).
+- CHECKPOINT (commit 2e95484, pushed): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail.
+- DELIVERED:
+  - `production/30s/2026-12-15-english-39/courtlens-30s-english39-01.mp4`
+    sha256 `fec57c385dbe6c4fd695b52a36e2550c396068971ff35d43f1bae540f8709c4a` (26172056 bytes)
+  - `courtlens-30s-english39-01-thumbnail.png`
+    sha256 `8dbc75c8d6aea35095dec628b414716b68c54ac77565aaf50a17d3f6fdb68c37`
+  - QA: `production/30s/2026-12-15-english-39/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-15-english-39/notes/LEGAL-SOURCES.md`)
 - **CPA 2019** (DoCA official PDF, sha256 0ae7f82a…0756, identical to episodes 04/16/35/38):
@@ -83,8 +89,20 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english39-01.mp4 ../courtlens-30s-english39-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
-### Verification
-- Pending (render in progress).
+### Verification (final MP4, all PASS)
+- **Format:** 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- **Audio:**
+  - −16.1 LUFS, LRA 3.3, true peak −2.4 dBFS
+  - music bed present from frame 0 (−33.6 dB) and in the payoff→CTA gap (−32.0 dB)
+  - 7/7 lines at +3 ms (similarity 0.943–0.983); CTA 26.95–29.90 s
+- **ASR:** WER 0.013 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- **Captions:**
+  - hook ink x 107–887, y 309–534 (intended large)
+  - regular captions x 117–884, y 305–450, with no ink at y 452–470 in any frame
+  - y<280 clear (darkest 205)
+- **Frame zero:** vs the thumbnail, mean abs diff 1.71/255 (p99 9.3); the thumbnail is byte-identical to the A render.
+- **Render:** 900/900 frames in one pass (138.5 s). Frame review (contact sheet, 34 transition frames) found no defect
+  needing a re-render; the breath cuts at ~12.0 and ~17.0 s are recorded in QA.md.
 
 ### Unresolved
 - Listening is ASR-only. Nobody watched or listened in real time.
@@ -95,7 +113,8 @@ $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english39-01.mp4 ../courtlen
 - **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
 
 ### Next
-- Finish QA, then commit and push the delivery.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build39/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-14 (english-38, batch 38): "No cover, no phone?": a forced add-on is a restrictive trade practice
 
