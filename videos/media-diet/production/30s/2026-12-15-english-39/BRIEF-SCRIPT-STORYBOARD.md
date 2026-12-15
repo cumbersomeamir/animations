@@ -145,5 +145,27 @@ Draft changes:
 - Music: the stem check before rendering put V4/V5/V7 at 11.2/11.6/9.4 dB under speech, so the chords under V3, V4, V5 and V7 were
   lowered (0.095/0.075/0.08/0.06): 13.4–17.4 dB under speech.
 
-## QA / limits
-Pending: final render and QA (this record is completed at delivery).
+- QA: `SKIP_FRAMES=1 bash build/build.sh` (once) → thumbnail → JPEG.
+
+## QA / limits (final export; details in the output folder's QA.md)
+- **File:** SHA-256 af99fcd1932e09d55fa491989b3af494124541056ae90aa4ed07315b71fd8f00 (11.6 MB, CRF 20).
+- **Stream:** 900 frames; video, audio and container all 30.000 s; H.264 High yuv420p 1080×1920 30 fps; AAC-LC 48 kHz stereo (eng).
+- **Decode and loudness:** full decode clean; −15.1 LUFS / −1.8 dBTP.
+- **Layout:** caption ink y 354–596, x 186–892; labels x 204–878, y 1341–1476; 0 violations.
+- **Captions and speech:** caption↔speech 12/12; Whisper word recall 1.0 on the full pass and per line.
+- **Audio levels:** music 13.4–17.4 dB under speech.
+- **Motion:** 15 chunk starts continuous; full 900-frame spike scan clean.
+- **Thumbnail:** frame 0 = candidate A as JPEG (SHA-256 f916a1d8…2673f2). Mean abs diff vs the rendered frame 0 = 0.0; vs the encoded
+  frame 0 = 1.78/255.
+- **Cuts:** 2.10 · 4.47 · 7.82 · 10.91 · 12.99 · 17.37 · 19.40 · 25.52 s.
+
+**Fixes:**
+- Four pad chords lowered after the pre-render stem check (V7 music 9.4 → 14.6 dB under speech).
+- Preview passes, listed in QA.md: cells lowered in frame, focus on the cut face, smaller anions, the primer film around the anion
+  layer, a brighter flat lithium layer, calendar and capacity card pulled back, the card redesigned.
+
+**Limits:**
+- Lab cells, not a product; the figures are KAIST's own (release on its Nature Communications paper).
+- The cells, lumps, molecules, primer sweep and ion paths are illustrative; the bars use the release's 2.6× ratio, not absolute
+  capacities.
+- Not yet watched or listened to by a human.
