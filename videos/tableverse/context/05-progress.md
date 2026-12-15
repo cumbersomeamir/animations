@@ -791,10 +791,61 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   35.6 dB); tilt −16° for 8 vs 4, steps to level per berry, within ±0.6° from f620 before "5 + 3" (f632) — checked on
   contact sheet + 60 frames + stills + the tilt model. Machine-only listening; frame-based viewing; no OCR.
 
+## 2026-12-15 batch english-39 — "Along, Then Up!" (delivered)
+Brief (verbatim), checks, topic decision, cover comparison, history table, script, sources:
+37-episode-along-then-up.md.
+- Checks: batch 38 complete on the remote (fca8e14 = local HEAD = origin after a fetch, with its MP4 + thumbnail); no
+  2026-12-15-english-39 path on the remote. Delivery history verified on the branch: 27 tracked episode MP4s
+  (feedback-01, english13-01 … english38-01) + the unrelated first test output/tableverse-30s.mp4.
+- Topic decision: proposal "four mice each sew three stars onto a kite" (4 × 3 = 12 equal groups) = feedback-01's exact
+  model and fact ("Four Groups of Three"); 3 × 4 = 12 was batch 22's fact; the equal-groups proposal was replaced in
+  batches 17, 22, 24, 25, 27, 31, 35, 37, 38 → new verified same-genre topic: coordinates in the first quadrant — a
+  position on a grid is a pair of numbers, the first says how far ALONG, the second how far UP; (4, 3) ≠ (3, 4)
+  (England NC Y4 statutory "describe positions on a 2-D grid as coordinates in the first quadrant", non-statutory
+  "read, write and use pairs of coordinates, for example (2, 5)"; CCSS 5.G.A.1). Never taught before (searched
+  coordinat, quadrant, ordered pair: only pixel-position mentions and batch 37's search note). Four mice, three stars
+  each in their own kite panel (groups visible, count shown not taught), the lost owl and the kite guiding her home stay.
+- Cover: A (the teary owl close at the corner of the dark nest-box frame, "WHICH / HOUSE?") vs B (the grumpy squirrel
+  in the wrong box (3, 4) with the owl, "WRONG / HOUSE!") on a 160 px grid with english-35…38 + measured on the final
+  code (subject 4.2 % vs 2.7 %; luma Δ 93 vs 79; ΔE76 55.7 vs 46.3) → A only. B also echoed batch 37's "WRONG WAY!".
+- Creative: new cut-paper owl (baby + Mum; open, teary, happy, closed, wide, dizzy eyes; flap; hug), nest boxes, a
+  grumpy squirrel in a nightcap with an acorn, four mice in pink/orange/teal/purple scarves with needles, a cream
+  four-panel kite with three stars per panel in each mouse's colour (src/owl.mjs; src/hedgehog.mjs removed); the
+  moonlit page, a 20-box nest frame as the grid with stumps 0–5 along and plaques 1–4 up (src/scene.mjs). Gags: the
+  wrong path up 4 / along 3, knock-knock, "Oops! Wrong house!", acorn bonk, dizzy tumble, zip-zip sewing, the kite
+  stepping along the stumps and up the column with the mice hopping below, Mum's hug and hearts, the squirrel's smiling
+  wave, the (4, 3) card with an orange "along" arrow + mice hopping the stumps and a teal "up" arrow + plaques lighting,
+  confetti stars. F-major score at 100 bpm (bar 2 climbs then repeats for "up 4 … along 3"; bar 10 the other way round;
+  bare count bars so the chimes carry the counts; bar 9 rests under "Home!").
+- Fixes during the batch: teary brows read as angry → sad brows; sewing close-up too small/low → z 2.0, fy 1222; the
+  squirrel small and hidden by the wing → SQ_S 1.1, knock point moved left; mouse troop cramped → s 0.85, spacing 42;
+  the kite tail covered the stumps → the tail streams back-left; the squirrel's wave still held the acorn → acorn
+  option; giggle SFX moved f650 → f676. New continuous camera clamp in scene.mjs (fx clamped to
+  [BOOK.x + 540/z, BOOK.x + BOOK.w − 540/z], 540 when the page is narrower than the screen) — no snap at z 1.06.
+  TTS wording: "Four along!" → "Four! Along!", "onto a kite" → "on a big kite", "Four along, three up" → "Four along,
+  then three up."
+- Commands: see production/30s/2026-12-15-english-39/README.md (run_qa.sh, cut_check.py with cuts
+  54,126,252,396,504,594,684,810 and beat 18, asr_windows.py, stems_check.py). Render ≈ 81 s (4 workers).
+- Paths: production/30s/2026-12-15-english-39/ — tableverse-30s-english39-01.mp4 (sha256 7f19d8bb8c9de6d9e639b2edf304e01a4e87b647566bb57cb6782f4cb4ed50a3, 23 954 245 bytes) +
+  tableverse-30s-english39-01-thumbnail.png (= frame 0, candidate A; sha256 1f2b762d…f2ae, 2 238 780 bytes); src/,
+  audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p (BT.709 tags), AAC LC 48 kHz stereo 194 kb/s, full decode of the
+  final file 0 errors, −16.3 LUFS, −2.2 dBTP, LRA 2.8 LU; stems VO −16.9 / SFX −26.3 / music −27.4 LUFS, VO 13.8–24.3 dB
+  above the music in every clip; all 16 clips transcribe to the script alone (v05 "sew" → homophone "so"); VO-stem
+  onsets +0.007…+0.034 s after plan; no clip overlaps; VO stem silent in every gap (peaks 0.000000); captions x 119–881 /
+  y 294–450; 7 hard cuts on the 18-frame grid (10.3–149.3×), f54 a continuous pull-back (0.9×); thumbnail = decoded
+  frame 0 (PSNR 40.0 dB); the kite centre sits on each grid point (0,0) → (4,0) → (4,3) and the wrong path ends at
+  (3, 4) — checked in code, on the contact sheet and on 69 frames. The whole-file long-form ASR drops "Home!" (22.06 s)
+  although the VO stem, a 20.0–23.2 s excerpt of mix.wav and of the MP4 audio, and a whole-file VAD transcript all
+  contain it (qa/asr_vad_check.txt) → a Whisper segmentation artefact, not a mix problem. Machine-only listening;
+  frame-based viewing; no OCR.
+
 ## Unresolved / next
-- Await user review of english20-01 … english38-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–38 each repeated covered maths; replacements are documented in context/18–36. Any next brief must also differ
-  from batch 38's equals-sign / balance subject (three hedgehogs, berries, a hanging feast table as a balance, lantern
+- Await user review of english20-01 … english39-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–39 each repeated covered maths; replacements are documented in context/18–37. Any next brief must also differ
+  from batch 39's coordinates subject (a lost little owl, a moonlit nest-box frame as the grid, (4, 3) vs (3, 4), a
+  grumpy squirrel in the wrong box, four mice sewing three stars each on a kite, "along, then up"), batch 38's
+  equals-sign / balance subject (three hedgehogs, berries, a hanging feast table as a balance, lantern
   feast at dusk, 8 vs 4 not the same, 5 + 3 = 4 + 4), batch 37's quarter/half/whole-turn subject (duck boat facing the wrong way, four otters, drums as BOOM turns,
   river parade, turn dial, 2 quarters = half, 4 = whole), batch 36's line-symmetry fold subject (lost moth, five fireflies, paper lanterns, moon festival, mirror twins,
   5 pairs = 10), batch 35's coin-value subject (three tiny dragons, glowstone vending machine, parade float, 4 × 2 / 4 × 5 /
@@ -805,8 +856,11 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   equation text before the payoff.
 - "Uh-oh" transcribes as "Oh" in the english-34 full mix (clean in stems); if a human listen finds it unclear, re-time
   or re-voice v06 and remux (picture unaffected).
-- Start the next episode from english-38's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
-  a shot whose z crosses 1.06 must keep fx at 540, or the page clamp snaps the camera. Run QA cut_check with the actual
-  SHOTS list; every hard cut must be a multiple of the beat. bookArt is only 1920 tall: keep fy + 960/z ≤ 1920.
-- The whole-file ASR can hallucinate words over long music-only gaps (english-36: "Five, four." at 25 s); confirm with
-  the VO stem gap check + a VAD re-transcription of that excerpt before treating it as a mix problem.
+- Start the next episode from english-39's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
+  english-39's scene.mjs clamps fx continuously to the page ([BOOK.x + 540/z, BOOK.x + BOOK.w − 540/z], 540 when the
+  page is narrower than the screen), so the old "keep fx at 540 when z crosses 1.06" snap no longer applies there; earlier
+  episodes' scenes still need it. Run QA cut_check with the actual SHOTS list; every hard cut must be a multiple of the
+  beat. bookArt is only 1920 tall: keep fy + 960/z ≤ 1920.
+- The whole-file ASR can hallucinate words over long music-only gaps (english-36: "Five, four." at 25 s) and can drop
+  short words after a pause (english-39: "Home!" at 22.06 s); confirm with the VO stem (gap check / stem ASR), a VAD
+  re-transcription and an excerpt transcription before treating it as a mix problem.

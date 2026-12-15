@@ -1,0 +1,88 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "Oh no! The little owl is lost!",
+      "seconds": 1.598,
+      "frames": 47.9
+    },
+    "v02": {
+      "text": "Her home is at four, three.",
+      "seconds": 1.272,
+      "frames": 38.2
+    },
+    "v03": {
+      "text": "Up four... along three...",
+      "seconds": 1.429,
+      "frames": 42.9
+    },
+    "v04": {
+      "text": "Oops! Wrong house!",
+      "seconds": 0.965,
+      "frames": 29.0
+    },
+    "v05": {
+      "text": "Four mice sew three stars each on a big kite!",
+      "seconds": 2.495,
+      "frames": 74.9
+    },
+    "v06": {
+      "text": "Along the corridor, then up the stairs!",
+      "seconds": 1.922,
+      "frames": 57.7
+    },
+    "a1": {
+      "text": "One!",
+      "seconds": 0.41,
+      "frames": 12.3
+    },
+    "a2": {
+      "text": "Two!",
+      "seconds": 0.466,
+      "frames": 14.0
+    },
+    "a3": {
+      "text": "Three!",
+      "seconds": 0.502,
+      "frames": 15.1
+    },
+    "a4": {
+      "text": "Four! Along!",
+      "seconds": 0.827,
+      "frames": 24.8
+    },
+    "u1": {
+      "text": "One!",
+      "seconds": 0.41,
+      "frames": 12.3
+    },
+    "u2": {
+      "text": "Two!",
+      "seconds": 0.466,
+      "frames": 14.0
+    },
+    "u3": {
+      "text": "Three up!",
+      "seconds": 0.56,
+      "frames": 16.8
+    },
+    "v07": {
+      "text": "Four along, then three up. Home!",
+      "seconds": 1.939,
+      "frames": 58.2
+    },
+    "v08": {
+      "text": "The first number goes along. The second goes up!",
+      "seconds": 2.689,
+      "frames": 80.7
+    },
+    "v10": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}
