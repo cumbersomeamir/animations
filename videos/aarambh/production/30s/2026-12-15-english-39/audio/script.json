@@ -1,0 +1,63 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {
+  "ɡlˈɔːbɚz": "ɡlˈaʊbɚz"
+ },
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "How do you heat a house with sunshine at night?",
+   "tts": "How do you heat a house with sunshine at night?"
+  },
+  {
+   "id": "S2",
+   "start": 2.75,
+   "text": "Store it in salt.",
+   "tts": "Store it in salt."
+  },
+  {
+   "id": "S3",
+   "start": 4.3,
+   "text": "In 1948, Maria Telkes heated a Massachusetts house this way.",
+   "tts": "In nineteen forty-eight, Maria Telkesh heated a Massachusetts house this way."
+  },
+  {
+   "id": "S4",
+   "start": 9.65,
+   "text": "Sunlit panels heated air, and fans blew it past drums of Glauber's salt.",
+   "tts": "Sunlit panels heated air, and fans blew it past drums of Glauber's salt."
+  },
+  {
+   "id": "S5",
+   "start": 14.5,
+   "text": "The salt melted, soaking up heat.",
+   "tts": "The salt melted, soaking up heat."
+  },
+  {
+   "id": "S6",
+   "start": 17.0,
+   "text": "At night, it crystallized again, giving the heat back.",
+   "tts": "At night, it crystallized again, giving the heat back."
+  },
+  {
+   "id": "S7",
+   "start": 20.5,
+   "text": "It warmed a family for two and a half winters.",
+   "tts": "It warmed a family for two and a half winters."
+  },
+  {
+   "id": "S8",
+   "start": 23.4,
+   "text": "Lesson: save what's plentiful for when it's scarce.",
+   "tts": "Lesson: save what's plentiful for when it's scarce."
+  },
+  {
+   "id": "S9",
+   "start": 27.05,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

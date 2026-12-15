@@ -346,3 +346,38 @@
 - **Commands:** see the batch `README.md` ("Rebuild"); QA via `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`; thumbnail candidates via `node src/render.mjs --candidates`; archival crops via `python -I tools/cutouts.py <download dir>`.
 - **Open:** a human listen.
 - **Read first next time:** 25 (incl. both addenda), then 11 and 52.
+
+## 2026-12-15: english-39 #01 (English; twentieth under the 2026-11-17 feedback addendum)
+- **Pre-flight:** no active work; batch 38 was complete and pushed (`3a9577a`; record 52); no batch-39 folder existed; 56 GB of free disk; the environment survived (CTA md5 unchanged).
+- **Topic check:** Maria Telkes and the Dover Sun House (as briefed) have no delivered episode (grep over the context: no Telkes, solar, Glauber or Sun House episode), so the topic was kept. The reasoning and claim map are in 53.
+- **Accuracy decisions:**
+  - "Maria Telkes heated a Massachusetts house this way": her heating system. Raymond (architect) and Peabody (funder) are credited in the caption note.
+  - "two and a half winters" follows PBS; the failure and the 1954 end are in the caption note.
+  - Her own 1946 patent text is shown as a print.
+  - The house section and the jar are marked as illustrations.
+- **Thumbnail:**
+  - Two frame-0 candidates were compared at phone-grid size beside the last four episodes:
+    - A: a jar of salt glowing on night snow ("SUNSHINE / AT NIGHT?");
+    - B: her portrait beside the jar ("STORED / SUNSHINE").
+  - A won and only A was exported (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`).
+- **Deliverables:**
+  - `videos/aarambh/production/30s/2026-12-15-english-39/aarambh-30s-english39-01.mp4` (sha256 `0e832ae20a0f0c027cf6c8862b51129f98afc9b86fcff0bf62925742eeb30dcb`).
+  - The thumbnail, which is frame 0 (sha256 `198470a94e50b476e7c0fc099653e55bc8932f27b1d9e4457c9f9a60934d7aa3`).
+  - Story: glowing jar, SUNSHINE AT NIGHT? → match cut to her 1951 patent container, STORAGE OF HEAT, GLAUBER'S SALT → slide to her 1956 portrait, 1948 → DOVER, MASSACHUSETTS → sun-ray reveal of the house section: collector, air loop, fans, drums, GLAUBER'S SALT → zoom into the bin, melting, her 1946 patent text highlighted → in-scene sunset, crystallizing, heat back into the rooms → snow white-out to the winter front, 2½ winter badges → page turn to the lesson, the jar between sun and moon → CTA.
+- **QA:**
+  - 30.000 s; 900/900 frames decoded; no decode errors.
+  - −15.1 LUFS / −2.1 dBTP.
+  - Frame 0 = thumbnail (1.47/255).
+  - small.en is word for word apart from the app name without a prompt, and word for word with a name prompt; tiny.en mishears "Store it" and "scarce" under music.
+  - Sync table: 30 events.
+  - Caption plates at x 138–862, y 300–460.
+- **Fixes:**
+  - From the stills review: the cover snow was darkened under the headline; the crystals were redrawn as prisms; the night sun was hidden.
+  - After the first full render: the over-wide lesson caption was split into two groups and the video re-rendered.
+- **Commands:**
+  - Rebuild: see the batch `README.md` ("Rebuild").
+  - QA: `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
+  - Thumbnail candidates: `node src/render.mjs --candidates`.
+  - Archival crops: `python -I tools/cutouts.py <download dir>`.
+- **Open:** a human listen (the "Telkesh" pronunciation).
+- **Read first next time:** 25 (incl. both addenda), then 11 and 53.

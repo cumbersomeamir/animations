@@ -1,0 +1,27 @@
+Frame-0 / thumbnail candidates, english-39 #01 (Maria Telkes and the Dover Sun House, which stored solar heat in Glauber's salt; see
+context/53). Both rendered by `node src/render.mjs --candidates` (build/cand, not committed); compared at phone-grid size (160 px wide)
+beside the last four episodes' covers (ep38, ep37, ep36, ep35): qa/thumbnail_phone_grid.png (grid39.py in the session scratchpad).
+
+A - "SUNSHINE / AT NIGHT?": a glass jar of salt crystals glowing with warm stored light, standing on moonlit snow under a crescent moon,
+    stars and falling snow (original illustration).
+B - "STORED / SUNSHINE": her 1956 portrait print, taped, beside the same glowing jar on the app's green desk background.
+Both truthful: the jar is a stand-in for her heat store. PBS American Experience: Glauber's salt "remains solid until it reaches 90 degrees
+Fahrenheit, at which point it liquifies"; "when the salt recrystallizes, it releases the stored heat"; the house "for two and a half New
+England winters, silently and successfully kept its occupants warm". Her own patent application (U.S. 2,595,905, filed 1946) says Glauber's
+salt "is particularly suited for use in the heating of houses". The jar itself is not a historical object; the video says so by moving at
+once (match cut) to the container drawn in her 1951 patent.
+
+Measured at 160 px (subject-region luminance, x 20..140, y 60..200):
+  first render                                              A mean 105.2 sd 84.4   B mean 114.8 sd 65.3
+  A revised (moonlit snow darkened under the headline, which had
+  cream text on white snow; crystals redrawn as prisms)      A mean 91.7 sd 71.2    B mean 114.7 sd 65.2
+
+Decision: A.
+- One bold focal point: the glowing jar is the only bright object in a dark frame (highest contrast, sd 71 vs 65) and reads as a single
+  shape at 160 px; in B the portrait and the jar compete and the jar is small.
+- Immediate hook: a question the video answers in its first two sentences ("How do you heat a house with sunshine at night? Store it in
+  salt."); the image itself shows the paradox (sunlight glowing in a night scene).
+- Spare large text: two short lines, nothing in the caption zone (y 300..460).
+- Distinct from the last four covers (ep38 portrait + brass cup on green, ep37 lit glass + nuclei, ep36 portrait + pen tip, ep35 portrait +
+  map): the only night-blue cover, no portrait at the top-left; B repeats the portrait-at-top-left + object-on-green layout of ep38/ep36.
+B is not wasted: its portrait is used at 4.3 s ("In 1948, Maria Telkes...") and again on the lesson page with the jar.
