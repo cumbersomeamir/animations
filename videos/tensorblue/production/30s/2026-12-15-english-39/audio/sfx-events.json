@@ -1,0 +1,282 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 0.408,
+   "type": "pop"
+  },
+  {
+   "t": 2.161,
+   "type": "reject"
+  },
+  {
+   "t": 2.972,
+   "type": "wipe"
+  },
+  {
+   "t": 3.279,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 5.024,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 6.355,
+   "type": "paper"
+  },
+  {
+   "t": 6.86,
+   "type": "confirm"
+  },
+  {
+   "t": 8.466,
+   "type": "unpop"
+  },
+  {
+   "t": 8.516,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 8.646,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 8.776,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 9.871,
+   "type": "tick"
+  },
+  {
+   "t": 10.001,
+   "type": "tick"
+  },
+  {
+   "t": 10.131,
+   "type": "tick"
+  },
+  {
+   "t": 10.261,
+   "type": "tick"
+  },
+  {
+   "t": 12.144,
+   "type": "slot"
+  },
+  {
+   "t": 12.742,
+   "type": "blip"
+  },
+  {
+   "t": 13.679,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 13.779,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 13.879,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 13.979,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 14.307,
+   "type": "slot"
+  },
+  {
+   "t": 15.329,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 15.489,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 15.649,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 15.809,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 17.129,
+   "type": "pop"
+  },
+  {
+   "t": 17.229,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 18.066,
+   "type": "tick"
+  },
+  {
+   "t": 18.483,
+   "type": "unpop"
+  },
+  {
+   "t": 18.833,
+   "type": "tick"
+  },
+  {
+   "t": 18.933,
+   "type": "tick"
+  },
+  {
+   "t": 19.033,
+   "type": "tick"
+  },
+  {
+   "t": 19.133,
+   "type": "tick"
+  },
+  {
+   "t": 20.763,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 20.893,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 21.023,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 21.153,
+   "type": "swish2",
+   "soft": true
+  },
+  {
+   "t": 21.381,
+   "type": "reject"
+  },
+  {
+   "t": 22.235,
+   "type": "wipe"
+  },
+  {
+   "t": 22.455,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 22.734,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 24.319,
+   "type": "confirm"
+  },
+  {
+   "t": 25.294,
+   "type": "reject"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.175,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "nobody": 0.108,
+  "moved": 0.458,
+  "meeting1": 0.983,
+  "why": 1.671,
+  "hour": 2.221,
+  "early": 2.533,
+  "new2": 3.399,
+  "meeting2": 3.824,
+  "mondays2": 4.511,
+  "nine": 5.074,
+  "app": 6.21,
+  "stores": 6.435,
+  "rule": 6.91,
+  "not3": 7.335,
+  "fixed3": 7.56,
+  "times": 7.81,
+  "each": 8.566,
+  "monday4": 8.771,
+  "offset4": 9.921,
+  "date": 10.671,
+  "clocks": 11.792,
+  "jump": 12.204,
+  "march": 12.517,
+  "fourteenth": 12.792,
+  "londons": 13.729,
+  "twenty8": 14.367,
+  "so": 15.329,
+  "two6": 15.629,
+  "mondays6": 15.804,
+  "london6": 16.604,
+  "one": 17.179,
+  "not6": 17.891,
+  "two6b": 18.116,
+  "store": 18.733,
+  "fixed7": 18.996,
+  "utc": 19.283,
+  "and7": 20.658,
+  "york7": 20.883,
+  "ten": 21.421,
+  "building": 22.475,
+  "calendar": 22.834,
+  "store8": 23.721,
+  "zone": 24.359,
+  "name": 24.659,
+  "not8": 25.046,
+  "offset8": 25.334,
+  "follow": 27,
+  "tb": 27.275,
+  "scenes": [
+   0,
+   3.092,
+   5.997,
+   8.446000000000002,
+   11.163,
+   15.185,
+   18.604,
+   22.355,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

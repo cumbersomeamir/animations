@@ -1,0 +1,13 @@
+{
+  "name": "tensorblue-30s-english39-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Original Blue Receipt Theatre canvas renderer + toy3d depth module for Tensorblue 30s english-39 episode 01 (how a calendar app expands a recurring event: the rule plus its named time zone, RFC 5545 DTSTART;TZID + RRULE; our own Node built-ins weekly expander on Intl/ICU time zone data: a Monday 9 AM New York meeting across the March 2027 clock changes, seen from New York and London, vs storing one fixed UTC time).",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.1.0"
+  }
+}

@@ -432,6 +432,19 @@ Practical system design · useful new GitHub tools · research explained through
     - **Drop removed objects down, never up past the headline.** Cubes flying up put 371 prop pixels into "REMOVE. REPEAT."; pixel QA caught it.
     - **Rerun the 160 px comparison after any change to frame zero.** A camera refit for the x 920 edge changed frame zero, so both candidates were re-rendered and compared again.
   - Notes: `52-production-30s-english38-01.md`.
+- **2026-12-15 brief (batch39) — english-39:**
+  - **Topic kept** after the history check: how a calendar app expands a recurring event across time zones and daylight saving. No episode covers recurrence, time zones or clock changes (the only hits were a "Calendar" screen in english-13, a "30 DAYS" block in english-20 and a clock-sync note in english-36).
+  - **Story:** a Monday 9 AM New York meeting is stored as a rule plus a named zone (RFC 5545 DTSTART;TZID + RRULE); each Monday gets New York's offset for that date; the US changes on 14 March 2027, the UK on 28 March, so London sees 1 PM instead of 2 PM for two Mondays; storing fixed UTC instead would move it to 10 AM in New York. Payoff (Google Calendar API: start.timeZone is "required" for recurring events, "the time zone in which the recurrence is expanded"): store the time zone name, not the offset.
+  - **Branding: tensorblue.com was down on 15 Dec** (HTTP 402 `DEPLOYMENT_DISABLED` from Vercel on the homepage, www, http and the logo; the Wayback API gave 429). The last served copy (14 Dec: homepage, three stylesheets, logo; byte-identical to 13 Dec) and the committed logo (same SHA256) were used. Re-check the site next round.
+  - **Test (Node built-ins only, no new packages):** our own weekly expander on Node's ICU tz data (2026e) reproduces RFC 5545's examples (repeated 1:30 AM → 05:30Z, skipped 2:30 AM → 07:30Z, the 1997 weekly list: 17 instances, 8 EDT + 9 EST) and gives UTC 14/13/13/13, London 2/1/1/2 PM, fixed-UTC New York 9/10/10/10 AM. Python `zoneinfo` agrees. The scene re-expands the rule and stops if anything differs.
+  - **Frame zero:** **NOBODY MOVED IT / 1 HOUR EARLY?** with London's "2 PM" tile above an amber "1 PM" tile and a red "−1 h" chip. Candidate A beat B (the full 8-tile board: busy at 160 px).
+  - **Practices added:**
+    - **Scope paste helpers to their block.** The camera paste regex also matched the `KEYS` block (same 2-space keys) and overwrote it; `pastecam.py` now edits only inside `const CAM = {` … `};`.
+    - **Fit the camera to the background object's top as well.** When a card stands in front of the board, add the board's top corners to that shot's key points, or the board rises into the headline zone.
+    - **Pop foreground cards only after the camera pulls back.** A card that popped while the camera was still close flashed huge and cropped.
+    - **Key wrong-state flips to the word that names them.** New York's tiles turned red before "ten a.m." was said; the flip now starts on "York".
+    - **Run ASR on the final mix, not only on the voice.** The voice alone was transcribed perfectly while the mix lost a word ("time") under an SFX; test phrasings on the mix.
+  - Notes: `53-production-30s-english39-01.md`.
 
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/

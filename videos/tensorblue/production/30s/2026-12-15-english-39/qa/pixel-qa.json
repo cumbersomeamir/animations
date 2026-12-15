@@ -1,0 +1,287 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "Nobody moved this meeting."
+   ],
+   "t0": 0.04,
+   "tEnd": 1.61,
+   "frame": 19,
+   "box": {
+    "x0": 128,
+    "x1": 870,
+    "y0": 343,
+    "y1": 396,
+    "n": 12782
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Why is it an hour early?"
+   ],
+   "t0": 1.61,
+   "tEnd": 3.15,
+   "frame": 66,
+   "box": {
+    "x0": 196,
+    "x1": 802,
+    "y0": 344,
+    "y1": 396,
+    "n": 9511
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "It's a New York meeting:"
+   ],
+   "t0": 3.15,
+   "tEnd": 4.45,
+   "frame": 113,
+   "box": {
+    "x0": 187,
+    "x1": 812,
+    "y0": 343,
+    "y1": 396,
+    "n": 10079
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Mondays, 9 a.m."
+   ],
+   "t0": 4.45,
+   "tEnd": 6.06,
+   "frame": 152,
+   "box": {
+    "x0": 286,
+    "x1": 712,
+    "y0": 346,
+    "y1": 395,
+    "n": 6902
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The app stores that rule,"
+   ],
+   "t0": 6.06,
+   "tEnd": 7.28,
+   "frame": 200,
+   "box": {
+    "x0": 183,
+    "x1": 813,
+    "y0": 345,
+    "y1": 394,
+    "n": 10088
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "not fixed times."
+   ],
+   "t0": 7.28,
+   "tEnd": 8.51,
+   "frame": 236,
+   "box": {
+    "x0": 301,
+    "x1": 697,
+    "y0": 349,
+    "y1": 390,
+    "n": 6529
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Each Monday gets",
+    "New York's offset"
+   ],
+   "t0": 8.51,
+   "tEnd": 10.26,
+   "frame": 273,
+   "box": {
+    "x0": 263,
+    "x1": 738,
+    "y0": 314,
+    "y1": 416,
+    "n": 16251
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "for that date."
+   ],
+   "t0": 10.26,
+   "tEnd": 11.22,
+   "frame": 326,
+   "box": {
+    "x0": 332,
+    "x1": 663,
+    "y0": 349,
+    "y1": 390,
+    "n": 5467
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "New York's clocks jump",
+    "March 14;"
+   ],
+   "t0": 11.22,
+   "tEnd": 13.67,
+   "frame": 355,
+   "box": {
+    "x0": 191,
+    "x1": 809,
+    "y0": 312,
+    "y1": 427,
+    "n": 14443
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "London's, the 28th."
+   ],
+   "t0": 13.67,
+   "tEnd": 15.24,
+   "frame": 428,
+   "box": {
+    "x0": 249,
+    "x1": 749,
+    "y0": 346,
+    "y1": 394,
+    "n": 7956
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "So for two Mondays,"
+   ],
+   "t0": 15.24,
+   "tEnd": 16.54,
+   "frame": 475,
+   "box": {
+    "x0": 233,
+    "x1": 764,
+    "y0": 344,
+    "y1": 396,
+    "n": 8880
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "London gets 1 p.m., not 2."
+   ],
+   "t0": 16.54,
+   "tEnd": 18.66,
+   "frame": 514,
+   "box": {
+    "x0": 168,
+    "x1": 831,
+    "y0": 345,
+    "y1": 395,
+    "n": 9790
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Store fixed UTC instead,"
+   ],
+   "t0": 18.66,
+   "tEnd": 20.6,
+   "frame": 578,
+   "box": {
+    "x0": 185,
+    "x1": 812,
+    "y0": 344,
+    "y1": 395,
+    "n": 10395
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "and New York gets 10 a.m."
+   ],
+   "t0": 20.6,
+   "tEnd": 22.42,
+   "frame": 636,
+   "box": {
+    "x0": 157,
+    "x1": 840,
+    "y0": 345,
+    "y1": 395,
+    "n": 10799
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building a calendar?"
+   ],
+   "t0": 22.42,
+   "tEnd": 23.66,
+   "frame": 690,
+   "box": {
+    "x0": 240,
+    "x1": 760,
+    "y0": 343,
+    "y1": 396,
+    "n": 9283
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Store the time zone name,",
+    "not the offset."
+   ],
+   "t0": 23.66,
+   "tEnd": 26.95,
+   "frame": 728,
+   "box": {
+    "x0": 162,
+    "x1": 835,
+    "y0": 312,
+    "y1": 417,
+    "n": 16676
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}

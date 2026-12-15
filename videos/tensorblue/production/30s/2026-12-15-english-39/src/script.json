@@ -1,0 +1,69 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Nobody moved this meeting. Why is it an hour early?",
+   "after": 0.22,
+   "at": 0.1
+  },
+  {
+   "id": "L2",
+   "text": "It's a New York meeting: Mondays, nine a.m.",
+   "after": 0.22
+  },
+  {
+   "id": "L3",
+   "text": "The app stores that rule, not fixed times.",
+   "after": 0.22
+  },
+  {
+   "id": "L4",
+   "text": "Each Monday gets New York's offset for that date.",
+   "after": 0.22
+  },
+  {
+   "id": "L5",
+   "text": "New York's clocks jump March fourteenth; London's, the twenty-eighth.",
+   "after": 0.22
+  },
+  {
+   "id": "L6",
+   "text": "So for two Mondays, London gets one p.m., not two.",
+   "after": 0.22
+  },
+  {
+   "id": "L7",
+   "text": "Store fixed UTC instead, and New York gets ten a.m.",
+   "after": 0.22
+  },
+  {
+   "id": "L8",
+   "text": "Building a calendar? Store the time zone name, not the offset.",
+   "after": 0.22
+  },
+  {
+   "id": "L9",
+   "text": "Follow Tensorblue for software explained simply.",
+   "after": 0.22,
+   "at": 27.0
+  }
+ ]
+}
