@@ -373,3 +373,10 @@
   leaves and pop it once the camera has arrived; time labels to start after objects leaving the frame have cleared the label's
   position; a big label's pop overshoot adds ~70 px below its centre, so keep big labels' centres at y ≤ 1426.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
+
+- 2026-12-15 English-39 IN PROGRESS (`production/30s/2026-12-15-english-39/`; record context/55). Topic (brief's own, not a repeat):
+  LEGO Ideas — fans post designs, other fans support them, 10,000 supporters → LEGO review, 3 of 75 passed in the third 2025 review,
+  LEGO designers finish the winners and the fan earns a royalty. Brand: app.werbens.com returned HTTP 402 today; 2026-12-14 snapshot +
+  committed logo used. Frame 0 = B (160 px comparison). Render 1 reviewed: the ♥ counter sign crossed the caption pill three times →
+  `signVis` fold/pop + shorter hook pull back; the scan foley moved after "Few". Render 2 restarted after a container restart killed it
+  at frame ~390. Next: finish render 2, mux, QA (qa.sh, DOM, ASR, PSNR, earlier-MP4 integrity), fill QA.md + context/55 §9, commit, push.

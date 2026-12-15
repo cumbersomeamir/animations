@@ -232,3 +232,13 @@ colour table, fonts Manrope / Space Grotesk, logo URL) is byte-identical to the 
 816c1761… unchanged and byte-identical to `assets/brand/app-werbens-logo.svg`. Live feedback "only color theme and logo needs to be
 changed, take from app.werbens.com" applied: dark-navy theme, app palette on the goal meter (teal / mint / white; amber from the
 palette, darkened, for the nuggets only), the unchanged logo SVG on the CTA tile and the thumbnail (context/54 §3).
+
+## Re-check for english-39 (batch39, 2026-12-15)
+Re-loaded with the batch-31 check script (scratchpad `appweb-dl-1215`) and once with curl: **HTTP 402**, `x-vercel-error:
+DEPLOYMENT_DISABLED`, body "Payment required DEPLOYMENT_DISABLED" (2026-12-15 10:00 GMT). The page served no colours, fonts or logo,
+so nothing could be re-measured; it was not retried and no workaround was used. Used instead: the last verified snapshot
+(`appweb-dl-1214`, HTTP 200 → /app, byte-identical to 1213 and 1212) and the committed `assets/brand/app-werbens-logo.svg` (sha256
+816c1761…, byte-identical to the live logo downloaded on 2026-12-14). Live feedback "only color theme and logo needs to be changed,
+take from app.werbens.com" applied: dark-navy theme, app palette on the turntable (teal / mint / white; amber from the palette as an
+accent on the door, chimney and coins), the unchanged logo SVG on the CTA tile and the thumbnail (context/55 §3). If the site stays
+down, the next batch should say so again and keep using the last verified snapshot.
