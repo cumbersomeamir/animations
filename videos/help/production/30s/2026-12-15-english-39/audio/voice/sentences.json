@@ -1,0 +1,57 @@
+{
+ "engine": "kokoro-onnx 0.6.1 / kokoro-v1.0.onnx",
+ "voice": "af_bella*0.7+am_puck*0.3",
+ "speed": 0.98,
+ "lang": "en-us",
+ "sentences": [
+  {
+   "i": 0,
+   "say": "A donated bike. Is it safe to ride?",
+   "dur": 2.348,
+   "file": "audio/voice/s00.wav",
+   "sr": 24000
+  },
+  {
+   "i": 1,
+   "say": "In the UK, four out of five people seeking asylum must choose: transport or essentials.",
+   "dur": 5.597,
+   "file": "audio/voice/s01.wav",
+   "sr": 24000
+  },
+  {
+   "i": 2,
+   "say": "At The Bike Project, mechanics check each bike and repair it to safety standards.",
+   "dur": 4.61,
+   "file": "audio/voice/s02.wav",
+   "sr": 24000
+  },
+  {
+   "i": 3,
+   "say": "Each person's height guides the fit, and they get a helmet, lock and lights.",
+   "dur": 4.164,
+   "file": "audio/voice/s03.wav",
+   "sr": 24000
+  },
+  {
+   "i": 4,
+   "say": "Most use them for essential trips every week.",
+   "dur": 2.389,
+   "file": "audio/voice/s04.wav",
+   "sr": 24000
+  },
+  {
+   "i": 5,
+   "say": "Giving a bike? Choose one that's rust-free, with working brakes.",
+   "dur": 3.245,
+   "file": "audio/voice/s05.wav",
+   "sr": 24000
+  },
+  {
+   "i": 6,
+   "say": "To donate essentials in Lucknow, download Help.",
+   "dur": 2.568,
+   "file": "audio/voice/s06.wav",
+   "sr": 24000
+  }
+ ]
+}

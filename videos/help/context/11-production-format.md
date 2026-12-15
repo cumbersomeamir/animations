@@ -515,3 +515,15 @@ icon should be taken from play store or app store"
 - Right-edge rule for the stage, not only captions: keep text chips, tags and badges left of x 900 (platform buttons); account for the 1.06 hook
   zoom. Check the final stills with a line at x 900 before the full render.
 - If the script ends > 2.5 s before the CTA, add a short result line with its own scene rather than holding a static payoff.
+
+## Update 2026-12-15 (batch 39) — english-39 lessons
+- Topic gate: donated bikes — a charity's safety inspection and repair before handover, height fit, helmet/lock/lights, and the donor rule
+  (rust-free, working brakes; The Bike Project, UK) — now covered by english-39. Replace future "bike drive / bicycle refurbishment / bike repair"
+  proposals or change the donor question substantially (school-travel bikes remain hindi-04/english-06; fitting remains english-23).
+- A flat tyre drawn as a slightly smaller circle reads as a normal wheel at 160 px; draw the failure (wrinkled, squashed contact patch, side bulge)
+  and frame the faulty part as a close-up so it fills the thumbnail.
+- A person drawn in front of a thin-line object (a bike frame) hides the action; put the person behind it and give the clothing a colour that
+  contrasts with the object (tan apron vs blue frame).
+- Source lines (22 px, centred at x 610) must stay within about 66 characters or they run past the frame; shorten before the full render.
+- Re-test narration with Vosk before mixing: number phrases ("four in five") and short nouns ("riders", "journeys") were misheard; "four out of
+  five", "each person's", "trips" were recognised.

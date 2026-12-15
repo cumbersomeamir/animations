@@ -1,0 +1,86 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "voiceStarts": [
+  0.1,
+  2.95,
+  9.1,
+  14.25,
+  19.05,
+  22.0,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_bike": [
+   0.0,
+   2.7
+  ],
+  "B_need": [
+   2.7,
+   8.85
+  ],
+  "C_repair": [
+   8.85,
+   14.0
+  ],
+  "D_fit": [
+   14.0,
+   18.8
+  ],
+  "E_journeys": [
+   18.8,
+   21.75
+  ],
+  "G_payoff": [
+   21.75,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "bike": 0.69,
+  "safe": 1.56,
+  "ride": 1.98,
+  "uk": 3.15,
+  "four": 3.72,
+  "five": 4.23,
+  "people": 4.53,
+  "asylum": 5.28,
+  "must": 5.76,
+  "choose": 6.03,
+  "transport": 6.87,
+  "or": 7.59,
+  "essentials": 7.77,
+  "bfp": 9.24,
+  "mechanics": 10.41,
+  "check": 11.04,
+  "each": 11.28,
+  "repair": 11.97,
+  "safety": 12.6,
+  "standards": 13.02,
+  "height": 14.94,
+  "fit": 15.69,
+  "get": 16.62,
+  "helmet": 16.83,
+  "lock": 17.37,
+  "lights": 17.91,
+  "most": 19.02,
+  "use": 19.38,
+  "essential": 19.95,
+  "trips": 20.4,
+  "week": 21.09,
+  "giving": 21.96,
+  "choose2": 22.95,
+  "rust": 23.61,
+  "working": 24.36,
+  "brakes": 24.72,
+  "done": 25.6,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "Storymap (first-frame rule; 2026-11-17 LIVE feedback: broad, informative, tied to giving). Topic kept with a fresh angle: bicycles were never delivered (batch 28's bicycle repair-budget proposal was replaced); this episode's core question is safety (is a donated bike safe to ride? mechanics check and repair it to safety standards), with fitting as one short beat (english-23 covered fit). Verified programme: The Bike Project (registered charity 1152354, England and Wales): collects, repairs and distributes second-hand bikes to refugees and people seeking asylum; donated bikes must meet safety standards (rust-free, working brakes and gears, no cracks or dents); applicants give their height; recipients get a helmet, lock and lights; Impact Report 2025/26: 4 in 5 people seeking asylum must choose between transport and basic essentials; 1,418 people received refurbished bikes and cycle safety equipment; 93% use their bikes for essential journeys weekly. frame0 = winning thumbnail candidate (see QA.md); 0-2.7 hook, 2.7-8.85 need, 8.85-14.0 inspection + repair, 14.0-18.8 fit + safety kit, 18.8-21.75 essential trips, 21.75-26.9 payoff (rust-free, working brakes), 26.9-30 CTA."
+}
