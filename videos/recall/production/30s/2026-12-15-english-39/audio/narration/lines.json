@@ -1,0 +1,71 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why is the hook loose?",
+      "file": "l01.wav",
+      "duration": 1.064,
+      "sr": 24000,
+      "words_per_s": 4.7
+    },
+    {
+      "id": "l02",
+      "text": "It wiggles, but it isn't broken. It's loose on purpose.",
+      "file": "l02.wav",
+      "duration": 3.069,
+      "sr": 24000,
+      "words_per_s": 3.26
+    },
+    {
+      "id": "l03",
+      "text": "The hook is riveted through slots, so it can slide.",
+      "file": "l03.wav",
+      "duration": 2.666,
+      "sr": 24000,
+      "words_per_s": 3.75
+    },
+    {
+      "id": "l04",
+      "text": "And it slides as far as the hook is thick.",
+      "file": "l04.wav",
+      "duration": 1.968,
+      "sr": 24000,
+      "words_per_s": 5.08
+    },
+    {
+      "id": "l05",
+      "text": "Hook it over an edge and pull. It slides out, so you measure from its inside face.",
+      "file": "l05.wav",
+      "duration": 4.713,
+      "sr": 24000,
+      "words_per_s": 3.61
+    },
+    {
+      "id": "l06",
+      "text": "Push it against a wall. It slides in, so you measure from its outside face.",
+      "file": "l06.wav",
+      "duration": 4.321,
+      "sr": 24000,
+      "words_per_s": 3.47
+    },
+    {
+      "id": "l07",
+      "text": "Either way, the reading starts at true zero. So the wiggle is fine. A bent hook isn't.",
+      "file": "l07.wav",
+      "duration": 5.123,
+      "sr": 24000,
+      "words_per_s": 3.32
+    },
+    {
+      "id": "l08",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l08.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}

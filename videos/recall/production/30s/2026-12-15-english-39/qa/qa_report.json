@@ -1,0 +1,465 @@
+{
+  "file": "production/30s/2026-12-15-english-39/recall-30s-english39-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "936278"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "192095"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 4266161,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 1.9,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8427034616470337,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "Why is the hook loose? It wiggles, but it isn't broken. It's loose on purpose. The hook is riveted through slots, so it can slide. And it slides as far as the hook is thick. Hook it over an edge and pull. It slides out, so you measure from its inside face. Push it against a wall. It slides in, so you measure from its outside face. Either way, the reading starts at true zero. So the wiggle is fine. A bent hook isn't. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "Why",
+        "t": 0.0
+      },
+      {
+        "w": "is",
+        "t": 0.2
+      },
+      {
+        "w": "the",
+        "t": 0.34
+      },
+      {
+        "w": "hook",
+        "t": 0.46
+      },
+      {
+        "w": "loose?",
+        "t": 0.56
+      },
+      {
+        "w": "It",
+        "t": 1.98
+      },
+      {
+        "w": "wiggles,",
+        "t": 2.18
+      },
+      {
+        "w": "but",
+        "t": 2.52
+      },
+      {
+        "w": "it",
+        "t": 2.76
+      },
+      {
+        "w": "isn't",
+        "t": 2.84
+      },
+      {
+        "w": "broken.",
+        "t": 3.06
+      },
+      {
+        "w": "It's",
+        "t": 3.98
+      },
+      {
+        "w": "loose",
+        "t": 4.1
+      },
+      {
+        "w": "on",
+        "t": 4.24
+      },
+      {
+        "w": "purpose.",
+        "t": 4.46
+      },
+      {
+        "w": "The",
+        "t": 5.48
+      },
+      {
+        "w": "hook",
+        "t": 5.56
+      },
+      {
+        "w": "is",
+        "t": 5.7
+      },
+      {
+        "w": "riveted",
+        "t": 5.86
+      },
+      {
+        "w": "through",
+        "t": 6.2
+      },
+      {
+        "w": "slots,",
+        "t": 6.4
+      },
+      {
+        "w": "so",
+        "t": 7.14
+      },
+      {
+        "w": "it",
+        "t": 7.32
+      },
+      {
+        "w": "can",
+        "t": 7.42
+      },
+      {
+        "w": "slide.",
+        "t": 7.52
+      },
+      {
+        "w": "And",
+        "t": 8.5
+      },
+      {
+        "w": "it",
+        "t": 8.56
+      },
+      {
+        "w": "slides",
+        "t": 8.64
+      },
+      {
+        "w": "as",
+        "t": 8.82
+      },
+      {
+        "w": "far",
+        "t": 9.22
+      },
+      {
+        "w": "as",
+        "t": 9.42
+      },
+      {
+        "w": "the",
+        "t": 9.6
+      },
+      {
+        "w": "hook",
+        "t": 9.7
+      },
+      {
+        "w": "is",
+        "t": 9.82
+      },
+      {
+        "w": "thick.",
+        "t": 10.0
+      },
+      {
+        "w": "Hook",
+        "t": 10.94
+      },
+      {
+        "w": "it",
+        "t": 10.98
+      },
+      {
+        "w": "over",
+        "t": 11.08
+      },
+      {
+        "w": "an",
+        "t": 11.28
+      },
+      {
+        "w": "edge",
+        "t": 11.42
+      },
+      {
+        "w": "and",
+        "t": 11.66
+      },
+      {
+        "w": "pull.",
+        "t": 11.86
+      },
+      {
+        "w": "It",
+        "t": 12.74
+      },
+      {
+        "w": "slides",
+        "t": 12.8
+      },
+      {
+        "w": "out,",
+        "t": 12.98
+      },
+      {
+        "w": "so",
+        "t": 13.66
+      },
+      {
+        "w": "you",
+        "t": 13.84
+      },
+      {
+        "w": "measure",
+        "t": 13.96
+      },
+      {
+        "w": "from",
+        "t": 14.18
+      },
+      {
+        "w": "its",
+        "t": 14.42
+      },
+      {
+        "w": "inside",
+        "t": 14.52
+      },
+      {
+        "w": "face.",
+        "t": 14.68
+      },
+      {
+        "w": "Push",
+        "t": 15.98
+      },
+      {
+        "w": "it",
+        "t": 16.22
+      },
+      {
+        "w": "against",
+        "t": 16.38
+      },
+      {
+        "w": "a",
+        "t": 16.56
+      },
+      {
+        "w": "wall.",
+        "t": 16.76
+      },
+      {
+        "w": "It",
+        "t": 17.66
+      },
+      {
+        "w": "slides",
+        "t": 17.74
+      },
+      {
+        "w": "in,",
+        "t": 17.94
+      },
+      {
+        "w": "so",
+        "t": 18.52
+      },
+      {
+        "w": "you",
+        "t": 18.7
+      },
+      {
+        "w": "measure",
+        "t": 18.82
+      },
+      {
+        "w": "from",
+        "t": 19.06
+      },
+      {
+        "w": "its",
+        "t": 19.32
+      },
+      {
+        "w": "outside",
+        "t": 19.4
+      },
+      {
+        "w": "face.",
+        "t": 19.54
+      },
+      {
+        "w": "Either",
+        "t": 20.76
+      },
+      {
+        "w": "way,",
+        "t": 20.96
+      },
+      {
+        "w": "the",
+        "t": 21.24
+      },
+      {
+        "w": "reading",
+        "t": 21.34
+      },
+      {
+        "w": "starts",
+        "t": 21.5
+      },
+      {
+        "w": "at",
+        "t": 21.84
+      },
+      {
+        "w": "true",
+        "t": 22.08
+      },
+      {
+        "w": "zero.",
+        "t": 22.24
+      },
+      {
+        "w": "So",
+        "t": 23.22
+      },
+      {
+        "w": "the",
+        "t": 23.3
+      },
+      {
+        "w": "wiggle",
+        "t": 23.4
+      },
+      {
+        "w": "is",
+        "t": 23.66
+      },
+      {
+        "w": "fine.",
+        "t": 23.86
+      },
+      {
+        "w": "A",
+        "t": 24.84
+      },
+      {
+        "w": "bent",
+        "t": 24.86
+      },
+      {
+        "w": "hook",
+        "t": 25.04
+      },
+      {
+        "w": "isn't.",
+        "t": 25.36
+      },
+      {
+        "w": "Download",
+        "t": 25.82
+      },
+      {
+        "w": "Recall",
+        "t": 26.6
+      },
+      {
+        "w": "to",
+        "t": 27.12
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.9
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.62
+      },
+      {
+        "w": "lessons.",
+        "t": 28.98
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 212.2003173828125,
+    "right": 867.7996826171875,
+    "top": 341.5,
+    "bottom": 565
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 1.227,
+    "min_frame_diff": 0.0,
+    "longest_static_run_frames": 37,
+    "max_frame_diff": 95.5,
+    "max_diff_at_s": 5.4
+  },
+  "luma_min_mean_max": [
+    37.3,
+    76.8,
+    125.8
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}

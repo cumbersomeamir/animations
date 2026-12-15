@@ -1,0 +1,259 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.56,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.114,
+      "text": "Why is the hook loose?",
+      "words": 5,
+      "words_per_s": 4.7,
+      "voice_over_bed_db": 20.1
+    },
+    {
+      "id": "l02",
+      "start": 2.1,
+      "end": 5.169,
+      "text": "It wiggles, but it isn't broken. It's loose on purpose.",
+      "words": 10,
+      "words_per_s": 3.26,
+      "voice_over_bed_db": 16.5
+    },
+    {
+      "id": "l03",
+      "start": 5.5,
+      "end": 8.166,
+      "text": "The hook is riveted through slots, so it can slide.",
+      "words": 10,
+      "words_per_s": 3.75,
+      "voice_over_bed_db": 18.1
+    },
+    {
+      "id": "l04",
+      "start": 8.5,
+      "end": 10.468,
+      "text": "And it slides as far as the hook is thick.",
+      "words": 10,
+      "words_per_s": 5.08,
+      "voice_over_bed_db": 17.2
+    },
+    {
+      "id": "l05",
+      "start": 10.9,
+      "end": 15.613,
+      "text": "Hook it over an edge and pull. It slides out, so you measure from its inside face.",
+      "words": 17,
+      "words_per_s": 3.61,
+      "voice_over_bed_db": 16.0
+    },
+    {
+      "id": "l06",
+      "start": 16.1,
+      "end": 20.421,
+      "text": "Push it against a wall. It slides in, so you measure from its outside face.",
+      "words": 15,
+      "words_per_s": 3.47,
+      "voice_over_bed_db": 15.7
+    },
+    {
+      "id": "l07",
+      "start": 20.8,
+      "end": 25.923,
+      "text": "Either way, the reading starts at true zero. So the wiggle is fine. A bent hook isn't.",
+      "words": 17,
+      "words_per_s": 3.32,
+      "voice_over_bed_db": 16.2
+    },
+    {
+      "id": "l08",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 93,
+  "speech_s": 26.21,
+  "overall_words_per_s": 3.1,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.63,
+      "beat": 1.26,
+      "sfx": "the hook slides to the end of its travel"
+    },
+    {
+      "t": 1.75,
+      "beat": 3.5,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 2.38,
+      "beat": 4.76,
+      "sfx": "caf\u00e9 hook wiggles (tiny clicks)"
+    },
+    {
+      "t": 4.05,
+      "beat": 8.1,
+      "sfx": "loose on purpose"
+    },
+    {
+      "t": 5.23,
+      "beat": 10.46,
+      "sfx": "cut to the cut-away"
+    },
+    {
+      "t": 5.78,
+      "beat": 11.56,
+      "sfx": "rivet tag"
+    },
+    {
+      "t": 6.35,
+      "beat": 12.7,
+      "sfx": "slot tag"
+    },
+    {
+      "t": 7.65,
+      "beat": 15.3,
+      "sfx": "slides in (rivet at the slot's end)"
+    },
+    {
+      "t": 8.2,
+      "beat": 16.4,
+      "sfx": "slides back out"
+    },
+    {
+      "t": 8.23,
+      "beat": 16.46,
+      "sfx": "cut to the side view"
+    },
+    {
+      "t": 8.82,
+      "beat": 17.64,
+      "sfx": "slides in"
+    },
+    {
+      "t": 9.27,
+      "beat": 18.54,
+      "sfx": "slides out"
+    },
+    {
+      "t": 9.55,
+      "beat": 19.1,
+      "sfx": "thickness bracket"
+    },
+    {
+      "t": 9.93,
+      "beat": 19.86,
+      "sfx": "same"
+    },
+    {
+      "t": 10.65,
+      "beat": 21.3,
+      "sfx": "cut to the board"
+    },
+    {
+      "t": 11.81,
+      "beat": 23.62,
+      "sfx": "the blade slides over the board"
+    },
+    {
+      "t": 12.8,
+      "beat": 25.6,
+      "sfx": "the lip catches the board's edge"
+    },
+    {
+      "t": 13.18,
+      "beat": 26.36,
+      "sfx": "the hook slides out to its stop"
+    },
+    {
+      "t": 14.44,
+      "beat": 28.88,
+      "sfx": "zero = inside face tag"
+    },
+    {
+      "t": 15.8,
+      "beat": 31.6,
+      "sfx": "cut to the wall"
+    },
+    {
+      "t": 16.35,
+      "beat": 32.7,
+      "sfx": "pushed toward the wall"
+    },
+    {
+      "t": 17.7,
+      "beat": 35.4,
+      "sfx": "the lip meets the wall"
+    },
+    {
+      "t": 18.14,
+      "beat": 36.28,
+      "sfx": "the hook slides in to its stop"
+    },
+    {
+      "t": 19.32,
+      "beat": 38.64,
+      "sfx": "zero = outside face tag"
+    },
+    {
+      "t": 20.45,
+      "beat": 40.9,
+      "sfx": "cut to the payoff"
+    },
+    {
+      "t": 21.15,
+      "beat": 42.3,
+      "sfx": "out"
+    },
+    {
+      "t": 21.84,
+      "beat": 43.68,
+      "sfx": "in"
+    },
+    {
+      "t": 22.03,
+      "beat": 44.06,
+      "sfx": "true zero"
+    },
+    {
+      "t": 23.47,
+      "beat": 46.94,
+      "sfx": "the wiggle is fine"
+    },
+    {
+      "t": 24.81,
+      "beat": 49.62,
+      "sfx": "a bent hook (illustrative)"
+    },
+    {
+      "t": 25.06,
+      "beat": 50.12,
+      "sfx": "bent = off"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.465,
+  "voice_gain": 1.0
+}

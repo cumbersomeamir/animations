@@ -1,0 +1,82 @@
+[
+ {
+  "id": "l01",
+  "planned_start": 0.05,
+  "measured_start": 0.05,
+  "error_ms": 0.0,
+  "corr": 0.863,
+  "end": 1.114,
+  "shot_at_start": "hook_giant",
+  "shot_at_end": "hook_giant"
+ },
+ {
+  "id": "l02",
+  "planned_start": 2.1,
+  "measured_start": 2.1,
+  "error_ms": 0.0,
+  "corr": 0.851,
+  "end": 5.169,
+  "shot_at_start": "cafe_react",
+  "shot_at_end": "cafe_react"
+ },
+ {
+  "id": "l03",
+  "planned_start": 5.5,
+  "measured_start": 5.5,
+  "error_ms": -0.1,
+  "corr": 0.857,
+  "end": 8.166,
+  "shot_at_start": "giant_parts",
+  "shot_at_end": "giant_parts"
+ },
+ {
+  "id": "l04",
+  "planned_start": 8.5,
+  "measured_start": 8.5,
+  "error_ms": 0.0,
+  "corr": 0.843,
+  "end": 10.468,
+  "shot_at_start": "giant_thick",
+  "shot_at_end": "giant_thick"
+ },
+ {
+  "id": "l05",
+  "planned_start": 10.9,
+  "measured_start": 10.9,
+  "error_ms": 0.0,
+  "corr": 0.843,
+  "end": 15.613,
+  "shot_at_start": "giant_pull",
+  "shot_at_end": "giant_pull"
+ },
+ {
+  "id": "l06",
+  "planned_start": 16.1,
+  "measured_start": 16.1,
+  "error_ms": 0.0,
+  "corr": 0.843,
+  "end": 20.421,
+  "shot_at_start": "giant_push",
+  "shot_at_end": "giant_push"
+ },
+ {
+  "id": "l07",
+  "planned_start": 20.8,
+  "measured_start": 20.8,
+  "error_ms": 0.0,
+  "corr": 0.856,
+  "end": 25.923,
+  "shot_at_start": "giant_both",
+  "shot_at_end": "giant_both"
+ },
+ {
+  "id": "l08",
+  "planned_start": 26.45,
+  "measured_start": 26.45,
+  "error_ms": 0.0,
+  "corr": 0.843,
+  "end": 29.733,
+  "shot_at_start": "cafe_cta",
+  "shot_at_end": "cafe_cta"
+ }
+]
