@@ -1,0 +1,77 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "Downtown, a faint call drowns in hiss. Out of town, it comes through.",
+   "file": "l1.wav",
+   "sr": 24000,
+   "duration": 3.969,
+   "end": 4.219
+  },
+  {
+   "id": "l2",
+   "start": 4.808,
+   "text": "Engines, power lines and electronics all leak radio noise.",
+   "file": "l2.wav",
+   "sr": 24000,
+   "duration": 3.706,
+   "end": 8.514
+  },
+  {
+   "id": "l3",
+   "start": 9.104,
+   "text": "Packed into a city, they add up. The noise floor rises.",
+   "file": "l3.wav",
+   "sr": 24000,
+   "duration": 3.401,
+   "end": 12.505
+  },
+  {
+   "id": "l4",
+   "start": 13.094,
+   "text": "Typically, city radio noise is about nine times rural levels.",
+   "file": "l4.wav",
+   "sr": 24000,
+   "duration": 3.876,
+   "end": 16.97
+  },
+  {
+   "id": "l5",
+   "start": 17.56,
+   "text": "The call is just as strong; the noise around it grew.",
+   "file": "l5.wav",
+   "sr": 24000,
+   "duration": 3.04,
+   "end": 20.6
+  },
+  {
+   "id": "l6",
+   "start": 21.189,
+   "text": "Faint call? Step away from engines, power lines and electronics.",
+   "file": "l6.wav",
+   "sr": 24000,
+   "duration": 3.821,
+   "end": 25.01
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline.",
+   "file": "l7.wav",
+   "sr": 24000,
+   "duration": 3.936,
+   "end": 29.55
+  }
+ ]
+}

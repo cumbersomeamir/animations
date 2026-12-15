@@ -1,0 +1,376 @@
+{
+ "l1": [
+  {
+   "w": "Downtown",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "a",
+   "start": 0.36,
+   "end": 0.7
+  },
+  {
+   "w": "faint",
+   "start": 0.7,
+   "end": 0.9
+  },
+  {
+   "w": "call",
+   "start": 0.9,
+   "end": 1.18
+  },
+  {
+   "w": "drowns",
+   "start": 1.18,
+   "end": 1.7
+  },
+  {
+   "w": "in",
+   "start": 1.7,
+   "end": 1.76
+  },
+  {
+   "w": "hiss",
+   "start": 1.76,
+   "end": 2.2
+  },
+  {
+   "w": "out",
+   "start": 2.2,
+   "end": 2.58
+  },
+  {
+   "w": "of",
+   "start": 2.58,
+   "end": 2.68
+  },
+  {
+   "w": "town.",
+   "start": 2.68,
+   "end": 2.94
+  },
+  {
+   "w": "It",
+   "start": 3.06,
+   "end": 3.2
+  },
+  {
+   "w": "comes",
+   "start": 3.2,
+   "end": 3.38
+  },
+  {
+   "w": "through",
+   "start": 3.38,
+   "end": 3.68
+  }
+ ],
+ "l2": [
+  {
+   "w": "Engines,",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "power",
+   "start": 0.72,
+   "end": 0.9
+  },
+  {
+   "w": "lines",
+   "start": 0.9,
+   "end": 1.24
+  },
+  {
+   "w": "and",
+   "start": 1.24,
+   "end": 2.18
+  },
+  {
+   "w": "electronics",
+   "start": 2.18,
+   "end": 2.18
+  },
+  {
+   "w": "all",
+   "start": 2.18,
+   "end": 2.46
+  },
+  {
+   "w": "leak",
+   "start": 2.46,
+   "end": 2.66
+  },
+  {
+   "w": "radio",
+   "start": 2.66,
+   "end": 2.96
+  },
+  {
+   "w": "noise.",
+   "start": 2.96,
+   "end": 3.32
+  }
+ ],
+ "l3": [
+  {
+   "w": "Packed",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "into",
+   "start": 0.2,
+   "end": 0.38
+  },
+  {
+   "w": "a",
+   "start": 0.38,
+   "end": 0.5
+  },
+  {
+   "w": "city",
+   "start": 0.5,
+   "end": 0.74
+  },
+  {
+   "w": "they",
+   "start": 0.74,
+   "end": 0.96
+  },
+  {
+   "w": "add",
+   "start": 0.96,
+   "end": 1.18
+  },
+  {
+   "w": "up,",
+   "start": 1.18,
+   "end": 1.44
+  },
+  {
+   "w": "the",
+   "start": 1.8,
+   "end": 1.9
+  },
+  {
+   "w": "noise",
+   "start": 1.9,
+   "end": 2.14
+  },
+  {
+   "w": "floor",
+   "start": 2.14,
+   "end": 2.5
+  },
+  {
+   "w": "rises.",
+   "start": 2.5,
+   "end": 2.94
+  }
+ ],
+ "l4": [
+  {
+   "w": "Typically,",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "city",
+   "start": 0.62,
+   "end": 0.86
+  },
+  {
+   "w": "radio",
+   "start": 0.86,
+   "end": 1.26
+  },
+  {
+   "w": "noise",
+   "start": 1.26,
+   "end": 1.56
+  },
+  {
+   "w": "is",
+   "start": 1.56,
+   "end": 1.94
+  },
+  {
+   "w": "about",
+   "start": 1.94,
+   "end": 2.1
+  },
+  {
+   "w": "nine",
+   "start": 2.1,
+   "end": 2.44
+  },
+  {
+   "w": "times",
+   "start": 2.44,
+   "end": 2.9
+  },
+  {
+   "w": "rural",
+   "start": 2.9,
+   "end": 3.16
+  },
+  {
+   "w": "levels.",
+   "start": 3.16,
+   "end": 3.56
+  }
+ ],
+ "l5": [
+  {
+   "w": "The",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "w": "call",
+   "start": 0.06,
+   "end": 0.24
+  },
+  {
+   "w": "is",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "w": "just",
+   "start": 0.48,
+   "end": 0.68
+  },
+  {
+   "w": "as",
+   "start": 0.68,
+   "end": 0.86
+  },
+  {
+   "w": "strong.",
+   "start": 0.86,
+   "end": 1.18
+  },
+  {
+   "w": "The",
+   "start": 1.76,
+   "end": 1.8
+  },
+  {
+   "w": "noise",
+   "start": 1.8,
+   "end": 1.98
+  },
+  {
+   "w": "around",
+   "start": 1.98,
+   "end": 2.38
+  },
+  {
+   "w": "it",
+   "start": 2.38,
+   "end": 2.56
+  },
+  {
+   "w": "grew.",
+   "start": 2.56,
+   "end": 2.74
+  }
+ ],
+ "l6": [
+  {
+   "w": "faint",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "call,",
+   "start": 0.12,
+   "end": 0.38
+  },
+  {
+   "w": "step",
+   "start": 0.74,
+   "end": 0.96
+  },
+  {
+   "w": "away",
+   "start": 0.96,
+   "end": 1.18
+  },
+  {
+   "w": "from",
+   "start": 1.18,
+   "end": 1.42
+  },
+  {
+   "w": "engines,",
+   "start": 1.42,
+   "end": 1.72
+  },
+  {
+   "w": "power",
+   "start": 2.12,
+   "end": 2.24
+  },
+  {
+   "w": "lines",
+   "start": 2.24,
+   "end": 2.56
+  },
+  {
+   "w": "and",
+   "start": 2.56,
+   "end": 2.94
+  },
+  {
+   "w": "electronics.",
+   "start": 2.94,
+   "end": 3.22
+  }
+ ],
+ "l7": [
+  {
+   "w": "Download",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "Meshline",
+   "start": 0.32,
+   "end": 0.9
+  },
+  {
+   "w": "for",
+   "start": 0.9,
+   "end": 1.14
+  },
+  {
+   "w": "private",
+   "start": 1.14,
+   "end": 1.46
+  },
+  {
+   "w": "nearby",
+   "start": 1.46,
+   "end": 1.7
+  },
+  {
+   "w": "messages,",
+   "start": 1.7,
+   "end": 2.26
+  },
+  {
+   "w": "even",
+   "start": 2.84,
+   "end": 3.14
+  },
+  {
+   "w": "offline.",
+   "start": 3.14,
+   "end": 3.4
+  }
+ ]
+}

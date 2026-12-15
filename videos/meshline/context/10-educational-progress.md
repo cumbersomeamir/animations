@@ -177,3 +177,6 @@
 ## Production 2026-12-14-english-38 (English, why rain fades a satellite dish but barely touches nearby radio): complete
 - See `51-production-30s-english38-01.md`; output sha256 `6b40936e6b9f82b55d785e0d1d6003059ba8832b9ea7dae6a721e6948d9b4d0a`; thumbnail = frame-zero composition (candidate A of two).
 
+## Production 2026-12-15-english-39 (English, why the same radio hears less in a city): complete
+- See `52-production-30s-english39-01.md`; output sha256 `35c81f0dece102b2bb97a511ffec1180ec86eaa628269b5bd282341d105b4faf`; thumbnail = frame-zero composition (candidate B of two).
+

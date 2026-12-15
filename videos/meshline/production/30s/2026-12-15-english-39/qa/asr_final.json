@@ -1,0 +1,57 @@
+{
+ "reference": "Downtown, a faint call drowns in hiss. Out of town, it comes through. Engines, power lines and electronics all leak radio noise. Packed into a city, they add up. The noise floor rises. Typically, city radio noise is about nine times rural levels. The call is just as strong; the noise around it grew. Faint call? Step away from engines, power lines and electronics. Download Meshline for private nearby messages, even offline.",
+ "asr": "Downtown, a faint call drowns in hiss. Out of town, it comes through. Engines, power lines, and electronics all leak radio noise. Packed into a city, they add up. The noise floor rises. Typically, city radio noise is about nine times rural levels. The call is just as strong. The noise around it grew. Faint call, step away from engines, power lines, and electronics. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.0,
+ "segments": [
+  [
+   0.0,
+   2.7,
+   "Downtown, a faint call drowns in hiss."
+  ],
+  [
+   2.7,
+   4.7,
+   "Out of town, it comes through."
+  ],
+  [
+   4.7,
+   9.0,
+   "Engines, power lines, and electronics all leak radio noise."
+  ],
+  [
+   9.0,
+   10.9,
+   "Packed into a city, they add up."
+  ],
+  [
+   10.9,
+   13.0,
+   "The noise floor rises."
+  ],
+  [
+   13.0,
+   17.5,
+   "Typically, city radio noise is about nine times rural levels."
+  ],
+  [
+   17.5,
+   19.2,
+   "The call is just as strong."
+  ],
+  [
+   19.2,
+   21.1,
+   "The noise around it grew."
+  ],
+  [
+   21.1,
+   25.5,
+   "Faint call, step away from engines, power lines, and electronics."
+  ],
+  [
+   25.5,
+   29.9,
+   "Download Meshline for private nearby messages, even offline."
+  ]
+ ]
+}

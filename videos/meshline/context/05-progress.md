@@ -143,3 +143,9 @@
 - Done. Output `production/30s/2026-12-14-english-38/meshline-30s-english38-01.mp4`, sha256 `6b40936e…4d0a`, plus a thumbnail equal to the frame-zero composition (candidate A "RAIN FADE", chosen at 160 px over B "STILL CLEAR", `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `51-production-30s-english38-01.md`.
 - Checks: 30.000 s, 900 frames, full decode OK, −15.4 LUFS / −4.2 dBTP, voice/bed +21.5 to +26.2 dB, normalised WER 0.0 (base.en and small), captions ALL MATCH (10 chunks, plate y 306–458, x 128–872), bright x 64–866 on all 900 frames, 0 camera-edge violations.
 - Next: await the next batch brief. `/st33` (stray stills outside the repo) is still pending deletion by the user.
+
+## Production 2026-12-15-english-39 (English, man-made noise: the same faint call is buried downtown and clear out of town; requested bandwidth-noise topic replaced as a repeat of 32 / english-30)
+- Done. Output `production/30s/2026-12-15-english-39/meshline-30s-english39-01.mp4`, sha256 `35c81f0d…4faf`, plus a thumbnail equal to the frame-zero composition (candidate B "SIGNAL BURIED", chosen at 160 px over A "CITY HISS", `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `52-production-30s-english39-01.md`.
+- Checks: 30.000 s, 900 frames, full decode OK, −15.4 LUFS / −4.3 dBTP, voice/bed +20.6 to +28.1 dB, normalised WER 0.0 (base.en and small), captions ALL MATCH (13 chunks, plate y 306–458, x 134–866), bright x 16–858 on all 900 frames, 0 camera-edge violations.
+- Next: await the next batch brief. `/st33` (stray stills outside the repo) is still pending deletion by the user.
+
