@@ -1,0 +1,62 @@
+{
+ "_doc": "CalMeter english-39 (batch 39, 2026-12-15): ground beef, 85% lean / 15% fat: a quarter pound raw (113 g) cooks into an 83 g pan-broiled patty (USDA SR Legacy); water and about a third of the fat leave into the pan; per 100 g up, per patty down; protein stays. Frames at 30 fps.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {"id": "T0", "at": 0.15}, {"id": "T1", "at": 2.30}, {"id": "T2", "at": 3.80}, {"id": "T3", "at": 9.30},
+  {"id": "T4", "at": 12.90}, {"id": "T5", "at": 16.25}, {"id": "T6", "at": 20.45}, {"id": "T7", "at": 22.65}, {"id": "T9", "at": 27.30}
+ ],
+ "captions": [
+  {"in": 2, "out": 64, "lines": [["Where does a quarter", 4], ["of this burger go?", 21]]},
+  {"in": 67, "out": 104, "lines": [["Into the pan.", 69]]},
+  {"in": 112, "out": 168, "lines": [["USDA:", 114], ["a quarter pound", 153]]},
+  {"in": 169, "out": 204, "lines": [["of raw beef", 171], ["cooks down", 190]]},
+  {"in": 205, "out": 268, "lines": [["to about 83 grams.", 207]]},
+  {"in": 277, "out": 329, "lines": [["Water cooks off,", 279], ["and about a third", 316]]},
+  {"in": 330, "out": 380, "lines": [["of the fat", 331], ["drips out.", 344]]},
+  {"in": 385, "out": 437, "lines": [["So per 100 grams,", 387], ["cooked beef", 429]]},
+  {"in": 438, "out": 484, "lines": [["lists more calories,", 440]]},
+  {"in": 486, "out": 559, "lines": [["but the whole patty", 487], ["drops from about 240", 512]]},
+  {"in": 560, "out": 606, "lines": [["to about 190.", 562]]},
+  {"in": 612, "out": 670, "lines": [["Nearly all", 614], ["the protein stays.", 628]]},
+  {"in": 678, "out": 723, "lines": [["Count the raw package,", 680]]},
+  {"in": 724, "out": 796, "lines": [["and you also count", 726], ["the fat left in the pan.", 749]]},
+  {"in": 817, "out": 906, "lines": [["Track your nutrition", 819], ["with CalMeter.", 837]]}
+ ],
+ "events": {
+  "quarter": 14, "burger": 30, "hw0": 55, "into": 69, "pan": 76, "whipAB": 100,
+  "trayLand": 118, "usda": 114, "qlb": 153, "raw": 175, "hop": 190, "land2": 210, "k83": 220,
+  "whipBC": 266, "water": 279, "third": 321, "fat": 338, "drips": 345,
+  "whipCD": 376, "p100": 387, "cooked": 429, "more": 446,
+  "patty": 497, "stack": 489, "k240": 533, "cook": 557, "k190": 570,
+  "whipDE": 598, "prot": 614, "stays": 638,
+  "whipEF": 670, "pkg": 680, "count2": 726, "panFat": 752,
+  "cta": 792, "ctaWord": 846, "hi5": 852,
+  "sSiz0": 0, "sDrip": 84, "sW1": 98, "sThud1": 118, "sSiz1": 194, "sThud2": 210, "sChime83": 246,
+  "sW2": 265, "sHiss": 281, "sDrips": 346, "sW3": 376, "sTick1": 444, "sTick2": 452, "sClack": 489,
+  "sPatter": 588, "sW4": 597, "sBoing": 655, "sW5": 669, "sCta": 790, "sBoing5": 862
+ },
+ "sfx": [
+  {"ev": "sSiz0", "type": "sizzle", "gain": -40, "dur": 2.4},
+  {"ev": "sDrip", "type": "juice", "gain": -38},
+  {"ev": "sW1", "type": "whoosh", "gain": -30, "dur": 0.35},
+  {"ev": "sThud1", "type": "thud", "gain": -37},
+  {"ev": "sSiz1", "type": "sizzle", "gain": -40, "dur": 0.55},
+  {"ev": "sThud2", "type": "thud", "gain": -37},
+  {"ev": "sChime83", "type": "chime", "gain": -37},
+  {"ev": "sW2", "type": "whoosh", "gain": -30, "dur": 0.35},
+  {"ev": "sHiss", "type": "hiss", "gain": -42, "dur": 1.3},
+  {"ev": "sDrips", "type": "juice", "gain": -37},
+  {"ev": "sW3", "type": "whoosh", "gain": -30, "dur": 0.3},
+  {"ev": "sTick1", "type": "tick", "gain": -39},
+  {"ev": "sTick2", "type": "tick", "gain": -39},
+  {"ev": "sClack", "type": "clack", "gain": -40, "dur": 0.65},
+  {"ev": "sPatter", "type": "patter", "gain": -39, "dur": 0.4},
+  {"ev": "sW4", "type": "whoosh", "gain": -30, "dur": 0.3},
+  {"ev": "sBoing", "type": "boing", "gain": -40},
+  {"ev": "sW5", "type": "whoosh", "gain": -30, "dur": 0.3},
+  {"ev": "sCta", "type": "swish", "gain": -32, "dur": 0.7},
+  {"ev": "sBoing5", "type": "boing", "gain": -36}
+ ],
+ "_sfx_note": "foley sits at least a few dB under speech; no foley on the spoken numbers (83, 240, 190); whooshes end before the next line starts; the cooking sizzle and falling blocks in the calorie scene are silent until '190' has been spoken"
+}

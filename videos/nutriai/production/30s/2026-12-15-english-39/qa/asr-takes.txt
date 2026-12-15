@@ -1,0 +1,28 @@
+Voice takes, small.en (text) then base.en (word timestamps, seconds within each take):
+T0.wav Where does a quarter of this burger go?
+T1.wav into the pan.
+T2.wav USDA a quarter pound of raw beef cooks down to about 83 grams
+T3.wav Water cooks off, and about a third of the fat drips out.
+T4.wav So per 100 grams, cooked beef lists more calories.
+T5.wav But the whole patty drops from about 240 to about 190.
+T6.wav nearly all the protein stays.
+T7.wav count the raw package, and you also count the fat left in the pan.
+T9.wav Track your nutrition with Calmetre.
+T0.wav Where does a quarter of this burger go?
+    [('Where', 0.0, 0.12), ('does', 0.12, 0.2), ('a', 0.2, 0.3), ('quarter', 0.3, 0.56), ('of', 0.56, 0.72), ('this', 0.72, 0.84), ('burger', 0.84, 1.14), ('go?', 1.14, 1.5)]
+T1.wav into the pan.
+    [('into', 0.0, 0.16), ('the', 0.16, 0.24), ('pan.', 0.24, 0.42)]
+T2.wav USDA. A quarter pound of raw beef cooks down to about 83 grams.
+    [('USDA.', 0.0, 0.3), ('A', 1.3, 1.32), ('quarter', 1.32, 1.48), ('pound', 1.48, 1.9), ('of', 1.9, 2.02), ('raw', 2.02, 2.18), ('beef', 2.18, 2.54), ('cooks', 2.54, 2.78), ('down', 2.78, 3.1), ('to', 3.1, 3.34), ('about', 3.34, 3.52), ('83', 3.52, 3.88), ('grams.', 3.88, 4.46)]
+T3.wav Water cooks off, and about a third of the fat drips out.
+    [('Water', 0.0, 0.2), ('cooks', 0.2, 0.48), ('off,', 0.48, 0.8), ('and', 1.14, 1.28), ('about', 1.28, 1.4), ('a', 1.4, 1.4), ('third', 1.4, 1.74), ('of', 1.74, 1.86), ('the', 1.86, 1.96), ('fat', 1.96, 2.16), ('drips', 2.16, 2.5), ('out.', 2.5, 2.68)]
+T4.wav So per 100 grams, cooked beef lists more calories.
+    [('So', 0.0, 0.14), ('per', 0.14, 0.28), ('100', 0.28, 0.52), ('grams,', 0.52, 0.84), ('cooked', 1.3, 1.5), ('beef', 1.5, 1.78), ('lists', 1.78, 2.02), ('more', 2.02, 2.28), ('calories.', 2.28, 2.58)]
+T5.wav But the whole patty drops from about 240 to about 190.
+    [('But', 0.0, 0.06), ('the', 0.06, 0.16), ('whole', 0.16, 0.32), ('patty', 0.32, 0.82), ('drops', 0.82, 1.12), ('from', 1.12, 1.38), ('about', 1.38, 1.52), ('240', 1.52, 1.88), ('to', 1.88, 2.52), ('about', 2.52, 2.74), ('190.', 2.74, 3.12)]
+T6.wav Nearly all the protein stays.
+    [('Nearly', 0.0, 0.2), ('all', 0.2, 0.48), ('the', 0.48, 0.6), ('protein', 0.6, 0.8), ('stays.', 0.8, 1.26)]
+T7.wav Count the raw package, and you also count the fat left in the pan.
+    [('Count', 0.0, 0.18), ('the', 0.18, 0.34), ('raw', 0.34, 0.5), ('package,', 0.5, 0.96), ('and', 1.46, 1.6), ('you', 1.6, 1.7), ('also', 1.7, 1.98), ('count', 1.98, 2.32), ('the', 2.32, 2.42), ('fat', 2.42, 2.62), ('left', 2.62, 2.84), ('in', 2.84, 3.08), ('the', 3.08, 3.16), ('pan.', 3.16, 3.42)]
+T9.wav Track your nutrition with calmeter.
+    [('Track', 0.0, 0.18), ('your', 0.18, 0.36), ('nutrition', 0.36, 0.62), ('with', 0.62, 0.92), ('calmeter.', 0.92, 1.36)]

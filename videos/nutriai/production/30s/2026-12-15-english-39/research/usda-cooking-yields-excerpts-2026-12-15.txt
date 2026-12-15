@@ -1,0 +1,191 @@
+USDA ARS Nutrient Data Laboratory, "USDA Table of Cooking Yields for Meat and Poultry" (December 2012)
+URL: https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/USDA_CookingYields_MeatPoultry.pdf
+Fetched 2026-12-15, HTTP 200, 162957 bytes, sha256 5a13eb6a371970f25e4dda4406442adb4377a16e0e64f034aaa118771b4bfc36; text via pdftotext -layout
+
+--- Introduction (lines 72-91)
+Background and Justification: USDA cooking yields and retention factors are
+important because they serve as a major resource for U.S. and international food
+composition databases. Most public and private sector databases apply cooking yields to
+nutrient values as part of the nutrient calculation process where analytical data for cooked
+foods are unavailable. Composition data are needed for the nutrient value for both the
+uncooked and cooked forms of foods, but nutrient data for cooked foods are generally not
+available. Therefore, nutrient composition of a cooked food may be calculated from the
+uncooked food by applying cooking yield factors to these data to reflect changes in food
+weights resulting from moisture and fat losses during cooking.
+
+The Nutrient Data Laboratory (NDL) applies cooking yields and/or nutrient retention
+factors to food formulations and recipes to convert nutrient values for uncooked foods or
+ingredients into values for cooked foods. Those values are entered into the USDA
+National Nutrient Database for Standard Reference (SR). The Food Surveys Research
+Group uses select cooking yields for foods in the USDA Food and Nutrient Database for
+Dietary Studies (FNDDS). Other Federal agencies use the factors to develop nutrient
+estimates for foods. Cooking yields describe changes in food weight due to moisture loss
+(e.g., evaporation or moisture drip), water absorption (e.g., boiling) or fat gains/losses
+during food preparation and cooking. As food and food preparation methods change over
+time, it is essential to review and update existing data and acquire new data as needed.
+
+--- Ground Beef Study (lines 193-245)
+Ground Beef Study
+The USDA, in collaboration with America’s Beef Producers and the University of
+Wisconsin, undertook a study to update the nutrient composition data for ground beef
+products in the USDA National Nutrient Database for Standard Reference (SR).
+According to Federal regulations, ground beef has no added water, phosphates, binders,
+or extenders, and shall not contain more than 30 percent fat (USDA, FSIS, Code of
+Federal Regulations, 2003). Ground beef is available at retail in multiple forms, varying
+
+                                                                                              3
+as to the ratios of % lean and % fat. In order to provide consumers and industry with the
+nutrient composition information for this variable product, this study was designed to
+establish the mathematical relationship between the various nutrients and the total fat
+content of raw ground beef through regression techniques. The ultimate aim was to use
+these relationships for predicting the nutrient composition for raw and prepared ground
+beef.
+
+Sampling: Ground beef samples for each of 3 fat categories (label declarations of <12%
+fat, 12-22% fat, or >22% fat) were purchased from 24 retail outlets nationwide using the
+sampling plan developed for the National Food and Nutrient Analysis Program
+(Pehrsson, Haytowitz, Holden, Perry & Beckler, 2000). For this sampling plan, the
+country was divided into 4 regions, with 3 consolidated metropolitan statistical areas
+(CMSA) within each region. Two retail stores were selected within each CMSA.
+
+Sample preparation: Ground beef products were analyzed in raw and cooked form:
+broiled patties, pan-broiled patties, pan-browned crumbles and baked loaf. To achieve
+uniform sizing for the broiled and pan-broiled patties, 112 grams of ground beef were
+pressed into each patty mold.
+
+Cooking Procedure: All ground beef patties were cooked to a final internal temperature
+of 160°F/71°C. No fat was added during cooking. Broiling was done in a preheated
+conventional oven for 8.7 minutes. Pan-broiled patties were broiled in a preheated West
+Bend electric skillet for 11.75 minutes. Patties were cut in half to evaluate degree of
+doneness based on color. Ground beef crumbles were cooked in a preheated West Bend
+electric skillet for 5.3 minutes and drained in a colander. The loaf was baked in a
+conventional oven at 325°F/163°C for 41 minutes. After cooking, all samples were
+placed in plastic bags which were vacuum sealed and stored at -24°C until
+homogenization and analysis. Samples were weighed prior to and after cooking in order
+to calculate cooking yields.
+
+Nutrient Analysis: Raw and cooked samples were prepared and chemically analyzed for
+moisture and total fat. Quality assurance was monitored through the use of certified
+reference materials, in-house controls, and random duplicate sampling. Moisture content
+was determined using AOAC method 950.46 – Loss on Drying (Moisture in Meat). Fat
+was analyzed using acid hydrolysis. The acid hydrolysis method extracts fat from the
+sample by subjecting it to hydrochloric acid followed by extraction with mixed ethers.
+The hydrochloric acid breaks fatty acids from the glycerides, glyco- and phospholipids
+and sterol esters. Acid hydrolysis also breaks lipid-carbohydrate bonds, assists in the
+hydrolyzing of proteins and polysaccharides, and disrupts cell walls. All of these
+processes make the lipids available for complete extraction with mixed ethers; the ether is
+evaporated and the extracted residue is weighed. With ground product, there is much
+more opportunity for moisture and fat loss because of the product’s open and disrupted
+texture. The change in nutrient content between raw and cooked products is used to
+estimate moisture loss and fat loss during cooking.
+
+--- Yield and change definitions (lines 160-182)
+       Wcr =       Weight of raw sample to be cooked
+       Ec  =       Edible portion cooked weight
+       Er  =       Edible portion raw weight
+
+The equation for calculating cooking yield is:
+
+       Yield (%) = 100 x (Wch / Wcr)
+       The cooked sample’s raw weight (Wcr) is recorded before cooking. The cooked
+       sample’s hot cooked weight (Wch) is recorded after the sample has been cooked
+       (while sample is hot, after a very brief specified resting time) using the specified
+       cooking method.
+
+In addition to calculating the cooking yield, the % Moisture Change and %
+Fat Change are calculated. The equation used for calculating % Moisture
+Change is:
+
+       Moisture change (%) = 100 x ((Nc x Ec) – (Nr x Er)) / Wcr
+The equation used for % Fat Change is the same as above, except that fat values are
+substituted for water values. This percent change for moisture or fat could be positive or
+negative, indicating a gain or loss, respectively.
+
+This information was entered and processed through the National Data Bank System
+(NDBS). NDL used these data to develop the USDA Table of Cooking Yields for Meat
+
+--- Table headings (lines 1083-1112)
+3. Format of USDA Table of Cooking Yields for Meat and Poultry
+TABLE HEADINGS:
+ Food Group Code: Code number which can be used to identifyitem by type
+      o 05 – Poultry Products
+      o 07 – Sausages and Luncheon Meats
+      o 10 – Pork Products
+      o 13 – Beef Products
+      o 17 – Lamb, Veal, and Game
+ NDB number: 5-Digit Nutrient Databank number corresponding to the SR code
+  number most closely associated with the related yield information. In some cases, the
+  SR description will not be identical to the yield description. For listings which
+  represent a generic group of retail cuts, an NDB number cannot be provided.
+ Yield Description: Description of food represented in the yield data.
+ Preparation Method: Cooking method used, such as braised, broiled, roasted. In
+  some cases, similar cooking methods may be grouped together (i.e., broiled and
+  grilled).
+ Cooking Yield %: Percent change in weight of a product due to cooking. For
+  calculating yield, see equation on page 4.
+ n: Number of samples used in calculating values for this table.
+ SD: Standard deviation of the mean; null if could not be calculated (i.e, n<3).
+ Yield Minimum %: Minimum yield % in the data set.
+ Yield Maximum %: Maximum yield % in the data set.
+ Moisture Gain/Loss %: Percent change in amount of moisture in a product due to
+  cooking. For the calculation used, see equation on page 4.
+ Fat Gain/Loss %: Percent change in amount of fat in a product due to cooking. For
+  the calculation used, see equation on page 4.
+ Release Year: Most recent year for which the nutrient data for the item were made
+  available in SR.
+
+Notes Regarding Specific Data within the Table
+
+--- Table header (lines 1244-1250)
+
+                                                                                                                                    Fat
+Food                                                                                                         Yield  Yield Moisture
+                                                                          Preparation Cooking                                      Gain/ Release
+Group   NDB                       Yield Description                                             n    SD    Minimum Maximum Gain/
+                                                                           Method1    Yield %                                      Loss   Year2
+Code                                                                                                          %       %    Loss %
+
+--- Ground beef rows (lines 1394-1436)
+
+                                                                       Fried in pan,
+13   13494         Beef, ground, high fat (>22%), crumbles             Sauteed, or     62   4    1.6   60   64   -25.0   -12.6   2003
+                                                                         Stir-fried
+                                                                        Baked or
+13   13495            Beef, ground, high fat (>22%), loaf               Roasted,       63   4    0.9   62   64   -22.5   -12.9   2003
+                                                                       unspecified
+13   13496           Beef, ground, high fat (>22%), patty              Pan-broiled     69   4    2.1   68   72   -18.2   -12.4   2003
+                                                                        Broiled or
+13   13497           Beef, ground, high fat (>22%), patty                              63   4    2.6   55   69   -24.2   -12.0   2003
+                                                                         Grilled
+
+
+                                                                              29
+                                                     USDA Cooking Yield Data for Meat and Poultry
+
+
+                                                                     Fried in pan,
+13   23565         Beef, ground, low fat (<12%), crumbles            Sauteed, or     69    4   1.1   67   70   -29.6   -1.4   2002
+                                                                       Stir-fried
+
+                                                                      Baked or
+13   23566            Beef, ground, low fat (<12%), loaf              Roasted,       72    4   2.8   68   74   -25.9   -1.7   2002
+                                                                     unspecified
+                                                                      Broiled or
+13   23563           Beef, ground, low fat (<12%), patty                             73    4   0.9   73   75   -24.2   -1.6   2002
+                                                                       Grilled
+13   23564           Beef, ground, low fat (<12%), patty             Pan-broiled     77    4   0.8   76   78   -21.3   -1.4   2002
+
+                                                                     Fried in pan,
+13   23575    Beef, ground, medium fat (12%-22%), crumbles           Sauteed, or     67    4   3.5   64   72   -27.8   -5.3   2002
+                                                                       Stir-fried
+
+                                                                      Baked or
+13   23576       Beef, ground, medium fat (12%-22%), loaf             Roasted,       70    4   4.9   65   76   -24.0   -5.7   2002
+                                                                     unspecified
+                                                                      Broiled or
+13   23573       Beef, ground, medium fat (12%-22%), patty                           69    4   3.9   64   72   -25.1   -5.2   2002
+                                                                       Grilled
+13   23574       Beef, ground, medium fat (12%-22%), patty           Pan-broiled     73    4   2.8   71   76   -20.8   -6.2   2002
+
+             Beef, plate steak, boneless, inside skirt, separable
+13   23214                                                              Grilled      73   72   4.5   64   85   -30.0   -2.3   2011

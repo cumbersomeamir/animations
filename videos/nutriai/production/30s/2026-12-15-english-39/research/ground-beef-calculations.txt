@@ -1,0 +1,36 @@
+Ground beef, 85% lean / 15% fat: a quarter pound raw vs the patty it cooks into (calculations for english-39, 2026-12-15)
+
+USDA SR Legacy / SR28 (research/sr28-ground-beef-rows.txt, research/fdc-ground-beef-key-values.json), per 100 g:
+  NDB 23567 / FDC 171796 raw: energy 215 kcal (calculated, n 0), fat 15.00 g (n 72), protein 18.59 g (n 72), water 65.66 g (n 107); USDA 4 oz = 113 g
+  NDB 23569 / FDC 174033 patty, pan-broiled: energy 232 kcal (calculated), fat 14.02 g (n 36, SE 0.30), protein 24.62 g (n 36), water 60.61 g (n 36);
+     1 patty (yield from 1/4 lb raw meat) = 83 g (n 18, SD 4.3 g)
+  NDB 23568 / FDC 174032 patty, broiled (cross-check): 250 kcal, fat 15.41 g, protein 25.93 g, water 57.98 g; 1 patty (yield from 1/4 lb raw) = 77 g (n 42, SD 5.2 g)
+  The ground beef study pressed 112 g of beef into each patty mold, cooked to 160 F, no fat added (research/sr28-doc-ground-beef-excerpt.txt).
+
+Weight: 113 g raw -> 83 g patty = 73.5% yield; 30 g lost = 26.5% -> spoken 'a quarter of this burger' / 'about eighty-three grams'
+  USDA cooking-yields table (research/usda-cooking-yields-excerpts-2026-12-15.txt), medium-fat (12-22%) patty, pan-broiled, NDB 23574: yield 73% (n 4, SD 2.8, range 71-76)
+Water   : raw   74.2 -> patty   50.3  change  -23.9  (-32.2%)
+Fat     : raw   16.9 -> patty   11.6  change   -5.3  (-31.3%)
+Protein : raw   21.0 -> patty   20.4  change   -0.6  ( -2.7%)
+Energy  : raw  242.9 -> patty  192.6  change  -50.4  (-20.7%)
+  water + fat lost = 23.9 + 5.3 = 29.2 g of the 30 g weight loss (97%); the rest is small amounts of protein and ash
+  -> spoken 'Water cooks off, and about a third of the fat drips out' (fat 31% of the raw fat; water 82% of what leaves)
+  cooking-yields table, same medium-fat pan-broiled row: moisture -20.8% and fat -6.2% of raw weight -> for 113 g raw: 23.5 g water and 7.0 g fat
+     (a category average for 12-22% fat; for a 15%-fat patty that would be 41% of its fat, for 20% fat 31%) -> 'about a third' is the SR-row value and conservative
+
+Per 100 g: raw 215 kcal -> pan-broiled 232 kcal (+8%) -> spoken 'Per hundred grams, cooked beef lists more calories' (screen '215 -> 232 kcal', 'PER 100 g')
+Per patty: raw quarter pound 242.9 kcal -> patty 192.6 kcal -> spoken 'from about two forty to about one ninety' (screen '≈ 240' -> '≈ 190 kcal')
+  with the yield SD (83 ± 4.3 g): 183-203 kcal
+  broiled cross-check: 77 g x 2.50 = 192.5 kcal, fat 11.9 g, protein 20.0 g
+Protein: 21.0 g -> 20.4 g = 97% kept -> spoken 'Nearly all the protein stays' (bars ≈ 21 g vs ≈ 20 g)
+Saturated fat (not on screen): 6.5 -> 4.4 g
+
+Payoff 'Count the raw package, and you also count the fat left in the pan.' (screen: tray '≈ 240 kcal', patty '≈ 190 kcal', arrow tray -> skillet, '≈ 50 kcal', 'LEFT IN THE PAN')
+  raw package (113 g x the raw row) = 242.9 kcal; the patty that is eaten = 192.6 kcal; difference 50.4 kcal -> '≈ 50 kcal'
+  that difference is what left the meat: fat 5.3 g x 9.02 kcal/g (SR's beef fat factor) = 47.8 kcal + protein 0.6 g x 4.27 kcal/g = 2.6 kcal -> 50.4 kcal
+  (water carries no energy). In pan-broiling those drippings stay in the pan -> 'the fat left in the pan'.
+  Logging the patty's 83 g with the RAW entry would give 178 kcal (too low); so the rule is: weigh raw -> raw entry, weigh the cooked patty -> cooked entry (stated in the caption).
+
+Energy values are USDA-calculated from protein and fat (n 0). The raw and cooked rows are regression estimates from separate samples; values are averages.
+Not claimed: that every pan, cooking time or brand gives these numbers; that the drippings are only fat (they are mostly water); any health effect of fat or
+saturated fat; food safety guidance (the USDA study cooked to 160 F); other lean-to-fat ratios on screen (80/20 and 90/10 rows show the same direction).

@@ -582,3 +582,54 @@ PAUSED (2026-11-02). Status: 30 s campaign source in progress (rig, props, phone
   - No human watch/listen.
 - Output: `production/30s/2026-12-14-english-38/nutriai-30s-english38-01.mp4` (sha256 fe93ab81…, 17785141 bytes) and `nutriai-30s-english38-thumbnail.png` (sha256 30cadc68…).
 - Unresolved: none blocking. Next step: none requested.
+
+## 46. Batch 39 (2026-12-15), english-39 ground beef 85/15, a quarter pound raw cooks into an 83 g patty; per 100 g the calories rise, per patty they fall, "BURGER / SHRANK?" (CalMeter; English)
+- Pre-check: CLAUDE.md and this file reread; batch 38 complete and pushed (`2e707a23`); no batch-39 folder.
+- Decision (topic): the requested lentils absorbing water by dry-equivalent portion repeats english-13 (dry vs cooked rice, "water changed the number"). The same lentils request was refused in batch 27, the same request type for pasta and oats in batches 36 and 38, and lentils were english-31. Water leaving (grapes → raisins) is english-08.
+  - Replaced by ground beef 85/15: a quarter pound raw (113 g) vs the pan-broiled patty it becomes (83 g, USDA "yield from 1/4 lb raw meat", the raw-weight analogue of a dry-equivalent portion).
+  - No beef, burger, patty, pork, lamb or drippings topic in the history (`git grep`). Overlaps disclosed: english-34 (chicken skin), english-13 (raw vs cooked weight).
+  - Turkey, lamb and chicken were rejected (generic portion and no fat loss; n = 0 rows; already english-34).
+  - Audience caveat (beef; the app also has Hindi episodes) flagged to the user.
+  - Details: `context/54-production-30s-english39-ground-beef-patty.md`.
+- Facts:
+  - USDA SR Legacy FDC 171796 / NDB 23567 (raw 85/15: 215 kcal, fat 15.00 g, protein 18.59 g, water 65.66 g / 100 g). FDC 174033 / 23569 (pan-broiled patty: 232 kcal, fat 14.02 g, protein 24.62 g, water 60.61 g; 1 patty from 1/4 lb raw = 83 g, n 18, SD 4.3). Cross-check FDC 174032 / 23568 (broiled: 77 g, 192.5 kcal). SR28 rows and FDC JSON saved; values match.
+  - Per quarter pound: water 74.2 → 50.3 g (≈ 24 g out), fat 16.9 → 11.6 g (31 %, "about a third"), protein 21.0 → 20.4 g (97 %), energy 242.9 → 192.6 kcal (≈ 240 → ≈ 190); per 100 g 215 → 232 kcal; difference 50.4 kcal = fat 5.3 g × 9.02 + protein 0.6 g × 4.27 ("≈ 50 kcal left in the pan").
+  - USDA ARS "Table of Cooking Yields for Meat and Poultry" (2012): medium-fat pan-broiled patty yield 73 % (n 4, 71–76), moisture −20.8 %, fat −6.2 % of raw weight; PDF sha256 saved. SR28 documentation on the ground beef study saved.
+  - Not claimed: all pans, times or brands; drippings being only fat; health effects; food-safety temperature; saturated fat; other lean ratios.
+- Thumbnail: two frame-zero candidates compared at 160 px and in a 3×3 feed of english-31..38.
+  - A won: a worried browned patty sizzling in a skillet inside a dashed outline of its raw size, fat drops sliding into the drippings, "BURGER / SHRANK?", new ember-charcoal stage.
+  - B ("¼ lb IN / 83 g OUT?", two scales at 113 g and 83 g) measured higher on spread (0.256 vs 0.223) and subject band (0.244 vs 0.147), but splits focus and its readouts are barely legible at 130 px.
+  - Feed check: "WHO SHRANK / MY BURGER?" was the smallest headline in the feed and was shortened.
+  - Frame 0 equals the thumbnail below the headline (rows 900–1920 diff 0.000).
+- Commands, from `production/30s/2026-12-15-english-39/source/`:
+  - `python audio/voice_kokoro.py <onnx> <voices.bin> script.json audio/voice-takes` (T9 = cached CTA take, byte-identical to english-38's)
+  - `python3 assemble.py`
+  - `python audio/mix.py`
+  - `node render.mjs` (≈ 37 s)
+  - `./master.sh`
+  - `PY=<venv python>; ASR=<asr_takes.py>; export PY ASR; ./qa_run.sh`
+  - `python3 qa_sync.py > ../qa/sync.txt`
+  - `python qa_stem.py "to about 190.=18.62" "and you also count=24.0" "Track your nutrition=27.0" "Nearly all=20.2" "and about a third=10.3"`
+  - `python qa_audio.py > ../qa/audio-balance.txt`
+  - `node render.mjs --thumb [--candB]`, then `python3 qa_bounds.py textlog-thumb.json`
+  - `python qa_thumbs.py` (feed check and decision appended to measures.txt)
+- Fixes:
+  - Patty thinned, face enlarged to straddle the front edge.
+  - Cover headline shortened.
+  - USDA and per-100 g props enlarged 1.22×.
+  - Bounds: 285 runs out on the first render (chips at x 979, a sliding panel below 1450, a hanging tray sticker, the hook text under push-in) → chips moved, panel fades in place, tray starts off-screen, hook text capped → 0 out.
+  - Strict freeze at 13.33 s (0.53 s) → idle motion → 0.
+  - Patty alpha bug (texture drawn at absolute alpha while fading) → inherited alpha.
+  - Frame-0 / thumbnail mismatch (3.8) → shared f = 0 prop positions → 0.000.
+- Verification:
+  - Streams and decode: 900 frames / 30.000 s / H.264 High yuv420p / AAC LC 48 kHz stereo; full decode clean.
+  - Loudness: −15.0 LUFS, −1.4 dBFS true peak (0.1 dB above the −1.5 target), LRA 2.8.
+  - Black/freeze: 0 black; 0 freeze (default and strict).
+  - Bounds: captions 0 of 1 105 runs outside x 100–900 / y 280–460; labels 0 of 3 489 and CTA 0 of 91 outside x 100–940 / y 480–1450; thumbnail candidates 0 out.
+  - Sync: 25/25 caption lines within ±0.25 s (22 by base.en; "to about 190.", "and you also count" and "Track your nutrition" by voice stem, −0.01/−0.01/−0.04 s).
+  - ASR: small.en verbatim on the full file, no tail hallucination; base.en verbatim apart from "calmetre" and punctuation; the 29.2 s cut and the hook excerpt verbatim; takes verbatim on both models.
+  - Audio balance: voice-to-background median 19.9 dB; 0 tight windows; spoken numbers 15.6–25.7 dB; no foley on numbers; no clipping.
+  - Visual: every 6th frame reviewed (5 sheets) before the last two fixes; changed frames re-checked as stills; contact sheet and transition strip on the final encode.
+  - No human watch/listen.
+- Output: `production/30s/2026-12-15-english-39/nutriai-30s-english39-01.mp4` (sha256 dc6893a0…, 16046635 bytes) and `nutriai-30s-english39-thumbnail.png` (sha256 6985b615…).
+- Unresolved: none blocking. Beef audience caveat raised with the user. Next step: none requested.
