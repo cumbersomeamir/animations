@@ -83,7 +83,7 @@ const screen = new THREE.Mesh(new THREE.PlaneGeometry(SCR_W, SCR_H), screenMat);
 for (const x of [-0.11, -0.075]) tv.add(mesh(new THREE.CylinderGeometry(0.01, 0.011, 0.01, 24).rotateX(HALF), M.white, x, TV_FEET + 0.03, TV_D / 2 + 0.004));
 tv.add(box(0.12, 0.012, 0.004, M.mint, 0.07, TV_FEET + 0.03, TV_D / 2 + 0.002, 0.002));
 for (const sg of [-1, 1]) { const a = new THREE.Group(); a.position.set(0.03 * sg, TV_FEET + TV_H, -0.06); a.rotation.z = -0.42 * sg; a.rotation.x = -0.2; tv.add(a);
-  a.add(mesh(new THREE.CylinderGeometry(0.002, 0.002, 0.17, 8), M.ink, 0, 0.085, 0), mesh(new THREE.SphereGeometry(0.006, 12, 8), M.mint, 0, 0.17, 0)); }
+  a.add(mesh(new THREE.CylinderGeometry(0.002, 0.002, 0.12, 8), M.ink, 0, 0.06, 0), mesh(new THREE.SphereGeometry(0.006, 12, 8), M.mint, 0, 0.12, 0)); }
 tv.add(mesh(new THREE.SphereGeometry(0.014, 16, 10, 0, 2 * Math.PI, 0, HALF), M.ink, 0, TV_FEET + TV_H, -0.06));
 // heart sprite for the drama on the screen
 const HEART_PATH = (k, cx, cy, s) => { k.beginPath(); k.moveTo(cx, cy + 0.36 * s); k.bezierCurveTo(cx - 0.62 * s, cy - 0.06 * s, cx - 0.42 * s, cy - 0.56 * s, cx, cy - 0.26 * s);
@@ -141,7 +141,7 @@ const person = (parent, m, head = M.white) => { const g = new THREE.Group(); par
 const MA_AT = [0.2, 0.15];
 const ma = person(stage, M.slate, M.white); ma.add(mesh(new THREE.SphereGeometry(0.018, 16, 12), M.whiteB, 0, 0.2, -0.026), mesh(new THREE.TorusGeometry(0.047, 0.007, 8, 40).rotateX(HALF), M.amber, 0, 0.045, 0));
 // listeners: four pawns at the front corners, facing the set
-const LIS_AT = [[-0.24, 0.3], [-0.13, 0.37], [0.13, 0.37], [0.24, 0.3]];
+const LIS_AT = [[-0.2, 0.28], [-0.13, 0.37], [0.13, 0.37], [0.2, 0.28]];
 const listeners = LIS_AT.map(([x, z], i) => { const p = person(stage, [M.slate, M.whiteB, M.teal, M.slate][i], [M.whiteB, M.white, M.white, M.white][i]); p.userData.at = [x, z]; return p; });
 
 // --- camera-facing sprites: bubbles (plain; with a small soap bar inside for the "named" bubbles), sound rings, "?", sparkles

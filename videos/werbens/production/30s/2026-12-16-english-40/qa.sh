@@ -14,11 +14,12 @@ ffmpeg -hide_banner -nostats -i "$OUT" -vn -af ebur128=peak=true -f null - 2>&1 
 ffmpeg -hide_banner -nostats -i "$OUT" -vn -af astats=measure_overall=Peak_level+RMS_level+Flat_factor+Peak_count:measure_perchannel=none -f null - 2>&1 | grep -E "Peak level|RMS level|Flat factor|Peak count" > qa/astats.txt || true
 # full contact sheet: one frame per second (t = 0.5, 1.5, … 29.5)
 ffmpeg -v error -y -i "$OUT" -vf "fps=1:start_time=0.5,scale=216:384,drawtext=fontfile=$FONT:text='%{pts\:hms}':x=6:y=6:fontsize=16:fontcolor=white:box=1:boxcolor=black@0.55,tile=10x3:padding=4:color=white" -frames:v 1 qa/contact-sheet.png
-# transitions + key object beats (frame numbers @30 fps; tile 10x5): frame 0 (B: close on the fan's house at SUPPORT + headline),
-# pull back, headline -> caption, crowd wave, ghost box, "?", crane + 270-degree spin, LEGO IDEAS chip, fans, models drop, the house
-# drops, quarter turn to SUPPORT, crowd pops, hearts + count, 10,000 hit, close on the sign, turn to REVIEW, scan, THIRD 2025 REVIEW,
-# 72 sink / 3 rise, checks + 3 OF 75, glow on "passed", turn to PRODUCTION, team pawns, bricks, box folds, lid + fan, coins, ROYALTY,
-# crane over the table, PITCH, PROVE, FINAL CALL, CTA clear, tile lands, wordmark, last
+# transitions + key object beats (frame numbers @30 fps; tile 10x5): frame 0 (A: the radio with the soap bar on top + headline),
+# pull back, headline -> caption, radio -> TV, drama + heart, soap hop, "?", TV -> radio + 1930s chip, soap bars slide in, coins,
+# weekday tiles, rings, truck to the card, OXYDOL'S OWN, MA PERKINS + radio mother, in on the dial, episode ring, name bubbles x1..x24,
+# 24+ TIMES, pull back, TO BE CONTINUED..., listeners pop / leave / come back, days light, card flips to P&G'S, GUIDING LIGHT,
+# 1937 -> 2009 count, radio -> TV, 72 YEARS, wide, soap stamps on the TV, SOAP OPERA, heart beat, COME BACK, SIGN IT, CTA clear,
+# tile lands, wordmark, last
 B="0 8 22 28 33 58 66 80 95 104 127 145 154 177 186 205 215 235 248 270 293 305 318 333 360 400 420 450 478 490 500 510 536 545 566 592 600 614 640 658 677 710 737 749 780 797 812 826 860 899"
 SEL=$(for f in $B; do printf "eq(n\\,%s)+" "$f"; done); SEL=${SEL%+}
 ffmpeg -v error -y -i "$OUT" -vf "select='$SEL',scale=216:384,drawtext=fontfile=$FONT:text='f%{n} %{pts\:hms}':x=6:y=6:fontsize=15:fontcolor=white:box=1:boxcolor=black@0.55,tile=10x5:padding=4:color=white" -vsync vfr -frames:v 1 qa/transition-sheet.png

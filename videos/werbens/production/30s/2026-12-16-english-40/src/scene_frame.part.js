@@ -14,9 +14,9 @@ const HOOK = K([0, 0.42, 1.56], [0, 0.25, 0]), HOOKb = push(HOOK, 0.96);
 const S30 = K([-0.13, 0.42, 1.58], [-0.13, 0.23, 0.05]), S30b = push(S30, 0.96);
 const CARD = K([0.22, 0.38, 1.33], [0.22, 0.22, 0.05]), CARDb = push(CARD, 0.96);
 const DIAL = K([0, 0.3, 1.3], [0, 0.225, 0]), DIALb = push(DIAL, 0.94);
-const ROOM = K([0, 0.5, 1.62], [0, 0.2, 0.1]), ROOMb = push(ROOM, 0.96);
+const ROOM = K([0.09, 0.56, 2.0], [0.09, 0.2, 0.1]), ROOMb = push(ROOM, 0.985);
 const CARD2 = K([0.16, 0.42, 1.56], [0.16, 0.22, 0.05]), CARD2b = push(CARD2, 0.96);
-const PAY = K([0.1, 0.5, 1.62], [0.1, 0.2, 0.08]), PAYb = push(PAY, 0.95);
+const PAY = K([0.1, 0.57, 2.0], [0.1, 0.2, 0.08]), PAYb = push(PAY, 0.98);
 const CTAV = K([0, 0.28, 1.3], [0, 0.098, 0]), CTAV2 = K([0, 0.28, 1.26], [0, 0.098, 0]);
 const CAMS = [[0, ...F0], [0.25, ...F0], [0.95, ...HOOK], [2.95, ...HOOKb], [3.65, ...S30], [6.95, ...S30b], [7.75, ...CARD], [10.4, ...CARDb], [11.05, ...DIAL], [14.0, ...DIALb],
   [14.8, ...ROOM], [17.5, ...ROOMb], [18.2, ...CARD2], [21.3, ...CARD2b], [22.3, ...PAY], [26.4, ...PAYb], [26.55, ...PAYb], [26.9, ...CTAV], [30, ...CTAV2]];
@@ -58,7 +58,7 @@ for (let i = 0; i < 10; i++) addBub(T.stuck[1] + 0.03 * i, "soap", 50 + i);
 for (let i = 0; i < 8; i++) addBub(T.labSoap[0] + 0.1 * i, "soap", 60 + i);
 for (let i = 0; i < 6; i++) addBub(T.labSign[0] + 0.05 * i, "soap", 70 + i);
 // "named" bubbles: one per mention (NAME_TIMES), out of the grille to either side, then pop
-const NB = NAME_TIMES.map((t0, i) => ({ t0, side: i % 2 ? 1 : -1, x: 0.11 + 0.11 * hash(i, 7), y: 0.17 + 0.2 * hash(i, 8), life: 0.85 }));
+const NB = NAME_TIMES.map((t0, i) => ({ t0, side: i % 2 ? 1 : -1, x: 0.1 + 0.07 * hash(i, 7), y: 0.16 + 0.16 * hash(i, 8), life: 0.85 }));
 const named = (t) => NAME_TIMES.filter((x) => x <= t).length;
 const sparkBurst = (t, t0, c, n0, n, r = 0.08) => { for (let j = n0; j < n0 + n; j++) { const s = sparks[j], u = ramp(t, t0 + 0.03 * (j - n0), t0 + 0.03 * (j - n0) + 0.5); if (u <= 0 || u >= 1) continue;
     const a = hash(j, 1) * 2 * Math.PI; s.position.set(c.x + Math.cos(a) * r * (0.5 + 0.5 * u), c.y + 0.04 * u + 0.03 * hash(j, 2), c.z + Math.sin(a) * r * 0.4 * (0.5 + 0.5 * u));
@@ -116,18 +116,18 @@ function frame(t) {
   { const q = E.outBack(ramp(t, ...T.qmark)) * (1 - E.in(ramp(t, ...T.qOut))); show(qmark, q * (1 + 0.1 * wig(t, T.qmark[1], 22, 6)) * live); if (qmark.visible) { qmark.position.set(0.21, 0.36 + 0.005 * Math.sin(t * 3), 0.12); face(qmark); } }
 
   // --- sponsors: three soap bars slide in from the left; coins fly from them into the radio on "paid"
-  makers.forEach((m, i) => { const u = ramp(t, T.makers[0] + 0.12 * i, T.makers[0] + 0.12 * i + 0.4, E.out); m.visible = u > 0 && live > 0; const [x, z] = MAKER_AT[i];
-    m.position.set(lerp(-0.85, x, u), TT + 0.012 * hop(t, T.paid[0] + 0.12 * i - 0.05, 0.25) + 0.012 * hop(t, T.labSign[0] + 0.06 * i, 0.3), z); });
+  makers.forEach((m, i) => { const u = ramp(t, T.makers[0] + 0.12 * i, T.makers[0] + 0.12 * i + 0.4, E.out); const ex = ramp(t, 7.0 + 0.06 * i, 7.5 + 0.06 * i, E.in); m.visible = u > 0 && ex < 1 && live > 0; const [x, z] = MAKER_AT[i];
+    m.position.set(lerp(lerp(-0.85, x, u), -0.85, ex), TT + 0.012 * hop(t, T.paid[0] + 0.12 * i - 0.05, 0.25) + 0.012 * hop(t, T.labSign[0] + 0.06 * i, 0.3), z); });
   coins.forEach((cn, i) => { const t0 = T.paid[0] + 0.12 * i, u = ramp(t, t0, t0 + 0.38, E.lin); cn.visible = u > 0 && u < 1 && live > 0; if (!cn.visible) return; const [x, z] = MAKER_AT[i];
     cn.position.copy(arc(v3(x, TT + 0.04, z), v3(0, R_TOP - 0.01, 0), u, 0.18)); cn.rotation.set(u * 9, 0, u * 4); });
   if (live) [0, 1, 2].forEach((i) => sparkBurst(t, T.paid[0] + 0.12 * i + 0.36, v3(0, R_TOP, 0.02), 24 + 2 * i, 2, 0.06));
 
   // --- the weekday strip: pops up on "daily" (lit M→F, then dim); lights again one day at a time on "each day" and stays lit
-  days.forEach((d, i) => { const s = E.outBack(ramp(t, T.daily[0] + 0.08 * i, T.daily[0] + 0.08 * i + 0.25)); show(d, s * live); if (!d.visible) return;
+  days.forEach((d, i) => { const s = E.outBack(ramp(t, T.daily[0] + 0.08 * i, T.daily[0] + 0.08 * i + 0.25)) * (1 - win(t, 10.45, 14.35, 0.25, 0.3)); show(d, s * live); if (!d.visible) return;
     d.position.y = TT + 0.012 * hop(t, T.days[0] + 0.11 * i, 0.22) + 0.01 * hop(t, T.daily[0] + 0.08 * i, 0.22); d.rotation.x = lerp(-HALF + 0.06, -0.35, DAYS_UP(t, i)); d.userData.on.material.opacity = DAYS_LIT(t, i); });
 
   // --- the show card: rises on its easel; sponsor line, title; flips to the second show; the sponsor line glows on "sign"
-  { const s = E.outBack(ramp(t, ...T.cardUp)); show(easel, s * live); const set = t >= T.cardFlip[0] + 0.25 * (T.cardFlip[1] - T.cardFlip[0]) ? 1 : 0;
+  { const s = E.outBack(ramp(t, ...T.cardUp)); show(easel, s * live); easel.position.x = CARD_X + 0.08 * win(t, 10.42, 14.6, 0.45, 0.6); const set = t >= T.cardFlip[0] + 0.25 * (T.cardFlip[1] - T.cardFlip[0]) ? 1 : 0;
     card.rotation.y = 2 * Math.PI * E.inOut(ramp(t, ...T.cardFlip)); sponsorP.material.map = CARD_SETS[set][0]; titleP.material.map = CARD_SETS[set][1];
     const sp1 = set ? 1 : E.outBack(ramp(t, T.sponsor1, T.sponsor1 + 0.25)), tt = set ? E.outBack(ramp(t, T.title2, T.title2 + 0.25)) : E.outBack(ramp(t, T.title1, T.title1 + 0.25));
     show(sponsorP, sp1 * (1 + 0.15 * pulse(t, T.labSign[0], 0.45))); show(titleP, tt);
