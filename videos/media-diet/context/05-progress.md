@@ -840,3 +840,18 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english39-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
 - Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
   Earlier outputs untouched.
+
+## Checkpoint 2026-12-16 — english-40 / batch 40 (topic + sources recorded; rendering on disk)
+- Start state: disk intact (checkout at remote tip 1c8b860; batch 39 complete); nothing rendering. Dependencies symlinked from episode 29.
+- Topic: LG Electronics (release, Seoul, 16 Dec 2026, 00:50 UTC; The Verge 16 Dec 2026) — Quad Color Micro RGB AI TV (MRGB99, 116-inch):
+  red, green, blue and cyan (RGBC) light sources with a matching four-color filter; LG claims up to 130 % BT.2020 color gamut coverage
+  "based on color gamut area ratio". Hours old at research time (inside 72 h). Repeat check: no display / TV / gamut episode (english-30
+  is a camera sensor). Shuangjiangkou dam, Wikimedia costs, MetOp-SG-B1, Galleri, lab results, BYD (repeat), Starship (repeat) set aside.
+  Record context/55; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: A (LED backlight macro, cyan chip glowing) vs B (color chart, triangle stretched to a cyan fourth corner), hook
+  "A FOURTH" / "COLOR" (150 px), 160-px grid → B (focal contrast 12.1 vs 6.9; hook contrast 18.8 vs 18.4). HOOKV default 'B'.
+- Script 75 words / 26.75 s (Whisper-exact per take; V7 shortened so speech ends 28.93 s). Cuts 2.34 · 5.89 · 8.99 · 11.92 · 14.90 ·
+  17.31 · 20.31 · 25.73. Stem check before render: music 13.2–16.0 dB under speech.
+- Commands (in production/30s/2026-12-16-english-40): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
+  starts set → `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
+  build/render_chunks.sh …` (4 workers). Next: continuity/spike scans, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.

@@ -1,0 +1,208 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "voice": {
+  "engine": "kokoro-onnx 0.6.1 + Kokoro-82M v1.0 (cached)",
+  "blend": [
+   [
+    "af_bella",
+    0.7
+   ],
+   [
+    "am_puck",
+    0.3
+   ]
+  ],
+  "speed": 0.98,
+  "lang": "en-us"
+ },
+ "narration": [
+  {
+   "id": "V1",
+   "start": 0.05,
+   "say": "This TV adds a fourth color of light.",
+   "cues": [
+    [
+     "A FOURTH",
+     "COLOR"
+    ]
+   ],
+   "hook": true
+  },
+  {
+   "id": "V2",
+   "start": 2.42,
+   "say": "Most screens mix every shade from red, green and blue.",
+   "cues": [
+    [
+     "Most screens mix every shade",
+     "from red, green and blue."
+    ]
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 5.97,
+   "say": "Three lights only reach colors inside their triangle.",
+   "cues": [
+    [
+     "Three lights only reach",
+     "colors inside their triangle."
+    ]
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 9.07,
+   "say": "Vivid sea and sky blue-greens fall outside it.",
+   "cues": [
+    [
+     "Vivid sea and sky blue-greens",
+     "fall outside it."
+    ]
+   ]
+  },
+  {
+   "id": "V5",
+   "start": 12.0,
+   "say": "LG unveiled its answer on December sixteenth: cyan, beside the other three.",
+   "cues": [
+    [
+     "LG unveiled its answer",
+     "on December 16:"
+    ],
+    [
+     "cyan, beside the other three."
+    ]
+   ]
+  },
+  {
+   "id": "V6",
+   "start": 17.39,
+   "say": "A fourth corner stretches the triangle toward them.",
+   "cues": [
+    [
+     "A fourth corner stretches",
+     "the triangle toward them."
+    ]
+   ]
+  },
+  {
+   "id": "V7",
+   "start": 20.39,
+   "say": "LG puts its color area at up to one hundred thirty percent of B T twenty twenty.",
+   "cues": [
+    [
+     "LG puts its color area",
+     "at up to 130% of BT.2020."
+    ]
+   ]
+  },
+  {
+   "id": "V8",
+   "start": 25.81,
+   "say": "Follow Media Diet for the physics behind the headlines.",
+   "cues": [
+    [
+     "Follow Media Diet for the",
+     "physics behind the headlines."
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "in": 0.0,
+   "out": 2.34,
+   "beat": "frame 0 / thumbnail (winning candidate)"
+  },
+  {
+   "id": "S2",
+   "in": 2.34,
+   "out": 5.89,
+   "beat": "RGB mixing card: on 'mix' a white disc of light; on 'red', 'green', 'blue' the three colored discs slide apart into overlapping circles (yellow, cyan, magenta overlaps, white centre)"
+  },
+  {
+   "id": "S3",
+   "in": 5.89,
+   "out": 8.99,
+   "beat": "CIE 1931 color chart on an easel: on 'Three lights' red, green and blue pins drop onto the chart; on 'reach' a thread joins them; on 'inside' colors outside the triangle dim"
+  },
+  {
+   "id": "S4",
+   "in": 8.99,
+   "out": 11.92,
+   "beat": "close on the green-blue edge: on 'sea' and 'sky' small paper flags land in the blue-green region beyond the thread; on 'outside' that slice glows"
+  },
+  {
+   "id": "S5",
+   "in": 11.92,
+   "out": 14.9,
+   "beat": "a large TV under a paper cover; on 'unveiled' the cover lifts away; on 'December' the date label (LG release, 16 Dec 2026)"
+  },
+  {
+   "id": "S6",
+   "in": 14.9,
+   "out": 17.31,
+   "beat": "macro on the TV's LED backlight: red, green and blue chips lit; on 'cyan' the cyan chips light beside them; on 'other three' the red, green and blue chips pulse in turn"
+  },
+  {
+   "id": "S7",
+   "in": 17.31,
+   "out": 20.31,
+   "beat": "back to the chart: on 'fourth' a cyan pin lands on the blue-green edge of the chart; on 'stretches' the thread pulls out to it, the triangle becomes a four-corner shape and the slice with the flags fills in"
+  },
+  {
+   "id": "S8",
+   "in": 20.31,
+   "out": 25.73,
+   "beat": "area proof: the BT.2020 triangle outline stays; on 'color area' the four-corner area glows; a ruler flips up and its bar runs 0 to 100 (BT.2020), then on '130' on to 130; on 'BT.2020' the triangle outline flashes"
+  },
+  {
+   "id": "S9",
+   "in": 25.73,
+   "out": 30.0,
+   "beat": "CTA: wide desk, the Media Diet sign flips up"
+  }
+ ],
+ "events": {
+  "fourth0": 1.15,
+  "light": 1.83,
+  "screens": 2.72,
+  "mix": 3.04,
+  "red": 4.16,
+  "green": 4.82,
+  "blue": 5.38,
+  "three": 5.97,
+  "lights": 6.23,
+  "reach": 6.85,
+  "inside": 7.57,
+  "triangle": 8.23,
+  "vivid": 9.07,
+  "sea": 9.43,
+  "sky": 9.97,
+  "bluegreens": 10.27,
+  "outside": 11.05,
+  "unveiled": 12.5,
+  "dec": 13.76,
+  "cyan": 15.38,
+  "beside": 15.78,
+  "other": 16.52,
+  "three2": 16.7,
+  "fourth": 17.65,
+  "corner": 17.83,
+  "stretches": 18.25,
+  "triangle2": 19.01,
+  "toward": 19.47,
+  "them": 19.83,
+  "area": 21.45,
+  "up": 22.59,
+  "n130": 22.89,
+  "bt": 24.25,
+  "sign": 25.73
+ }
+}
