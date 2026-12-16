@@ -1,0 +1,26 @@
+# USDA SR28 ASCII (sr28asc) rows for NDB 09040 "Bananas, raw", extracted 2026-12-16.
+# NUT_DATA columns: NDB_No ^ Nutr_No ^ Nutr_Val (per 100 g) ^ Num_Data_Pts ^ Std_Error ^ Src_Cd ^ Deriv_Cd ^ Ref_NDB_No ^ Add_Nutr_Mark ^ Num_Studies ^ Min ^ Max ^ DF ^ Low_EB ^ Up_EB ^ Stat_cmt ^ AddMod_Date
+# nutrients: 203 protein g, 204 total fat g, 205 carbohydrate by difference g, 208 energy kcal (calculated, n 0), 255 water g, 269 sugars total g, 291 fibre total dietary g, 306 potassium mg, 307 sodium mg, 401 vitamin C mg
+# WEIGHT columns: NDB_No ^ Seq ^ Amount ^ Msre_Desc ^ Gm_Wgt ^ Num_Data_Pts ^ Std_Dev
+## FOOD_DES
+~09040~^~0900~^~Bananas, raw~^~BANANAS,RAW~^~~^~~^~Y~^~Skin~^36^~Musa acuminata Colla~^6.25^3.36^8.37^3.60
+## WEIGHT
+~09040~^1^1^~cup, mashed~^225^^
+~09040~^2^1^~cup, sliced~^150^^
+~09040~^3^1^~extra small (less than 6" long)~^81^^
+~09040~^4^1^~small (6" to 6-7/8" long)~^101^^
+~09040~^5^1^~medium (7" to 7-7/8" long)~^118^^
+~09040~^6^1^~large (8" to 8-7/8" long)~^136^^
+~09040~^7^1^~extra large (9" or longer)~^152^^
+~09040~^8^1^~NLEA serving~^126^^
+## NUT_DATA (selected)
+~09040~^~203~^1.09^12^0.022^~1~^~A~^~~^~~^3^0.75^1.31^1^0.810^1.379^~2~^12/2002^
+~09040~^~204~^0.33^19^0.067^~1~^~A~^~~^~~^5^0.07^0.70^1^-0.470^1.127^~1, 2~^12/2002^
+~09040~^~205~^22.84^0^^~4~^~NC~^~~^~~^^^^^^^~~^04/2006^
+~09040~^~208~^89^0^^~4~^~NC~^~~^~~^^^^^^^~~^04/2006^
+~09040~^~255~^74.91^20^0.286^~1~^~A~^~~^~~^6^71.30^78.20^2^73.808^76.021^~2~^12/2002^
+~09040~^~269~^12.23^8^1.034^~1~^~A~^~~^~~^2^7.51^16.21^3^9.101^15.364^~2, 3~^12/2002^
+~09040~^~291~^2.6^13^0.129^~1~^~A~^~~^~~^5^1.7^3.7^1^1.639^3.472^~2~^12/2002^
+~09040~^~306~^358^45^1.911^~1~^~A~^~~^~~^14^308^426^7^353.560^362.603^~2~^12/2002^
+~09040~^~307~^1^45^0.395^~1~^~A~^~~^~~^14^0^5^1^-4.030^5.972^~1, 2~^12/2002^
+~09040~^~401~^8.7^8^0.434^~1~^~A~^~~^~~^2^8.0^9.5^2^6.864^10.601^~4~^12/2002^

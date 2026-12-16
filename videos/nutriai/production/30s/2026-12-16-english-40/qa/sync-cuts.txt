@@ -1,0 +1,33 @@
+Caption line starts on the voice stem (build/voice.wav). Gap onset = end of the nearest pause (>= 60 ms below -45 dBFS) ending within t-0.5..t+0.8 s.
+Bracket = small.en on the stem from t-0.25 s starts with the first word, and from t+0.25 s it does not (onset within t +/- 0.25 s).
+Does mashing a banana       caption   0.17s  gap onset   0.17s diff -0.00  bracket pass (from -0.25: "Does mashing a banana" | from +0.25: "smashing a banana ch-")  OK
+change its calories?        caption   1.07s  gap onset    n/a            bracket FAIL (from -0.25: "banana change its calories." | from +0.25: "change its calories.")  CHECK
+Gram for gram, no.          caption   2.70s  gap onset   2.72s diff -0.02  bracket pass (from -0.25: "Gram for gram, no." | from +0.25: "for Graham No.")  OK
+USDA:                       caption   4.30s  gap onset   4.32s diff -0.02  bracket pass (from -0.25: "USDA" | from +0.25: "SDA.")  OK
+one medium banana,          caption   5.50s  gap onset   5.49s diff +0.01  bracket pass (from -0.25: "One medium banana." | from +0.25: "Medium Banana.")  OK
+sliced or mashed,           caption   6.73s  gap onset    n/a            bracket FAIL (from -0.25: "sliced or mashed." | from +0.25: "sliced or mashed.")  CHECK
+is about 105 calories.      caption   8.10s  gap onset   8.09s diff +0.01  bracket pass (from -0.25: "is about a hundred five cah-" | from +0.25: "a hundred five")  OK
+Mashing changes             caption  10.33s  gap onset  10.39s diff -0.06  bracket FAIL (from -0.25: "Mashing changes the tech" | from +0.25: "mashing changes the tech")  OK
+the texture,                caption  11.10s  gap onset    n/a            bracket FAIL (from -0.25: "changes the texture." | from +0.25: "texture.")  CHECK
+not the sugar,              caption  12.27s  gap onset  12.26s diff +0.01  bracket pass (from -0.25: "not the sugar fiber" | from +0.25: "sugar fiber.")  OK
+fibre or potassium.         caption  13.13s  gap onset  13.14s diff -0.01  bracket pass (from -0.25: "fiber, or potassium." | from +0.25: "or potassium.")  OK
+But a cup of mash           caption  15.03s  gap onset  15.08s diff -0.05  bracket pass (from -0.25: "but a cup of mash pack" | from +0.25: "cup of mash pack.")  OK
+packs about half again      caption  16.03s  gap onset  16.04s diff -0.01  bracket pass (from -0.25: "packs about half again is" | from +0.25: "about half again is")  OK
+as much banana:             caption  17.10s  gap onset  17.53s diff -0.43  bracket pass (from -0.25: "as much banana." | from +0.25: "banana.")  OK
+about 200 calories,         caption  18.30s  gap onset  18.32s diff -0.02  bracket pass (from -0.25: "About 200 calories" | from +0.25: "200 calories.")  OK
+versus 135                  caption  20.00s  gap onset  20.01s diff -0.01  bracket pass (from -0.25: "versus 135" | from +0.25: "This is 135.")  OK
+for a cup of slices.        caption  21.37s  gap onset  21.49s diff -0.12  bracket pass (from -0.25: "for a cup of slices." | from +0.25: "cup of slices.")  OK
+So weigh it,                caption  23.23s  gap onset  23.28s diff -0.05  bracket pass (from -0.25: "So weigh it, or log it" | from +0.25: "weigh it, or log it.")  OK
+or log the cup              caption  24.03s  gap onset  24.03s diff +0.00  bracket FAIL (from -0.25: "it, or log the cup that matc" | from +0.25: "the cup that match")  OK
+that matches the texture.   caption  24.70s  gap onset  24.82s diff -0.12  bracket FAIL (from -0.25: "the cup that matches the tex" | from +0.25: "matches the texture.")  OK
+Track your nutrition        caption  27.30s  gap onset  27.33s diff -0.03  bracket pass (from -0.25: "Track your nutrition with Ca" | from +0.25: "Take your nutrition with Cal")  OK
+with CalMeter.              caption  27.90s  gap onset    n/a            bracket FAIL (from -0.25: "nutrition with Cal Meter." | from +0.25: "with Calmeter.")  CHECK
+18 of 22 caption lines confirmed within +/- 0.25 s (gap onset or bracket)
+
+Fine scans for the four lines with no pause before them (voice stem unchanged across the re-renders: build/voice.wav sha256 verified). small.en on stem cuts starting every 0.04 s; the onset is where the previous word stops appearing first:
+  change its calories?   "banana"/"Nana" first up to cuts from 0.98 s, "change" first from 1.02 s  -> onset ~1.00 s; caption 1.07 s  diff +0.07  OK
+  sliced or mashed,      RMS boundary: -62 dBFS dip at 6.64-6.68 s between "banana," and "sliced" -> onset ~6.69 s; caption 6.73 s  diff +0.04  OK
+  the texture,           "changes"/"is" (its z tail) first up to cuts from 11.16 s, "the" first from 11.20 s -> onset ~11.17 s; caption 11.10 s  diff -0.07  OK
+  with CalMeter.         "nutrition" first up to cuts from 27.86 s, "with" first from 27.90 s -> onset ~27.88 s; caption 27.90 s  diff +0.02  OK
+  (as much banana: the gap onset above is the "b" closure of "banana"; end-cuts show 16.00-17.11 s = "packs about half again." and 16.00-17.21 s adds "as", so "as" starts ~17.11 s; caption 17.10 s.)
+Result: 22 of 22 caption lines within +/- 0.25 s on the voice stem.

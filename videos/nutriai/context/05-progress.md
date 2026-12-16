@@ -633,3 +633,56 @@ PAUSED (2026-11-02). Status: 30 s campaign source in progress (rig, props, phone
   - No human watch/listen.
 - Output: `production/30s/2026-12-15-english-39/nutriai-30s-english39-01.mp4` (sha256 dc6893a0…, 16046635 bytes) and `nutriai-30s-english39-thumbnail.png` (sha256 6985b615…).
 - Unresolved: none blocking. Beef audience caveat raised with the user. Next step: none requested.
+
+## 47. Batch 40 (2026-12-16), english-40 banana, sliced vs mashed: one medium banana is about 105 kcal either way, but a cup of mash holds 225 g vs 150 g for a cup of slices (about 200 vs 135 kcal), "MASHING / ADDS kcal?" (CalMeter; English)
+- Pre-check: CLAUDE.md and this file reread; batch 39 complete and pushed (`1e39252e`); no batch-40 folder.
+- Decision (topic): the requested plain mashed vs whole chickpeas by equal weight repeats delivered work.
+  - Chickpeas were english-10 (`23`) and Hindi #04 (`17`), and a chickpeas request was already refused in batch 21 (`36`).
+  - Whole vs ground at equal weight was english-06 (`19`, peanuts, "Almost a tie").
+  - Same food in two forms with the same nutrition was english-37 (oats) and english-29 (peas).
+  - Replaced by banana, sliced vs mashed, from one USDA row (SR28 09040). It keeps the brief's mashed vs whole by equal amount and texture vs nutrition, then adds where texture does matter: the cup. `git grep -i banana` finds only an unproduced idea in `08`.
+  - Overlaps disclosed: english-06, english-35 / english-12 / Hindi #04 (cup vs grams), english-37.
+  - Details: `context/55-production-30s-english40-banana-sliced-mashed.md`.
+- Facts:
+  - USDA SR Legacy FDC 173944 / NDB 09040 "Bananas, raw": 89 kcal, sugars 12.23 g, fibre 2.6 g, potassium 358 mg / 100 g.
+  - Measures: medium 118 g, cup sliced 150 g, cup mashed 225 g. SR28 rows and FDC JSON saved; values match.
+  - Medium banana: 105.0 kcal, sugar 14.4 g, fibre 3.07 g, potassium 422 mg.
+  - Cup sliced 133.5 kcal (1.27 bananas); cup mashed 200.25 kcal (1.91 bananas); ratio 1.50.
+  - Not claimed: health effects, glycaemic / satiety differences, ripeness or browning, every cup or packing.
+- Thumbnail: two frame-zero candidates compared at 160 px and in a 3×3 feed of english-32..39.
+  - A won: a worried banana slice in a coral bowl under a fork, "MASHING / ADDS kcal?", new turquoise lagoon stage.
+  - B ("SLICED OR / MASHED?", two bowls on 118 g scales) measured the same (spread 0.276 vs 0.272) but splits focus and its readouts are small at 130 px.
+  - Frame 0 equals the thumbnail below the headline (rows 900–1920 diff 0.000).
+- Commands, from `production/30s/2026-12-16-english-40/source/`:
+  - `python audio/voice_kokoro.py <onnx> <voices.bin> script.json audio/voice-takes` (T9 = cached CTA take, byte-identical to english-39's)
+  - `python3 assemble.py`
+  - `python audio/mix.py`
+  - `node render.mjs` (≈ 40 s)
+  - `./master.sh`
+  - `PY=<venv python>; ASR=<asr_takes.py>; export PY ASR; ./qa_run.sh`
+  - `python3 qa_sync.py > ../qa/sync.txt` (base.en reference only)
+  - `python qa_cuts.py > ../qa/sync-cuts.txt` (new: voice-stem sync check)
+  - `python qa_audio.py > ../qa/audio-balance.txt`
+  - `node render.mjs --thumb [--candB]`, then `python3 qa_bounds.py textlog-thumb.json`
+  - `python qa_thumbs.py` (feed check and decision appended to measures.txt)
+- Fixes:
+  - Bowl front rim stroked across the contents → back / front rim halves.
+  - Fork crowding the headline "?" → moved, with a thicker handle.
+  - Texture rows small → centred 60 px chips.
+  - Bounds: 402 runs out on the first render (chips at x 977–981, kick-widened labels, cup mark at x 946, falling payoff text at y −877, readout at y 1480) → chips moved, labels capped, text hidden until landing, payoff raised → 0 out.
+  - Audio: 1 tight window at 22.5 s from the bed's chord-crossfade swell → crossfade normalisation and a duck hold → 0.
+  - Label hand-offs: "×1.5" / "PER CUP" and "WEIGH IT" / "OR LOG THE CUP" overlapped → fade windows retimed → 0 overlaps.
+  - **Caption sync:** while writing QA.md, the stem showed "versus" at 20.0 s, not the 19.32 s taken from a take timestamp. A new stem check (`qa_cuts.py`) found four cup-scene lines early by 0.18–0.67 s ("packs about half again", "as much banana:", "versus 135", "for a cup of slices."); the base.en table had shown them in sync. The captions and the "packs", "banana" and "versus" events and the "≈ 135 kcal" pop were retimed to measured onsets.
+  - Chime on "five": the corrected windows put "a hundred five" at 8.35–9.12 s, under the chime at 8.8 s → chime removed; number windows remeasured.
+- Verification (final MP4):
+  - Streams and decode: 900 frames / 30.000 s / H.264 High yuv420p / AAC LC 48 kHz stereo; full decode clean.
+  - Loudness: −15.0 LUFS, −1.4 dBFS true peak (0.1 dB above the −1.5 target), LRA 3.1.
+  - Black/freeze: 0 black; 0 freeze (default and strict).
+  - Bounds: captions 0 of 1 093 runs outside x 100–900 / y 280–460; labels 0 of 3 994 and CTA 0 of 91 outside x 100–940 / y 480–1450; thumbnail candidates 0 out.
+  - Sync: 22/22 caption lines within ±0.25 s on the voice stem. 18 by gap onset or the bracket test; "change", "sliced", "the" and "with" by fine cut scans (+0.07 / +0.04 / −0.07 / +0.02 s).
+  - ASR: small.en verbatim on the full file apart from "fiber" and the brand spelling ("Calmetre"), no tail hallucination; base.en the same with "calmetre"; the 29.2 s cut ("calmeter") and the hook excerpt verbatim; takes verbatim apart from small.en "Graham for Graham" on take T1 (the mix transcribes "Gram for gram").
+  - Audio balance: voice-to-background median 22.7 dB; 0 tight windows; spoken numbers 24.2–28.3 dB; no foley on numbers; no clipping.
+  - Visual: every 6th frame reviewed (5 sheets) before the last two fixes; retimed frames (`qa/retimed-frames.png`) and label hand-offs (`qa/label-handoffs.png`) checked on the final MP4; contact sheet and transition strip on the final encode.
+  - No human watch/listen.
+- Output: `production/30s/2026-12-16-english-40/nutriai-30s-english40-01.mp4` (sha256 c8b9eaf9…, 16451749 bytes) and `nutriai-30s-english40-thumbnail.png` (sha256 c1147f6d…).
+- Unresolved: none blocking. Next step: none requested. Re-check earlier episodes' mid-sentence caption lines with `qa_cuts.py` only if asked; they were timed with the same base.en method.

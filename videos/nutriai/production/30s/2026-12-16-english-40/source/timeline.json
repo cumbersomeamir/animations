@@ -1,0 +1,385 @@
+{
+ "_doc": "CalMeter english-40 (batch 40, 2026-12-16): one medium banana (118 g), sliced or mashed, is the same food: about 105 kcal either way (USDA SR Legacy 'Bananas, raw', FDC 173944); mashing changes texture, not sugar, fibre or potassium; but a cup of mash holds 225 g vs 150 g sliced (about 200 vs 135 kcal). Frames at 30 fps.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 2.7
+  },
+  {
+   "id": "T2",
+   "at": 4.3
+  },
+  {
+   "id": "T3",
+   "at": 10.35
+  },
+  {
+   "id": "T4",
+   "at": 15.05
+  },
+  {
+   "id": "T5",
+   "at": 18.3
+  },
+  {
+   "id": "T6",
+   "at": 23.25
+  },
+  {
+   "id": "T9",
+   "at": 27.3
+  }
+ ],
+ "captions": [
+  {
+   "in": 2,
+   "out": 72,
+   "lines": [
+    [
+     "Does mashing a banana",
+     5
+    ],
+    [
+     "change its calories?",
+     32
+    ]
+   ]
+  },
+  {
+   "in": 79,
+   "out": 118,
+   "lines": [
+    [
+     "Gram for gram, no.",
+     81
+    ]
+   ]
+  },
+  {
+   "in": 127,
+   "out": 200,
+   "lines": [
+    [
+     "USDA:",
+     129
+    ],
+    [
+     "one medium banana,",
+     165
+    ]
+   ]
+  },
+  {
+   "in": 201,
+   "out": 241,
+   "lines": [
+    [
+     "sliced or mashed,",
+     202
+    ]
+   ]
+  },
+  {
+   "in": 242,
+   "out": 298,
+   "lines": [
+    [
+     "is about 105 calories.",
+     243
+    ]
+   ]
+  },
+  {
+   "in": 308,
+   "out": 366,
+   "lines": [
+    [
+     "Mashing changes",
+     310
+    ],
+    [
+     "the texture,",
+     333
+    ]
+   ]
+  },
+  {
+   "in": 367,
+   "out": 436,
+   "lines": [
+    [
+     "not the sugar,",
+     368
+    ],
+    [
+     "fibre or potassium.",
+     394
+    ]
+   ]
+  },
+  {
+   "in": 449,
+   "out": 512,
+   "lines": [
+    [
+     "But a cup of mash",
+     451
+    ],
+    [
+     "packs about half again",
+     481
+    ]
+   ]
+  },
+  {
+   "in": 513,
+   "out": 543,
+   "lines": [
+    [
+     "as much banana:",
+     513
+    ]
+   ]
+  },
+  {
+   "in": 547,
+   "out": 640,
+   "lines": [
+    [
+     "about 200 calories,",
+     549
+    ],
+    [
+     "versus 135",
+     600
+    ]
+   ]
+  },
+  {
+   "in": 641,
+   "out": 684,
+   "lines": [
+    [
+     "for a cup of slices.",
+     641
+    ]
+   ]
+  },
+  {
+   "in": 695,
+   "out": 719,
+   "lines": [
+    [
+     "So weigh it,",
+     697
+    ]
+   ]
+  },
+  {
+   "in": 720,
+   "out": 786,
+   "lines": [
+    [
+     "or log the cup",
+     721
+    ],
+    [
+     "that matches the texture.",
+     741
+    ]
+   ]
+  },
+  {
+   "in": 817,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     819
+    ],
+    [
+     "with CalMeter.",
+     837
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "does": 5,
+  "mashing": 8,
+  "banana": 24,
+  "change": 32,
+  "cal": 47,
+  "hw0": 55,
+  "gram": 81,
+  "no": 106,
+  "whipAB": 122,
+  "usda": 129,
+  "land1": 138,
+  "land2": 148,
+  "one": 165,
+  "medium": 168,
+  "sliced": 202,
+  "mashed": 220,
+  "k105": 249,
+  "whipBC": 296,
+  "mash": 310,
+  "texture": 339,
+  "not": 368,
+  "sugar": 375,
+  "fibre": 394,
+  "potas": 407,
+  "whipCD": 446,
+  "cup": 456,
+  "mash2": 464,
+  "packs": 481,
+  "half": 493,
+  "banana2": 526,
+  "k200": 555,
+  "versus": 600,
+  "k135": 614,
+  "slices": 657,
+  "whipDE": 690,
+  "weigh": 702,
+  "log": 721,
+  "cupP": 735,
+  "matches": 746,
+  "texture2": 762,
+  "cta": 792,
+  "ctaWord": 846,
+  "hi5": 852,
+  "sSq0": 9,
+  "sW1": 118,
+  "sThud1": 138,
+  "sThud2": 148,
+  "sW2": 292,
+  "sSq1": 312,
+  "sSq2": 326,
+  "sTick1": 380,
+  "sTick2": 399,
+  "sTick3": 413,
+  "sW3": 442,
+  "sPatter": 460,
+  "sSq3": 468,
+  "sBoing": 540,
+  "sW4": 687,
+  "sThud3": 704,
+  "sChime2": 760,
+  "sCta": 790,
+  "sBoing5": 862
+ },
+ "sfx": [
+  {
+   "ev": "sSq0",
+   "type": "squish",
+   "gain": -36,
+   "dur": 0.5
+  },
+  {
+   "ev": "sW1",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.3
+  },
+  {
+   "ev": "sThud1",
+   "type": "thud",
+   "gain": -37
+  },
+  {
+   "ev": "sThud2",
+   "type": "thud",
+   "gain": -37
+  },
+  {
+   "ev": "sW2",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.3
+  },
+  {
+   "ev": "sSq1",
+   "type": "squish",
+   "gain": -37,
+   "dur": 0.4
+  },
+  {
+   "ev": "sSq2",
+   "type": "squish",
+   "gain": -37,
+   "dur": 0.45
+  },
+  {
+   "ev": "sTick1",
+   "type": "tick",
+   "gain": -39
+  },
+  {
+   "ev": "sTick2",
+   "type": "tick",
+   "gain": -39
+  },
+  {
+   "ev": "sTick3",
+   "type": "tick",
+   "gain": -39
+  },
+  {
+   "ev": "sW3",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.28
+  },
+  {
+   "ev": "sPatter",
+   "type": "patter",
+   "gain": -39,
+   "dur": 0.4
+  },
+  {
+   "ev": "sSq3",
+   "type": "squish",
+   "gain": -38,
+   "dur": 0.4
+  },
+  {
+   "ev": "sBoing",
+   "type": "boing",
+   "gain": -40
+  },
+  {
+   "ev": "sW4",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.28
+  },
+  {
+   "ev": "sThud3",
+   "type": "thud",
+   "gain": -38
+  },
+  {
+   "ev": "sChime2",
+   "type": "chime",
+   "gain": -38
+  },
+  {
+   "ev": "sCta",
+   "type": "swish",
+   "gain": -32,
+   "dur": 0.7
+  },
+  {
+   "ev": "sBoing5",
+   "type": "boing",
+   "gain": -36
+  }
+ ],
+ "_sfx_note": "foley sits at least a few dB under speech; no foley on the spoken numbers (105, 200, 135) or on 'half again'; whooshes end before the next line starts; the fork squishes sit on 'mashing' (not a number)"
+}
