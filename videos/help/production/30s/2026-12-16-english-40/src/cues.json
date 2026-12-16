@@ -1,0 +1,90 @@
+{
+ "fps": 30,
+ "duration": 30,
+ "voiceStarts": [
+  0.1,
+  3.75,
+  8.25,
+  12.7,
+  15.9,
+  19.4,
+  22.2,
+  27.1
+ ],
+ "scenes": {
+  "A_hook_shirt": [
+   0.0,
+   3.5
+  ],
+  "B_need": [
+   3.5,
+   8.0
+  ],
+  "C_wash": [
+   8.0,
+   12.45
+  ],
+  "D_dry": [
+   12.45,
+   15.65
+  ],
+  "E_pack": [
+   15.65,
+   21.9
+  ],
+  "G_payoff": [
+   21.9,
+   26.9
+  ],
+  "I_cta": [
+   26.9,
+   30.0
+  ]
+ },
+ "cues": {
+  "shirt": 0.87,
+  "sanitary": 2.19,
+  "pad": 2.79,
+  "goonj": 3.72,
+  "village": 4.53,
+  "women": 4.86,
+  "rags": 5.64,
+  "ash": 6.42,
+  "newspaper": 6.99,
+  "goonj2": 8.43,
+  "buttons": 9.27,
+  "zips": 9.9,
+  "washes": 10.74,
+  "cotton": 11.22,
+  "twice": 11.61,
+  "sun": 12.87,
+  "dried": 13.08,
+  "cut": 13.68,
+  "size": 13.98,
+  "iron": 14.54,
+  "dry": 14.88,
+  "ten": 15.87,
+  "pads": 16.14,
+  "cloth": 16.92,
+  "pack": 17.25,
+  "picture": 18.06,
+  "guide": 18.42,
+  "over": 19.41,
+  "eight": 19.68,
+  "million": 19.89,
+  "gone": 20.52,
+  "india": 21.18,
+  "clearing": 22.17,
+  "cupboard": 22.59,
+  "old": 23.31,
+  "cotton2": 23.55,
+  "sheets": 23.94,
+  "become": 24.42,
+  "pads2": 24.75,
+  "done": 25.6,
+  "logo": 27.0,
+  "lucknow": 28.23,
+  "dimEnd": 29.3
+ },
+ "notes": "english-40 storymap: A hook (old cotton shirt, ?) / B need (Goonj: rags, ash, newspaper) / C check+wash (buttons and zips off, washed twice) / D sun-dry, cut, iron / E pack (10 pads + picture guide) + 8 million result / G payoff (old cotton sheets from a cupboard) / I CTA"
+}

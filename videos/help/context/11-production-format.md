@@ -527,3 +527,15 @@ icon should be taken from play store or app store"
 - Source lines (22 px, centred at x 610) must stay within about 66 characters or they run past the frame; shorten before the full render.
 - Re-test narration with Vosk before mixing: number phrases ("four in five") and short nouns ("riders", "journeys") were misheard; "four out of
   five", "each person's", "trips" were recognised.
+
+## Update 2026-12-16 (batch 40) — english-40 lessons
+- Topic gate: menstrual hygiene from donated cloth (Goonj's MY Pad — buttons and zips off, washed twice, sun-dried, cut, ironed; 10 pads + a
+  pictorial leaflet per cloth pack; donor action: old cotton sheets) now covered by english-40. Replace future "period pads / sanitary kits / cloth
+  pad drive" proposals or change the donor question substantially.
+- "Charity checks donated school supplies / assembles classroom kits" repeats english-06 (school-bag check), english-32 / english-34 (gaps, kit
+  contents) and the batch-24 ruling — replace it again unless the donor question is new.
+- The stage's paper texture is drawn with a multiply blend, so a prop over a dark fill (inside a cupboard or pack) disappears: give such props a
+  solid source-over base fill first, and check them on stills.
+- A thin prop (scissors) vanishes at 160 px; draw it wide with a strong colour accent (red handle loops) and recheck the right edge under the hook zoom.
+- Vosk misheard "saris" as "cyrus" ("sheets" recognised). Names outside the model's vocabulary ("Goonj" → "goons") stay as they are; correct them
+  in the captions from the script.
