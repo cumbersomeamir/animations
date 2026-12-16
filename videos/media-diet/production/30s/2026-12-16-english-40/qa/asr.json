@@ -1,0 +1,89 @@
+{
+ "engine": "faster-whisper 1.1.1, model Systran/faster-whisper-medium (int8, CPU), language=en",
+ "transcript_full_pass": "This TV adds a fourth color of light. Most screens mix every shade from red, green, and blue. Three lights only reach colors inside their triangle. Vivid sea and sky blue greens fall outside it. LG unveiled its answer on December 16th. Cyan, beside the other three. A fourth corner stretches the triangle toward them. LG puts its color area at up to 130% of BT 2020. Follow Media Diet for the physics behind the headlines. You",
+ "recall_full_pass": 1.0,
+ "lines": [
+  {
+   "id": "V1",
+   "window": [
+    0.05,
+    2.12
+   ],
+   "transcript": "This TV adds a fourth color of light.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V2",
+   "window": [
+    2.42,
+    5.67
+   ],
+   "transcript": "Most screens mix every shade from red, green, and blue.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V3",
+   "window": [
+    5.97,
+    8.77
+   ],
+   "transcript": "Three lights only reach colors inside their triangle.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V4",
+   "window": [
+    9.07,
+    11.69
+   ],
+   "transcript": "Vivid sea and sky blue-greens fall outside it.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V5",
+   "window": [
+    12.0,
+    17.09
+   ],
+   "transcript": "LG unveiled its answer on December 16th. Cyan, beside the other three.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V6",
+   "window": [
+    17.39,
+    20.08
+   ],
+   "transcript": "A fourth corner stretches the triangle toward them.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V7",
+   "window": [
+    20.39,
+    25.51
+   ],
+   "transcript": "LG puts its color area at up to 130% of BT 2020.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  },
+  {
+   "id": "V8",
+   "window": [
+    25.81,
+    28.93
+   ],
+   "transcript": "Follow Media Diet for the physics behind the headlines.",
+   "recall": 1.0,
+   "heard_in_own_slice": true
+  }
+ ],
+ "transcript": "This TV adds a fourth color of light. Most screens mix every shade from red, green, and blue. Three lights only reach colors inside their triangle. Vivid sea and sky blue-greens fall outside it. LG unveiled its answer on December 16th. Cyan, beside the other three. A fourth corner stretches the triangle toward them. LG puts its color area at up to 130% of BT 2020. Follow Media Diet for the physics behind the headlines.",
+ "recall_overall": 1.0
+}

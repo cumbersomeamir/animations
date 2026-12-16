@@ -855,3 +855,18 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
 - Commands (in production/30s/2026-12-16-english-40): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
   starts set → `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body; `TMPDIR=<scratch>/tmp bash
   build/render_chunks.sh …` (4 workers). Next: continuity/spike scans, `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.
+
+## Checkpoint 2026-12-16 — english-40 / batch 40 delivered (produced on disk)
+- production/30s/2026-12-16-english-40/media-diet-30s-english40-01.mp4 (SHA-256 b76e42710a23c1fac292f3ad76ec4aaf48b3cd7156cf5dad5e720e8819491be5,
+  12.1 MB, CRF 20) + thumbnail-english40-01.jpg (= frame 0 = frame-zero candidate B; A not exported); record context/55; context/11 log
+  row → delivered; QA.md and BRIEF-SCRIPT-STORYBOARD.md written.
+- Checks: 900 frames, 30.000 s video/audio/container, H.264 High yuv420p 1080×1920 30 fps, AAC 48 kHz (eng); decode clean; −15.1 LUFS /
+  −1.8 dBTP; captions y 342–612, x 193–888; labels x 204–876, y 1339–1478; 0 violations; caption↔speech 9/9; Whisper recall 1.0 full +
+  per line; music 13.2–16.0 dB under speech; 15 chunk starts continuous; spike scan clean; contact sheets inspected (JPEG previews).
+- Render fix (decision): the first full render showed a deterministic SwiftShader fault in S3 (frames 194–260: black half-frame, desk
+  drawn over the chart). Cause isolated to the two large desk-mat cards (huge triangles + bump map). Fix in src/film.js: those mats are
+  rebuilt as 24 × 24-segment boxes with no bump map; all 900 frames re-rendered. Reuse this fix if a later episode reuses those cameras.
+- Commands (in production/30s/2026-12-16-english-40): `TMPDIR=<scratch>/tmp bash build/render_chunks.sh …` (4 workers) →
+  `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english40-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
+- Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
+  Earlier outputs untouched. Session account differs from the account assigned in CLAUDE.md (noted, CLAUDE.md unchanged).

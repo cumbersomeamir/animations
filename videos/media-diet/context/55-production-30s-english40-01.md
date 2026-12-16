@@ -139,8 +139,23 @@ Draft changes:
 - The LG release, LG's 2025 Micro RGB evo release and The Verge article were saved and read directly.
 - Script and build sequence: voice → starts (V1 at 0.05 s; gaps 0.30–0.31 s) → cues → audio → film.js (header + english-29 renderer
   core + episode body) → render with 4 resumable chunk workers.
+- Render fix: the first full render's spike scan flagged frames 194, 256, 258 and 260 (S3). Frame 256 was half black and drew the desk
+  over the chart. The re-render was pixel-identical, so the cause was deterministic: the software renderer mis-clipped the two desk-mat
+  cards' huge triangles, which pass under the S3 camera, and the bump-mapped paper turned the bad fragments into NaN that the bokeh
+  smeared. Fix: those two mats are split into 24 × 24 tiles (same size, UVs and look) without the bump map; all 900 frames were
+  re-rendered.
 - Music: chords under speech start at 0.08–0.09 gain; the stem check before rendering gave 13.2–16.0 dB under speech, so nothing was
   lowered further.
 
 ## QA / limits
-(Filled in after the final export; details in the output folder's QA.md.)
+Final export `media-diet-30s-english40-01.mp4` (SHA-256 b76e42710a23c1fac292f3ad76ec4aaf48b3cd7156cf5dad5e720e8819491be5,
+12,099,467 bytes): H.264 High yuv420p 1080×1920 30 fps, **900 frames**, video / audio / container **30.000 s**, AAC 48 kHz stereo
+(eng); full decode clean (exit 0, no errors); **−15.1 LUFS**, true peak −1.8 dBTP, LRA 1.8 LU; captions ink y 342–612, x 193–888,
+labels x 204–876, y 1339–1478, **0 layout violations**; caption ↔ speech **9/9**; Whisper word recall **1.0** full pass and per line;
+music **13.2–16.0 dB** under speech per line; 0 one-frame spikes, 15 chunk starts continuous; contact sheets inspected.
+Thumbnail `thumbnail-english40-01.jpg` = frame 0 = candidate B (SHA-256 7f6e3c507311262a3899a3bd06e2dc6c84ca57d8e9166401b5e281e63d85b04e).
+Render fix: the two desk-mat cards were split into 24 × 24 tiles without bump maps after a deterministic software-renderer fault in S3
+(black half-frame, desk drawn over the chart); all 900 frames re-rendered.
+Limits: "up to 130 %" is LG's own area-ratio claim, not independently tested (area ratio ≠ coverage); chart fill, corners, cyan point,
+TV, backlight and discs are labelled illustrations; LG is not claimed to be first (Hisense showed cyan in January 2026); not yet
+watched or listened to by a human. Details: production/30s/2026-12-16-english-40/QA.md.

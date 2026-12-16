@@ -408,6 +408,11 @@ function drawOverlay(t, shot) {
   captions(t);
 }
 
+// english-40 fix: at some S3 camera positions the software renderer mis-clipped the two desk-mat cards' huge triangles (they pass under
+// the camera): frame 256 went half black / drew the desk over the chart, frames 194, 258, 260 smeared. The mats get the same box split
+// into 24 × 24 tiles (same size, UVs and paper look) and lose the bump perturbation that turned the bad fragments into NaN.
+scene.children.filter((o) => o.isMesh && o.geometry.type === 'BoxGeometry' && [13.2, 12.8].includes(o.geometry.parameters.width)).forEach((m) => { const p = m.geometry.parameters;
+  m.geometry.dispose(); m.geometry = new THREE.BoxGeometry(p.width, p.height, p.depth, 24, 1, 24); m.material = m.material.map((x) => { const c = x.clone(); c.bumpMap = null; c.needsUpdate = true; return c; }); });
 scene.traverse((o) => { const ms = Array.isArray(o.material) ? o.material : o.material ? [o.material] : []; ms.forEach((m) => { if (m.isMeshStandardMaterial && m.map && m.map !== grain && !m.emissiveMap && m.emissiveIntensity > 0 && m.emissive.getHex() === 0xffffff) { m.emissiveMap = m.map; m.emissiveIntensity = Math.max(m.emissiveIntensity, 0.25); m.needsUpdate = true; } }); });
 window.renderThumb = async () => { await window.render(0); return TEXTLOG; };   // thumbnail = frame 0
 window.render = async (f) => { const t = f / FPS; const shot = update(t); composer.render(); drawOverlay(t, shot); return t; };
