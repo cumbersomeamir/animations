@@ -1,0 +1,477 @@
+{
+  "file": "production/30s/2026-12-16-english-40/recall-30s-english40-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "2561724"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "191828"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 10360711,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 1.8,
+    "true_peak_dbfs": -1.5
+  },
+  "decoded_audio_peak": 0.8374701142311096,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "Why does it slow at the end? Fast at first, then it creeps the last few inches. Up top, the closer hides a spring and a piston in oil. Opening the door squeezes the spring. Let go and the spring pushes back. But the oil must squeeze out through narrow valves. Near the end, the piston covers the main port. So oil leaves through a second valve, set to ease the door in. Two screws, two speeds. One for the swing, one for the last few degrees. Download Recall to turn your study material into lessons.",
+    "wer": 0.0,
+    "words": [
+      {
+        "w": "Why",
+        "t": 0.0
+      },
+      {
+        "w": "does",
+        "t": 0.2
+      },
+      {
+        "w": "it",
+        "t": 0.3
+      },
+      {
+        "w": "slow",
+        "t": 0.4
+      },
+      {
+        "w": "at",
+        "t": 0.56
+      },
+      {
+        "w": "the",
+        "t": 0.72
+      },
+      {
+        "w": "end?",
+        "t": 0.82
+      },
+      {
+        "w": "Fast",
+        "t": 1.76
+      },
+      {
+        "w": "at",
+        "t": 1.76
+      },
+      {
+        "w": "first,",
+        "t": 1.96
+      },
+      {
+        "w": "then",
+        "t": 2.62
+      },
+      {
+        "w": "it",
+        "t": 2.7
+      },
+      {
+        "w": "creeps",
+        "t": 2.8
+      },
+      {
+        "w": "the",
+        "t": 2.96
+      },
+      {
+        "w": "last",
+        "t": 3.16
+      },
+      {
+        "w": "few",
+        "t": 3.36
+      },
+      {
+        "w": "inches.",
+        "t": 3.64
+      },
+      {
+        "w": "Up",
+        "t": 4.52
+      },
+      {
+        "w": "top,",
+        "t": 4.6
+      },
+      {
+        "w": "the",
+        "t": 5.04
+      },
+      {
+        "w": "closer",
+        "t": 5.1
+      },
+      {
+        "w": "hides",
+        "t": 5.24
+      },
+      {
+        "w": "a",
+        "t": 5.66
+      },
+      {
+        "w": "spring",
+        "t": 5.8
+      },
+      {
+        "w": "and",
+        "t": 6.04
+      },
+      {
+        "w": "a",
+        "t": 6.66
+      },
+      {
+        "w": "piston",
+        "t": 6.74
+      },
+      {
+        "w": "in",
+        "t": 7.0
+      },
+      {
+        "w": "oil.",
+        "t": 7.28
+      },
+      {
+        "w": "Opening",
+        "t": 8.22
+      },
+      {
+        "w": "the",
+        "t": 8.24
+      },
+      {
+        "w": "door",
+        "t": 8.42
+      },
+      {
+        "w": "squeezes",
+        "t": 8.58
+      },
+      {
+        "w": "the",
+        "t": 9.06
+      },
+      {
+        "w": "spring.",
+        "t": 9.22
+      },
+      {
+        "w": "Let",
+        "t": 10.02
+      },
+      {
+        "w": "go",
+        "t": 10.1
+      },
+      {
+        "w": "and",
+        "t": 10.34
+      },
+      {
+        "w": "the",
+        "t": 10.66
+      },
+      {
+        "w": "spring",
+        "t": 10.74
+      },
+      {
+        "w": "pushes",
+        "t": 10.98
+      },
+      {
+        "w": "back.",
+        "t": 11.32
+      },
+      {
+        "w": "But",
+        "t": 12.34
+      },
+      {
+        "w": "the",
+        "t": 12.36
+      },
+      {
+        "w": "oil",
+        "t": 12.46
+      },
+      {
+        "w": "must",
+        "t": 12.7
+      },
+      {
+        "w": "squeeze",
+        "t": 13.0
+      },
+      {
+        "w": "out",
+        "t": 13.32
+      },
+      {
+        "w": "through",
+        "t": 13.66
+      },
+      {
+        "w": "narrow",
+        "t": 13.9
+      },
+      {
+        "w": "valves.",
+        "t": 14.16
+      },
+      {
+        "w": "Near",
+        "t": 15.26
+      },
+      {
+        "w": "the",
+        "t": 15.46
+      },
+      {
+        "w": "end,",
+        "t": 15.64
+      },
+      {
+        "w": "the",
+        "t": 16.1
+      },
+      {
+        "w": "piston",
+        "t": 16.16
+      },
+      {
+        "w": "covers",
+        "t": 16.46
+      },
+      {
+        "w": "the",
+        "t": 16.82
+      },
+      {
+        "w": "main",
+        "t": 17.06
+      },
+      {
+        "w": "port.",
+        "t": 17.22
+      },
+      {
+        "w": "So",
+        "t": 18.1
+      },
+      {
+        "w": "oil",
+        "t": 18.12
+      },
+      {
+        "w": "leaves",
+        "t": 18.36
+      },
+      {
+        "w": "through",
+        "t": 18.66
+      },
+      {
+        "w": "a",
+        "t": 18.96
+      },
+      {
+        "w": "second",
+        "t": 19.08
+      },
+      {
+        "w": "valve,",
+        "t": 19.36
+      },
+      {
+        "w": "set",
+        "t": 20.12
+      },
+      {
+        "w": "to",
+        "t": 20.3
+      },
+      {
+        "w": "ease",
+        "t": 20.48
+      },
+      {
+        "w": "the",
+        "t": 20.68
+      },
+      {
+        "w": "door",
+        "t": 20.9
+      },
+      {
+        "w": "in.",
+        "t": 21.1
+      },
+      {
+        "w": "Two",
+        "t": 21.94
+      },
+      {
+        "w": "screws,",
+        "t": 22.02
+      },
+      {
+        "w": "two",
+        "t": 22.6
+      },
+      {
+        "w": "speeds.",
+        "t": 22.68
+      },
+      {
+        "w": "One",
+        "t": 23.66
+      },
+      {
+        "w": "for",
+        "t": 23.74
+      },
+      {
+        "w": "the",
+        "t": 23.92
+      },
+      {
+        "w": "swing,",
+        "t": 24.02
+      },
+      {
+        "w": "one",
+        "t": 24.58
+      },
+      {
+        "w": "for",
+        "t": 24.66
+      },
+      {
+        "w": "the",
+        "t": 24.86
+      },
+      {
+        "w": "last",
+        "t": 24.94
+      },
+      {
+        "w": "few",
+        "t": 25.14
+      },
+      {
+        "w": "degrees.",
+        "t": 25.4
+      },
+      {
+        "w": "Download",
+        "t": 25.64
+      },
+      {
+        "w": "Recall",
+        "t": 26.6
+      },
+      {
+        "w": "to",
+        "t": 27.14
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.88
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.6
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 200.090087890625,
+    "right": 879.909912109375,
+    "top": 341.5,
+    "bottom": 541.86
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 1.731,
+    "min_frame_diff": 0.0001,
+    "longest_static_run_frames": 29,
+    "max_frame_diff": 84.01,
+    "max_diff_at_s": 1.5
+  },
+  "luma_min_mean_max": [
+    61.5,
+    95.2,
+    145.5
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}

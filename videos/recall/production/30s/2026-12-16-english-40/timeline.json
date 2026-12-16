@@ -1,0 +1,523 @@
+{
+ "fps": 30,
+ "frames": 900,
+ "duration": 30.0,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l01",
+   "start": 0.05
+  },
+  {
+   "id": "l02",
+   "start": 1.6
+  },
+  {
+   "id": "l03",
+   "start": 4.5
+  },
+  {
+   "id": "l04",
+   "start": 8.0
+  },
+  {
+   "id": "l05",
+   "start": 10.0
+  },
+  {
+   "id": "l06",
+   "start": 15.3
+  },
+  {
+   "id": "l07",
+   "start": 21.9
+  },
+  {
+   "id": "l08",
+   "start": 26.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook_giant",
+   "t0": 0,
+   "t1": 1.5
+  },
+  {
+   "id": "cafe_react",
+   "t0": 1.5,
+   "t1": 4.45
+  },
+  {
+   "id": "giant_parts",
+   "t0": 4.45,
+   "t1": 7.9
+  },
+  {
+   "id": "giant_open",
+   "t0": 7.9,
+   "t1": 9.9
+  },
+  {
+   "id": "giant_sweep",
+   "t0": 9.9,
+   "t1": 15.2
+  },
+  {
+   "id": "giant_latch",
+   "t0": 15.2,
+   "t1": 21.75
+  },
+  {
+   "id": "giant_screws",
+   "t0": 21.75,
+   "t1": 26.45
+  },
+  {
+   "id": "cafe_cta",
+   "t0": 26.45,
+   "t1": 30.0
+  }
+ ],
+ "cues": {
+  "slow1": 0.41,
+  "end1": 0.81,
+  "fast2": 1.6,
+  "first2": 1.96,
+  "then2": 2.54,
+  "creeps2": 2.78,
+  "last2": 3.16,
+  "inches2": 3.64,
+  "up3": 4.5,
+  "closer3": 5.1,
+  "hides3": 5.22,
+  "a3": 5.66,
+  "spring3": 5.82,
+  "piston3": 6.76,
+  "oil3": 7.28,
+  "opening4": 8.0,
+  "door4": 8.42,
+  "squeezes4": 8.56,
+  "spring4": 9.22,
+  "let5": 10.0,
+  "go5": 10.12,
+  "spring5": 10.76,
+  "pushes5": 10.98,
+  "back5": 11.36,
+  "but5": 12.22,
+  "oil5": 12.48,
+  "squeeze5": 13.0,
+  "out5": 13.34,
+  "narrow5": 13.92,
+  "valves5": 14.12,
+  "near6": 15.3,
+  "end6": 15.64,
+  "piston6": 16.16,
+  "covers6": 16.42,
+  "main6": 17.06,
+  "port6": 17.24,
+  "so6": 17.96,
+  "oil6": 18.12,
+  "leaves6": 18.36,
+  "second6": 19.08,
+  "valve6": 19.32,
+  "set6": 20.1,
+  "ease6": 20.5,
+  "door6": 20.9,
+  "in6": 21.1,
+  "two7": 21.9,
+  "screws7": 22.04,
+  "speeds7": 22.68,
+  "one7": 23.68,
+  "swing7": 24.02,
+  "oneb7": 24.58,
+  "last7": 24.94,
+  "degrees7": 25.4,
+  "cta": 26.45,
+  "smile2": 27.0,
+  "end": 29.0
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 1.5,
+   "lines": [
+    [
+     [
+      "WHY DOES IT",
+      0
+     ]
+    ],
+    [
+     [
+      "SLOW AT THE END?",
+      1
+     ]
+    ]
+   ],
+   "title": true
+  },
+  {
+   "start": 1.6,
+   "end": 2.48,
+   "lines": [
+    [
+     [
+      "Fast",
+      1
+     ],
+     [
+      " at first,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 2.48,
+   "end": 4.45,
+   "lines": [
+    [
+     [
+      "then it ",
+      0
+     ],
+     [
+      "creeps",
+      1
+     ]
+    ],
+    [
+     [
+      "the last few inches.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 4.5,
+   "end": 5.6000000000000005,
+   "lines": [
+    [
+     [
+      "Up top, the ",
+      0
+     ],
+     [
+      "closer",
+      1
+     ],
+     [
+      " hides",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 5.6000000000000005,
+   "end": 7.9,
+   "lines": [
+    [
+     [
+      "a spring and a piston",
+      0
+     ]
+    ],
+    [
+     [
+      "in ",
+      0
+     ],
+     [
+      "oil.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 8.0,
+   "end": 9.9,
+   "lines": [
+    [
+     [
+      "Opening the door",
+      0
+     ]
+    ],
+    [
+     [
+      "squeezes",
+      1
+     ],
+     [
+      " the spring.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 10.0,
+   "end": 12.16,
+   "lines": [
+    [
+     [
+      "Let go, and the spring",
+      0
+     ]
+    ],
+    [
+     [
+      "pushes back,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 12.16,
+   "end": 15.2,
+   "lines": [
+    [
+     [
+      "but the oil must squeeze",
+      0
+     ]
+    ],
+    [
+     [
+      "out through ",
+      0
+     ],
+     [
+      "narrow valves.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 15.3,
+   "end": 17.900000000000002,
+   "lines": [
+    [
+     [
+      "Near the end, the piston",
+      0
+     ]
+    ],
+    [
+     [
+      "covers",
+      1
+     ],
+     [
+      " the main port,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 17.900000000000002,
+   "end": 20.040000000000003,
+   "lines": [
+    [
+     [
+      "so oil leaves through",
+      0
+     ]
+    ],
+    [
+     [
+      "a ",
+      0
+     ],
+     [
+      "second valve,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 20.040000000000003,
+   "end": 21.75,
+   "lines": [
+    [
+     [
+      "set to ",
+      0
+     ],
+     [
+      "ease",
+      1
+     ],
+     [
+      " the door in.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 21.9,
+   "end": 23.62,
+   "lines": [
+    [
+     [
+      "Two screws,",
+      0
+     ]
+    ],
+    [
+     [
+      "two speeds:",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 23.62,
+   "end": 24.52,
+   "lines": [
+    [
+     [
+      "one for the ",
+      0
+     ],
+     [
+      "swing,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 24.52,
+   "end": 26.45,
+   "lines": [
+    [
+     [
+      "one for the ",
+      0
+     ],
+     [
+      "last",
+      1
+     ]
+    ],
+    [
+     [
+      "few degrees.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 26.45,
+   "end": 30.0,
+   "lines": [
+    [
+     [
+      "Download ",
+      0
+     ],
+     [
+      "Recall",
+      1
+     ],
+     [
+      " to turn your",
+      0
+     ]
+    ],
+    [
+     [
+      "study material into lessons.",
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "music_sections": [
+  [
+   0,
+   4.45,
+   [
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   4.45,
+   7.9,
+   [
+    50,
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   7.9,
+   9.9,
+   [
+    48,
+    53,
+    55,
+    58
+   ]
+  ],
+  [
+   9.9,
+   15.2,
+   [
+    46,
+    50,
+    53,
+    57
+   ]
+  ],
+  [
+   15.2,
+   21.75,
+   [
+    48,
+    52,
+    55,
+    60
+   ]
+  ],
+  [
+   21.75,
+   26.45,
+   [
+    45,
+    48,
+    52,
+    57
+   ]
+  ],
+  [
+   26.45,
+   30.0,
+   [
+    46,
+    50,
+    53,
+    55,
+    62
+   ]
+  ]
+ ]
+}

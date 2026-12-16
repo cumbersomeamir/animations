@@ -1,0 +1,71 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why does it slow at the end?",
+      "file": "l01.wav",
+      "duration": 1.229,
+      "sr": 24000,
+      "words_per_s": 5.69
+    },
+    {
+      "id": "l02",
+      "text": "Fast at first, then it creeps the last few inches.",
+      "file": "l02.wav",
+      "duration": 2.625,
+      "sr": 24000,
+      "words_per_s": 3.81
+    },
+    {
+      "id": "l03",
+      "text": "Up top, the closer hides a spring and a piston in oil.",
+      "file": "l03.wav",
+      "duration": 3.3,
+      "sr": 24000,
+      "words_per_s": 3.64
+    },
+    {
+      "id": "l04",
+      "text": "Opening the door squeezes the spring.",
+      "file": "l04.wav",
+      "duration": 1.718,
+      "sr": 24000,
+      "words_per_s": 3.49
+    },
+    {
+      "id": "l05",
+      "text": "Let go, and the spring pushes back, but the oil must squeeze out through narrow valves.",
+      "file": "l05.wav",
+      "duration": 4.968,
+      "sr": 24000,
+      "words_per_s": 3.22
+    },
+    {
+      "id": "l06",
+      "text": "Near the end, the piston covers the main port, so oil leaves through a second valve, set to ease the door in.",
+      "file": "l06.wav",
+      "duration": 6.254,
+      "sr": 24000,
+      "words_per_s": 3.52
+    },
+    {
+      "id": "l07",
+      "text": "Two screws, two speeds: one for the swing, one for the last few degrees.",
+      "file": "l07.wav",
+      "duration": 4.155,
+      "sr": 24000,
+      "words_per_s": 3.37
+    },
+    {
+      "id": "l08",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l08.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}

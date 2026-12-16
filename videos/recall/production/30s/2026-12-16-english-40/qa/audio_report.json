@@ -1,0 +1,254 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.58,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.279,
+      "text": "Why does it slow at the end?",
+      "words": 7,
+      "words_per_s": 5.69,
+      "voice_over_bed_db": 19.3
+    },
+    {
+      "id": "l02",
+      "start": 1.6,
+      "end": 4.225,
+      "text": "Fast at first, then it creeps the last few inches.",
+      "words": 10,
+      "words_per_s": 3.81,
+      "voice_over_bed_db": 17.4
+    },
+    {
+      "id": "l03",
+      "start": 4.5,
+      "end": 7.8,
+      "text": "Up top, the closer hides a spring and a piston in oil.",
+      "words": 12,
+      "words_per_s": 3.64,
+      "voice_over_bed_db": 16.6
+    },
+    {
+      "id": "l04",
+      "start": 8.0,
+      "end": 9.718,
+      "text": "Opening the door squeezes the spring.",
+      "words": 6,
+      "words_per_s": 3.49,
+      "voice_over_bed_db": 19.4
+    },
+    {
+      "id": "l05",
+      "start": 10.0,
+      "end": 14.968,
+      "text": "Let go, and the spring pushes back, but the oil must squeeze out through narrow valves.",
+      "words": 16,
+      "words_per_s": 3.22,
+      "voice_over_bed_db": 16.4
+    },
+    {
+      "id": "l06",
+      "start": 15.3,
+      "end": 21.554,
+      "text": "Near the end, the piston covers the main port, so oil leaves through a second valve, set to ease the door in.",
+      "words": 22,
+      "words_per_s": 3.52,
+      "voice_over_bed_db": 16.9
+    },
+    {
+      "id": "l07",
+      "start": 21.9,
+      "end": 26.055,
+      "text": "Two screws, two speeds: one for the swing, one for the last few degrees.",
+      "words": 14,
+      "words_per_s": 3.37,
+      "voice_over_bed_db": 16.5
+    },
+    {
+      "id": "l08",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 96,
+  "speech_s": 27.53,
+  "overall_words_per_s": 3.2,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0.0,
+      "beat": 0.0,
+      "sfx": "oil squeezing out through both valves"
+    },
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.635,
+      "beat": 1.27,
+      "sfx": "the piston covers the main port"
+    },
+    {
+      "t": 0.685,
+      "beat": 1.37,
+      "sfx": "only the second valve: a thinner hush"
+    },
+    {
+      "t": 1.3,
+      "beat": 2.6,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 1.5,
+      "beat": 3.0,
+      "sfx": "the door swings shut fast"
+    },
+    {
+      "t": 2.59,
+      "beat": 5.18,
+      "sfx": "creeping in (faint hush)"
+    },
+    {
+      "t": 4.09,
+      "beat": 8.18,
+      "sfx": "latch click"
+    },
+    {
+      "t": 4.3,
+      "beat": 8.6,
+      "sfx": "cut to the closer"
+    },
+    {
+      "t": 5.05,
+      "beat": 10.1,
+      "sfx": "the cover lifts away"
+    },
+    {
+      "t": 5.74,
+      "beat": 11.48,
+      "sfx": "spring tag"
+    },
+    {
+      "t": 6.46,
+      "beat": 12.92,
+      "sfx": "piston tag"
+    },
+    {
+      "t": 7.58,
+      "beat": 15.16,
+      "sfx": "oil tag"
+    },
+    {
+      "t": 7.75,
+      "beat": 15.5,
+      "sfx": "cut"
+    },
+    {
+      "t": 8.37,
+      "beat": 16.74,
+      "sfx": "the door is pushed open"
+    },
+    {
+      "t": 8.37,
+      "beat": 16.74,
+      "sfx": "spring squeezed"
+    },
+    {
+      "t": 8.37,
+      "beat": 16.74,
+      "sfx": "oil slips across the piston"
+    },
+    {
+      "t": 8.42,
+      "beat": 16.84,
+      "sfx": "check valve opens"
+    },
+    {
+      "t": 9.57,
+      "beat": 19.14,
+      "sfx": "check valve seats"
+    },
+    {
+      "t": 10.2,
+      "beat": 20.4,
+      "sfx": "let go"
+    },
+    {
+      "t": 10.2,
+      "beat": 20.4,
+      "sfx": "oil squeezing out through both valves"
+    },
+    {
+      "t": 13.82,
+      "beat": 27.64,
+      "sfx": "valves tag"
+    },
+    {
+      "t": 16.44,
+      "beat": 32.88,
+      "sfx": "the piston covers the main port"
+    },
+    {
+      "t": 16.54,
+      "beat": 33.08,
+      "sfx": "only the second valve: a thinner hush"
+    },
+    {
+      "t": 17.01,
+      "beat": 34.02,
+      "sfx": "main port tag"
+    },
+    {
+      "t": 19.03,
+      "beat": 38.06,
+      "sfx": "second valve tag"
+    },
+    {
+      "t": 21.22,
+      "beat": 42.44,
+      "sfx": "latch click"
+    },
+    {
+      "t": 21.6,
+      "beat": 43.2,
+      "sfx": "cut to the screws"
+    },
+    {
+      "t": 23.92,
+      "beat": 47.84,
+      "sfx": "sweep screw turned"
+    },
+    {
+      "t": 24.84,
+      "beat": 49.68,
+      "sfx": "latch screw turned"
+    },
+    {
+      "t": 25.35,
+      "beat": 50.7,
+      "sfx": "two speeds"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.433,
+  "voice_gain": 1.0
+}
