@@ -1,0 +1,21 @@
+vo:  I:         -17.1 LUFS  true Peak:       -2.0 dBFS
+sfx:  I:         -27.6 LUFS  true Peak:       -6.4 dBFS
+music:  I:         -29.1 LUFS  true Peak:      -11.8 dBFS
+VO RMS above music RMS inside each spoken line (stems as mixed):
+  v01    0.07-  2.00 s  VO  -20.9 dBFS  music  -36.6 dBFS  margin  15.7 dB
+  v02    2.13-  3.82 s  VO  -18.9 dBFS  music  -36.2 dBFS  margin  17.3 dB
+  v03    4.87-  6.19 s  VO  -20.0 dBFS  music  -36.5 dBFS  margin  16.5 dB
+  v04    7.00-  8.15 s  VO  -19.0 dBFS  music  -35.5 dBFS  margin  16.4 dB
+  c1     8.60-  9.07 s  VO  -18.3 dBFS  music  -40.0 dBFS  margin  21.7 dB
+  c2     9.20-  9.61 s  VO  -18.3 dBFS  music  -46.3 dBFS  margin  28.0 dB
+  c3     9.80- 10.35 s  VO  -18.2 dBFS  music  -36.6 dBFS  margin  18.4 dB
+  v05   10.73- 11.75 s  VO  -18.4 dBFS  music  -40.3 dBFS  margin  21.9 dB
+  m1    12.20- 12.94 s  VO  -18.6 dBFS  music  -37.2 dBFS  margin  18.6 dB
+  m2    13.10- 13.88 s  VO  -19.6 dBFS  music  -39.6 dBFS  margin  20.0 dB
+  m3    14.00- 14.83 s  VO  -19.7 dBFS  music  -36.5 dBFS  margin  16.8 dB
+  v06   15.20- 17.35 s  VO  -19.0 dBFS  music  -36.6 dBFS  margin  17.6 dB
+  v07   17.53- 19.65 s  VO  -19.1 dBFS  music  -36.7 dBFS  margin  17.6 dB
+  v08   21.07- 21.78 s  VO  -18.6 dBFS  music  -38.1 dBFS  margin  19.5 dB
+  p1    22.27- 23.54 s  VO  -18.4 dBFS  music  -37.3 dBFS  margin  18.8 dB
+  p2    23.73- 26.65 s  VO  -21.7 dBFS  music  -34.3 dBFS  margin  12.6 dB
+  v10   27.93- 29.93 s  VO  -19.4 dBFS  music  -37.9 dBFS  margin  18.4 dB

@@ -840,10 +840,61 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   contain it (qa/asr_vad_check.txt) → a Whisper segmentation artefact, not a mix problem. Machine-only listening;
   frame-based viewing; no OCR.
 
+## 2026-12-16 batch english-40 — "Colder Than Zero!" (delivered)
+Brief (verbatim), checks, topic decision, cover comparison, history table, script, sources:
+38-episode-colder-than-zero.md.
+- Checks: batch 39 complete on the remote (db3ff40 = local HEAD = origin after a fetch, with its MP4 + thumbnail); no
+  2026-12-16-english-40 path on the remote. Delivery history verified on the branch: 28 tracked episode MP4s
+  (feedback-01, english13-01 … english39-01) + the unrelated first test output/tableverse-30s.mp4.
+- Topic decision: proposal "six little penguins each carry two ice bricks" (6 × 2 = 12 equal groups / pairs) =
+  feedback-01's equal-groups model; 6 × 2 was batch 30's key step; pairs/twos in batches 18, 26, 34, 36; the
+  equal-groups proposal was replaced in batches 17, 22, 24, 25, 27, 31, 35, 37, 38, 39 → new verified same-genre topic:
+  negative numbers in context — count back through zero on a thermometer, 2, 1, 0, −1, −2, −3; zero is not the bottom
+  (England NC Y4 statutory "count backwards through zero to include negative numbers"; Y5 "interpret negative numbers
+  in context … including through zero"; Y6 non-statutory "… for measures such as temperature"; CCSS 6.NS.C.5). Never
+  taught before (searched negative, minus, below zero, thermomet, temperat, count back, through zero, °C: only batch
+  14's "ten groups minus one" and code comments). Six penguins with two bricks each (groups visible: two per head, then
+  six wall columns of two in scarf colours; count shown not taught) and the cracked stage they rebuild stay. Caveat:
+  penguins + a stage appeared in batch 26 (penguin theatre, hats × scarves) — new question, mechanism and setting here.
+- Cover: A (the crying hero penguin close, "IT'S / MELTING!") vs B (the thermometer at 3 °C + a panting, sweating sun,
+  "TOO / WARM!") on a 160 px grid with english-36…39 + measured on the final code (subject 15.4 % vs 12.1 %; luma Δ 3 vs
+  34; ΔE76 10.0 vs 24.6) → B only. Frame 0 is the film's opening shot (nothing staged for the cover).
+- Creative: new cut-paper penguins in six scarf colours, slush/hard ice bricks with snowflake tags, a jelly-slush blob,
+  a snow cloud (sleep/awake/ah/choo/happy), a hot paper sun (src/penguin.mjs; src/owl.mjs removed); the polar page,
+  the ice stage with a cracked sagging slab and a six-column wall, the thermometer as a vertical number line (54 px per
+  degree), frost, puddle, spotlights (src/scene.mjs). Gags: drips and tears, the slush flop, the snoring cloud tickled
+  with a feather on a fishing rod, "ah… ah…" ACHOO ×6 (one degree per sneeze), a party horn at zero, head scratching at
+  "Is zero the bottom?", frost crackle, bricks slotted two by two, the slab springing level, hop-on, spotlights,
+  "Showtime!", dancing, confetti snowflakes; payoff tags −1, −2, −3 pop on the spoken numbers. G-major score at 100 bpm
+  (bare count bars so the descending chimes carry 2, 1, 0 / −1, −2, −3; a march in pairs; a bar stepping down below 0).
+  New SFX: drip, tickle, inhale, sneeze, dchime (descending), frost, spot.
+- Fixes during the batch: first layout too small (penguins covering the wall, tiles over the pillar) → stage raised,
+  bigger penguins and bricks, the thermometer's own tags pop at the payoff; cover A's three identical penguins → hero
+  steps forward (still lost on contrast); the cover sun smiled → panting hot face; confetti covered the "−3" tag →
+  confetti never over the thermometer; the payoff line (5.0 s) split into p1 + p2 to sync the tags; "Showtime!" masked
+  by the six hop-on pops in the first render (absent from the whole-file ASR, present in the VO stem) → spotlights and
+  the line moved after the pops (SPOT 630, v08 f632), jackpot f801 after the last number, "hmm" f353 out from under v05;
+  full re-render.
+- Commands: see production/30s/2026-12-16-english-40/README.md (run_qa.sh, cut_check.py with cuts
+  54,144,198,252,450,522,612,666,810 and beat 18, asr_windows.py, stems_check.py). Render ≈ 101–105 s (4 workers).
+- Paths: production/30s/2026-12-16-english-40/ — tableverse-30s-english40-01.mp4 (sha256 0e117b985344a7b18492a160cee910e17cd5bbc4c949d08bc6d90c9357a7f77c, 24 953 980 bytes) +
+  tableverse-30s-english40-01-thumbnail.png (= frame 0, candidate B; sha256 4561fd59…28ed, 2 043 791 bytes); src/,
+  audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p (BT.709 tags), AAC LC 48 kHz stereo 192 kb/s, full decode of the
+  final file 0 errors, −16.4 LUFS, −2.2 dBTP, LRA 2.5 LU; stems VO −17.1 / SFX −27.6 / music −29.1 LUFS, VO 12.6–28.0 dB
+  above the music in every clip; all 17 clips transcribe to the script alone ("Brrr" → "B-R-R-R") and the whole-file
+  transcript is the full script; VO-stem onsets +0.025…+0.034 s after plan; no clip overlaps; VO stem silent in every
+  gap (peaks 0.000000); captions x 122–878 / y 294–450; 8 hard cuts on the 18-frame grid (15.1–56.8×), f54 a
+  continuous pull-back (0.8×), the push-in and page turn smooth ramps; thumbnail = candidate-B still byte for byte, vs
+  decoded frame 0 PSNR 37.3 dB; the level marker sits on 3, 2, 1, 0, −1, −2, −3 in turn (code + stills). Machine-only
+  listening; frame-based viewing; no OCR.
+
 ## Unresolved / next
-- Await user review of english20-01 … english39-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–39 each repeated covered maths; replacements are documented in context/18–37. Any next brief must also differ
-  from batch 39's coordinates subject (a lost little owl, a moonlit nest-box frame as the grid, (4, 3) vs (3, 4), a
+- Await user review of english20-01 … english40-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–40 each repeated covered maths; replacements are documented in context/18–38. Any next brief must also differ
+  from batch 40's negative-numbers subject (a melting ice stage on a polar sea, a thermometer counted back through zero
+  2, 1, 0, −1, −2, −3, "Is zero the bottom?", a sweating sun, a sneezing snow cloud tickled with a feather, six
+  penguins with two ice bricks each, a showtime), batch 39's coordinates subject (a lost little owl, a moonlit nest-box frame as the grid, (4, 3) vs (3, 4), a
   grumpy squirrel in the wrong box, four mice sewing three stars each on a kite, "along, then up"), batch 38's
   equals-sign / balance subject (three hedgehogs, berries, a hanging feast table as a balance, lantern
   feast at dusk, 8 vs 4 not the same, 5 + 3 = 4 + 4), batch 37's quarter/half/whole-turn subject (duck boat facing the wrong way, four otters, drums as BOOM turns,
@@ -856,11 +907,13 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   equation text before the payoff.
 - "Uh-oh" transcribes as "Oh" in the english-34 full mix (clean in stems); if a human listen finds it unclear, re-time
   or re-voice v06 and remux (picture unaffected).
-- Start the next episode from english-39's src/render.mjs (carries english-32's BT.709 colour-matrix fix). Camera note:
-  english-39's scene.mjs clamps fx continuously to the page ([BOOK.x + 540/z, BOOK.x + BOOK.w − 540/z], 540 when the
+- Start the next episode from english-40's src/render.mjs (same as english-39's) (carries english-32's BT.709 colour-matrix fix). Camera note:
+  english-39's and english-40's scene.mjs clamp fx continuously to the page ([BOOK.x + 540/z, BOOK.x + BOOK.w − 540/z], 540 when the
   page is narrower than the screen), so the old "keep fx at 540 when z crosses 1.06" snap no longer applies there; earlier
   episodes' scenes still need it. Run QA cut_check with the actual SHOTS list; every hard cut must be a multiple of the
   beat. bookArt is only 1920 tall: keep fy + 960/z ≤ 1920.
 - The whole-file ASR can hallucinate words over long music-only gaps (english-36: "Five, four." at 25 s) and can drop
   short words after a pause (english-39: "Home!" at 22.06 s); confirm with the VO stem (gap check / stem ASR), a VAD
   re-transcription and an excerpt transcription before treating it as a mix problem.
+- SFX that coincide with a short spoken word can hide it from the whole-file ASR (english-40: six hop-on pops on
+  "Showtime!"); keep dense SFX clusters off one-word lines.

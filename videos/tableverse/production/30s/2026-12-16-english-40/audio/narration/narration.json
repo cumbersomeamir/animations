@@ -1,0 +1,93 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "Oh no! The ice stage is melting!",
+      "seconds": 1.928,
+      "frames": 57.8
+    },
+    "v02": {
+      "text": "It's three degrees. Too warm!",
+      "seconds": 1.689,
+      "frames": 50.7
+    },
+    "v03": {
+      "text": "Ice melts above zero.",
+      "seconds": 1.319,
+      "frames": 39.6
+    },
+    "v04": {
+      "text": "Tickle the snow cloud!",
+      "seconds": 1.15,
+      "frames": 34.5
+    },
+    "c1": {
+      "text": "Two!",
+      "seconds": 0.466,
+      "frames": 14.0
+    },
+    "c2": {
+      "text": "One!",
+      "seconds": 0.41,
+      "frames": 12.3
+    },
+    "c3": {
+      "text": "Zero!",
+      "seconds": 0.548,
+      "frames": 16.4
+    },
+    "v05": {
+      "text": "Is zero the bottom?",
+      "seconds": 1.014,
+      "frames": 30.4
+    },
+    "m1": {
+      "text": "Minus one!",
+      "seconds": 0.742,
+      "frames": 22.3
+    },
+    "m2": {
+      "text": "Minus two!",
+      "seconds": 0.776,
+      "frames": 23.3
+    },
+    "m3": {
+      "text": "Minus three!",
+      "seconds": 0.834,
+      "frames": 25.0
+    },
+    "v06": {
+      "text": "Brrr! The bricks freeze hard!",
+      "seconds": 2.153,
+      "frames": 64.6
+    },
+    "v07": {
+      "text": "Six penguins carry two ice bricks each!",
+      "seconds": 2.119,
+      "frames": 63.6
+    },
+    "v08": {
+      "text": "Showtime!",
+      "seconds": 0.71,
+      "frames": 21.3
+    },
+    "p1": {
+      "text": "Zero is not the bottom!",
+      "seconds": 1.276,
+      "frames": 38.3
+    },
+    "p2": {
+      "text": "Below zero: minus one, minus two, minus three!",
+      "seconds": 2.914,
+      "frames": 87.4
+    },
+    "v10": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}
