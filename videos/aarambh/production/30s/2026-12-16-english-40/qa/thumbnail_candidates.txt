@@ -1,0 +1,23 @@
+Frame-0 / thumbnail candidates, english-40 #01 (Dorothy Vaughan: from human computer to FORTRAN programmer; see context/54). Both rendered
+by `node src/render.mjs --candidates` (build/cand, not committed); compared at phone-grid size (160 px wide) beside the last four episodes'
+covers (ep39, ep38, ep37, ep36): qa/thumbnail_phone_grid.png (grid40.py in the session scratchpad).
+
+A - "COMPUTERS / WERE PEOPLE": NASA photo LRC-1952-B701_P-74753 ("Computer at her work with microscope and the Friden calculating
+    machine", NASA History, "When the Computer Wore a Skirt"), cropped to her and the Friden, as a large taped print.
+B - "SHE WAS / THE COMPUTER": Dorothy Vaughan's portrait (NASA biography photo) in front of a dimmed print of the 1957 IBM 704 room.
+Both truthful. NASA History: "Before the development of electronic computers, the term 'computer' referred to people, not machines. It
+was a job title". A's photo is NOT of Dorothy Vaughan; its headline is general and matches the first narrated line ("Computers used to be
+people."). B is literally true (she was hired as a computer in 1943) but reads as wordplay.
+
+Measured at 160 px (subject-region luminance, x 20..140, y 60..200):
+  first render (A print overlapped the headline; B had a dark band)  A mean 127.3 sd 76.4   B mean 122.4 sd 87.4
+  revised (A print raised and cropped tighter on her and the
+  machine; B band removed, portrait larger)                          A mean 130.2 sd 77.1   B mean 156.5 sd 71.7
+
+Decision: A.
+- One strong focal point with tension: a person at a desk calculating machine under the word COMPUTERS; the image alone shows the
+  paradox the video resolves. B is a calm head-and-shoulders portrait whose tension is only in the words.
+- Spare large text: two short lines that fit at full size; B's second line ("THE COMPUTER") is set smaller by the fit rule.
+- Distinct from the last four covers (ep39 night jar, ep38 portrait + brass cup, ep37 glass + nuclei, ep36 portrait + pen tip): the only
+  full archival photograph; B repeats the portrait-print-on-green layout of ep38/ep36.
+B is not wasted: her portrait carries the scene at 3.9 s ("Dorothy Vaughan learned to program them.") and the lesson page.

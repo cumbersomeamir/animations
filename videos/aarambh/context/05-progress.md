@@ -381,3 +381,20 @@
   - Archival crops: `python -I tools/cutouts.py <download dir>`.
 - **Open:** a human listen (the "Telkesh" pronunciation).
 - **Read first next time:** 25 (incl. both addenda), then 11 and 53.
+
+## 2026-12-16: english-40 #01 (English; twenty-first under the 2026-11-17 feedback addendum)
+- **Pre-flight:** batch 39 complete and pushed (`52ec723`; record 53); no batch-40 folder existed; CTA md5 unchanged.
+- **Topic check:** the briefed Katherine Johnson / John Glenn topic is a repeat of episode 05 (hindi-03, record 16). Replaced, as the brief allows, with Dorothy Vaughan: from human computer to FORTRAN programmer (NASA biography + NASA History "When the Computer Wore a Skirt"). Reasoning and claim map in 54.
+- **Accuracy decisions:**
+  - "first Black supervisor" and "expert FORTRAN programmer" are NASA's words; "taught her staff FORTRAN" (film) is left out.
+  - The 1952 Friden photo and 1957 IBM 704 photo show other Langley staff; the cover headline is general and the caption note says so.
+  - The calculating machine and punched card are marked "ILLUSTRATION".
+- **Thumbnail:** A "COMPUTERS / WERE PEOPLE" (1952 photo) vs B "SHE WAS / THE COMPUTER" (portrait + IBM 704) at 160 px beside ep39–ep36; A won (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`).
+- **Deliverables:**
+  - `videos/aarambh/production/30s/2026-12-16-english-40/aarambh-30s-english40-01.mp4` (sha256 `276423f43fbce6c37a3318e1f150133425563404422c866cb763a215fbb7234d`).
+  - The thumbnail = frame 0 (sha256 `68c37d733f29cca31dd72d803798df128d32c97cae978723f812f7747ffcf28e`).
+- **QA:** 30.000 s; 900/900 frames decoded, no errors; −15.0 LUFS / −2.0 dBTP; frame 0 = thumbnail (1.38/255); captions x 111–889, y 300–460, padding true; small.en word for word apart from the app name without a prompt, word for word with one; 23 sync events.
+- **Fixes:** cover print raised clear of the headline; plan pan limited so the print always fills the frame; calculator register starts at zero; first caption split (800 px) and the video re-rendered.
+- **Commands:** rebuild per the batch `README.md`; QA `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
+- **Open:** a human listen; the portrait's Commons record (HTTP 429, unconfirmed).
+- **Read first next time:** 25 (incl. both addenda), then 11 and 54.

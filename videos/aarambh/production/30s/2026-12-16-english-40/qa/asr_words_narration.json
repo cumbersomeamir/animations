@@ -1,0 +1,356 @@
+{
+ "model": "faster-whisper tiny.en int8",
+ "words": [
+  {
+   "w": "Computers",
+   "start": 0.0,
+   "end": 0.66
+  },
+  {
+   "w": "used",
+   "start": 0.66,
+   "end": 0.96
+  },
+  {
+   "w": "to",
+   "start": 0.96,
+   "end": 1.08
+  },
+  {
+   "w": "be",
+   "start": 1.08,
+   "end": 1.28
+  },
+  {
+   "w": "people.",
+   "start": 1.28,
+   "end": 1.6
+  },
+  {
+   "w": "What",
+   "start": 1.94,
+   "end": 2.08
+  },
+  {
+   "w": "happened",
+   "start": 2.08,
+   "end": 2.36
+  },
+  {
+   "w": "when",
+   "start": 2.36,
+   "end": 2.58
+  },
+  {
+   "w": "machines",
+   "start": 2.58,
+   "end": 2.86
+  },
+  {
+   "w": "arrived?",
+   "start": 2.86,
+   "end": 3.58
+  },
+  {
+   "w": "Dorothy",
+   "start": 4.28,
+   "end": 4.34
+  },
+  {
+   "w": "Vaughn",
+   "start": 4.34,
+   "end": 4.76
+  },
+  {
+   "w": "learned",
+   "start": 4.76,
+   "end": 5.02
+  },
+  {
+   "w": "to",
+   "start": 5.02,
+   "end": 5.24
+  },
+  {
+   "w": "program",
+   "start": 5.24,
+   "end": 5.44
+  },
+  {
+   "w": "them.",
+   "start": 5.44,
+   "end": 6.06
+  },
+  {
+   "w": "In",
+   "start": 6.42,
+   "end": 6.5
+  },
+  {
+   "w": "1949,",
+   "start": 6.5,
+   "end": 7.44
+  },
+  {
+   "w": "she",
+   "start": 7.96,
+   "end": 8.2
+  },
+  {
+   "w": "became",
+   "start": 8.2,
+   "end": 8.54
+  },
+  {
+   "w": "the",
+   "start": 8.54,
+   "end": 8.74
+  },
+  {
+   "w": "first",
+   "start": 8.74,
+   "end": 9.12
+  },
+  {
+   "w": "black",
+   "start": 9.12,
+   "end": 9.52
+  },
+  {
+   "w": "supervisor",
+   "start": 9.52,
+   "end": 10.08
+  },
+  {
+   "w": "of",
+   "start": 10.08,
+   "end": 10.4
+  },
+  {
+   "w": "the",
+   "start": 10.4,
+   "end": 10.72
+  },
+  {
+   "w": "segregated",
+   "start": 10.72,
+   "end": 11.04
+  },
+  {
+   "w": "West",
+   "start": 11.04,
+   "end": 11.5
+  },
+  {
+   "w": "area",
+   "start": 11.5,
+   "end": 11.76
+  },
+  {
+   "w": "computers.",
+   "start": 11.76,
+   "end": 12.36
+  },
+  {
+   "w": "They",
+   "start": 13.06,
+   "end": 13.1
+  },
+  {
+   "w": "did",
+   "start": 13.1,
+   "end": 13.42
+  },
+  {
+   "w": "research",
+   "start": 13.42,
+   "end": 13.78
+  },
+  {
+   "w": "math",
+   "start": 13.78,
+   "end": 14.1
+  },
+  {
+   "w": "by",
+   "start": 14.1,
+   "end": 14.4
+  },
+  {
+   "w": "hand",
+   "start": 14.4,
+   "end": 14.76
+  },
+  {
+   "w": "with",
+   "start": 14.76,
+   "end": 15.24
+  },
+  {
+   "w": "calculating",
+   "start": 15.24,
+   "end": 15.68
+  },
+  {
+   "w": "machines.",
+   "start": 15.68,
+   "end": 16.36
+  },
+  {
+   "w": "When",
+   "start": 16.9,
+   "end": 17.06
+  },
+  {
+   "w": "that",
+   "start": 17.06,
+   "end": 17.36
+  },
+  {
+   "w": "office",
+   "start": 17.36,
+   "end": 17.64
+  },
+  {
+   "w": "closed",
+   "start": 17.64,
+   "end": 18.08
+  },
+  {
+   "w": "in",
+   "start": 18.08,
+   "end": 18.7
+  },
+  {
+   "w": "1958,",
+   "start": 18.7,
+   "end": 19.16
+  },
+  {
+   "w": "she",
+   "start": 19.62,
+   "end": 19.88
+  },
+  {
+   "w": "moved",
+   "start": 19.88,
+   "end": 20.12
+  },
+  {
+   "w": "to",
+   "start": 20.12,
+   "end": 20.42
+  },
+  {
+   "w": "electronic",
+   "start": 20.42,
+   "end": 20.86
+  },
+  {
+   "w": "computing,",
+   "start": 20.86,
+   "end": 21.44
+  },
+  {
+   "w": "becoming",
+   "start": 22.02,
+   "end": 22.02
+  },
+  {
+   "w": "an",
+   "start": 22.02,
+   "end": 22.3
+  },
+  {
+   "w": "expert",
+   "start": 22.3,
+   "end": 22.7
+  },
+  {
+   "w": "for",
+   "start": 22.7,
+   "end": 23.0
+  },
+  {
+   "w": "trend",
+   "start": 23.0,
+   "end": 23.16
+  },
+  {
+   "w": "programmer.",
+   "start": 23.16,
+   "end": 23.76
+  },
+  {
+   "w": "Lesson",
+   "start": 24.36,
+   "end": 24.72
+  },
+  {
+   "w": "when",
+   "start": 24.72,
+   "end": 25.02
+  },
+  {
+   "w": "a",
+   "start": 25.02,
+   "end": 25.08
+  },
+  {
+   "w": "new",
+   "start": 25.08,
+   "end": 25.24
+  },
+  {
+   "w": "tool",
+   "start": 25.24,
+   "end": 25.42
+  },
+  {
+   "w": "arrives,",
+   "start": 25.42,
+   "end": 25.82
+  },
+  {
+   "w": "learn",
+   "start": 25.84,
+   "end": 26.1
+  },
+  {
+   "w": "it.",
+   "start": 26.1,
+   "end": 26.96
+  },
+  {
+   "w": "Download",
+   "start": 26.96,
+   "end": 27.56
+  },
+  {
+   "w": "RM",
+   "start": 27.56,
+   "end": 28.0
+  },
+  {
+   "w": "to",
+   "start": 28.0,
+   "end": 28.5
+  },
+  {
+   "w": "support",
+   "start": 28.5,
+   "end": 28.88
+  },
+  {
+   "w": "livelihood",
+   "start": 28.88,
+   "end": 29.24
+  },
+  {
+   "w": "tools.",
+   "start": 29.24,
+   "end": 29.68
+  }
+ ],
+ "text": "Computers used to be people. What happened when machines arrived? Dorothy Vaughn learned to program them. In 1949, she became the first black supervisor of the segregated West area computers. They did research math by hand with calculating machines. When that office closed in 1958, she moved to electronic computing, becoming an expert for trend programmer. Lesson when a new tool arrives, learn it. Download RM to support livelihood tools."
+}

@@ -1,0 +1,55 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {},
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "Computers used to be people. What happened when machines arrived?",
+   "tts": "Computers used to be people. What happened when machines arrived?"
+  },
+  {
+   "id": "S2",
+   "start": 3.95,
+   "text": "Dorothy Vaughan learned to program them.",
+   "tts": "Dorothy Vaughan learned to program them."
+  },
+  {
+   "id": "S3",
+   "start": 6.25,
+   "text": "In 1949, she became the first Black supervisor of the segregated West Area Computers.",
+   "tts": "In nineteen forty-nine, she became the first Black supervisor of the segregated West Area Computers."
+  },
+  {
+   "id": "S4",
+   "start": 12.9,
+   "text": "They did research math by hand, with calculating machines.",
+   "tts": "They did research math by hand, with calculating machines."
+  },
+  {
+   "id": "S5",
+   "start": 16.85,
+   "text": "When that office closed in 1958, she moved to electronic computing,",
+   "tts": "When that office closed in nineteen fifty-eight, she moved to electronic computing,"
+  },
+  {
+   "id": "S6",
+   "start": 21.65,
+   "text": "becoming an expert FORTRAN programmer.",
+   "tts": "becoming an expert FORTRAN programmer."
+  },
+  {
+   "id": "S7",
+   "start": 24.15,
+   "text": "Lesson: when a new tool arrives, learn it.",
+   "tts": "Lesson: when a new tool arrives, learn it."
+  },
+  {
+   "id": "S8",
+   "start": 27.05,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}
