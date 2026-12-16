@@ -406,3 +406,22 @@
   "Few" as "If you" even on the clean voice stem — check per-line and full passes before blaming the mix; push a WIP commit before a
   long render, since a container restart can kill it.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
+
+- 2026-12-16 English-40 WIP (`production/30s/2026-12-16-english-40/`; record context/56). Facts: the brief's topic "How the Guinness
+  Book of Records turned pub arguments into brand recall" repeats #36 English-34 (context/50) → replaced by a same-genre topic no
+  delivered episode covers: why TV dramas are called soap operas (soap makers paid for 1930s daily radio dramas; "Oxydol's Own Ma
+  Perkins" 1933–1960; the product name repeated at least two dozen times per episode; "to be continued"; P&G's Guiding Light 1937–2009,
+  72 years). Sources (scratchpad `e40/dl-*`, quoted in context/56 §4): Wikipedia "Soap opera", "Ma Perkins", "Guiding Light",
+  "Oxydol", "Procter & Gamble Productions"; St. James Encyclopedia of Popular Culture "Ma Perkins" (encyclopedia.com). otrr.org (406),
+  time.com (406), a VOA museum PDF (404) not readable, not retried. Brand: app.werbens.com HTTP 402 (DEPLOYMENT_DISABLED) on
+  2026-12-16 08:49 GMT → the 2026-12-14 snapshot and the committed logo (sha256 816c1761) were used. Narration 9 lines, 78 words, ends
+  29.27 s; new override "P and G's" `dʒˌiːtˌɪkˈɛs` → `dʒˈiːz`; WORD_FIX pins in L2–L4, L6, L8, L9.
+  Decisions: camera grammar "the set" (one radio on a sideboard that turns into a TV and back; sponsors left, show card right,
+  weekday strip front, listeners at the front corners); generic radio/TV/soap bars (no Oxydol or P&G logo, box or packaging; no real
+  actor); frame 0 = A (the whole radio with the soap bar on top) over B (low and close on the soap bar) at 160 px
+  (`qa/thumbnail-phone-grid.png`). Audio built (−15.0 LUFS, −2.0 dBFS; stems voice −20.9 / music −31.6 / foley −37.4 LUFS; 0 NaN/Inf);
+  caption coverage complete (18 groups).
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `CAND=A|B node src/render.mjs --thumb --stills 0 --out build/candX`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_caption_cover.mjs`, `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english40-01.mp4` (see build.sh).
+  Next: DOM check on every frame, WIP push, full render, frame review, QA, docs, final commit + push.
