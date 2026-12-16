@@ -638,7 +638,7 @@
         noteFan(ctx, nx, ny, 0.62, lerp(0.06, -0.2, pb), FAN, 1);
         if (t >= E.pushes - 0.2 && t < E.back + 0.9) {
           const hin = eio(P(t, E.pushes - 0.2, E.notes - 0.15)), hout = eio(P(t, E.back + 0.35, E.back + 0.9));
-          const tip = L2([CX + 620, 560], [nx + 40, ny - 70], hin * (1 - hout));
+          const tip = L2([CX + 800, 900], [nx + 40, ny - 70], hin * (1 - hout));   // enters from the right, below the caption band
           pointer(ctx, tip[0], tip[1], 0.95, 2.6);
         }
         if (t >= E.back) {                                                            // the no-cash sign slams over the notes
@@ -684,7 +684,9 @@
       if (ek > 0) { ctx.save(); ctx.translate(CX + 10, 1000); ctx.scale(ek, ek); ctx.fillStyle = C.navy; rr(ctx, -46, -30, 92, 18, 9); ctx.fill(); rr(ctx, -46, 12, 92, 18, 9); ctx.fill(); ctx.restore(); }
       const nk = clamp(spring(t - E.v4 - 0.25, 1.6, 0.6), 0, 1.05);
       const nx = lerp(CX + 230, CX - 60, merge), ny = lerp(1010, 1170, merge);
-      noteFan(ctx, nx, ny, 0.46 * nk, lerp(0.05, -0.1, merge), FAN, 1, { glow: t >= E.law ? clamp((t - E.law) * 3) : 0 });
+      ctx.save(); ctx.globalAlpha *= clamp(nk * 3);                                     // fade in with the spring (no stray dot)
+      noteFan(ctx, nx, ny, 0.46 * Math.max(nk, 0.35), lerp(0.05, -0.1, merge), FAN, 1, { glow: t >= E.law ? clamp((t - E.law) * 3) : 0 });
+      ctx.restore();
       if (t >= E.valid && merge < 1) { const a = 1 - merge; ctx.save(); ctx.globalAlpha *= a * clamp((t - E.valid) * 4); txt(ctx, '₹640', CX + 230, 1210, { f: '900 54px Inter', a: 'center', c: C.cyanDark }); ctx.restore(); }
       if (t >= E.owe + 0.1) pill(ctx, 'VALID PAYMENT', CX, PILL_Y + 20, spring(t - E.owe - 0.1, 1.6, 0.6), { icon: 'ok' });
     }, 0, 0.94, 1.05);

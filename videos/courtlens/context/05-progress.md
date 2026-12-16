@@ -23,7 +23,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
     - **payoff (INTERPRETATION):** once you've eaten, the exact amount in valid notes is a lawful way to pay
   - **Not claimed:** a penalty for refusing; pay-before-ordering digital-only counters; a duty to give change.
   - Record: `context/episodes/2026-12-16-english40-restaurant-cash-legal-tender.md`.
-- CHECKPOINT: pending (sources, narration, audio lines, timeline, scene, notes and the winning thumbnail).
+- CHECKPOINT (commit 016326a, pushed): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail.
+- DELIVERED:
+  - `production/30s/2026-12-16-english-40/courtlens-30s-english40-01.mp4`
+    sha256 `7303028c90666f6318069074fcff2e0943ee9171f4d9bbeece3167e57879a5f8` (24576002 bytes)
+  - `courtlens-30s-english40-01-thumbnail.png`
+    sha256 `334375d5be8df04620802b521dff4d9256278adbb1eccd00ca43c03f42d29798`
+  - QA: `production/30s/2026-12-16-english-40/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-16-english-40/notes/LEGAL-SOURCES.md`)
 - **RBI Act 1934 s.26** (RBI official text, sha256 a1356a2a…65f1):
@@ -87,8 +94,21 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english40-01.mp4 ../courtlens-30s-english40-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
-### Verification
-- Pending the full render.
+### Verification (final MP4, all PASS)
+- **Format:** 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- **Audio:**
+  - −16.0 LUFS, LRA 3.8, true peak −2.4 dBFS
+  - music bed present from frame 0 (−34.5 dB) and in the payoff→CTA gap (−34.3 dB)
+  - 7/7 lines at +3 ms (similarity 0.950–0.984); CTA 26.95–29.90 s
+- **ASR:** WER 0.013 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- **Captions:**
+  - hook ink x 114–884, y 294–554 (intended large)
+  - regular captions x 105–895, y 305–450, with no ink at y 452–470 in any frame
+  - y<280 clear (darkest 204)
+- **Frame zero:** vs the thumbnail, mean abs diff 1.61/255 (p99 6.3); the thumbnail is byte-identical to the A render.
+- **Render:** 900/900 frames in one pass (133.2 s).
+- **First full render rejected:** the cashier's hand entered through the y<280 zone (5.67–5.93 s), and a stray dot
+  appeared at 12.6 s. The hand path was lowered and the notes fade in. The rebuild passes every check.
 
 ### Unresolved
 - Listening is ASR-only. Nobody watched or listened in real time.
@@ -98,7 +118,8 @@ $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english40-01.mp4 ../courtlen
 - **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
 
 ### Next
-- Checkpoint commit → wait for the build → QA → delivery commit and push.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build40/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-15 (english-39, batch 39): "No refund, ever?": a one-sided gym contract can be an unfair contract
 
