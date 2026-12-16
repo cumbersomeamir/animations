@@ -1,0 +1,177 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "width": 1080,
+ "height": 1920,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l1",
+   "start": 0.05,
+   "end": 1.535
+  },
+  {
+   "id": "l2",
+   "start": 1.75,
+   "end": 7.018
+  },
+  {
+   "id": "l3",
+   "start": 7.65,
+   "end": 11.947
+  },
+  {
+   "id": "l4",
+   "start": 12.55,
+   "end": 15.041
+  },
+  {
+   "id": "l5",
+   "start": 15.65,
+   "end": 19.37
+  },
+  {
+   "id": "l6",
+   "start": 20.1,
+   "end": 24.796
+  },
+  {
+   "id": "l7",
+   "start": 26.95,
+   "end": 29.898
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 1.6,
+   "text": "NO CASH, ONLY UPI?",
+   "hl": [
+    "CASH,"
+   ],
+   "hook": true,
+   "big": true
+  },
+  {
+   "start": 1.6,
+   "end": 4.95,
+   "text": "Dinner's done, the bill is ₹640,",
+   "hl": [
+    "₹640,"
+   ]
+  },
+  {
+   "start": 4.95,
+   "end": 7.3,
+   "text": "and the cashier pushes your notes back.",
+   "hl": [
+    "back."
+   ]
+  },
+  {
+   "start": 7.3,
+   "end": 9.4,
+   "text": "Under the RBI Act,",
+   "hl": []
+  },
+  {
+   "start": 9.4,
+   "end": 12.3,
+   "text": "rupee notes are legal tender anywhere in India.",
+   "hl": [
+    "legal",
+    "tender"
+   ]
+  },
+  {
+   "start": 12.3,
+   "end": 15.4,
+   "text": "That means they're valid by law to pay what you owe.",
+   "hl": [
+    "valid"
+   ]
+  },
+  {
+   "start": 15.4,
+   "end": 16.95,
+   "text": "Coins count too,",
+   "hl": []
+  },
+  {
+   "start": 16.95,
+   "end": 19.75,
+   "text": "but only up to ₹1,000 at once.",
+   "hl": [
+    "₹1,000"
+   ]
+  },
+  {
+   "start": 19.75,
+   "end": 21.5,
+   "text": "So once you've eaten,",
+   "hl": []
+  },
+  {
+   "start": 21.5,
+   "end": 23.4,
+   "text": "the exact amount in valid notes",
+   "hl": [
+    "exact"
+   ]
+  },
+  {
+   "start": 23.4,
+   "end": 26.75,
+   "text": "is a lawful way to pay.",
+   "hl": [
+    "lawful"
+   ]
+  },
+  {
+   "start": 26.75,
+   "end": 30.0,
+   "text": "Follow Courtlens for everyday Indian law, explained.",
+   "hl": [
+    "Courtlens"
+   ]
+  }
+ ],
+ "events": {
+  "v2c": 1.6,
+  "dinner": 1.75,
+  "done": 2.25,
+  "bill": 2.83,
+  "n640": 3.29,
+  "cashier": 5.47,
+  "pushes": 5.83,
+  "notes": 6.41,
+  "back": 6.61,
+  "v3": 7.3,
+  "rbi": 8.17,
+  "act": 8.57,
+  "rupee": 9.53,
+  "legal": 10.31,
+  "anywhere": 10.87,
+  "india": 11.61,
+  "v4": 12.3,
+  "valid": 13.25,
+  "law": 13.79,
+  "pay": 14.21,
+  "owe": 14.79,
+  "v5": 15.4,
+  "coins": 15.65,
+  "count": 16.15,
+  "only": 17.23,
+  "thousand": 18.03,
+  "once": 19.05,
+  "v6": 19.75,
+  "eaten": 20.84,
+  "exact": 21.78,
+  "amount": 22.1,
+  "valid2": 22.8,
+  "notes2": 23.02,
+  "lawful": 23.8,
+  "paid": 24.54,
+  "v9": 26.75
+ }
+}

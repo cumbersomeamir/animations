@@ -4,6 +4,102 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-16 (english-40, batch 40): "No cash, only UPI?": rupee notes are legal tender for a restaurant bill
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at 9bc8d01
+  - **no batch-40 folder or file locally or remotely**; no render active
+- **Topic:**
+  - **Not a repeat:** episodes 01–39 never cover a business refusing cash, legal tender, UPI-only counters or coin
+    limits.
+    - Nearest neighbours are different questions: episode 28 (cash-only wages) and episode 13 (torn-note exchange
+      at a bank).
+    - No bank-counter scene is used.
+  - **The brief's own question is answered,** limited to what the primary sources say:
+    - RBI Act **s.26(1)**: notes are legal tender anywhere in India
+    - RBI FAQ: legal tender = for discharge of a debt or obligation
+    - **exception:** coins of ₹1+ only up to ₹1,000 per transaction (Coinage Act s.6 via the RBI FAQ)
+    - **payoff (INTERPRETATION):** once you've eaten, the exact amount in valid notes is a lawful way to pay
+  - **Not claimed:** a penalty for refusing; pay-before-ordering digital-only counters; a duty to give change.
+  - Record: `context/episodes/2026-12-16-english40-restaurant-cash-legal-tender.md`.
+- CHECKPOINT: pending (sources, narration, audio lines, timeline, scene, notes and the winning thumbnail).
+
+### Verified facts (details: `production/30s/2026-12-16-english-40/notes/LEGAL-SOURCES.md`)
+- **RBI Act 1934 s.26** (RBI official text, sha256 a1356a2a…65f1):
+  - (1) "every bank note shall be legal tender at any place in India in payment or on account for the amount
+    expressed therein"
+  - (2) a series can cease to be legal tender by Gazette notification
+- **RBI FAQ "Indian Currency" Q2** (updated 15 Apr 2025, sha256 c4fdadb4…9d41b):
+  - "Legal Tender is a coin or a banknote that is legally tenderable for discharge of debt or obligation"
+  - coins of ₹1+ are legal tender "for any sum not exceeding one thousand rupee in any single transaction"; 50 paise
+    up to ₹10; "anyone cannot be forced to accept coins beyond the limits"
+- **RBI press releases:**
+  - 17 Jan 2018: ₹10 coins in all 14 designs "are legal tender" (sha256 7c7a959a…0ca7)
+  - 20 Nov 2016: accept coins "as legal tender in all their transactions" (sha256 0ea4a356…179b1f)
+- **Coinage Act 2011 s.6:**
+  - The India Code PDF could not be fetched: a 301 to a script-only shell, sha256 ff3cc0f5…a4a6c.
+  - The limits are recorded via the RBI FAQ, as VERIFIED-OFFICIAL.
+- **SECONDARY only, not narrated:** reports of a September 2026 legal notice to a cinema chain in Ahmedabad (disputed;
+  no business is named in the video).
+- **NOT FOUND:** a statutory penalty for refusing legal tender; any ruling on restaurants refusing cash.
+
+### Creative decisions
+- **Hook:** "No cash, only UPI?" (large two-line headline; ink x 114–883 on the thumbnail).
+- **One concrete example** carries every beat: a ₹640 restaurant bill, your notes, a cashier's hand and a UPI ONLY
+  stand. The banknotes are stylised colour blocks (₹500/100/20), not replicas. "Anywhere in India" is shown with
+  location pins, not a map.
+- **Script:** the first draft ran 29.5 s, so lines 4–6 were tightened to 24.9 s of speech. Per-line ASR is
+  word-perfect except the brand ("Courtlands").
+- **Thumbnail A/B at 160 px** (vs episodes 38–39):
+  - A = notes under a big red no-cash sign (winner)
+  - B = a hand pushing notes past a UPI ONLY stand
+  - A wins on subject contrast (RMS 0.228 vs 0.192), red focal mass (3283 vs 698 px) and message; headline contrast
+    0.89 each. Exported PNG == A render.
+  - A's UPI stand was moved clear of the ring edge first, so its label reads.
+- **Beats:**
+  1. frame zero
+  2. rewind; plate; BILL counts to ₹640
+  3. notes slide up; UPI ONLY; the hand pushes them back; the no-cash sign slams
+  4. RBI ACT card; ₹500 note; LEGAL TENDER; pins
+  5. bill = notes; they merge ✓; VALID PAYMENT
+  6. coins stack; ₹10 ✓; ₹1,000 limit line; the extra coin ✕; COINS: UP TO ₹1,000
+  7. plate whisked away; tray; ₹500+₹100+₹20+₹20 counted to ₹640 ✓; LAWFUL PAYMENT
+  8. CTA
+- **Stills review fixes (before the full render):**
+  - the law card now slams on as line 3 starts, so the stage is no longer empty at 7.6 s
+  - the hook bill is larger (s 1.05) and sits higher
+- **Sound:** original pad (chords on v2c, cashier, v3, v4, v5, v6, lawful, v9) + synthesized SFX. Mix gain 6.0 dB
+  (a 7.0 dB test measured −15.1 LUFS; 6.0 dB measured −16.0).
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-16-english-40/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand40 candA.png; VARIANT=B node render.cjs thumb $S/cand40 candB.png
+python3 -I $S/thumbcmp.py $S/cand40/grid.png $S/cand40/candA.png $S/cand40/candB.png <ep39 ep38 thumbs>
+node render.cjs stills $S/st40 <times>; python3 -I $S/sheet38.py $S/st40 $S/st40/sheet.png
+node render.cjs thumb .. courtlens-30s-english40-01-thumbnail.png      # = A (default); cmp == candA.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build40 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english40-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english40-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english40-01.mp4 ../courtlens-30s-english40-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Verification
+- Pending the full render.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **Coinage Act s.6:** recorded via the RBI FAQ because the India Code PDF was unreachable.
+- **Scope:** pay-before-ordering digital-only terms, change-giving and penalties are not covered (notes only).
+- **Hook size:** the large hook is kept, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
+
+### Next
+- Checkpoint commit → wait for the build → QA → delivery commit and push.
+
 ## Round 2026-12-15 (english-39, batch 39): "No refund, ever?": a one-sided gym contract can be an unfair contract
 
 ### Status
