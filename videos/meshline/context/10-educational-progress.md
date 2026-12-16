@@ -180,3 +180,6 @@
 ## Production 2026-12-15-english-39 (English, why the same radio hears less in a city): complete
 - See `52-production-30s-english39-01.md`; output sha256 `35c81f0dece102b2bb97a511ffec1180ec86eaa628269b5bd282341d105b4faf`; thumbnail = frame-zero composition (candidate B of two).
 
+
+## Production 2026-12-16-english-40 (English, why they hear you less than you hear them): complete
+- See `53-production-30s-english40-01.md`; output sha256 `85d5d593d3266f692fab77de5cc3d73b31b5bf1fe90b5fc7ef55cceaadaeac82`; thumbnail = frame-zero composition (candidate A of two).

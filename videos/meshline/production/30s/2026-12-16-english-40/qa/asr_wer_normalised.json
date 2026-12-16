@@ -1,0 +1,13 @@
+{
+ "script_words": 79,
+ "normalisation": "lowercase; punctuation stripped; hyphens split; 'U.S.'->'us'; digits 50/2 -> fifty/two; 's -> is",
+ "whisper_base_en": {
+  "asr": "The base station comes in loud and clear. You answer, it barely hears you. The path between you is the same both ways. Same path, same loss. What differs is the power sent. U.S. rules allow a base up to 50 watts, a family walkie-talkie, two watts. So the quiet direction isn't the path. It's the weaker sender. Can't be heard, move closer. The weaker radio sets the range. Download Meshline for private nearby messages, even offline.",
+  "wer": 0.0
+ },
+ "whisper_small": {
+  "asr": "The base station comes in loud and clear. You answer, it barely hears you. The path between you is the same both ways. Same path, same loss. What differs is the power sent. U.S. rules allow a base up to 50 watts. A family walkie-talkie, two watts. So the quiet direction isn't the path. It's the weaker sender. Can't be heard, move closer. The weaker radio sets the range. Download MeshLine for private nearby messages, even offline.",
+  "wer": 0.0
+ },
+ "audio_pcm_sha256_prefix": "bc0b4298bf1e4812"
+}

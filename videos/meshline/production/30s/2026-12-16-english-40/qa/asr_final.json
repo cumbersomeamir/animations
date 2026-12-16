@@ -1,0 +1,72 @@
+{
+ "reference": "The base station comes in loud and clear. You answer; it barely hears you. The path between you is the same both ways. Same path, same loss. What differs is the power sent. US rules allow a base up to fifty watts; a family walkie-talkie, two watts. So the quiet direction isn't the path. It's the weaker sender. Can't be heard? Move closer. The weaker radio sets the range. Download Meshline for private nearby messages, even offline.",
+ "asr": "The base station comes in loud and clear. You answer, it barely hears you. The path between you is the same both ways. Same path, same loss. What differs is the power sent. U.S. rules allow a base up to 50 watts, a family walkie-talkie, two watts. So the quiet direction isn't the path. It's the weaker sender. Can't be heard, move closer. The weaker radio sets the range. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.038,
+ "segments": [
+  [
+   0.0,
+   2.72,
+   "The base station comes in loud and clear."
+  ],
+  [
+   2.72,
+   4.96,
+   "You answer, it barely hears you."
+  ],
+  [
+   4.96,
+   7.76,
+   "The path between you is the same both ways."
+  ],
+  [
+   7.76,
+   9.6,
+   "Same path, same loss."
+  ],
+  [
+   9.6,
+   11.68,
+   "What differs is the power sent."
+  ],
+  [
+   11.68,
+   14.56,
+   "U.S. rules allow a base up to 50 watts,"
+  ],
+  [
+   14.56,
+   17.2,
+   "a family walkie-talkie, two watts."
+  ],
+  [
+   17.2,
+   19.44,
+   "So the quiet direction isn't the path."
+  ],
+  [
+   19.44,
+   21.12,
+   "It's the weaker sender."
+  ],
+  [
+   21.12,
+   22.96,
+   "Can't be heard, move closer."
+  ],
+  [
+   22.96,
+   25.36,
+   "The weaker radio sets the range."
+  ],
+  [
+   25.36,
+   28.4,
+   "Download Meshline for private nearby messages,"
+  ],
+  [
+   28.4,
+   29.6,
+   "even offline."
+  ]
+ ]
+}

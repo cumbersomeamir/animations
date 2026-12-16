@@ -1,0 +1,77 @@
+{
+  "voice": {
+    "name": "Meshline blend",
+    "blend": {
+      "af_bella": 0.7,
+      "am_puck": 0.3
+    },
+    "speed": 0.98,
+    "lang": "en-us",
+    "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.25,
+      "text": "The base station comes in loud and clear. You answer; it barely hears you.",
+      "file": "l1.wav",
+      "sr": 24000,
+      "duration": 4.412,
+      "end": 4.662
+    },
+    {
+      "id": "l2",
+      "start": 5.145,
+      "text": "The path between you is the same both ways.",
+      "file": "l2.wav",
+      "sr": 24000,
+      "duration": 2.312,
+      "end": 7.457
+    },
+    {
+      "id": "l3",
+      "start": 7.939,
+      "text": "Same path, same loss. What differs is the power sent.",
+      "file": "l3.wav",
+      "sr": 24000,
+      "duration": 3.385,
+      "end": 11.324
+    },
+    {
+      "id": "l4",
+      "start": 11.807,
+      "text": "US rules allow a base up to fifty watts; a family walkie-talkie, two watts.",
+      "file": "l4.wav",
+      "sr": 24000,
+      "duration": 5.099,
+      "end": 16.906
+    },
+    {
+      "id": "l5",
+      "start": 17.388,
+      "text": "So the quiet direction isn't the path. It's the weaker sender.",
+      "file": "l5.wav",
+      "sr": 24000,
+      "duration": 3.438,
+      "end": 20.826
+    },
+    {
+      "id": "l6",
+      "start": 21.309,
+      "text": "Can't be heard? Move closer. The weaker radio sets the range.",
+      "file": "l6.wav",
+      "sr": 24000,
+      "duration": 3.701,
+      "end": 25.01
+    },
+    {
+      "id": "l7",
+      "start": 25.614,
+      "text": "Download Meshline for private nearby messages, even offline.",
+      "file": "l7.wav",
+      "sr": 24000,
+      "duration": 3.936,
+      "end": 29.55
+    }
+  ]
+}

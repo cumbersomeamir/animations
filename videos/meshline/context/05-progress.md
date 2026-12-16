@@ -149,3 +149,8 @@
 - Checks: 30.000 s, 900 frames, full decode OK, −15.4 LUFS / −4.3 dBTP, voice/bed +20.6 to +28.1 dB, normalised WER 0.0 (base.en and small), captions ALL MATCH (13 chunks, plate y 306–458, x 134–866), bright x 16–858 on all 900 frames, 0 camera-edge violations.
 - Next: await the next batch brief. `/st33` (stray stills outside the repo) is still pending deletion by the user.
 
+
+## Production 2026-12-16-english-40 (English, link asymmetry: you hear the base loud and clear, it barely hears you; same path both ways, less power sent; requested narrow-street multipath topic replaced as a repeat of 16, fourth request)
+- Done. Output `production/30s/2026-12-16-english-40/meshline-30s-english40-01.mp4`, sha256 `85d5d593…ac82`, plus a thumbnail equal to the frame-zero composition (candidate A "LOUD IN, FAINT OUT", chosen at 160 px over B "CAN YOU HEAR ME?", `qa/frame0-candidates-phone-grid.png`). CTA format kept. Details are in `53-production-30s-english40-01.md`.
+- Checks: 30.000 s, 900 frames, full decode OK, −15.2 LUFS / −4.3 dBTP, voice/bed +22.4 to +27.1 dB, normalised WER 0.0 (base.en and small), captions ALL MATCH (13 chunks, plate y 306–458, x 155–845), bright x 0–870 on all 900 frames, 0 camera-edge violations.
+- Next: await the next batch brief. `/st33` (stray stills outside the repo) is still pending deletion by the user.

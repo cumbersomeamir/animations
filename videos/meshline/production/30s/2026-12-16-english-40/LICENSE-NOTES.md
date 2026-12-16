@@ -1,0 +1,21 @@
+# Licence notes: batch 2026-12-16-english-40
+- **Visuals:** original Canvas2D code (`src/oneway.mjs`). Art direction comes from the Transit Map STYLE.md (lemomo-ai/lemo-opuscar), which was read only; nothing from it was copied or executed.
+  - Code-drawn shapes only:
+    - a dusk street side view with faint transit lines, town blocks with window grids and plain trees;
+    - a small radio building with a generic lattice mast and whip antenna, a small speaker glyph;
+    - a simple figure holding an unbranded handheld radio, two dashed lanes with blue and coral pulses;
+    - a panel with two mirrored level curves on one dB scale, a dashed "just audible" line, brackets, tags and a two-row readout.
+  - No real place, brand, device, chart or document artwork was copied.
+- **Palette and signature icon:** `videos/meshline/assets/icon.png` (an approved app asset).
+- **Fonts:** Inter / Inter Display (OFL-1.1), from `videos/meshline/project/fonts`.
+- **Voice:** Kokoro-82M ONNX (Apache-2.0), approved Meshline English blend 0.7 af_bella + 0.3 am_puck, speed 0.98, en-us, run locally. It imitates no person.
+- **Music and SFX:** synthesised from scratch (`audio/mix_e40.py` plus `education/pilot-01/audio/mix.py` helpers). Push-to-talk bursts and hiss are filtered noise and sine tones. No samples or recordings, and no real device sound is imitated.
+- **ASR check:** faster-whisper 1.1.1 (MIT) with Systran faster-whisper-base.en and faster-whisper-small (MIT), local, QA only.
+- **Tools:** `@napi-rs/canvas` 1.0.11 (MIT), FFmpeg 6.1, numpy, scipy, Pillow (grid comparison and RGB export only).
+- **Research documents:**
+  - Sources: ITU-R P.1812-8 and P.341-7 (freely downloadable ITU-R Recommendations); 47 CFR §§ 95.1767, 95.567, 95.1731, 95.531 (US federal regulations, public domain), via eCFR.
+  - Only short attributed quotes appear in `research/claims.md`. Nothing is shown on screen beyond source names and the two watt limits in the readout.
+- **Thumbnail:** `meshline-30s-english40-01-thumbnail.png` (1080x1920).
+  - Rendered by the same scene code (`node src/render.mjs --thumb <file>`) with the official icon. No stock art.
+  - The losing frame-zero candidate B was not exported. It appears only as a 160 px tile in `qa/frame0-candidates-phone-grid.png`, which also shows earlier Meshline thumbnails as feed neighbours.
+- **CTA button:** "Download free · Android" is plain text on a code-drawn blue pill (listing facts: price 0, Android). No store badge or third-party logo.
