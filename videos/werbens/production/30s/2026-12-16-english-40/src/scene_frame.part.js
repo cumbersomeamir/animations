@@ -63,6 +63,10 @@ const named = (t) => NAME_TIMES.filter((x) => x <= t).length;
 const sparkBurst = (t, t0, c, n0, n, r = 0.08) => { for (let j = n0; j < n0 + n; j++) { const s = sparks[j], u = ramp(t, t0 + 0.03 * (j - n0), t0 + 0.03 * (j - n0) + 0.5); if (u <= 0 || u >= 1) continue;
     const a = hash(j, 1) * 2 * Math.PI; s.position.set(c.x + Math.cos(a) * r * (0.5 + 0.5 * u), c.y + 0.04 * u + 0.03 * hash(j, 2), c.z + Math.sin(a) * r * 0.4 * (0.5 + 0.5 * u));
     show(s, Math.sin(Math.PI * u) * (0.8 + 0.4 * hash(j, 3))); face(s); s.rotateZ(u * 2); } };
+// caption-band guard: once the headline has cleared (0.3–0.5 s), a bubble fades out as it rises above y 540 px on screen, so no
+// bubble crosses the caption band (y 280–460); frame 0 and the thumbnail are untouched
+const _bp = v3(0, 0, 0);
+const bandFade = (o, t) => { if (THUMB || t <= 0) return 1; const y = (1 - o.getWorldPosition(_bp).project(camera).y) * 960; return 1 - ramp(t, 0.3, 0.5) * (1 - clamp((y - 480) / 60)); };
 const DAYS_UP = (t, i) => Math.max(win(t, T.daily[0] + 0.08 * i, 7.3, 0.2, 0.4), ramp(t, T.days[0] + 0.11 * i - 0.06, T.days[0] + 0.11 * i + 0.14, E.outBack));
 const DAYS_LIT = (t, i) => Math.max(win(t, T.daily[0] + 0.08 * i, 7.0, 0.06, 0.4), t >= T.days[0] + 0.11 * i ? 1 - ramp(t, 26.3, 26.55) : 0);
 
@@ -107,10 +111,10 @@ function frame(t) {
   BUBS.forEach((b, i) => { const s = bubbles[i], u = (THUMB || t <= 0 ? 0 : t) - b.t0, k = u / b.life; if (k <= 0 || k >= 1 || !live) { s.visible = false; return; }
     let o; if (b.src === "soap") o = v3(sp.x, sp.y + SOAP_H, sp.z); else { const m = makers[+b.src[1]]; o = v3(m.position.x, TT + 0.03, m.position.z); }
     s.position.set(o.x + b.dx * k + 0.008 * Math.sin(b.ph + u * 7), o.y + b.rise * E.out(k), o.z + 0.01); face(s);
-    const pop = k > 0.85 ? 1 + 1.8 * (k - 0.85) : 1; show(s, b.s * Math.min(1, k * 6) * pop); s.material.opacity = k > 0.85 ? 1 - (k - 0.85) / 0.15 : 1; });
+    const pop = k > 0.85 ? 1 + 1.8 * (k - 0.85) : 1, bf = bandFade(s, t); show(s, b.s * Math.min(1, k * 6) * pop * (bf > 0.01 ? 1 : 0)); s.material.opacity = (k > 0.85 ? 1 - (k - 0.85) / 0.15 : 1) * bf; });
   NB.forEach((b, i) => { const s = nameBubs[i], k = ((THUMB ? 0 : t) - b.t0) / b.life; if (k <= 0 || k >= 1 || !live) { s.visible = false; return; }
     const a = v3(0, TT + GRILLE_Y, FRONT_Z + 0.02), z = v3(b.side * b.x, TT + b.y, FRONT_Z + 0.08); s.position.copy(arc(a, z, E.out(Math.min(1, k * 1.4)), 0.04)); face(s);
-    const pop = k > 0.8 ? 1 + 2 * (k - 0.8) : 1; show(s, (0.4 + 0.6 * E.outBack(Math.min(1, k * 3))) * pop); s.material.opacity = k > 0.8 ? 1 - (k - 0.8) / 0.2 : 1; });
+    const pop = k > 0.8 ? 1 + 2 * (k - 0.8) : 1, bf = bandFade(s, t); show(s, (0.4 + 0.6 * E.outBack(Math.min(1, k * 3))) * pop * (bf > 0.01 ? 1 : 0)); s.material.opacity = (k > 0.8 ? 1 - (k - 0.8) / 0.2 : 1) * bf; });
 
   // --- hook question mark
   { const q = E.outBack(ramp(t, ...T.qmark)) * (1 - E.in(ramp(t, ...T.qOut))); show(qmark, q * (1 + 0.1 * wig(t, T.qmark[1], 22, 6)) * live); if (qmark.visible) { qmark.position.set(0.21, 0.36 + 0.005 * Math.sin(t * 3), 0.12); face(qmark); } }
