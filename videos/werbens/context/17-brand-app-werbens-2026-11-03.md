@@ -242,3 +242,14 @@ so nothing could be re-measured; it was not retried and no workaround was used. 
 take from app.werbens.com" applied: dark-navy theme, app palette on the turntable (teal / mint / white; amber from the palette as an
 accent on the door, chimney and coins), the unchanged logo SVG on the CTA tile and the thumbnail (context/55 §3). If the site stays
 down, the next batch should say so again and keep using the last verified snapshot.
+
+## Re-check for english-40 (batch40, 2026-12-16)
+Re-loaded with the batch-31 check script (scratchpad `appweb-dl-1216`) and once with curl: **HTTP 402** again, `x-vercel-error:
+DEPLOYMENT_DISABLED`, body "Payment required DEPLOYMENT_DISABLED" (2026-12-16 08:49 GMT). The script's colour and font readout
+(black/grey text, "sf pro text" / Menlo, no logo) is of that error page, not the app, so it differs from the 2026-12-14 result and was
+not used; nothing could be re-measured, it was not retried and no workaround was used. Used instead: the last verified snapshot
+(`appweb-dl-1214`, HTTP 200 → /app) and the committed `assets/brand/app-werbens-logo.svg` (sha256 816c1761552aa2aa…, unchanged).
+Live feedback "only color theme and logo needs to be changed, take from app.werbens.com" applied: dark-navy theme, app palette on the
+set (teal / mint / white; amber from the palette as an accent on the radio dial, one sponsor bar, the apron band and the coins), the
+unchanged logo SVG on the CTA tile and the thumbnail (context/56 §3). If the site stays down, the next batch should say so again and
+keep using the last verified snapshot.
