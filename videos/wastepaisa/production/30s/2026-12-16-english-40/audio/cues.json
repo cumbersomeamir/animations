@@ -1,0 +1,49 @@
+{
+ "sfx_cues": [
+  [
+   0.5,
+   "the top cap hovers over the light (short and low: it lands inside line 1)"
+  ],
+  [
+   3.3,
+   "to the maker: hemp stalks and the grow tray (between lines 1 and 2)"
+  ],
+  [
+   7.5,
+   "to the grow tray close-up (between lines 2 and 3)"
+  ],
+  [
+   10.88,
+   "to the buyer, RBW: the bottom cap lands (between lines 3 and 4)"
+  ],
+  [
+   15.72,
+   "to money in (between lines 4 and 5)"
+  ],
+  [
+   20.36,
+   "the production tool drops in (between lines 5 and 6)"
+  ],
+  [
+   23.6,
+   "price-per-part ticket and the costs section (between lines 6 and 7)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.13",
+  "input_tp": "-3.10",
+  "input_lra": "3.90",
+  "input_thresh": "-27.65",
+  "output_i": "-15.46",
+  "output_tp": "-1.50",
+  "output_lra": "3.40",
+  "output_thresh": "-25.95",
+  "normalization_type": "dynamic",
+  "target_offset": "0.46"
+ }
+}

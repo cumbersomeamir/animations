@@ -1,0 +1,26 @@
+english-40 episode 01 · ASR checks (no listening possible in this cloud session)
+
+1) Clean narration WAVs (before the mix), faster-whisper small:
+L1 | This shipping insert grew from crop waste in about a week.
+L2 | Mushroom packaging fills molds with hemp waste and mushroom roots.
+L3 | The roots knit it solid, then a kiln stops the growth.
+L4 | Lamp maker RBW has shipped glass lights in these caps for eight years.
+L5 | Money in. Brands pay $1,350 to design one.
+L6 | then typically $2 to $9,000 for the mold.          ("two to nine thousand dollars", written by Whisper as a range)
+L7 | part prices, and the maker's costs aren't published.
+L8 | Join Waste Pisa and put your scrap to use.          (the app's brand spelling)
+
+2) Final export (muxed MP4 audio, 16 kHz mono), faster-whisper small:
+This shipping insert grew from crop waste in about a week. Mushroom packaging fills molds with hemp waste and mushroom roots. The roots knit it solid, then a kiln stops the growth. Lamp maker RBW has shipped glass lights in these caps for eight years. Money in, brands pay $1350 to design one, then typically $2,000 to $9,000 for the mold. Part prices and the maker's costs aren't published. Join Waste Pisa and put your scrap to use.
+-> matches the script word for word apart from American spellings ("molds", "mold"), capitalisation and the app's brand spelling.
+
+3) Final export, Vosk en-us 0.22 lgraph, per line (accuracy, planned/heard onset and offset in s):
+L1 acc 1.00 on 0.10/0.09 off 3.16/3.18 | this shipping insert grew from crop waste in about a week
+L2 acc 0.90 on 3.56/3.56 off 7.42/7.40 | mushroom packaging fills molds with hemp waste and mushroom roots  (miss = American spelling "molds")
+L3 acc 0.82 on 7.82/7.79 off 10.80/10.79 | the roots knit solid than a kiln stops the growth  (Vosk joins "knit it" and writes "than"; the clean WAV gave "knitted ... than" too; Whisper hears "knit it solid, then")
+L4 acc 0.92 on 11.20/11.20 off 15.65/15.64 | lamp maker rb w has shipped glass lights in these caps for eight years  (RBW spelled as letters)
+L5 acc 1.00 on 16.05/16.02 off 20.18/20.16 | money in brands pay thirteen hundred and fifty dollars to design one
+L6 acc 0.90 on 20.57/20.54 off 23.49/23.51 | then typically to to nine thousand dollars for the mold  ("two" written "to"; homophone)
+L7 acc 0.88 on 23.89/23.89 off 26.73/26.74 | part prices and the makers costs aren't published  (apostrophe only)
+L8 acc 0.89 on 27.20/27.20 off 29.68/29.69 | join waste python and put your scrap to use  (brand out of vocabulary)
+mean 0.913; every onset and offset within 0.03 s of plan. Full word list: qa/asr-english-vosk.json.

@@ -1201,6 +1201,49 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   - elho UK shop: The Coffee Collection Round 14 £6.49, Round 22 £13.99 (list prices, sold out when read on 15 Dec 2026).
   - Episode record: `context/52-english-39-01.md`. No automation.
 
+## english-40 (2026-12-16-english-40) episode 01: COMPLETE (English)
+- **Topic (brief replaced: unverifiable, not repeated):**
+  - The brief asked how clean foam packaging offcuts become protective inserts for local shipments. No foam episode existed, but no
+    maker and buyer of inserts made from foam offcuts with any sales or cost figure could be verified (Chameleon Like says its black
+    insert foam "is made from 90% waste" and returns its scraps to the manufacturer, with no buyer or money named; Pregis/Foam Industries
+    densify scrap for unnamed recyclers; Sarva Foam rebonds PU trims for mattress makers; thermocol recyclers make photo-frame granules).
+  - Substitute, same genre (waste made into protective shipping inserts that replace foam): Mushroom Packaging, a division of Ecovative
+    Design, grows end caps from hemp hurd (the woody core of the hemp stalk, a by-product of fibre production) and mycelium. Buyer:
+    lighting brand Rich Brilliant Willing (RBW, Kingston, New York) has shipped its glass sconces in a two-part end cap for eight years.
+  - Spine:
+    - This shipping insert grew from crop waste in about a week. Mushroom Packaging fills moulds with hemp waste and mushroom roots; the
+      roots knit it solid, then a kiln stops the growth (4 days in the tray, 2 more out of it, then dried).
+    - Lamp maker RBW has shipped glass lights in these caps for eight years.
+  - Money, sales kept apart from costs:
+    - Money in (the maker's sales): brands pay a flat $1,350 for design and prototyping (3D model, two grown samples), then typically
+      $2,000–$9,000 for the production tool, then a per-part price quoted after prototyping (not published).
+    - The maker's costs (hurd, growing, drying) aren't published; no profit figure is published. "Cost-competitive with foam" is shown as
+      the maker's claim. No assumed prices.
+- **Start state:** english-39 pushed (7706eb0); no active render; scratchpad toolchain still present.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates:
+    - A: a glowing glass globe light clamped by two cream end caps on the dark stage, hook "GROWN IN / 7 DAYS".
+    - B: the same light in one big cream end cap on the orange disc, the top cap hovering above, hook "GROWN FROM / CROP WASTE".
+  - Compared at 160 px in a phone grid with e36–e39. B won: the disc fills the tile and the cream caps separate cleanly from the orange,
+    and its hook names the waste; A's subject filled only about half the tile and its caps read as two pale blocks on dark.
+  - Only B was exported. The opening shot pays it off: hemp chips fly into the bottom cap, "HEMP WASTE + MUSHROOM ROOTS" on "crop
+    waste", the top cap drops shut and "GROWN IN 7 DAYS" stamps on.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-16-english-40/wastepaisa-30s-english40-01.mp4`,
+  SHA-256 `2eaddfc56875148710ec8e0c2f5b4ff74d483425f745705d3ed3a06dbe59efdf`; thumbnail `wastepaisa-30s-english40-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.5 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 106.9–893.1, y 295.5–454.5; hook caption at frame 0; frame 0 matches the thumbnail (subject-region diff ≈ 1.7–1.9/255).
+  - Vosk mean 0.913 (misses: American spellings of "moulds"/"mould"; "knit it … then" written "knit … than", the same on the clean WAV;
+    "two" as "to"; RBW as letters; the app's brand). Whisper matches the script apart from spellings and the brand.
+  - 56 decoded frames across every cut. Every figure pops at its final value (no counting up).
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - mushroompackaging.com (homepage: "a division of Ecovative Design", hemp hurd and mycelium, $1,350 design fee, $2k–$9k hard tool,
+    per-part price after prototyping, "cost-competitive" claim; our-process: 4 + 2 days, dried to disable growth; RBW case study).
+  - Wikipedia "Shives": hemp hurd is the woody inner part of the stalk, a by-product of fibre production.
+  - Episode record: `context/53-english-40-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

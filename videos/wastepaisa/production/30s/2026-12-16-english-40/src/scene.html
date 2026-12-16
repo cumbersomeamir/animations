@@ -1,0 +1,451 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-800-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; src: url('/education/pilot-01/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2') format('woff2'); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+html,body{margin:0;background:#000} canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// WastePaisa english-40 episode 01 "This shipping insert grew from crop waste in about a week" (Mushroom Packaging, a division of Ecovative Design, fills tray moulds with hemp hurd - the woody core of the hemp stalk left once the fibre is stripped - and mycelium (mushroom roots); 4 days in the tray, 2 more out of it, then kiln-dried to stop growth (mushroompackaging.com) -> lighting brand Rich Brilliant Willing (RBW, Kingston NY) has shipped its glass sconces in a two-part end cap for eight years (RBW case study) -> money in: a flat $1,350 design and prototyping fee, a hard tool typically $2k-$9k depending on annual volume, then a per-part price quoted after prototyping (not published) -> the maker's costs are not published; no profit figure published)
+// Accepted 'Scrap Shop X-ray' renderer copied from 2026-12-15-english-39/src/scene.html (round-02 lineage, with the english-27 caption auto-shrink),
+// kept as-is (point-cloud shop, camera grammar, mascot, caption panel and CTA layout). Captions centred at x 500 in y ~290-460.
+// New: two frame-zero candidates (A dark stage: a glowing glass globe light clamped by two cream end caps, an X-ray shows hemp chips knitted by white threads; B orange disc: the light in one big end cap with the top cap hovering and hemp chips flying in; the winner is HERO_PICK),
+// hemp hurd chips and pile, mycelium threads, end-cap part with X-ray view, glass globe light, hemp stalk bundle, mushroom with roots, clear grow tray, kiln, aluminium production tool, wire-frame 3D model, shipping box.
+// Every frame is a pure function of t.
+const W = 1080, H = 1920, BASE = '/production/30s/2026-12-16-english-40';
+const cv = document.getElementById('c'); const g = cv.getContext('2d');
+const C = { bg: '#07090b', dot: '233,241,242', cyan: '143,211,224', warm: '#f46d12', warmRGB: '244,109,18', cream: '#fef7ee', green: '#1a6535', ink: '#1d130e',
+  tin: '#c4c9cf', tinLight: '#dde1e5', tinDark: '#959ca4', copper: '#d9822b', copperDark: '#a85a1c', alu: '#cfd4da', aluDark: '#8f969e', glove: '#ee7a1e',
+  sheath: '#3a4048', panel: 'rgba(8,10,12,0.74)' };
+const timing = await (await fetch(`${BASE}/audio/narration/timing.json`)).json();
+const icon = new Image(); icon.src = '/assets/icon.png'; await icon.decode();
+await document.fonts.load('800 58px "Baloo 2"'); await document.fonts.load('700 30px "Baloo 2"');
+await document.fonts.load('800 62px "Baloo 2"', 'कबाड़ ₹'); await document.fonts.load('700 40px "Baloo 2"', 'कबाड़ ₹');
+if (!document.fonts.check('800 62px "Baloo 2"', 'कबाड़') || !document.fonts.check('700 40px "Baloo 2"', 'कबाड़')) throw new Error('Devanagari Baloo 2 face not loaded');
+
+// ---------- helpers ----------
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let r = Math.imul(a ^ (a >>> 15), 1 | a); r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r; return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; }
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const ease = (k) => k * k * (3 - 2 * k);
+const easeOut = (k) => 1 - Math.pow(1 - k, 3);
+const back = (k) => { const s = 1.6; return 1 + (s + 1) * Math.pow(k - 1, 3) + s * Math.pow(k - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function textC(s, x, y, size, col, weight = 800) { g.font = `${weight} ${size}px "Baloo 2"`; g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y); }
+function label(s, x, y, a, o = {}) { // short readable label on a dark chip, optional leader line to a point
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; g.font = `700 ${o.size || 32}px "Baloo 2"`; const w = g.measureText(s).width + 36, h = (o.size || 32) + 20;
+  if (o.to) { g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y); g.lineTo(o.to[0], o.to[1]); g.stroke(); g.beginPath(); g.arc(o.to[0], o.to[1], 7, 0, 7); g.fillStyle = o.warm ? C.warm : C.cream; g.fill(); }
+  rr(x - w / 2, y - h / 2, w, h, h / 2); g.fillStyle = o.warm ? C.warm : 'rgba(18,22,26,0.92)'; g.fill(); g.strokeStyle = o.warm ? C.warm : 'rgba(254,247,238,0.35)'; g.lineWidth = 2; g.stroke();
+  g.fillStyle = o.warm ? '#1d130e' : C.cream; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y + 2); g.restore();
+}
+
+// ---------- point-cloud scrap shop (world space, seeded once, never re-randomised) ----------
+const PTS = [];
+function line3(a, b, step, warm = false, cyan = false) { const d = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]); const n = Math.max(2, Math.round(d / step));
+  for (let i = 0; i <= n; i++) { const u = i / n; PTS.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, warm ? 2 : cyan ? 1 : 0]); } }
+function box3(x0, y0, z0, x1, y1, z1, step, warm, cyan) { const P = [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]];
+  [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(([i, j]) => line3(P[i], P[j], step, warm, cyan)); }
+function coil3(cx, cy, z, r, step) { const n = Math.round(2 * Math.PI * r / step); for (let k = 0; k < 2; k++) for (let i = 0; i < n; i++) { const a = i / n * 6.283; PTS.push([cx + Math.cos(a) * (r - k * 0.05), cy + Math.sin(a) * (r - k * 0.05), z, 1]); } }
+(() => {
+  const S = 0.075;
+  for (let x = -4.5; x <= 4.5; x += 1.0) line3([x, 0, -1.5], [x, 0, -9], S * 1.4); // floor plan grid
+  for (let z = -1.5; z >= -9; z -= 1.0) line3([-4.5, 0, z], [4.5, 0, z], S * 1.4);
+  box3(-4.5, 0, -9, 4.5, 3.4, -9, S); // back wall outline
+  for (const side of [-1, 1]) { const xa = side * 1.7, xb = side * 4.2; // shelving units with scrap on them
+    for (const y of [0.05, 0.75, 1.45, 2.15, 2.85]) line3([Math.min(xa, xb), y, -7.6], [Math.max(xa, xb), y, -7.6], S), line3([Math.min(xa, xb), y, -6.9], [Math.max(xa, xb), y, -6.9], S);
+    for (const x of [xa, (xa + xb) / 2, xb]) line3([x, 0, -7.6], [x, 2.85, -7.6], S), line3([x, 0, -6.9], [x, 2.85, -6.9], S);
+    const r = rng(side > 0 ? 7 : 9);
+    for (const y of [0.05, 0.75, 1.45, 2.15]) for (let i = 0; i < 3; i++) { const x = Math.min(xa, xb) + 0.4 + i * 0.8 + r() * 0.2;
+      if (r() < 0.5) coil3(x, y + 0.28, -7.25, 0.24, S * 0.8); else box3(x - 0.25, y, -7.5, x + 0.25, y + 0.45, -7.0, S); } }
+  box3(-2.3, 0, -3.6, 2.3, 1.0, -2.6, S * 0.9); // the X-ray counter (warm top edge = the small accent)
+  line3([-2.3, 1.0, -2.6], [2.3, 1.0, -2.6], S * 0.5, true); line3([-2.3, 1.0, -3.6], [2.3, 1.0, -3.6], S * 0.5, true);
+  box3(-0.4, 3.0, -4.6, 0.4, 3.1, -4.2, S * 0.6, true); // hanging scan lamp
+})();
+const CAM = [[0, [0, 1.95, 3.6]], [3.28, [0, 1.6, 2.4]], [7.54, [0.2, 1.7, 2.6]], [10.92, [-0.25, 1.5, 2.0]], [15.77, [0.2, 1.85, 3.1]], [19.8, [0, 2.35, 3.7]], [23.61, [0.15, 2.0, 3.2]], [27.0, [0, 2.05, 5.0]], [30, [0, 2.05, 5.5]]]; // same moves, re-timed to this episode
+function camAt(t) { for (let i = 1; i < CAM.length; i++) if (t <= CAM[i][0]) { const [ta, a] = CAM[i - 1], [tb, b] = CAM[i]; const k = ease(clamp((t - ta) / (tb - ta))); return a.map((v, j) => lerp(v, b[j], k)); } return CAM[CAM.length - 1][1]; }
+function pointCloud(t, dim) {
+  const [cx, cy, cz] = camAt(t), f = 1050;
+  g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const vg = g.createRadialGradient(W / 2, H * 0.55, 100, W / 2, H * 0.55, 1200); vg.addColorStop(0, 'rgba(30,40,46,0.55)'); vg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  for (const [x, y, z, k] of PTS) {
+    const d = cz - z; if (d < 0.4) continue;
+    const sx = W / 2 + f * (x - cx) / d, sy = H * 0.56 - f * (y - cy) / d;
+    if (sx < -10 || sx > W + 10 || sy < -10 || sy > H + 10) continue;
+    const a = clamp(3.4 / d, 0.24, 0.85) * dim, r = clamp(4.2 / d + 0.9, 1.2, 2.7);
+    g.fillStyle = k === 2 ? `rgba(${C.warmRGB},${Math.min(1, a * 1.6)})` : k === 1 ? `rgba(${C.cyan},${a})` : `rgba(${C.dot},${a * 0.8})`;
+    g.beginPath(); g.arc(sx, sy, r, 0, 6.283); g.fill();
+  }
+}
+
+// ---------- the accepted simplified open-lid can mascot (cylinder, lid, two eyes, two arms) ----------
+function mascot(x, base, s, p) {
+  const bw = 170 * s, bh = 215 * s, X = x, Y = base - (p.hop || 0), top = Y - bh;
+  const shoulder = (side) => [X + side * bw / 2, top + bh * 0.56];
+  const hand = (side, a) => { const [sx, sy] = shoulder(side); return [sx + Math.cos(a[0]) * a[1] * s * side, sy + Math.sin(a[0]) * a[1] * s]; };
+  const arm = (side, a, white) => { const [sx, sy] = shoulder(side), [hx, hy] = hand(side, a); g.beginPath(); g.moveTo(sx, sy);
+    g.quadraticCurveTo(sx + side * 40 * s, (sy + hy) / 2 + 30 * s, hx, hy); g.strokeStyle = white ? '#fff6e8' : '#c47a42'; g.lineWidth = (white ? 24 : 11) * s; g.lineCap = 'round'; g.stroke();
+    g.beginPath(); g.arc(hx, hy, (white ? 25 : 17) * s, 0, 7); g.fillStyle = white ? '#fff6e8' : C.glove; g.fill(); };
+  const lidA = p.lid ?? -0.5;
+  const drawLid = (white) => { g.save(); g.translate(X - bw * 0.06, top - 4 * s); g.rotate(lidA); g.beginPath(); g.ellipse(0, -bw * 0.42, bw * 0.47 + (white ? 10 : 0), bw * 0.47 + (white ? 10 : 0), 0, 0, 7); g.fillStyle = white ? '#fff6e8' : C.tinLight; g.fill();
+    if (!white) { g.strokeStyle = C.tinDark; g.lineWidth = 6 * s; g.stroke(); } g.restore(); };
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 14 * s; g.shadowBlur = 24 * s;
+  drawLid(true); arm(-1, p.armR, true); arm(1, p.armL, true); rr(X - bw / 2 - 10 * s, top - 14 * s, bw + 20 * s, bh + 24 * s, 26 * s); g.fillStyle = '#fff6e8'; g.fill();
+  g.shadowColor = 'transparent'; drawLid(false);
+  rr(X - bw / 2, top, bw, bh, 18 * s); g.fillStyle = C.tin; g.fill();
+  g.fillStyle = C.tinLight; g.fillRect(X - bw / 2 + 12 * s, top + 6 * s, 22 * s, bh - 12 * s); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(X + bw / 2 - 30 * s, top + 6 * s, 22 * s, bh - 12 * s);
+  g.beginPath(); g.ellipse(X, top + 3 * s, bw / 2 - 4 * s, 13 * s, 0, 0, 7); g.fillStyle = C.tinDark; g.fill(); g.beginPath(); g.ellipse(X, top + 5 * s, bw / 2 - 16 * s, 8 * s, 0, 0, 7); g.fillStyle = '#5c6168'; g.fill();
+  const ly = top + bh * 0.52; g.fillStyle = C.cream; g.fillRect(X - bw / 2, ly, bw, bh * 0.34); g.fillStyle = C.warm; g.fillRect(X - bw / 2, ly, bw, 10 * s); g.fillStyle = C.green; g.fillRect(X - bw / 2, ly + bh * 0.34 - 7 * s, bw, 7 * s);
+  for (const side of [-1, 1]) { const ex = X + side * bw * 0.22, ey = top + bh * 0.3; g.beginPath(); g.ellipse(ex, ey, 27 * s, 30 * s, 0, 0, 7); g.fillStyle = '#fffaf0'; g.fill();
+    const [lx, lyy] = p.look || [0, 0]; g.beginPath(); g.arc(ex + lx * 9 * s, ey + lyy * 9 * s, 12 * s, 0, 7); g.fillStyle = C.ink; g.fill(); g.beginPath(); g.arc(ex + lx * 9 * s + 4 * s, ey + lyy * 9 * s - 5 * s, 3.5 * s, 0, 7); g.fillStyle = '#fff'; g.fill();
+    if (p.blink) { g.fillStyle = C.tin; g.fillRect(ex - 30 * s, ey - 32 * s, 60 * s, 62 * s * p.blink); }
+    if (p.stern) { g.strokeStyle = C.ink; g.lineWidth = 6 * s; g.beginPath(); g.moveTo(ex - 22 * s, ey - 38 * s - side * 6 * s); g.lineTo(ex + 22 * s, ey - 38 * s + side * 6 * s); g.stroke(); } }
+  arm(-1, p.armR, false); arm(1, p.armL, false);
+  g.restore();
+  return { hand: (side) => hand(side, side > 0 ? p.armL : p.armR) };
+}
+
+// ---------- shared props ----------
+function xrayClip(x0, y0, x1, y1, reveal, draw) { // draw() inside the part of the box the scan has passed, plus scan bar
+  if (reveal <= 0) return; const rx = x0 + (x1 - x0) * reveal; g.save(); g.beginPath(); g.rect(x0, y0, rx - x0, y1 - y0); g.clip(); draw(); g.restore();
+  if (reveal < 1) { g.fillStyle = 'rgba(143,211,224,0.35)'; g.fillRect(rx - 10, y0, 20, y1 - y0); g.fillStyle = 'rgba(200,240,250,0.95)'; g.fillRect(rx - 2, y0, 4, y1 - y0); }
+}
+function ticket(x, y, rot, title, value, a, w = 320) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(rot); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 10; g.shadowBlur = 18;
+  rr(-w / 2, -96, w, 192, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -72, 9, 0, 7); g.fillStyle = '#07090b'; g.fill();
+  textC(title, 0, -26, 38, C.ink, 800); textC(value, 0, 40, 62, C.warm, 800); g.restore(); }
+function priceTag(x, y, line1, line2, a, sway = 0) { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(sway); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 8; g.shadowBlur = 14; rr(-120, -60, 240, 120, 18); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent'; textC(line1, 0, -20, 32, C.ink, 800); textC(line2, 0, 28, 50, C.warm, 800); g.restore(); }
+function stamp(x, y, text, k, rot = -0.12, size = 48) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 44;
+  rr(-w / 2, -size * 0.75, w, size * 1.5, 14); g.fillStyle = 'rgba(18,22,26,0.85)'; g.fill(); g.strokeStyle = C.warm; g.lineWidth = 5; g.stroke(); textC(text, 0, 4, size, C.warm, 800); g.restore(); }
+const fly = (x0, y0, x1, y1, k, arc = 120) => [lerp(x0, x1, k), lerp(y0, y1, k) - Math.sin(Math.PI * k) * arc];
+// ---------- mushroom packaging props (solid foreground objects): hemp hurd chips, mycelium threads, grown end cap, glass globe light, hemp stalks, mushroom, grow tray, kiln, production tool, 3D model, shipping box ----------
+const TB = { body: '#141619', rub: '#1f2226', rubMid: '#2c3036', strip: ['#25282d', '#1d2024', '#2a2e33'], chrome: '#d9dee3', chromeLo: '#737b84', chromeHi: '#f7f9fb', brass: '#c9a24a', patch: '#e2562b', thread: '#f46d12', note: '#dfe6cf', card: '#f46d12', wood: '#7a5129', woodHi: '#9a6a3a' };
+function spot(x, y, r, a = 1) { // soft key light pooling behind the subject (depth + lighting)
+  if (a <= 0) return; g.save(); g.globalAlpha *= a; const gr = g.createRadialGradient(x, y, 10, x, y, r); gr.addColorStop(0, 'rgba(255,236,214,0.16)'); gr.addColorStop(0.55, 'rgba(255,236,214,0.06)'); gr.addColorStop(1, 'rgba(255,236,214,0)');
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function shade(c, k) { const p = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return `rgb(${p.map((v) => Math.round(Math.min(255, v * k))).join(',')})`; }
+function mixc(a, b, k) { const p = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), q = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16)); return '#' + p.map((v, i) => Math.round(lerp(v, q[i], k)).toString(16).padStart(2, '0')).join(''); }
+function bez3(p0, p1, p2, p3, n = 48) { const P = []; for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u; P.push([v * v * v * p0[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * p3[0], v * v * v * p0[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * p3[1]]); } return P; }
+function dense(P, s = 4) { const O = [P[0]]; for (let i = 1; i < P.length; i++) { const [ax, ay] = P[i - 1], [bx, by] = P[i], d = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.round(d / s)); for (let j = 1; j <= n; j++) O.push([ax + (bx - ax) * j / n, ay + (by - ay) * j / n]); } return O; }
+function pathOf(P, close) { g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); if (close) g.closePath(); }
+function burst(x, y, k, r0 = 50) { if (k <= 0 || k >= 1) return; g.save(); g.globalAlpha *= 1 - k; g.strokeStyle = C.warm; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, r0 + k * 130, 0, 7); g.stroke();
+  for (let i = 0; i < 8; i++) { const an = i / 8 * 6.283 + 0.2, a0 = r0 + 30 + k * 70, a1 = a0 + 44; g.beginPath(); g.moveTo(x + Math.cos(an) * a0, y + Math.sin(an) * a0); g.lineTo(x + Math.cos(an) * a1, y + Math.sin(an) * a1); g.stroke(); } g.restore(); }
+function shopFront(x, base, s, o = {}) { /* small shop front: wall, sign, striped awning, window, door */
+  g.save(); g.globalAlpha *= o.a ?? 1; g.translate(x, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 14; g.shadowBlur = 24; rr(-170, -300, 340, 300, 10); g.fillStyle = o.col || '#34475a'; g.fill(); g.restore();
+  rr(-170, -300, 340, 46, 8); g.fillStyle = '#1f2b36'; g.fill(); if (o.sign) textC(o.sign, 0, -275, 30, C.cream, 800);
+  for (let i = 0; i < 7; i++) { const x0 = -185 + i * 52.86; g.beginPath(); g.moveTo(x0, -254); g.lineTo(x0 + 52.86, -254); g.lineTo(x0 + 52.86, -200); g.quadraticCurveTo(x0 + 26.4, -184, x0, -200); g.closePath(); g.fillStyle = i % 2 ? C.cream : C.warm; g.fill(); }
+  rr(-148, -172, 176, 132, 8); g.fillStyle = 'rgba(143,211,224,0.22)'; g.fill(); g.strokeStyle = 'rgba(254,247,238,0.5)'; g.lineWidth = 3; g.stroke();
+  if (o.bike) { g.strokeStyle = C.cream; g.lineWidth = 5; g.lineCap = 'round'; for (const cx of [-110, -22]) { g.beginPath(); g.arc(cx, -78, 25, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-110, -78); g.lineTo(-78, -118); g.lineTo(-36, -118); g.lineTo(-22, -78); g.moveTo(-78, -118); g.lineTo(-64, -78); g.lineTo(-36, -118); g.stroke(); }
+  rr(52, -172, 92, 172, 6); g.fillStyle = '#1a222b'; g.fill(); g.beginPath(); g.arc(126, -86, 5, 0, 7); g.fillStyle = TB.brass; g.fill();
+  g.restore(); }
+function scissors(x, y, s, open, ang) { /* blades point to local -x from the pivot; warm loop handles to +x */
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 6; g.shadowBlur = 10;
+  for (const sd of [-1, 1]) { g.save(); g.rotate(sd * open * 0.42); g.fillStyle = sd > 0 ? TB.chrome : TB.chromeHi; g.beginPath(); g.moveTo(8, -7); g.lineTo(-120, -1); g.lineTo(-120, 3); g.lineTo(8, 9); g.closePath(); g.fill(); g.strokeStyle = C.warm; g.lineWidth = 11; g.beginPath(); g.ellipse(44, sd * 20, 26, 15, 0, 0, 7); g.stroke(); g.restore(); }
+  g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, 0, 7, 0, 7); g.fillStyle = TB.chromeLo; g.fill(); g.restore(); }
+function washTub(TX, TY, k, t, inside) { if (k <= 0) return; g.save(); g.globalAlpha *= k;
+  g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, 7); g.fillStyle = '#2b3d4a'; g.fill();
+  if (inside) { g.save(); g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.clip(); inside(); g.restore(); }
+  g.beginPath(); g.ellipse(TX, TY, 180, 36, 0, 0, 7); g.fillStyle = 'rgba(143,211,224,0.42)'; g.fill();
+  const R = rng(21), nb = inside ? 26 : 8; for (let i = 0; i < nb; i++) { const bx = TX + (R() - 0.5) * 320, by = TY - 6 - R() * 40 - ((t * 30 + R() * 40) % 30), br = 7 + R() * 12; g.beginPath(); g.arc(bx, by, br, 0, 7); g.fillStyle = 'rgba(250,252,255,0.75)'; g.fill(); g.strokeStyle = 'rgba(143,211,224,0.9)'; g.lineWidth = 2; g.stroke(); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 12; g.shadowBlur = 18; g.beginPath(); g.moveTo(TX - 190, TY); g.lineTo(TX + 190, TY); g.lineTo(TX + 148, TY + 175); g.lineTo(TX - 148, TY + 175); g.closePath();
+  const gr = g.createLinearGradient(TX - 190, 0, TX + 190, 0); gr.addColorStop(0, '#34495a'); gr.addColorStop(0.4, '#6b8ea8'); gr.addColorStop(1, '#2e4252'); g.fillStyle = gr; g.fill(); g.restore();
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 4; g.beginPath(); g.ellipse(TX, TY, 190, 42, 0, 0, Math.PI); g.stroke(); g.restore(); }
+function assumedTag(t, t0) { const k = back(prog(t, t0, t0 + 0.3)); if (k <= 0) return; g.save(); g.translate(260, 640); g.scale(k, k); rr(-140, -40, 280, 80, 40); g.fillStyle = 'rgba(18,22,26,0.92)'; g.fill(); g.setLineDash([12, 8]); g.strokeStyle = C.warm; g.lineWidth = 3; g.stroke(); g.setLineDash([]); textC('ASSUMED', 0, 4, 42, C.warm, 800); g.restore(); }
+function pill(text, x, y, k, size = 46, col = C.warm, ink = '#1d130e') { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(text).width + 64; rr(-w / 2, -size, w, size * 2, size); g.fillStyle = col; g.fill(); textC(text, 0, 4, size, ink, 800); g.restore(); }
+function vignette(x, y) { g.save(); const vg = g.createRadialGradient(x, y, 220, x, y, 1150); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); g.restore(); }
+function halo(x, y, r, a = 0.32) { g.save(); const h = g.createRadialGradient(x, y, 40, x, y, r); h.addColorStop(0, `rgba(255,190,140,${a})`); h.addColorStop(0.6, `rgba(255,190,140,${a * 0.3})`); h.addColorStop(1, 'rgba(255,190,140,0)'); g.fillStyle = h; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); }
+function fitC(s, x, y, size, col, maxW = 990) { g.font = `800 ${size}px "Baloo 2"`; const w = g.measureText(s).width; textC(s, x, y, w > maxW ? Math.floor(size * maxW / w) : size, col, 800); }
+const CP = { stHi: '#5a646e', stMid: '#3b434b', stLo: '#1a1f24' };
+function steel(x, y, w, h, r = 6) { rr(x, y, w, h, r); const sg = g.createLinearGradient(x, 0, x + w, 0); sg.addColorStop(0, CP.stHi); sg.addColorStop(0.5, CP.stMid); sg.addColorStop(1, CP.stLo); g.fillStyle = sg; g.fill(); }
+function chromeV(x, y, w, h) { const cg = g.createLinearGradient(x, 0, x + w, 0); cg.addColorStop(0, '#e6ebef'); cg.addColorStop(0.5, '#9ca4ac'); cg.addColorStop(1, '#58606a'); g.fillStyle = cg; g.fillRect(x, y, w, h); }
+function sun(x, y, k, t) { if (k <= 0) return; g.save(); g.globalAlpha *= k; const sg = g.createRadialGradient(x, y, 10, x, y, 170); sg.addColorStop(0, 'rgba(255,220,140,0.5)'); sg.addColorStop(1, 'rgba(255,200,120,0)'); g.fillStyle = sg; g.fillRect(x - 170, y - 170, 340, 340);
+  g.strokeStyle = '#ffc861'; g.lineWidth = 8; g.lineCap = 'round'; for (let i = 0; i < 10; i++) { const an = i / 10 * 6.283 + t * 0.4; g.beginPath(); g.moveTo(x + Math.cos(an) * 74, y + Math.sin(an) * 74); g.lineTo(x + Math.cos(an) * 104, y + Math.sin(an) * 104); g.stroke(); }
+  g.beginPath(); g.arc(x, y, 58, 0, 7); g.fillStyle = '#ffd166'; g.fill(); g.restore(); }
+function wisps(x, y, t, a, w = 140) { if (a <= 0) return; g.save(); for (let i = 0; i < 5; i++) { const ph = (t * 0.6 + i / 5) % 1; g.beginPath(); g.arc(x + (i - 2) * w / 5 + Math.sin(t * 2 + i) * 10, y - ph * 120, 10 + ph * 18, 0, 7); g.fillStyle = `rgba(240,244,247,${0.35 * a * (1 - ph)})`; g.fill(); } g.restore(); }
+function sumBar(x, w, bot, val, px, rise, col) { const hh = val * px * rise; if (hh <= 0) return; g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowOffsetY = 12; g.shadowBlur = 20; rr(x, bot - hh, w, hh, Math.min(10, hh / 2)); g.fillStyle = col; g.fill(); g.restore(); }
+function cardF(x, y, k, w, h, l1, l2, l3) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowOffsetY = 10; g.shadowBlur = 18; rr(-w / 2, -h / 2, w, h, 26); g.fillStyle = C.cream; g.fill(); g.restore();
+  fitC(l1, 0, -h / 2 + 40, 28, C.green, w - 60); fitC(l2, 0, 4, 52, C.ink, w - 60); fitC(l3, 0, h / 2 - 38, 27, C.ink, w - 60); g.restore(); }
+function source(s, y, a) { textC(s, 540, y, 28, `rgba(254,247,238,${0.8 * a})`, 700); }
+function bob(t, t0) { const dt = t - t0; return dt > 0 ? -16 * Math.abs(Math.sin(Math.min(Math.PI, dt * 10))) * Math.exp(-dt * 5) : 0; }
+function stream(x0, y0, x1, y1, t, t0, t1, col, arc = 120, n = 18, size = 7) { /* particles flowing along an arc while [t0, t1] is active */
+  for (let i = 0; i < n; i++) { const st = t0 + (i / n) * (t1 - t0), u = (t - st) / 0.32; if (u <= 0 || u >= 1) continue; const [x, y] = fly(x0, y0, x1, y1, u, arc); g.beginPath(); g.arc(x + Math.sin(i * 7.3) * 8, y + Math.cos(i * 3.1) * 5, size * (0.7 + (i % 3) * 0.25), 0, 7); g.fillStyle = col; g.fill(); } }
+function pour(x, y0, y1, t, k, w = 60, col = '106,68,36', n = 26, seed = 11) { /* a curtain of brown dust falling from y0 to y1 */ if (k <= 0 || y1 <= y0) return; const r = rng(seed); g.save();
+  for (let i = 0; i < n; i++) { const off = r(), ox = (r() - 0.5) * w, sz = 3 + r() * 5, ph = (t * 1.8 + off) % 1, y = lerp(y0, y1, ph * ph); g.fillStyle = `rgba(${col},${0.85 * k})`; g.fillRect(x + ox * (0.7 + ph * 0.5) - sz / 2, y, sz, sz); } g.restore(); }
+const MP = { cr: '#ece2cc', hurd: '#c39a5e', hurdHi: '#e0bf86', hurdLo: '#8c6a3a', stalk: '#c8b07a', stalkHi: '#ddc895', stalkLo: '#7d6a44', brassHi: '#e7c56a', brassLo: '#8a6a24', box: '#b98a52', boxLo: '#7f5a32' };
+function pin(x, y, k) { if (k <= 0) return; const kk = back(k); g.save(); g.translate(x, y); g.scale(kk, kk); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 14; g.shadowOffsetY = 6; g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(-36, -42, -36, -90, 0, -90); g.bezierCurveTo(36, -90, 36, -42, 0, 0); g.fillStyle = C.warm; g.fill(); g.shadowColor = 'transparent'; g.beginPath(); g.arc(0, -60, 14, 0, 7); g.fillStyle = C.cream; g.fill(); g.restore(); }
+function chip(x, y, s, ang, seed) { /* one hemp hurd chip: a short splintered sliver of the stalk's woody core */ const R = rng(seed), L = 16 + R() * 14, Wd = 5 + R() * 4, c = R();
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s); g.beginPath(); g.moveTo(-L / 2, -Wd * 0.3); g.lineTo(-L * 0.1, -Wd / 2); g.lineTo(L / 2, -Wd * 0.2); g.lineTo(L * 0.45, Wd * 0.4); g.lineTo(-L * 0.2, Wd / 2); g.closePath();
+  g.fillStyle = c < 0.45 ? MP.hurd : c < 0.8 ? MP.hurdHi : MP.hurdLo; g.fill(); g.fillStyle = 'rgba(80,56,28,0.45)'; g.fillRect(-L * 0.35, -0.8, L * 0.7, 1.6); g.restore(); }
+function hurdFill(x0, y0, w, h, seed, n, s = 1) { const R = rng(seed); for (let i = 0; i < n; i++) { const x = x0 + R() * w, y = y0 + R() * h, ss = s * (0.8 + R() * 0.5), an = R() * 6.28; chip(x, y, ss, an, seed * 97 + i); } }
+function hurdPile(cx, base, w, h, k, seed = 5) { /* a heap of hemp hurd chips; k 0..1 shows them bottom-up */ const N = 130, R = rng(seed), n = Math.floor(N * clamp(k));
+  const P = [...Array(N)].map(() => { const th = Math.PI + R() * Math.PI, rad = Math.sqrt(R()); return [cx + Math.cos(th) * rad * w / 2, base - 6 + Math.sin(th) * rad * h, R() * 6.28]; }).sort((a, b) => b[1] - a[1]);
+  for (let i = 0; i < n; i++) chip(P[i][0], P[i][1], 1.35, P[i][2], seed * 50 + i); }
+function hyphae(x0, y0, w, h, k, seed = 3, n = 40, a = 0.9) { /* mycelium: white branching threads that lengthen with k (0..1); every random draw is taken whatever k is, so the threads only grow */
+  if (k <= 0) return; const R = rng(seed); g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
+  for (let i = 0; i < n; i++) { let x = x0 + R() * w, y = y0 + R() * h, an = R() * 6.283; const segs = 7, lw = 1.3 + R() * 1.6, al = a * (0.55 + R() * 0.45), shown = segs * clamp(k);
+    g.strokeStyle = `rgba(252,250,244,${al})`; g.lineWidth = lw; g.beginPath(); g.moveTo(x, y);
+    for (let j = 0; j < segs; j++) { const r1 = R(), r2 = R(), r3 = R(), r4 = R(); an += (r1 - 0.5) * 1.3; const L = (10 + r2 * 16) * clamp(shown - j), nx = x + Math.cos(an) * L, ny = y + Math.sin(an) * L;
+      if (L > 0) { g.lineTo(nx, ny); if (r3 < 0.3) { const bn = an + (r4 < 0.5 ? 0.9 : -0.9); g.lineTo(nx + Math.cos(bn) * L * 0.7, ny + Math.sin(bn) * L * 0.7); g.moveTo(nx, ny); } } x = nx; y = ny; }
+    g.stroke(); }
+  g.restore(); }
+function capShape(w, h, br, off) { /* end-cap outline centred on 0,0: a block whose top edge has a round bite (circle radius br, centre off above the edge) */
+  const r = Math.min(22, h * 0.2), x0 = -w / 2, x1 = w / 2, y0 = -h / 2, y1 = h / 2, d = Math.sqrt(Math.max(1, br * br - off * off)), al = Math.atan2(off, d);
+  g.beginPath(); g.moveTo(x0, y0 + r); g.quadraticCurveTo(x0, y0, x0 + r, y0); g.lineTo(-d, y0); g.arc(0, y0 - off, br, Math.PI - al, al, true); g.lineTo(x1 - r, y0); g.quadraticCurveTo(x1, y0, x1, y0 + r);
+  g.lineTo(x1, y1 - r); g.quadraticCurveTo(x1, y1, x1 - r, y1); g.lineTo(x0 + r, y1); g.quadraticCurveTo(x0, y1, x0, y1 - r); g.closePath(); }
+function capFill(w, h, wh, seed) { /* inside a capShape clip: hurd chips under a cream mycelium skin and white threads */
+  hurdFill(-w / 2, -h / 2 - 4, w, h + 8, seed, Math.round(w * h / 330), Math.max(0.7, Math.min(1.3, w / 420)));
+  g.fillStyle = `rgba(240,233,216,${0.62 * wh})`; g.fillRect(-w / 2, -h / 2 - 4, w, h + 8); hyphae(-w / 2, -h / 2, w, h, wh, seed + 3, Math.round(w * h / 1300), 0.8); }
+function capPart(cx, cy, w, h, dir = 1, o = {}) { /* a grown mushroom-packaging end cap seen side-on: hemp hurd bound by white mycelium, with a round bite that cradles the glass; dir 1 = bite on top (bottom cap), -1 = bite underneath (top cap); o.white 0..1 how far the mycelium has covered it */
+  const br = o.br ?? w * 0.34, off = o.off ?? br * 0.38, wh = o.white ?? 1, seed = o.seed || 5; if ((o.a ?? 1) <= 0) return;
+  g.save(); g.translate(cx, cy); g.rotate(o.rot || 0); if (o.s) g.scale(o.s, o.s); g.scale(1, dir); g.globalAlpha *= o.a ?? 1;
+  const base = mixc(MP.hurd, MP.cr, wh);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 22; g.shadowOffsetY = 10; capShape(w, h, br, off); const cg = g.createLinearGradient(-w / 2, 0, w / 2, 0); cg.addColorStop(0, shade(base, 0.8)); cg.addColorStop(0.35, shade(base, 1.06)); cg.addColorStop(1, shade(base, 0.74)); g.fillStyle = cg; g.fill(); g.restore();
+  g.save(); capShape(w, h, br, off); g.clip(); capFill(w, h, wh, seed);
+  const hl = g.createLinearGradient(0, -h / 2, 0, h / 2); hl.addColorStop(0, dir > 0 ? 'rgba(255,255,255,0.14)' : 'rgba(0,0,0,0.2)'); hl.addColorStop(1, dir > 0 ? 'rgba(0,0,0,0.2)' : 'rgba(255,255,255,0.14)'); g.fillStyle = hl; g.fillRect(-w / 2, -h / 2 - 4, w, h + 8); g.restore();
+  g.strokeStyle = 'rgba(255,250,240,0.4)'; g.lineWidth = 2; capShape(w, h, br, off); g.stroke();
+  g.restore(); }
+function capX(cx, cy, w, h, dir, seed) { /* X-ray view of a cap: dark inside, chips as cyan-edged shapes, bright white threads knitting them */
+  const br = w * 0.34, off = br * 0.38; g.save(); g.translate(cx, cy); g.scale(1, dir); capShape(w, h, br, off); g.save(); g.clip(); g.fillStyle = 'rgba(7,12,16,0.94)'; g.fillRect(-w / 2, -h / 2 - 4, w, h + 8);
+  g.globalAlpha *= 0.85; hurdFill(-w / 2, -h / 2 - 4, w, h + 8, seed, Math.round(w * h / 420), Math.max(0.8, Math.min(1.4, w / 400))); g.globalAlpha /= 0.85; hyphae(-w / 2, -h / 2, w, h, 1, seed + 9, Math.round(w * h / 900), 1); g.restore();
+  g.strokeStyle = 'rgba(143,211,224,0.95)'; g.lineWidth = 4; g.stroke(); g.restore(); }
+function lamp(x, y, r, o = {}) { /* glass globe wall light: brass canopy, stem and collar on top, clear glass globe, warm bulb inside */
+  g.save(); g.translate(x, y); g.rotate(o.rot || 0); g.globalAlpha *= o.a ?? 1; const on = o.on ?? 1;
+  const brass = (x0, y0, w, h, rad) => { rr(x0, y0, w, h, rad); const bg = g.createLinearGradient(x0, 0, x0 + w, 0); bg.addColorStop(0, MP.brassLo); bg.addColorStop(0.4, MP.brassHi); bg.addColorStop(1, MP.brassLo); g.fillStyle = bg; g.fill(); };
+  if (on > 0) { const hg = g.createRadialGradient(0, -r * 0.05, 5, 0, 0, r * 1.8); hg.addColorStop(0, `rgba(255,200,120,${0.4 * on})`); hg.addColorStop(1, 'rgba(255,200,120,0)'); g.fillStyle = hg; g.fillRect(-r * 1.8, -r * 1.8, r * 3.6, r * 3.6); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowBlur = 16; g.shadowOffsetY = 8; brass(-r * 0.5, -r * 1.42, r, r * 0.16, 8); brass(-r * 0.07, -r * 1.3, r * 0.14, r * 0.3, 4); brass(-r * 0.28, -r * 1.05, r * 0.56, r * 0.13, 6); g.restore();
+  g.beginPath(); g.arc(0, 0, r, 0, 7); const gg = g.createRadialGradient(-r * 0.35, -r * 0.4, r * 0.05, 0, 0, r); gg.addColorStop(0, 'rgba(236,250,253,0.5)'); gg.addColorStop(0.55, 'rgba(175,218,230,0.2)'); gg.addColorStop(1, 'rgba(140,195,212,0.5)'); g.fillStyle = gg; g.fill();
+  g.strokeStyle = 'rgba(225,246,250,0.8)'; g.lineWidth = Math.max(2, r * 0.02); g.stroke();
+  g.fillStyle = MP.brassLo; g.fillRect(-r * 0.05, -r * 0.93, r * 0.1, r * 0.6);
+  const bl = g.createRadialGradient(0, -r * 0.12, 2, 0, -r * 0.12, r * 0.5); bl.addColorStop(0, `rgba(255,236,190,${0.9 * on + 0.1})`); bl.addColorStop(1, 'rgba(255,190,110,0)'); g.fillStyle = bl; g.beginPath(); g.arc(0, -r * 0.12, r * 0.5, 0, 7); g.fill();
+  g.beginPath(); g.ellipse(0, -r * 0.2, r * 0.15, r * 0.19, 0, 0, 7); g.fillStyle = 'rgba(255,248,230,0.9)'; g.fill();
+  g.strokeStyle = '#d98c3a'; g.lineWidth = Math.max(2, r * 0.014); g.beginPath(); g.moveTo(-r * 0.07, -r * 0.14); g.lineTo(-r * 0.03, -r * 0.26); g.lineTo(r * 0.03, -r * 0.14); g.lineTo(r * 0.07, -r * 0.26); g.stroke();
+  g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = r * 0.05; g.lineCap = 'round'; g.beginPath(); g.arc(0, 0, r * 0.8, Math.PI * 1.12, Math.PI * 1.42); g.stroke();
+  g.restore(); }
+function stalks(x, base, h, k) { /* five dried hemp stalks standing side by side: straight straw-coloured canes with darker nodes, cut flat at both ends, a twine tie */ if (k <= 0) return; const kk = back(clamp(k)); g.save(); g.translate(x, base); g.scale(kk, kk);
+  const HS = [0.93, 1, 0.9, 0.97, 0.86], ends = HS.map((f, i) => [(i - 2) * 24, (i - 2) * 46, -h * f]);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 18; g.shadowOffsetY = 8; g.lineCap = 'butt';
+  ends.forEach(([bx, tx, ty], i) => { g.strokeStyle = i % 2 ? MP.stalk : MP.stalkHi; g.lineWidth = 22; g.beginPath(); g.moveTo(bx, 0); g.lineTo(tx, ty); g.stroke(); }); g.restore();
+  ends.forEach(([bx, tx, ty]) => { g.strokeStyle = 'rgba(255,248,225,0.45)'; g.lineWidth = 5; g.beginPath(); g.moveTo(bx - 5, -4); g.lineTo(tx - 5, ty + 4); g.stroke();
+    for (const u of [0.2, 0.4, 0.6, 0.8]) { const nx = lerp(bx, tx, u), ny = ty * u; g.fillStyle = MP.stalkLo; g.fillRect(nx - 11, ny - 2.5, 22, 5); }
+    g.beginPath(); g.ellipse(tx, ty, 11, 4, 0, 0, 7); g.fillStyle = '#efe3c2'; g.fill(); g.beginPath(); g.ellipse(tx, ty, 5, 2, 0, 0, 7); g.fillStyle = '#9b8656'; g.fill(); });
+  const ty = -h * 0.55; g.strokeStyle = '#6b4a26'; g.lineWidth = 7; g.beginPath(); g.moveTo(-2 * 24 + (2 * 24 - 2 * 46) * 0.55 * -1 - 14, ty); g.lineTo(2 * 24 + (2 * 46 - 2 * 24) * 0.55 + 14, ty); g.stroke();
+  g.restore(); }
+function mush(x, y, s, k) { /* a mushroom with its white root threads (mycelium) spreading below the stem */ if (k <= 0) return; const kk = back(clamp(k)); g.save(); g.translate(x, y); g.scale(kk * s, kk * s);
+  const R = rng(41); g.strokeStyle = 'rgba(250,248,240,0.9)'; g.lineCap = 'round'; for (let i = 0; i < 16; i++) { let px = (R() - 0.5) * 30, py = 58, an = Math.PI / 2 + (R() - 0.5) * 2.4; g.lineWidth = 2 + R() * 2; g.beginPath(); g.moveTo(px, py); for (let j = 0; j < 4; j++) { an += (R() - 0.5) * 0.8; px += Math.cos(an) * 22; py += Math.sin(an) * 16; g.lineTo(px, py); } g.stroke(); }
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 16; g.shadowOffsetY = 8; rr(-24, -14, 48, 76, 16); g.fillStyle = '#efe6d2'; g.fill(); g.restore();
+  g.beginPath(); g.ellipse(0, -10, 96, 18, 0, 0, 7); g.fillStyle = '#e4d2b0'; g.fill();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowBlur = 16; g.shadowOffsetY = 6; g.beginPath(); g.ellipse(0, -14, 98, 70, 0, Math.PI, 0); g.closePath(); const cg = g.createRadialGradient(-30, -60, 8, 0, -20, 110); cg.addColorStop(0, '#d0905a'); cg.addColorStop(1, '#7a4520'); g.fillStyle = cg; g.fill(); g.restore();
+  for (const [sx, sy, sr] of [[-46, -42, 9], [6, -62, 11], [48, -34, 8]]) { g.beginPath(); g.arc(sx, sy, sr, 0, 7); g.fillStyle = 'rgba(255,236,210,0.55)'; g.fill(); }
+  g.restore(); }
+function threads(x0, y0, x1, y1, k, seed = 2, n = 5, arc = 60) { /* white mycelium threads reaching from x0,y0 to x1,y1; k 0..1 is how far they have reached */ if (k <= 0) return; const R = rng(seed); g.save(); g.lineCap = 'round';
+  for (let i = 0; i < n; i++) { const ph = R() * 6.28, amp = 8 + R() * 14, dx = (R() - 0.5) * 50, M = 30, m = Math.round(M * clamp(k)); g.strokeStyle = `rgba(252,250,244,${0.6 + R() * 0.35})`; g.lineWidth = 2 + R() * 1.5; g.beginPath();
+    for (let j = 0; j <= m; j++) { const u = j / M, [px, py] = fly(x0, y0, x1 + dx, y1, u, arc); const w = Math.sin(u * 14 + ph) * amp * Math.sin(Math.PI * u); j ? g.lineTo(px + w, py) : g.moveTo(px + w, py); } g.stroke(); }
+  g.restore(); }
+function tray(cx, cy, w, h, o = {}) { /* clear plastic grow tray with one end-cap cavity; o.fill 0..1 fills the cavity with hurd from the bottom, o.white 0..1 mycelium */
+  if ((o.a ?? 1) <= 0) return; g.save(); g.translate(cx, cy); g.globalAlpha *= o.a ?? 1;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowBlur = 20; g.shadowOffsetY = 10; rr(-w / 2, -h / 2, w, h, 18); g.fillStyle = 'rgba(70,96,108,0.6)'; g.fill(); g.restore();
+  rr(-w / 2, -h / 2, w, h, 18); g.strokeStyle = 'rgba(210,232,238,0.7)'; g.lineWidth = 3; g.stroke(); rr(-w / 2 + 12, -h / 2 + 8, w - 24, 10, 5); g.fillStyle = 'rgba(255,255,255,0.18)'; g.fill();
+  const cw = w * 0.8, ch = h * 0.66, br = cw * 0.34, off = br * 0.38;
+  g.save(); capShape(cw, ch, br, off); g.fillStyle = 'rgba(12,18,22,0.78)'; g.fill(); g.clip();
+  const f = clamp(o.fill ?? 0); if (f > 0 && !o.empty) { const yTop = ch / 2 - (ch + 10) * f; g.save(); g.beginPath(); g.rect(-cw / 2, yTop, cw, ch + 10); g.clip(); capFill(cw, ch, clamp(o.white ?? 0), o.seed || 8); g.restore(); }
+  g.restore(); capShape(cw, ch, br, off); g.strokeStyle = 'rgba(210,232,238,0.55)'; g.lineWidth = 3; g.stroke();
+  g.restore(); }
+function kiln(x, base, s, glow, t) { /* drying kiln: steel cabinet, a window glowing orange while it runs, heat wisps */ g.save(); g.translate(x, base); g.scale(s, s);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 24; g.shadowOffsetY = 12; steel(-210, -330, 420, 330, 18); g.restore();
+  rr(-180, -306, 360, 44, 8); g.fillStyle = '#10161b'; g.fill(); textC('KILN', 0, -283, 30, 'rgba(143,211,224,0.9)', 800);
+  rr(-150, -244, 300, 190, 14); g.fillStyle = '#140c06'; g.fill(); if (glow > 0) { g.save(); rr(-150, -244, 300, 190, 14); g.clip(); const gl = g.createRadialGradient(0, -120, 10, 0, -150, 210); gl.addColorStop(0, `rgba(255,170,70,${0.85 * glow})`); gl.addColorStop(1, `rgba(255,110,30,${0.25 * glow})`); g.fillStyle = gl; g.fillRect(-150, -244, 300, 190); g.restore(); }
+  g.strokeStyle = 'rgba(254,247,238,0.35)'; g.lineWidth = 3; rr(-150, -244, 300, 190, 14); g.stroke(); rr(-60, -36, 120, 14, 6); g.fillStyle = '#9ca4ac'; g.fill();
+  if (glow > 0) wisps(0, -350, t, glow, 200);
+  g.restore(); }
+function hardTool(x, y, s, o = {}) { /* production tool for the grow trays: a machined aluminium block with the end-cap cavity cut in */ g.save(); g.translate(x, y); g.scale(s, s); g.globalAlpha *= o.a ?? 1;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 24; g.shadowOffsetY = 12; rr(-200, -120, 400, 240, 16); const ag = g.createLinearGradient(-200, 0, 200, 0); ag.addColorStop(0, '#e6ebef'); ag.addColorStop(0.5, '#aab3bb'); ag.addColorStop(1, '#6d7680'); g.fillStyle = ag; g.fill(); g.restore();
+  rr(-200, -120, 400, 24, 12); g.fillStyle = 'rgba(255,255,255,0.28)'; g.fill();
+  g.save(); g.translate(0, 14); capShape(270, 130, 92, 35); g.fillStyle = 'rgba(40,48,56,0.88)'; g.fill(); g.strokeStyle = 'rgba(143,211,224,0.85)'; g.lineWidth = 3; g.stroke(); g.restore();
+  for (const [bx, by] of [[-170, -90], [170, -90], [-170, 92], [170, 92]]) { g.beginPath(); g.arc(bx, by, 11, 0, 7); g.fillStyle = '#5b636b'; g.fill(); }
+  g.restore(); }
+function wireCap(x, y, w, h, k) { /* cyan wire-frame 3D model of an end cap, drawn on as k goes 0..1 */ if (k <= 0) return; const br = w * 0.34, off = br * 0.38, P = 2 * w + 2 * h + 2.2 * br, d = P * clamp(k), D = [26, -24];
+  g.save(); g.translate(x, y); g.strokeStyle = 'rgba(143,211,224,0.95)'; g.lineWidth = 3; g.setLineDash([d, P + 10]);
+  g.save(); g.translate(...D); g.globalAlpha *= 0.5; capShape(w, h, br, off); g.stroke(); g.restore(); capShape(w, h, br, off); g.stroke(); g.setLineDash([]);
+  const c = clamp((k - 0.7) / 0.3); if (c > 0) { g.globalAlpha *= c; for (const [cx, cy] of [[-w / 2, -h / 2], [w / 2, -h / 2], [w / 2, h / 2], [-w / 2, h / 2]]) { g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + D[0], cy + D[1]); g.stroke(); } }
+  g.restore(); }
+function shipBox(cx, base, w, h, k) { /* open shipping box behind a packed product, flaps folded out */ if (k <= 0) return; const kk = easeOut(clamp(k)), top = base - h; g.save(); g.globalAlpha *= clamp(k * 1.5);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 24; g.shadowOffsetY = 12; rr(cx - w / 2, top, w, h, 10); const bg = g.createLinearGradient(cx - w / 2, 0, cx + w / 2, 0); bg.addColorStop(0, MP.boxLo); bg.addColorStop(0.4, MP.box); bg.addColorStop(1, MP.boxLo); g.fillStyle = bg; g.fill(); g.restore();
+  rr(cx - w / 2 + 18, top + 18, w - 36, h - 36, 8); g.fillStyle = 'rgba(40,26,12,0.6)'; g.fill();
+  for (const sd of [-1, 1]) { const ex = cx + sd * w / 2; g.beginPath(); g.moveTo(ex, top); g.lineTo(ex + sd * 90 * kk, top - 110 * kk); g.lineTo(ex + sd * 90 * kk - sd * 150, top - 120 * kk); g.lineTo(ex - sd * 150, top); g.closePath(); g.fillStyle = sd < 0 ? MP.box : MP.boxLo; g.fill(); }
+  g.restore(); }
+
+function grainStream(x0, y0, x1, y1, t, k, arc = 80, w = 16, seed = 1, col = '74,47,29') { /* a falling ribbon of hemp chips from a cup mouth to a target, flecks running along it; k 0..1 fades it */
+  if (k <= 0) return; g.save(); g.globalAlpha *= k; const N = 28, P = [...Array(N + 1)].map((_, i) => fly(x0, y0, x1, y1, i / N, arc)); g.lineCap = 'round'; g.lineJoin = 'round';
+  for (let i = 0; i < N; i++) { g.beginPath(); g.moveTo(P[i][0], P[i][1]); g.lineTo(P[i + 1][0], P[i + 1][1]); g.strokeStyle = `rgba(${col},0.92)`; g.lineWidth = lerp(w, w * 0.6, i / N); g.stroke(); }
+  const R = rng(seed); for (let i = 0; i < 30; i++) { const u = (R() + t * 1.4) % 1, [x, y] = fly(x0, y0, x1, y1, u, arc), off = (R() - 0.5) * w * 1.1; g.fillStyle = i % 3 ? 'rgba(160,116,78,0.95)' : 'rgba(30,18,10,0.95)'; g.fillRect(x + off - 2.5, y - 2.5, 5, 5); }
+  g.restore(); }
+
+// ---------- frame-zero heroes ----------
+const HY = 1235, HR = 200, CW = 600, CH = 240, OFF = 80;
+function lampStack(cx, gy, r, cw, ch, off, gap, o = {}) { /* glass globe light clamped by two end caps; gap pushes the caps apart */
+  const br = r + 8, cyB = gy + off + ch / 2 + gap, cyT = gy - off - ch / 2 - gap - (o.lift || 0);
+  lamp(cx, gy, r, { on: o.on ?? 1 });
+  if (o.xr) o.xr(cyB);
+  capPart(cx, cyB, cw, ch, 1, { br, off, seed: 11, white: 1 });
+  if (o.top !== false) capPart(cx + (o.tx || 0), cyT, cw, ch, -1, { br, off, seed: 12, white: 1, rot: o.trot || 0 });
+  return [cyB, cyT]; }
+function heroA(t) { /* CANDIDATE A (dark stage): a glowing glass globe light clamped top and bottom by two cream mushroom-packaging end caps; they part, an X-ray shows hemp chips knitted by white threads, they close; 'GROWN IN 7 DAYS' stamp */
+  vignette(540, 1250); halo(540, HY, 760, 0.42);
+  const open = ease(prog(t, 0.35, 0.8)) - ease(prog(t, 2.2, 2.5)), gap = 70 * open + bob(t, 2.5) * 0.6;
+  const xr = prog(t, 1.25, 1.95), xa = 1 - prog(t, 2.15, 2.35);
+  lampStack(540, HY, HR, CW, CH, OFF, gap, { xr: null });
+  const cyB = HY + OFF + CH / 2 + gap; if (xr > 0 && xa > 0) { g.save(); g.globalAlpha *= xa; xrayClip(540 - CW / 2 - 6, cyB - CH / 2 - 6, 540 + CW / 2 + 6, cyB + CH / 2 + 6, xr, () => capX(540, cyB, CW, CH, 1, 21)); g.restore(); }
+  label('HEMP WASTE + MUSHROOM ROOTS', 540, 1690, prog(t, 1.7, 1.85) * (1 - prog(t, 2.5, 2.6)), { size: 34 });
+  stamp(540, 1695, 'GROWN IN 7 DAYS', prog(t, 2.62, 2.82), -0.05, 70); burst(540, HY, prog(t, 2.5, 2.95), 230); }
+function heroB(t) { /* CANDIDATE B (orange disc): the glass globe light sits in one big cream end cap on a bold disc, the top cap hovers tilted above; hemp chips fly in, the top cap drops shut */
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 70; const dg = g.createRadialGradient(470, 1180, 60, 540, 1260, 480); dg.addColorStop(0, '#ff9a4d'); dg.addColorStop(0.7, '#f46d12'); dg.addColorStop(1, '#d8550a'); g.beginPath(); g.arc(540, 1260, 470, 0, 7); g.fillStyle = dg; g.fill(); g.restore();
+  const gy = 1300, r = 190, cw = 620, ch = 250, off = 80, dn = ease(prog(t, 2.2, 2.55));
+  grainStream(120, 1560, 360, gy + off + 40, t, prog(t, 1.2, 1.35) * (1 - prog(t, 2.0, 2.2)), 120, 20, 4, '195,154,94');
+  lampStack(540, gy, r, cw, ch, off, 0, { lift: lerp(150, 0, dn) + bob(t, 2.55) * 0.5, tx: lerp(40, 0, dn), trot: lerp(-0.12, 0, dn) });
+  label('HEMP WASTE + MUSHROOM ROOTS', 540, 1790, prog(t, 1.4, 1.55) * (1 - prog(t, 2.5, 2.6)), { size: 34 });
+  stamp(540, 1795, 'GROWN IN 7 DAYS', prog(t, 2.62, 2.82), -0.05, 66); burst(540, gy, prog(t, 2.55, 3.0), 220); }
+const HEROES = { A: heroA, B: heroB }; let HERO_PICK = 'B'; // 160 px comparison (qa/thumbnail-candidates-160px.png): B wins (bigger silhouette on the disc, cream-on-orange separation, hook names the waste)
+function hero(t) { (HEROES[window.__heroPick || HERO_PICK])(t); }
+
+// ---------- scenes ----------
+function sHook(t, a) { g.save(); g.globalAlpha = a; hero(t); g.restore(); } // 0 - 3.28: thumbnail promise paid off: a shipping insert grown from crop waste (mushroompackaging.com: 'Made with only two simple ingredients - hemp hurd and mycelium'; 'grows in 7 days')
+function sGrow(t, a) { // 3.28 - 7.54: maker: Mushroom Packaging, a division of Ecovative Design, fills trays with hemp hurd (the woody core of the hemp stalk, left once the fibre is stripped) and mycelium (mushroom roots)
+  g.save(); g.globalAlpha = a; spot(540, 1350, 860);
+  pill('MUSHROOM® PACKAGING', 540, 735, prog(t, 3.6, 3.85), 46, C.cream); textC('a division of Ecovative Design', 540, 812, 32, `rgba(254,247,238,${0.85 * prog(t, 3.95, 4.2)})`, 800);
+  const SX = 175, SB = 1700, TX = 560, TY = 1560; stalks(SX, SB, 540, prog(t, 3.35, 3.7));
+  label('HEMP STALKS', SX + 10, 1085, prog(t, 4.3, 4.45) * (1 - prog(t, 5.25, 5.4)), { size: 30 });
+  grainStream(SX + 40, 1330, TX - 90, TY - 40, t, prog(t, 5.3, 5.45) * (1 - prog(t, 6.3, 6.5)), 110, 18, 6, '195,154,94');
+  tray(TX, TY, 400, 240, { fill: ease(prog(t, 5.45, 6.35)), white: 0.3 * ease(prog(t, 6.7, 7.4)), seed: 8, a: easeOut(prog(t, 4.55, 4.85)) });
+  label('TRAY MOULD', TX, TY + 160, prog(t, 4.85, 5.0) * (1 - prog(t, 5.6, 5.7)), { size: 30 });
+  label('HEMP HURD', 430, 1010, prog(t, 5.6, 5.75), { size: 36, warm: t < 6.4 }); textC('woody core left after the fibre', 430, 1075, 30, `rgba(254,247,238,${0.85 * prog(t, 5.8, 6.0)})`, 800);
+  mush(880, 1170, 0.95, prog(t, 6.35, 6.6)); threads(880, 1240, TX + 40, TY - 70, ease(prog(t, 6.6, 7.3)), 7, 5, 40);
+  label('MYCELIUM = MUSHROOM ROOTS', 620, 1300, prog(t, 6.95, 7.1), { size: 30, warm: true });
+  const pt = t > 4.6 && t < 6.4; mascot(985, 1745, 0.42, { armL: pt ? [-0.4, 80] : [0.9, 60], armR: [-0.4, 70], look: pt ? [-0.9, 0.2] : [-0.6, -0.6], lid: -0.55, hop: t > 6.5 && t < 7.2 ? Math.max(0, Math.sin((t - 6.5) * 9)) * 8 : 0 });
+  source('mushroompackaging.com · hemp hurd + mycelium', 1835, prog(t, 3.9, 4.2));
+  g.restore(); }
+function sKiln(t, a) { // 7.54 - 10.92: 'The trays are filled with our hemp hurd and mycelium blend which grow for 4 days'; 'removed from the tray and continue to grow for 2 more days'; 'The parts are dried to disable future growth' / 'Kiln drying ... renders the mycelium inert' (mushroompackaging.com)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 880);
+  const TX = 540, TY = 1180, TW = 640, TH = 380, cw = TW * 0.8, ch = TH * 0.66, lift = ease(prog(t, 9.05, 9.35)), fl = ease(prog(t, 9.4, 9.75));
+  const wh = lerp(0.3, 1, ease(prog(t, 7.75, 8.75)));
+  tray(TX, TY, TW, TH, { fill: 1, white: wh, seed: 8, empty: lift > 0, a: 1 - prog(t, 9.6, 9.9) });
+  pill('4 DAYS IN THE TRAY', 540, 745, prog(t, 7.85, 8.05), 44, C.cream);
+  const xr = prog(t, 8.2, 8.75), xa = 1 - prog(t, 8.95, 9.1); if (xr > 0 && xa > 0 && lift <= 0) { g.save(); g.globalAlpha *= xa; xrayClip(TX - cw / 2 - 6, TY - ch / 2 - 6, TX + cw / 2 + 6, TY + ch / 2 + 6, xr, () => capX(TX, TY, cw, ch, 1, 31)); g.restore(); }
+  stamp(540, 1450, 'KNIT SOLID', prog(t, 8.55, 8.75) * (1 - prog(t, 9.1, 9.2)), -0.06, 64);
+  textC('then 2 more days out of the tray', 540, 822, 32, `rgba(254,247,238,${0.85 * prog(t, 9.1, 9.3)})`, 800);
+  if (lift > 0) { const [px, py] = fl > 0 ? fly(TX, TY - 120, TX, 1610, fl, 60) : [TX, lerp(TY, TY - 120, lift)], s = lerp(1, 0.5, fl); if (fl < 1) capPart(px, py, cw * s, ch * s, 1, { white: 1, seed: 8 }); }
+  const kg = prog(t, 9.6, 9.95); kiln(540, 1790, 0.95, kg, t); if (fl >= 1) { g.save(); g.beginPath(); rr(540 - 142, 1790 - 0.95 * 244, 284, 0.95 * 190, 12); g.clip(); capPart(540, 1650, cw * 0.42, ch * 0.42, 1, { white: 1, seed: 8, a: 0.8 }); g.restore(); }
+  label('KILN-DRIED', 540, 1390, prog(t, 9.55, 9.7), { size: 38, warm: t < 10.3 });
+  stamp(540, 1240, 'GROWTH STOPPED', prog(t, 10.3, 10.5), -0.05, 60);
+  mascot(975, 1745, 0.42, { armL: t > 10.3 ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.9, 60], armR: t > 10.3 ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [-0.4, 70], look: t > 9.4 ? [-0.8, 0.6] : [-0.8, -0.4], lid: -0.6, hop: t > 10.3 ? Math.max(0, Math.sin((t - 10.3) * 9)) * 8 : 0 });
+  source('mushroompackaging.com/pages/our-process', 1835, prog(t, 7.8, 8.1));
+  g.restore(); }
+function sLamp(t, a) { // 10.92 - 15.77: buyer: Rich Brilliant Willing (RBW), a lighting company in Kingston, New York, ships glass sconces in a two-part end cap (top + bottom); in use for eight years, its four most popular collections (mushroompackaging.com RBW case study)
+  g.save(); g.globalAlpha = a; spot(540, 1300, 880);
+  pin(140, 808, prog(t, 11.25, 11.5)); label('RICH BRILLIANT WILLING', 600, 770, prog(t, 11.5, 11.65), { size: 40, warm: t < 12.9 }); textC('RBW · lighting brand, Kingston, New York', 600, 845, 30, `rgba(254,247,238,${0.85 * prog(t, 11.8, 12.05)})`, 800);
+  const r = 150, cw = 450, ch = 180, off = 60, gy = 1290, br = r + 8, dn = ease(prog(t, 12.95, 13.45)), tp = ease(prog(t, 14.05, 14.4));
+  shipBox(540, 1630, 600, 610, prog(t, 14.5, 14.9));
+  if (dn > 0) lamp(540, lerp(900, gy, dn), r, { a: clamp(dn * 2) });
+  capPart(540, gy + off + ch / 2, cw, ch, 1, { br, off, seed: 41, white: 1, a: easeOut(prog(t, 11.3, 11.6)) });
+  if (tp > 0) capPart(540, lerp(980, gy - off - ch / 2, tp), cw, ch, -1, { br, off, seed: 42, white: 1, a: clamp(tp * 2) });
+  label('GLASS LIGHT', 870, 1060, prog(t, 13.4, 13.55) * (1 - prog(t, 14.4, 14.5)), { size: 30, to: [680, 1240] });
+  label('END CAPS · TOP + BOTTOM', 540, 1715, prog(t, 14.4, 14.55) * (1 - prog(t, 14.85, 14.92)), { size: 34 });
+  stamp(540, 1730, '8 YEARS IN USE', prog(t, 14.9, 15.1), -0.05, 64);
+  const up = t > 14.95; mascot(975, 1745, 0.42, { armL: up ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.9, 60], armR: up ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [-0.4, 70], look: [-0.9, -0.3], lid: up ? -0.9 : -0.55, hop: up ? Math.max(0, Math.sin((t - 14.95) * 9)) * 9 : 0 });
+  source('mushroompackaging.com · RBW case study', 1835, prog(t, 11.6, 11.9));
+  g.restore(); }
+function sFees(t, a) { // 15.77 - 23.61: money in (the maker's sales): 'Flat fee of $1350' for design and prototyping (3D model, two custom grown samples, up to two prototype iterations); hard tool 'typically costs between $2k-$9k depending on annual volume needs' (mushroompackaging.com, checked 16 Dec 2026)
+  g.save(); g.globalAlpha = a; spot(540, 1250, 880);
+  label('MONEY IN · what brands pay the maker', 540, 690, prog(t, 16.15, 16.3), { size: 36, warm: t < 17.0 });
+  const pk = (t0) => back(prog(t, t0, t0 + 0.3));
+  wireCap(290, 1250, 380, 160, prog(t, 16.9, 17.6));
+  const s1 = pk(18.55), s2 = pk(18.7); if (s1 > 0) capPart(195, 1455, 160 * s1, 70 * s1, 1, { seed: 51 }); if (s2 > 0) capPart(385, 1455, 160 * s2, 70 * s2, 1, { seed: 52 });
+  const tk1 = pk(17.65); if (tk1 > 0) { g.save(); g.translate(290, 940); g.scale(tk1, tk1); ticket(0, 0, -0.05, 'DESIGN FEE', '$1,350', 1, 320); g.restore(); }
+  textC('3D model + 2 grown samples', 290, 1560, 30, `rgba(254,247,238,${0.85 * prog(t, 18.9, 19.15)})`, 800);
+  const dr = prog(t, 20.2, 20.42), ty = lerp(1000, 1260, easeOut(dr)); if (dr > 0) hardTool(790, ty, 0.82, { a: clamp(dr * 3) }); burst(790, 1300, prog(t, 20.42, 20.9), 120);
+  const tk2 = pk(21.25); if (tk2 > 0) { g.save(); g.translate(790, 940); g.scale(tk2, tk2); ticket(0, 0, 0.05, 'MOULD (TOOL)', '$2k–9k', 1, 320); g.restore(); }
+  textC('typically · depends on yearly volume', 790, 1560, 30, `rgba(254,247,238,${0.85 * prog(t, 22.35, 22.6)})`, 800);
+  const up = (t > 17.7 && t < 18.5) || (t > 21.3 && t < 22.1); mascot(540, 1745, 0.42, { armL: up ? [-1.9 + Math.sin(t * 7) * 0.15, 90] : [0.9, 60], armR: up ? [-1.9 - Math.sin(t * 7) * 0.15, 90] : [-0.4, 70], look: t < 20.5 ? [-0.8, -0.5] : [0.8, -0.5], lid: up ? -0.9 : -0.55, hop: up ? Math.abs(Math.sin(t * 9)) * 8 : 0 });
+  source('mushroompackaging.com · design fee and tool cost, checked Dec 2026', 1835, prog(t, 16.4, 16.7));
+  g.restore(); }
+function sCosts(t, a) { // 23.61 - 27.0: sales vs costs: the per-part price comes in the final proposal after prototyping (not published); the maker's costs (hemp hurd, growing, kiln drying) are not published; the maker calls the material 'cost-competitive with petroleum-based foam polymers' (its own claim); no profit figure published
+  g.save(); g.globalAlpha = a; spot(540, 1250, 880);
+  label('SALES · maker\'s fees', 540, 690, prog(t, 23.7, 23.85), { size: 36, warm: t < 24.6 });
+  pill('$1,350 design', 200, 830, prog(t, 23.72, 23.95), 34, C.cream); pill('$2k–9k mould', 540, 830, prog(t, 23.8, 24.03), 34, C.cream); pill('per part: ?', 880, 830, prog(t, 24.95, 25.1), 34);
+  const tq = back(prog(t, 23.98, 24.28)), mq = ease(prog(t, 24.7, 25.0)); if (tq > 0 && mq < 1) { g.save(); g.translate(lerp(540, 880, mq), lerp(1250, 830, mq)); const sc = tq * lerp(1.15, 0.35, mq); g.scale(sc, sc); g.globalAlpha *= 1 - prog(t, 24.92, 25.0); ticket(0, 0, -0.04, 'PRICE PER PART', '?', 1, 380); g.restore(); }
+  textC('part price: quoted after prototyping, not published', 540, 925, 30, `rgba(254,247,238,${0.85 * prog(t, 24.35, 24.6)})`, 800);
+  const cA = prog(t, 24.95, 25.1); if (cA > 0) { g.save(); g.globalAlpha *= cA; g.strokeStyle = 'rgba(254,247,238,0.3)'; g.lineWidth = 2; g.beginPath(); g.moveTo(90, 1070); g.lineTo(990, 1070); g.stroke(); g.restore(); }
+  label('COSTS · the maker\'s', 540, 1070, cA, { size: 36, warm: t < 25.9 });
+  const pk = (t0) => back(prog(t, t0, t0 + 0.3));
+  const i1 = pk(25.2); if (i1 > 0) { g.save(); g.translate(220, 1350); g.scale(i1, i1); hurdPile(0, 0, 230, 110, 1, 61); g.restore(); }
+  const i2 = pk(25.35); if (i2 > 0) { g.save(); g.translate(540, 1290); g.scale(i2, i2); tray(0, 0, 250, 150, { fill: 1, white: 1, seed: 62 }); g.restore(); }
+  const i3 = pk(25.5); if (i3 > 0) { g.save(); g.translate(860, 1380); g.scale(i3, i3); kiln(0, 0, 0.45, 0.7, t); g.restore(); }
+  [['HEMP HURD', 220, 25.25], ['GROWING', 540, 25.4], ['DRYING', 860, 25.55]].forEach(([s, x, t0]) => textC(s, x, 1450, 38, `rgba(254,247,238,${prog(t, t0, t0 + 0.2)})`, 800));
+  stamp(540, 1290, 'NOT PUBLISHED', prog(t, 25.92, 26.1), -0.06, 74);
+  textC('maker\'s claim: cost-competitive with foam', 540, 1565, 32, `rgba(254,247,238,${0.85 * prog(t, 26.3, 26.55)})`, 800);
+  mascot(975, 1745, 0.42, { armL: [0.9, 60], armR: [-0.4, 70], look: t > 25.9 ? [-0.6, -0.8] : [-0.9, -0.2], lid: -0.5, hop: t > 25.95 && t < 26.5 ? Math.max(0, Math.sin((t - 25.95) * 9)) * 6 : 0 });
+  source('mushroompackaging.com · no cost or part-price figures', 1835, prog(t, 23.9, 24.2));
+  g.restore(); }
+// ---------- thumbnail (separate vertical image = the frame-zero composition + a short hook sized for a 160 px-wide feed tile) ----------
+const HOOKS = { A: ['GROWN IN', '7 DAYS'], B: ['GROWN FROM', 'CROP WASTE'] };
+window.__thumbFor = (v) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent'; g.filter = 'none'; pointCloud(0, 1); HEROES[v](0);
+  g.save(); const tg = g.createLinearGradient(0, 140, 0, 660); tg.addColorStop(0, 'rgba(7,9,11,0.88)'); tg.addColorStop(1, 'rgba(7,9,11,0)'); g.fillStyle = tg; g.fillRect(0, 140, W, 520); g.restore();
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.75)'; g.shadowBlur = 26; g.shadowOffsetY = 6; fitC(HOOKS[v][0], 540, 300, 190, C.cream); fitC(HOOKS[v][1], 540, 486, 200, C.warm); g.restore();
+};
+window.renderThumb = () => window.__thumbFor(HERO_PICK);
+function sCTA(t, a) { // 27.0 - 30: accepted English CTA card
+  g.save(); g.globalAlpha = a;
+  const k = back(prog(t, 27.05, 27.5));
+  g.save(); g.translate(540, 900); g.scale(k, k); g.shadowColor = 'rgba(244,109,18,0.45)'; g.shadowBlur = 60; rr(-130, -130, 260, 260, 56); g.fillStyle = C.cream; g.fill(); g.shadowColor = 'transparent';
+  g.save(); rr(-120, -120, 240, 240, 50); g.clip(); g.drawImage(icon, -120, -120, 240, 240); g.restore(); g.restore();
+  textC('WastePaisa', 540, 1110, 80, C.cream, 800);
+  textC('Put your scrap to use', 540, 1190, 46, C.warm, 700);
+  mascot(895, 1465, 0.85, { armL: [-1.15 + Math.sin(t * 6) * 0.22, 95], armR: [1.2, 65], look: [-0.5, -0.3], lid: -0.5, hop: Math.max(0, Math.sin((t - 27) * 5)) * 8 * (t > 27 && t < 28.3 ? 1 : 0) });
+  g.restore();
+}
+const SCENES = [[sHook, 0, 3.28], [sGrow, 3.28, 7.54], [sKiln, 7.54, 10.92], [sLamp, 10.92, 15.77], [sFees, 15.77, 23.61], [sCosts, 23.61, 27.0], [sCTA, 27.0, 30.1]];
+const XF = 0.35; // dissolve plus a depth push between scenes (incoming grows from 94 %, outgoing grows past 100 %), camera travel carries the move
+
+// ---------- captions (English): centred at x 500 so ink stays inside x 100-900 (clear of the right-side action rail), y ~350-520, max 2 lines ----------
+// A group is 'text' (onset by character share) or ['text', onset-in-seconds-from-line-start] taken from English ASR word times.
+const GROUPS = {
+  L1: ['This [shipping insert]|grew from [crop waste]', ['in [about a week.]', 2.28]],
+  L2: ['[Mushroom Packaging]|fills moulds', ['with [hemp waste]|and [mushroom roots.]', 1.74]],
+  L3: ['The roots|[knit it solid,]', ['then a [kiln]|[stops the growth.]', 1.47]],
+  L4: ['Lamp maker [RBW]', ['has shipped [glass lights]|in these caps', 1.62], ['for [eight years.]', 3.57]],
+  L5: ['[Money in:]', ['brands pay [$1,350]|to design one,', 0.99]],
+  L6: ['then typically|[$2,000 to $9,000]', ['for [the mould.]', 2.31]],
+  L7: ['[Part prices]', ['and the [maker\'s costs]', 1.11], ['[aren\'t published.]', 2.01]],
+  L8: ['Join [WastePaisa]|and put your scrap to use.'],
+};
+const plain = (s) => s.replace(/[\[\]|]/g, ' ').replace(/\s+/g, ' ').trim();
+const CAPS = [];
+timing.lines.forEach((L) => { const gs = GROUPS[L.id].map((e) => (Array.isArray(e) ? e : [e, null])), tot = gs.reduce((a, [s]) => a + plain(s).length, 0); let acc = 0;
+  gs.forEach(([s, at], gi) => { const a = gi === 0 ? L.start - 0.1 : at != null ? L.start + at - 0.06 : L.start + L.duration * (acc / tot) - 0.06; acc += plain(s).length; CAPS.push({ id: `${L.id}.${gi}`, text: s, a, L }); }); });
+CAPS.forEach((c, i) => { const n = CAPS[i + 1]; c.b = n ? (n.L.id === c.L.id ? n.a : Math.min(n.a - 0.08, c.L.end + 0.9)) : 29.85; });
+CAPS[0].a = -0.2; // english-15..18: the hook words are fully visible at frame 0
+function caption(c, t) {
+  const big = c.L.id === 'L1', CX = 500, lines = c.text.split('|'); let fs = big ? 86 : 62; g.font = `800 ${fs}px "Baloo 2"`; const w0 = Math.max(...lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')).width)); if (w0 > 790) { fs = Math.floor(fs * 790 / w0); g.font = `800 ${fs}px "Baloo 2"`; } /* english-27: auto-shrink keeps ink inside x 100-900 */
+  const lh = Math.round((big ? 94 : 70) * fs / (big ? 86 : 62)), ms = lines.map((l) => g.measureText(l.replace(/[\[\]]/g, '')));
+  const asc = Math.max(...ms.map((m) => m.actualBoundingBoxAscent)), desc = Math.max(...ms.map((m) => m.actualBoundingBoxDescent));
+  const inkH = asc + desc + (lines.length - 1) * lh, top = 375 - inkH / 2, wMax = Math.max(...ms.map((m) => m.width));
+  const a = Math.min(clamp((t - c.a) / 0.12), clamp((c.b - t) / 0.1));
+  g.save(); g.globalAlpha = a; rr(CX - wMax / 2 - 30, top - 20, wMax + 60, inkH + 40, 26); g.fillStyle = C.panel; g.fill();
+  lines.forEach((l, i) => { const parts = l.split(/(\[[^\]]+\])/).filter(Boolean); let x = CX - ms[i].width / 2; const y = top + asc + i * lh; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    for (const p of parts) { const hl = p.startsWith('['); const s = p.replace(/[\[\]]/g, ''); g.fillStyle = hl ? C.warm : C.cream; g.fillText(s, x, y); x += g.measureText(s).width; } });
+  g.restore();
+  return { id: c.id, inkTop: +top.toFixed(1), inkBottom: +(top + inkH).toFixed(1), x0: +(CX - wMax / 2).toFixed(1), x1: +(CX + wMax / 2).toFixed(1), lines: lines.length };
+}
+
+window.renderAt = (t) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowColor = 'transparent';
+  const dim = t < 26.9 ? 1 : lerp(1, 0.5, prog(t, 26.9, 27.6));
+  pointCloud(t, dim);
+  const active = [];
+  for (const [f, a, b] of SCENES) { const fadeIn = a === 0 ? 1 : clamp((t - a) / XF), fadeOut = clamp((b + XF - t) / XF); const al = Math.min(fadeIn, fadeOut); if (t >= a - 0.001 && t < b + XF && al > 0) { const sc = fadeIn < 1 ? lerp(0.94, 1, ease(fadeIn)) : fadeOut < 1 ? lerp(1.06, 1, ease(fadeOut)) : 1; g.save(); g.translate(540, 1100); g.scale(sc, sc); g.translate(-540, -1100); f(t, al); g.restore(); active.push(f.name); } }
+  let cap = null; for (const c of CAPS) if (t >= c.a && t < c.b) cap = caption(c, t);
+  return { cap, scenes: active };
+};
+window.__ready = true;
+</script></body></html>

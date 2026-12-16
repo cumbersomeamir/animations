@@ -1,0 +1,123 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english40-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.913,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "This shipping insert grew from crop waste in about a week.",
+   "heard": "this shipping insert grew from crop waste in about a week",
+   "word_acc": 1.0,
+   "plan_on": 0.1,
+   "heard_on": 0.09,
+   "plan_off": 3.164,
+   "heard_off": 3.18,
+   "missed": []
+  },
+  {
+   "id": "L2",
+   "ref": "Mushroom Packaging fills moulds with hemp waste and mushroom roots.",
+   "heard": "mushroom packaging fills molds with hemp waste and mushroom roots",
+   "word_acc": 0.9,
+   "plan_on": 3.56,
+   "heard_on": 3.56,
+   "plan_off": 7.421,
+   "heard_off": 7.4,
+   "missed": [
+    [
+     "moulds"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "The roots knit it solid, then a kiln stops the growth.",
+   "heard": "the roots knit solid than a kiln stops the growth",
+   "word_acc": 0.818,
+   "plan_on": 7.82,
+   "heard_on": 7.79,
+   "plan_off": 10.803,
+   "heard_off": 10.79,
+   "missed": [
+    [
+     "it"
+    ],
+    [
+     "then"
+    ]
+   ]
+  },
+  {
+   "id": "L4",
+   "ref": "Lamp maker RBW has shipped glass lights in these caps for eight years.",
+   "heard": "lamp maker rb w has shipped glass lights in these caps for eight years",
+   "word_acc": 0.923,
+   "plan_on": 11.2,
+   "heard_on": 11.2,
+   "plan_off": 15.649,
+   "heard_off": 15.64,
+   "missed": [
+    [
+     "rbw"
+    ]
+   ]
+  },
+  {
+   "id": "L5",
+   "ref": "Money in: brands pay thirteen hundred and fifty dollars to design one,",
+   "heard": "money in brands pay thirteen hundred and fifty dollars to design one",
+   "word_acc": 1.0,
+   "plan_on": 16.05,
+   "heard_on": 16.02,
+   "plan_off": 20.176,
+   "heard_off": 20.16,
+   "missed": []
+  },
+  {
+   "id": "L6",
+   "ref": "then typically two to nine thousand dollars for the mould.",
+   "heard": "then typically to to nine thousand dollars for the mold",
+   "word_acc": 0.9,
+   "plan_on": 20.57,
+   "heard_on": 20.54,
+   "plan_off": 23.493,
+   "heard_off": 23.51,
+   "missed": [
+    [
+     "two"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "Part prices and the maker's costs aren't published.",
+   "heard": "part prices and the makers costs aren't published",
+   "word_acc": 0.875,
+   "plan_on": 23.89,
+   "heard_on": 23.89,
+   "plan_off": 26.726,
+   "heard_off": 26.74,
+   "missed": [
+    [
+     "maker's"
+    ]
+   ]
+  },
+  {
+   "id": "L8",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

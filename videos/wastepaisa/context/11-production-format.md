@@ -220,6 +220,11 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     product, process, buyers and lesson differ; coffeebased.nl for the bin swap, fee per cup and granulate, the elho press release (Jan
     2024) for the partnership and "at least three cups" per pot, elho's UK shop for £6.49 / £13.99 list prices; fee rate, costs and profit
     not published, none invented).
+    Hemp hurd (the woody core left from hemp fibre) and mycelium grown in tray moulds into end caps that protect glass lights in shipping,
+    made by Mushroom Packaging (a division of Ecovative Design) for lighting brand RBW (english-40; replaced the brief's foam packaging
+    offcuts into protective inserts, which was not a repeat but could not be verified: no maker and buyer of offcut inserts with any money
+    figure was found; mushroompackaging.com homepage, process page and RBW case study for maker, buyer, $1,350 design fee and $2k–$9k
+    tool, Wikipedia "Shives" for hurd as a fibre by-product; per-part price, costs and profit not published, none invented).
   - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
     recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
     palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.

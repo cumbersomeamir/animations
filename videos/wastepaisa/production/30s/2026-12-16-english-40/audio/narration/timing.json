@@ -1,0 +1,76 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 26.727,
+  "words": 77,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "This shipping insert grew from crop waste in about a week.",
+      "start": 0.1,
+      "phonemes": "ðɪs ʃˈɪpɪŋ ˈɪnsɜːt ɡɹˈuː fɹʌm kɹˈɑːp wˈeɪst ɪn ɐbˌaʊt ɐ wˈiːk.",
+      "duration": 3.064,
+      "end": 3.164
+    },
+    {
+      "id": "L2",
+      "text": "Mushroom Packaging fills moulds with hemp waste and mushroom roots.",
+      "start": 3.56,
+      "phonemes": "mˈʌʃɹuːm pˈækɪdʒɪŋ fˈɪlz mˈoʊldz wɪð hˈɛmp wˈeɪst ænd mˈʌʃɹuːm ɹˈuːts.",
+      "duration": 3.861,
+      "end": 7.421
+    },
+    {
+      "id": "L3",
+      "text": "The roots knit it solid, then a kiln stops the growth.",
+      "start": 7.82,
+      "phonemes": "ðə ɹˈuːts nˈɪt ɪt sˈɑːlɪd, ðˈɛn ɐ kˈɪln stˈɑːps ðə ɡɹˈoʊθ.",
+      "duration": 2.983,
+      "end": 10.803
+    },
+    {
+      "id": "L4",
+      "text": "Lamp maker RBW has shipped glass lights in these caps for eight years.",
+      "start": 11.2,
+      "phonemes": "lˈæmp mˈeɪkɚɹ ˌɑːɹbˌiːdˈʌbəljˌuː hɐz ʃˈɪpt ɡlˈæs lˈaɪts ɪn ðiːz kˈæps fɔːɹ ˈeɪt jˈɪɹz.",
+      "duration": 4.449,
+      "end": 15.649
+    },
+    {
+      "id": "L5",
+      "text": "Money in: brands pay $1,350 to design one,",
+      "tts": "Money in: brands pay thirteen hundred and fifty dollars to design one,",
+      "start": 16.05,
+      "phonemes": "mˈʌni ˈɪn: bɹˈændz pˈeɪ θˈɜːtiːn hˈʌndɹɪd ænd fˈɪfti dˈɑːlɚz tə dɪzˈaɪn wˌʌn,",
+      "duration": 4.126,
+      "end": 20.176
+    },
+    {
+      "id": "L6",
+      "text": "then typically $2,000 to $9,000 for the mould.",
+      "tts": "then typically two to nine thousand dollars for the mould.",
+      "start": 20.57,
+      "phonemes": "ðˈɛn tˈɪpɪkli tˈuː tə nˈaɪn θˈaʊzənd dˈɑːlɚz fɚðə mˈoʊld.",
+      "duration": 2.923,
+      "end": 23.493
+    },
+    {
+      "id": "L7",
+      "text": "Part prices and the maker's costs aren't published.",
+      "start": 23.89,
+      "phonemes": "pˈɑːɹt pɹˈaɪsᵻz ænd ðə mˈeɪkɚz kˈɔsts ˌɑːɹnt pˈʌblɪʃt.",
+      "duration": 2.836,
+      "end": 26.726
+    },
+    {
+      "id": "L8",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}
