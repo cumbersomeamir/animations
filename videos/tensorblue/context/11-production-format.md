@@ -445,6 +445,18 @@ Practical system design · useful new GitHub tools · research explained through
     - **Key wrong-state flips to the word that names them.** New York's tiles turned red before "ten a.m." was said; the flip now starts on "York".
     - **Run ASR on the final mix, not only on the voice.** The voice alone was transcribed perfectly while the mix lost a word ("time") under an SFX; test phrasings on the mix.
   - Notes: `53-production-30s-english39-01.md`.
+- **2026-12-16 brief (batch40) — english-40:**
+  - **Topic kept** after the history check: how an app groups background requests to cut radio wake-ups. No episode covers radio states, tail time, batching or JobScheduler (the only hits were battery props in english-15/26, "no battery figure" notes in english-14/32 and "not a real Wi-Fi radio" in english-37; english-27's backoff is about server retries).
+  - **Story:** one 1 s transfer keeps the radio on 18 s (Android's documented 3G example: 5 s tail at full power, then 12 s low); three separate 1 s requests a minute keep it awake 54 of 60 s with 3 wake-ups; queued and sent together they cost 1 wake-up, 20 s on, 40 s asleep (the page's own numbers). Proof card: JobScheduler "attempt to batch and defer them as much as possible". Payoff ("Batch network requests": "queue a set of network requests and process them together"): if a request can wait, batch it.
+  - **Branding: tensorblue.com still down on 16 Dec** (HTTP 402 `DEPLOYMENT_DISABLED`; the Wayback API's latest snapshot is from 11 Oct). The 14 Dec copy and the committed logo (same SHA256) were used again.
+  - **Test (Node built-ins only, no new packages):** our own model of the documented state machine reproduces 18 s, 54/6 s with 3 wake-ups and 20/40 s with 1; with power-up latency the separate pattern never reaches standby ("perpetually active"). The scene rebuilds the timelines and stops if anything differs.
+  - **Frame zero:** **1 SECOND OF DATA / RADIO ON FOR 18** with one tall amber hump on a thin blue 1 s slice. Candidate A beat B (both full tracks with five chips: busy at 160 px).
+  - **Practices added:**
+    - **Run the vital-colour extent check on every push and close-up, not only on held shots.** The queue close-up left the far red WAKE-UP chip at x 1053 and an amber bar at x 949; chips that have done their job now step aside for close-ups and return for the wide view, and the camera direction was turned so the background track stays inside the safe width.
+    - **Size cards to the bottom limit with their tilt.** A perspective-tilted docs card centred at y 1340 reached y 1533; measure the tilted bounds, not the flat height.
+    - **Treat ASR homophones as passes, but say so.** "queue" is transcribed as "cue" by both models; the caption and headline show "queue", and the QA table reports it rather than normalising it away.
+    - **Speak the source before the numbers.** "Android's three G example" is said before 5 s / 12 s so the figures are never presented as universal.
+  - Notes: `54-production-30s-english40-01.md`.
 
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/

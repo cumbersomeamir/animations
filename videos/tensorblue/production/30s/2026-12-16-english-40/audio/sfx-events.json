@@ -1,0 +1,251 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 0.29,
+   "type": "tick"
+  },
+  {
+   "t": 2.33,
+   "type": "reject"
+  },
+  {
+   "t": 2.998,
+   "type": "wipe"
+  },
+  {
+   "t": 3.589,
+   "type": "drop"
+  },
+  {
+   "t": 3.621,
+   "type": "pop"
+  },
+  {
+   "t": 4.146,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 7.516,
+   "type": "tick"
+  },
+  {
+   "t": 9.276,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 9.526,
+   "type": "tick"
+  },
+  {
+   "t": 9.863,
+   "type": "blip"
+  },
+  {
+   "t": 10.302,
+   "type": "unpop"
+  },
+  {
+   "t": 10.752,
+   "type": "tick"
+  },
+  {
+   "t": 11.224,
+   "type": "drop"
+  },
+  {
+   "t": 11.224,
+   "type": "tick"
+  },
+  {
+   "t": 11.637,
+   "type": "drop"
+  },
+  {
+   "t": 11.637,
+   "type": "tick"
+  },
+  {
+   "t": 12.442,
+   "type": "reject"
+  },
+  {
+   "t": 14.189,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 14.641,
+   "type": "hop"
+  },
+  {
+   "t": 14.791,
+   "type": "hop"
+  },
+  {
+   "t": 14.941,
+   "type": "hop"
+  },
+  {
+   "t": 15.744,
+   "type": "confirm"
+  },
+  {
+   "t": 16.498,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 16.588,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 16.678,
+   "type": "hop",
+   "hi": true
+  },
+  {
+   "t": 16.743,
+   "type": "pop"
+  },
+  {
+   "t": 17.199,
+   "type": "unpop"
+  },
+  {
+   "t": 17.499,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 18.386,
+   "type": "confirm"
+  },
+  {
+   "t": 19.93,
+   "type": "paper"
+  },
+  {
+   "t": 21.217,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 22.762,
+   "type": "wipe"
+  },
+  {
+   "t": 22.982,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 23.656,
+   "type": "drop"
+  },
+  {
+   "t": 23.816,
+   "type": "drop"
+  },
+  {
+   "t": 23.886,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 23.976,
+   "type": "drop"
+  },
+  {
+   "t": 24.946,
+   "type": "confirm"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.175,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "one1": 0.115,
+  "second1": 0.34,
+  "data1": 0.74,
+  "kept": 1.29,
+  "radio1": 1.64,
+  "on1": 2.04,
+  "eighteen": 2.39,
+  "phones": 3.309,
+  "radio2": 3.671,
+  "doesnt": 4.146,
+  "off": 4.659,
+  "away": 5.059,
+  "androids3": 5.663,
+  "g": 6.501,
+  "five": 7.576,
+  "full": 8.388,
+  "then3": 9.126,
+  "twelve": 9.326,
+  "low": 9.763,
+  "so": 10.427,
+  "three4": 10.652,
+  "tiny": 10.964,
+  "requests": 11.377,
+  "keep": 12.164,
+  "awake": 12.502,
+  "almost": 12.889,
+  "whole": 13.377,
+  "better": 14.269,
+  "queue": 14.681,
+  "and5": 15.319,
+  "send": 15.444,
+  "together": 15.794,
+  "one6": 16.558,
+  "wakeup": 16.783,
+  "twenty": 17.559,
+  "on6": 18.196,
+  "forty": 18.446,
+  "asleep": 18.783,
+  "androids7": 19.517,
+  "job": 20.03,
+  "tries": 20.817,
+  "batch7": 21.267,
+  "defer": 21.905,
+  "building": 23.011,
+  "app": 23.436,
+  "if8": 23.986,
+  "request": 24.174,
+  "wait": 24.686,
+  "batch8": 24.986,
+  "follow": 27,
+  "tb": 27.275,
+  "scenes": [
+   0,
+   3.118,
+   5.543,
+   10.282,
+   14.147,
+   16.416999999999998,
+   19.397,
+   22.881999999999998,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "text": "One second of data kept the radio on for eighteen.",
+   "after": 0.22,
+   "at": 0.1
+  },
+  {
+   "id": "L2",
+   "text": "A phone's radio doesn't switch off right away.",
+   "after": 0.22
+  },
+  {
+   "id": "L3",
+   "text": "Android's three G example: five seconds at full power, then twelve at low.",
+   "after": 0.22
+  },
+  {
+   "id": "L4",
+   "text": "So three tiny requests a minute keep it awake almost the whole minute.",
+   "after": 0.22
+  },
+  {
+   "id": "L5",
+   "text": "Better: queue them, and send them together.",
+   "after": 0.22
+  },
+  {
+   "id": "L6",
+   "text": "One wake-up. Twenty seconds on, forty asleep.",
+   "after": 0.22
+  },
+  {
+   "id": "L7",
+   "text": "Android's job scheduler tries to batch and defer jobs.",
+   "after": 0.22
+  },
+  {
+   "id": "L8",
+   "text": "Building an app? If a request can wait, batch it.",
+   "after": 0.22
+  },
+  {
+   "id": "L9",
+   "text": "Follow Tensorblue for software explained simply.",
+   "at": 27.0
+  }
+ ]
+}

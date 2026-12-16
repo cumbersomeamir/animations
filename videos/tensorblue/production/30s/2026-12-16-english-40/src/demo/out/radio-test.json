@@ -1,0 +1,172 @@
+{
+ "model": {
+  "source": "Android Developers, Optimize network access (typical 3G radio, AT&T timings)",
+  "fullTail": 5,
+  "lowTail": 12,
+  "upFromLow": 1.5,
+  "upFromStandby": 2,
+  "powerUpLatencyInMainFigures": false
+ },
+ "oneTransfer": {
+  "dataSeconds": 1,
+  "awakeSeconds": 18,
+  "full": 6,
+  "low": 12
+ },
+ "requests": {
+  "separate": [
+   {
+    "t": 0,
+    "dur": 1,
+    "label": "analytics"
+   },
+   {
+    "t": 20,
+    "dur": 1,
+    "label": "logs"
+   },
+   {
+    "t": 40,
+    "dur": 1,
+    "label": "headlines"
+   }
+  ],
+  "batched": [
+   {
+    "t": 0,
+    "dur": 3,
+    "label": "analytics+logs+headlines"
+   }
+  ]
+ },
+ "perMinute": {
+  "separate": {
+   "data": 3,
+   "tailFull": 15,
+   "low": 36,
+   "standby": 6,
+   "up": 0,
+   "full": 18,
+   "awake": 54,
+   "wakeups": 3,
+   "timeline": [
+    {
+     "state": "full",
+     "t0": 0,
+     "t1": 1,
+     "label": "data:analytics"
+    },
+    {
+     "state": "full",
+     "t0": 1,
+     "t1": 6
+    },
+    {
+     "state": "low",
+     "t0": 6,
+     "t1": 18
+    },
+    {
+     "state": "standby",
+     "t0": 18,
+     "t1": 20
+    },
+    {
+     "state": "full",
+     "t0": 20,
+     "t1": 21,
+     "label": "data:logs"
+    },
+    {
+     "state": "full",
+     "t0": 21,
+     "t1": 26
+    },
+    {
+     "state": "low",
+     "t0": 26,
+     "t1": 38
+    },
+    {
+     "state": "standby",
+     "t0": 38,
+     "t1": 40
+    },
+    {
+     "state": "full",
+     "t0": 40,
+     "t1": 41,
+     "label": "data:headlines"
+    },
+    {
+     "state": "full",
+     "t0": 41,
+     "t1": 46
+    },
+    {
+     "state": "low",
+     "t0": 46,
+     "t1": 58
+    },
+    {
+     "state": "standby",
+     "t0": 58,
+     "t1": 60
+    }
+   ]
+  },
+  "separateWithPowerUp": {
+   "data": 3,
+   "tailFull": 15,
+   "low": 36,
+   "standby": 0,
+   "up": 6,
+   "full": 18,
+   "awake": 54,
+   "wakeups": 0
+  },
+  "batched": {
+   "data": 3,
+   "tailFull": 5,
+   "low": 12,
+   "standby": 40,
+   "up": 0,
+   "full": 8,
+   "awake": 20,
+   "wakeups": 1,
+   "timeline": [
+    {
+     "state": "full",
+     "t0": 0,
+     "t1": 3,
+     "label": "data:analytics+logs+headlines"
+    },
+    {
+     "state": "full",
+     "t0": 3,
+     "t1": 8
+    },
+    {
+     "state": "low",
+     "t0": 8,
+     "t1": 20
+    },
+    {
+     "state": "standby",
+     "t0": 20,
+     "t1": 60
+    }
+   ]
+  },
+  "batchedWithPowerUp": {
+   "data": 3,
+   "tailFull": 5,
+   "low": 12,
+   "standby": 38,
+   "up": 2,
+   "full": 8,
+   "awake": 20,
+   "wakeups": 1
+  }
+ }
+}

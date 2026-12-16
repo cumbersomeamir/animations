@@ -1,0 +1,287 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "One second of data"
+   ],
+   "t0": 0.04,
+   "tEnd": 1.23,
+   "frame": 19,
+   "box": {
+    "x0": 248,
+    "x1": 750,
+    "y0": 349,
+    "y1": 390,
+    "n": 8274
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "kept the radio on for 18."
+   ],
+   "t0": 1.23,
+   "tEnd": 3.18,
+   "frame": 55,
+   "box": {
+    "x0": 197,
+    "x1": 801,
+    "y0": 344,
+    "y1": 396,
+    "n": 9715
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "A phone's radio doesn't",
+    "switch off right away."
+   ],
+   "t0": 3.18,
+   "tEnd": 5.6,
+   "frame": 113,
+   "box": {
+    "x0": 191,
+    "x1": 809,
+    "y0": 311,
+    "y1": 428,
+    "n": 19220
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Android's 3G example:"
+   ],
+   "t0": 5.6,
+   "tEnd": 7.52,
+   "frame": 186,
+   "box": {
+    "x0": 204,
+    "x1": 792,
+    "y0": 344,
+    "y1": 396,
+    "n": 9890
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "5 seconds at full power,"
+   ],
+   "t0": 7.52,
+   "tEnd": 9.07,
+   "frame": 243,
+   "box": {
+    "x0": 193,
+    "x1": 805,
+    "y0": 344,
+    "y1": 396,
+    "n": 9970
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "then 12 at low."
+   ],
+   "t0": 9.07,
+   "tEnd": 10.34,
+   "frame": 290,
+   "box": {
+    "x0": 315,
+    "x1": 680,
+    "y0": 351,
+    "y1": 389,
+    "n": 5634
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "So three tiny requests",
+    "a minute keep it awake"
+   ],
+   "t0": 10.34,
+   "tEnd": 12.83,
+   "frame": 328,
+   "box": {
+    "x0": 205,
+    "x1": 794,
+    "y0": 312,
+    "y1": 428,
+    "n": 19201
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "almost the whole minute."
+   ],
+   "t0": 12.83,
+   "tEnd": 14.21,
+   "frame": 403,
+   "box": {
+    "x0": 175,
+    "x1": 822,
+    "y0": 349,
+    "y1": 390,
+    "n": 10633
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Better: queue them,"
+   ],
+   "t0": 14.21,
+   "tEnd": 15.26,
+   "frame": 444,
+   "box": {
+    "x0": 246,
+    "x1": 752,
+    "y0": 345,
+    "y1": 394,
+    "n": 8503
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "and send them together."
+   ],
+   "t0": 15.26,
+   "tEnd": 16.48,
+   "frame": 476,
+   "box": {
+    "x0": 184,
+    "x1": 813,
+    "y0": 345,
+    "y1": 395,
+    "n": 10631
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "One wake-up."
+   ],
+   "t0": 16.48,
+   "tEnd": 17.5,
+   "frame": 512,
+   "box": {
+    "x0": 319,
+    "x1": 679,
+    "y0": 345,
+    "y1": 394,
+    "n": 5722
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "20 seconds on, 40 asleep."
+   ],
+   "t0": 17.5,
+   "tEnd": 19.46,
+   "frame": 543,
+   "box": {
+    "x0": 158,
+    "x1": 840,
+    "y0": 345,
+    "y1": 394,
+    "n": 10822
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Android's JobScheduler"
+   ],
+   "t0": 19.46,
+   "tEnd": 20.76,
+   "frame": 602,
+   "box": {
+    "x0": 185,
+    "x1": 814,
+    "y0": 349,
+    "y1": 390,
+    "n": 10733
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "tries to batch and defer jobs."
+   ],
+   "t0": 20.76,
+   "tEnd": 22.94,
+   "frame": 641,
+   "box": {
+    "x0": 126,
+    "x1": 869,
+    "y0": 344,
+    "y1": 396,
+    "n": 12210
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building an app?"
+   ],
+   "t0": 22.94,
+   "tEnd": 23.93,
+   "frame": 706,
+   "box": {
+    "x0": 288,
+    "x1": 712,
+    "y0": 343,
+    "y1": 396,
+    "n": 7673
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "If a request can wait,",
+    "batch it."
+   ],
+   "t0": 23.93,
+   "tEnd": 26.95,
+   "frame": 736,
+   "box": {
+    "x0": 232,
+    "x1": 767,
+    "y0": 312,
+    "y1": 417,
+    "n": 11902
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}
