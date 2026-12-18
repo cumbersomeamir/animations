@@ -1,0 +1,44 @@
+Caption line starts on the voice stem (build/voice.wav). Gap onset = end of the nearest pause (>= 60 ms below -45 dBFS) ending within t-0.5..t+0.8 s.
+Bracket = small.en on the stem from t-0.25 s starts with the first word, and from t+0.25 s it does not (onset within t +/- 0.25 s).
+Same peach half.            caption   0.20s  gap onset   0.19s diff +0.01  bracket pass (from -0.25: "Same peach half." | from +0.25: "in Peach Half.")  OK
+Three times                 caption   1.40s  gap onset   1.40s diff +0.00  bracket pass (from -0.25: "three times the calories." | from +0.25: "times the calories.")  OK
+the calories?               caption   1.77s  gap onset   1.40s diff +0.37  bracket FAIL (from -0.25: "times the calories." | from +0.25: "calories.")  CHECK
+It's the liquid.            caption   2.97s  gap onset   2.98s diff -0.01  bracket pass (from -0.25: "It's the liquid." | from +0.25: "liquid.")  OK
+USDA:                       caption   4.27s  gap onset   4.27s diff -0.00  bracket pass (from -0.25: "USDA 1" | from +0.25: "SDA 1")  OK
+one canned half             caption   4.80s  gap onset    n/a            bracket FAIL (from -0.25: "SDA, one canned ha-" | from +0.25: "One canned hap-")  CHECK
+with its liquid.            caption   6.03s  gap onset   6.71s diff -0.68  bracket FAIL (from -0.25: "and half with its liquid." | from +0.25: "its liquid.")  CHECK
+Packed in water,            caption   7.43s  gap onset   7.45s diff -0.02  bracket pass (from -0.25: "Packed in water about" | from +0.25: "in water about")  OK
+about 24 calories.          caption   8.07s  gap onset   7.72s diff +0.35  bracket FAIL (from -0.25: "water about 24 km." | from +0.25: "about 24")  CHECK
+In heavy syrup,             caption  10.23s  gap onset  10.24s diff -0.01  bracket pass (from -0.25: "in heavy syrup about" | from +0.25: "heavy syrup about")  OK
+about 73.                   caption  10.97s  gap onset    n/a            bracket FAIL (from -0.25: "syrup about 73." | from +0.25: "about 73.")  CHECK
+Drain the syrup,            caption  12.97s  gap onset  12.98s diff -0.01  bracket pass (from -0.25: "drain the syrup and" | from +0.25: "the syrup.")  OK
+and you pour off            caption  14.03s  gap onset  14.04s diff -0.01  bracket pass (from -0.25: "and you pour off about 20." | from +0.25: "pour off about 20.")  OK
+about 20.                   caption  14.60s  gap onset    n/a            bracket FAIL (from -0.25: "off about 20." | from +0.25: "20.")  CHECK
+But the fruit has           caption  15.83s  gap onset  15.82s diff +0.01  bracket pass (from -0.25: "But the fruit has soaked up " | from +0.25: "fruit has soaked up show.")  OK
+soaked up sugar,            caption  16.33s  gap onset    n/a            bracket FAIL (from -0.25: "fruit has soaked up sugar." | from +0.25: "cooked up sugar.")  CHECK
+so it's still               caption  17.60s  gap onset  17.61s diff -0.01  bracket pass (from -0.25: "So it's still about 53." | from +0.25: "still about 53.")  OK
+about 53.                   caption  18.00s  gap onset  17.61s diff +0.39  bracket FAIL (from -0.25: "but still about 53." | from +0.25: "about 53.")  CHECK
+So check the pack           caption  20.13s  gap onset  20.13s diff +0.00  bracket pass (from -0.25: "So check the pack on the la-" | from +0.25: "Check the pack on the la-")  OK
+on the label:               caption  20.70s  gap onset  20.60s diff +0.10  bracket FAIL (from -0.25: "Check the pack on the label." | from +0.25: "on the label.")  OK
+water, juice                caption  21.73s  gap onset  21.73s diff +0.00  bracket pass (from -0.25: "water, juice, or salt." | from +0.25: "juice or")  OK
+or syrup,                   caption  22.47s  gap onset  23.25s diff -0.78  bracket FAIL (from -0.25: "juice or syrup." | from +0.25: "or syrup.")  CHECK
+and log the one             caption  23.60s  gap onset  23.60s diff +0.00  bracket pass (from -0.25: "and log the one that matches" | from +0.25: "the one that matches.")  OK
+that matches.               caption  24.23s  gap onset    n/a            bracket FAIL (from -0.25: "the one that matches." | from +0.25: "matches.")  CHECK
+Track your nutrition        caption  27.30s  gap onset  27.33s diff -0.03  bracket pass (from -0.25: "Track your nutrition with Ca" | from +0.25: "Take your nutrition with Cal")  OK
+with CalMeter.              caption  27.90s  gap onset    n/a            bracket FAIL (from -0.25: "nutrition with Cal Meter." | from +0.25: "with Calmeter.")  CHECK
+15 of 26 caption lines confirmed within +/- 0.25 s (gap onset or bracket)
+
+Fine scans for the lines with no pause before them (small.en on 1.0 s stem cuts every 0.04 s; onset = where the previous word stops appearing first):
+  the calories?          previous word first up to cuts from 1.77 s, "the calories" from 1.81 s -> onset ~1.79 s; caption 1.77 s  diff -0.02  OK
+  one canned half        previous word first up to cuts from 4.72 s, "one can" from 4.80 s -> onset ~4.76 s; caption 4.80 s  diff +0.04  OK
+  with its liquid.       previous word first up to cuts from 6.03 s, "with its liquid" from 6.07 s -> onset ~6.05 s; caption 6.03 s  diff -0.02  OK
+  about 24 calories.     previous word first up to cuts from 8.03 s, "about 24" from 8.07 s -> onset ~8.05 s; caption 8.07 s  diff +0.02  OK
+  about 73.              previous word first up to cuts from 10.97 s, "about 73" from 11.01 s -> onset ~10.99 s; caption 10.97 s  diff -0.02  OK
+  about 20.              previous word first up to cuts from 14.56 s, "about 20" from 14.60 s -> onset ~14.58 s; caption 14.60 s  diff +0.02  OK
+  soaked up sugar,       previous word first up to cuts from 16.29 s, "soaked up sugar" from 16.33 s -> onset ~16.31 s; caption 16.33 s  diff +0.02  OK
+  about 53.              previous word first up to cuts from 18.00 s, "about 53" from 18.04 s -> onset ~18.02 s; caption 18.00 s  diff -0.02  OK
+  or syrup,              previous word first up to cuts from 22.47 s, "or syrup" from 22.51 s -> onset ~22.49 s; caption 22.47 s  diff -0.02  OK
+  that matches.          previous word first up to cuts from 24.19 s, "that matches" from 24.23 s -> onset ~24.21 s; caption 24.23 s  diff +0.02  OK
+  with CalMeter.         previous word first up to cuts from 27.86 s, "with cal meter" from 27.90 s -> onset ~27.88 s; caption 27.90 s  diff +0.02  OK
+11 of 11 fine-scanned lines within +/- 0.25 s
+Result: 26 of 26 caption lines within +/- 0.25 s on the voice stem (15 by gap onset or the bracket test, 11 by the fine scans above).

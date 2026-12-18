@@ -1,0 +1,22 @@
+Voice takes, small.en (text) then base.en (word timestamps, seconds within each take):
+T0.wav Same peach half, three times the calories.
+T1.wav It's the liquid.
+T2.wav USDA one canned half with its liquid packed in water about 24 calories in heavy syrup about 73
+T3.wav Drain the syrup, and you pour off about 20.
+T4.wav But the fruit has soaked up sugar, so it's still about 53.
+T5.wav So check the pack on the label, water, juice, or syrup, and log the one that matches.
+T9.wav Track your nutrition with Calmetre.
+T0.wav Same peach half, three times the calories.
+    [('Same', 0.0, 0.24), ('peach', 0.24, 0.46), ('half,', 0.46, 0.82), ('three', 1.1, 1.32), ('times', 1.32, 1.64), ('the', 1.64, 1.8), ('calories.', 1.8, 2.04)]
+T1.wav It's the liquid.
+    [("It's", 0.0, 0.16), ('the', 0.16, 0.26), ('liquid.', 0.26, 0.44)]
+T2.wav USDA one canned half with its liquid, packed in water about 24 calories, and heavy syrup about 73.
+    [('USDA', 0.0, 0.28), ('one', 0.28, 1.12), ('canned', 1.12, 1.42), ('half', 1.42, 1.82), ('with', 1.82, 2.02), ('its', 2.02, 2.18), ('liquid,', 2.18, 2.52), ('packed', 3.08, 3.34), ('in', 3.34, 3.56), ('water', 3.56, 3.88), ('about', 3.88, 4.24), ('24', 4.24, 4.64), ('calories,', 4.64, 5.2), ('and', 5.86, 6.04), ('heavy', 6.04, 6.32), ('syrup', 6.32, 6.58), ('about', 6.58, 6.98), ('73.', 6.98, 7.48)]
+T3.wav Drain the sear up, and you pour off about 20.
+    [('Drain', 0.0, 0.18), ('the', 0.18, 0.36), ('sear', 0.36, 0.5), ('up,', 0.5, 0.74), ('and', 0.94, 1.14), ('you', 1.14, 1.24), ('pour', 1.24, 1.4), ('off', 1.4, 1.7), ('about', 1.7, 1.84), ('20.', 1.84, 2.14)]
+T4.wav But the fruit has soaked up sugar, so it's still about 53.
+    [('But', 0.0, 0.08), ('the', 0.08, 0.14), ('fruit', 0.14, 0.32), ('has', 0.32, 0.56), ('soaked', 0.56, 0.76), ('up', 0.76, 0.98), ('sugar,', 0.98, 1.32), ('so', 1.72, 1.9), ("it's", 1.9, 2.06), ('still', 2.06, 2.24), ('about', 2.24, 2.42), ('53.', 2.42, 2.78)]
+T5.wav So check the pack on the label, water, juice or syrup, and log the one that matches.
+    [('So', 0.0, 0.14), ('check', 0.14, 0.32), ('the', 0.32, 0.52), ('pack', 0.52, 0.68), ('on', 0.68, 0.92), ('the', 0.92, 1.04), ('label,', 1.04, 1.32), ('water,', 1.56, 1.82), ('juice', 2.16, 2.36), ('or', 2.36, 2.68), ('syrup,', 2.68, 2.9), ('and', 3.48, 3.56), ('log', 3.56, 3.76), ('the', 3.76, 3.98), ('one', 3.98, 4.16), ('that', 4.16, 4.3), ('matches.', 4.3, 4.62)]
+T9.wav Track your nutrition with calmeter.
+    [('Track', 0.0, 0.18), ('your', 0.18, 0.36), ('nutrition', 0.36, 0.62), ('with', 0.62, 0.92), ('calmeter.', 0.92, 1.36)]

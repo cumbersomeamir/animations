@@ -1,0 +1,387 @@
+{
+ "_doc": "CalMeter english-41 (batch 41, 2026-12-18): one canned peach half with its liquid (USDA '1 half, with liquid' = 98 g) is about 24 kcal packed in water and about 73 kcal in heavy syrup (SR Legacy NDB 09237 / 09241); draining pours off about 20 kcal, but the drained half (73 g, NDB 09370) is still about 53 kcal. Frames at 30 fps. Caption line frames come from measured onsets on the takes (RMS pauses + small.en cut scans) plus the voice starts; verified on the voice stem with qa_cuts.py.",
+ "fps": 30,
+ "frames": 900,
+ "voice": [
+  {
+   "id": "T0",
+   "at": 0.15
+  },
+  {
+   "id": "T1",
+   "at": 2.95
+  },
+  {
+   "id": "T2",
+   "at": 4.25
+  },
+  {
+   "id": "T3",
+   "at": 12.95
+  },
+  {
+   "id": "T4",
+   "at": 15.8
+  },
+  {
+   "id": "T5",
+   "at": 20.1
+  },
+  {
+   "id": "T9",
+   "at": 27.3
+  }
+ ],
+ "events": {
+  "same": 6,
+  "three": 42,
+  "hw0": 62,
+  "it": 89,
+  "liquid": 96,
+  "whipAB": 113,
+  "usda": 128,
+  "one": 144,
+  "land1": 160,
+  "land2": 170,
+  "with": 181,
+  "water": 223,
+  "k24": 252,
+  "heavy": 307,
+  "k73": 332,
+  "x3": 350,
+  "whipBC": 371,
+  "drain": 389,
+  "pour": 394,
+  "and": 421,
+  "k20": 441,
+  "land3": 478,
+  "soaked": 490,
+  "so": 528,
+  "k53": 546,
+  "whipCD": 578,
+  "check": 604,
+  "label": 621,
+  "rW": 652,
+  "rJ": 658,
+  "rL": 676,
+  "rH": 686,
+  "log": 708,
+  "match": 733,
+  "cta": 792,
+  "ctaWord": 846,
+  "hi5": 852,
+  "sDrip0": 12,
+  "sW1": 108,
+  "sThud1": 160,
+  "sThud2": 170,
+  "sW2": 369,
+  "sPour": 394,
+  "sDrip1": 424,
+  "sThud3": 478,
+  "sSprinkle": 493,
+  "sW3": 574,
+  "sThud4": 610,
+  "sTick1": 652,
+  "sTick2": 658,
+  "sTick3": 676,
+  "sTick4": 686,
+  "sChime": 733,
+  "sCta": 790,
+  "sBoing5": 862
+ },
+ "_sfx_note": "foley sits at least a few dB under speech; no foley on the spoken numbers (three, one, 24, 73, 20, 53, measured windows on the takes); whooshes end before the next line starts",
+ "captions": [
+  {
+   "in": 2,
+   "out": 40,
+   "lines": [
+    [
+     "Same peach half.",
+     6
+    ]
+   ]
+  },
+  {
+   "in": 41,
+   "out": 84,
+   "lines": [
+    [
+     "Three times",
+     42
+    ],
+    [
+     "the calories?",
+     53
+    ]
+   ]
+  },
+  {
+   "in": 87,
+   "out": 116,
+   "lines": [
+    [
+     "It's the liquid.",
+     89
+    ]
+   ]
+  },
+  {
+   "in": 126,
+   "out": 179,
+   "lines": [
+    [
+     "USDA:",
+     128
+    ],
+    [
+     "one canned half",
+     144
+    ]
+   ]
+  },
+  {
+   "in": 180,
+   "out": 220,
+   "lines": [
+    [
+     "with its liquid.",
+     181
+    ]
+   ]
+  },
+  {
+   "in": 221,
+   "out": 300,
+   "lines": [
+    [
+     "Packed in water,",
+     223
+    ],
+    [
+     "about 24 calories.",
+     242
+    ]
+   ]
+  },
+  {
+   "in": 305,
+   "out": 372,
+   "lines": [
+    [
+     "In heavy syrup,",
+     307
+    ],
+    [
+     "about 73.",
+     329
+    ]
+   ]
+  },
+  {
+   "in": 387,
+   "out": 436,
+   "lines": [
+    [
+     "Drain the syrup,",
+     389
+    ],
+    [
+     "and you pour off",
+     421
+    ]
+   ]
+  },
+  {
+   "in": 437,
+   "out": 468,
+   "lines": [
+    [
+     "about 20.",
+     438
+    ]
+   ]
+  },
+  {
+   "in": 473,
+   "out": 526,
+   "lines": [
+    [
+     "But the fruit has",
+     475
+    ],
+    [
+     "soaked up sugar,",
+     490
+    ]
+   ]
+  },
+  {
+   "in": 527,
+   "out": 578,
+   "lines": [
+    [
+     "so it's still",
+     528
+    ],
+    [
+     "about 53.",
+     540
+    ]
+   ]
+  },
+  {
+   "in": 602,
+   "out": 650,
+   "lines": [
+    [
+     "So check the pack",
+     604
+    ],
+    [
+     "on the label:",
+     621
+    ]
+   ]
+  },
+  {
+   "in": 651,
+   "out": 706,
+   "lines": [
+    [
+     "water, juice",
+     652
+    ],
+    [
+     "or syrup,",
+     674
+    ]
+   ]
+  },
+  {
+   "in": 707,
+   "out": 772,
+   "lines": [
+    [
+     "and log the one",
+     708
+    ],
+    [
+     "that matches.",
+     727
+    ]
+   ]
+  },
+  {
+   "in": 817,
+   "out": 906,
+   "lines": [
+    [
+     "Track your nutrition",
+     819
+    ],
+    [
+     "with CalMeter.",
+     837
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "ev": "sDrip0",
+   "type": "juice",
+   "gain": -38
+  },
+  {
+   "ev": "sW1",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.3
+  },
+  {
+   "ev": "sThud1",
+   "type": "thud",
+   "gain": -37
+  },
+  {
+   "ev": "sThud2",
+   "type": "thud",
+   "gain": -37
+  },
+  {
+   "ev": "sW2",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.3
+  },
+  {
+   "ev": "sPour",
+   "type": "pour",
+   "gain": -36,
+   "dur": 0.8
+  },
+  {
+   "ev": "sDrip1",
+   "type": "juice",
+   "gain": -39
+  },
+  {
+   "ev": "sThud3",
+   "type": "thud",
+   "gain": -38
+  },
+  {
+   "ev": "sSprinkle",
+   "type": "sprinkle",
+   "gain": -38,
+   "dur": 0.6
+  },
+  {
+   "ev": "sW3",
+   "type": "whoosh",
+   "gain": -30,
+   "dur": 0.28
+  },
+  {
+   "ev": "sThud4",
+   "type": "thud",
+   "gain": -39
+  },
+  {
+   "ev": "sTick1",
+   "type": "tick",
+   "gain": -39
+  },
+  {
+   "ev": "sTick2",
+   "type": "tick",
+   "gain": -39
+  },
+  {
+   "ev": "sTick3",
+   "type": "tick",
+   "gain": -39
+  },
+  {
+   "ev": "sTick4",
+   "type": "tick",
+   "gain": -39
+  },
+  {
+   "ev": "sChime",
+   "type": "chime",
+   "gain": -38
+  },
+  {
+   "ev": "sCta",
+   "type": "swish",
+   "gain": -32,
+   "dur": 0.7
+  },
+  {
+   "ev": "sBoing5",
+   "type": "boing",
+   "gain": -36
+  }
+ ]
+}

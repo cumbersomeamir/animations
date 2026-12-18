@@ -686,3 +686,57 @@ PAUSED (2026-11-02). Status: 30 s campaign source in progress (rig, props, phone
   - No human watch/listen.
 - Output: `production/30s/2026-12-16-english-40/nutriai-30s-english40-01.mp4` (sha256 c8b9eaf9…, 16451749 bytes) and `nutriai-30s-english40-thumbnail.png` (sha256 c1147f6d…).
 - Unresolved: none blocking. Next step: none requested. Re-check earlier episodes' mid-sentence caption lines with `qa_cuts.py` only if asked; they were timed with the same base.en method.
+
+## 48. Batch 41 (2026-12-18), english-41 canned peach halves, water pack vs heavy syrup: one half with its liquid is about 24 vs about 73 kcal; draining pours off about 20 kcal, but the drained half is still about 53, "SAME PEACH / 3× kcal?" (CalMeter; English)
+- Pre-check: CLAUDE.md and this file reread; batch 40 complete and pushed (`62dd6ecc`); no batch-41 folder.
+- Decision (topic): the requested cooked rice by dry-equivalent portion repeats english-13 exactly (`27`: 50 g dry → ≈ 140 g cooked, "dry with dry, cooked with cooked").
+  - This request type was already replaced in batches 27, 36, 38 and 39, and the "water changes the weight" angle is used up (english-08, 13, 39, 36, 38, 35, 40, 07).
+  - Rejected alternatives: juice from concentrate, bread → toast, baked sweet potato, frying (reasons in `56` and `SOURCES.md`).
+  - Replaced by canned peach halves, water pack vs heavy syrup (same genre: a liquid, not the food, changes the logged number). `git grep -i "peach\|syrup"` finds no such episode.
+  - Overlaps disclosed: english-38 (canned beans, draining, strainer), english-13, english-08.
+  - Details: `context/56-production-30s-english41-peach-syrup.md`.
+- Facts:
+  - USDA SR Legacy, every pack "1 half, with liquid" = 98 g: water pack 24 kcal/100 g (NDB 09237), juice 44 (09238), light syrup 54 (09240), heavy syrup 74 (09241); drained heavy-syrup fruit 72 kcal/100 g, "1 half" = 73 g (09370); fresh yellow peach sugars 8.39 g/100 g (09236). SR28 rows and FDC JSON saved; values match.
+  - Per half with liquid: 23.52 / 43.12 / 52.92 / 72.52 kcal; heavy / water 3.08. Drained half 52.56 kcal; poured off 25 g = 19.96 kcal.
+  - 21 CFR 145.170(a)(3)(ii) Brix ranges and 145.3(m) saved verbatim (eCFR); the sugar-movement inference is labelled as our reading.
+  - Not claimed: health effects, sugar lost from water-pack fruit, rinsing, every can or brand.
+- Creative decisions:
+  - Thumbnail: two frame-zero candidates compared at 160 px and in a 3×3 feed of english-33..40. A won (a syrup-coated peach half lifting out of an open can, "SAME PEACH / 3× kcal?"); B ("WATER / OR SYRUP?", two bowls) measured similarly but splits focus. Frame 0 equals the thumbnail below the headline (rows 900–1920 diff 0.000).
+  - New lime stage (periwinkle read as blue in the feed; lime vs orchid tested, lime chosen).
+  - Five scenes: hook (THE LIQUID), USDA bowls on 98 g scales (≈ 24 vs ≈ 73, ×3), drain (POURED OFF ≈ 20, 73 g, SOAKED UP SUGAR, STILL ≈ 53), payoff (CHECK THE PACK, four-row ladder, LOG THE MATCH ✓), CTA high-five. Whip, zoom-dive into the syrup bowl, vertical whip, square wipe.
+  - Audio: english-40 bed transposed down a minor third, foley seed 41, foley synth unchanged.
+- Commands, from `production/30s/2026-12-18-english-41/source/`:
+  - `python audio/voice_kokoro.py <onnx> <voices.bin> script.json audio/voice-takes` (T9 = cached CTA take, byte-identical to english-40's)
+  - `python3 assemble.py`
+  - `python audio/mix.py`
+  - `node render.mjs` (≈ 30–36 s)
+  - `./master.sh`
+  - `PY=<venv python>; ASR=<asr_takes.py>; export PY ASR; ./qa_run.sh`
+  - `python3 qa_sync.py > ../qa/sync.txt` (base.en reference only)
+  - `python qa_cuts.py > ../qa/sync-cuts.txt`, then `python qa_finescan.py` (new; appended to sync-cuts.txt)
+  - `python qa_audio.py > ../qa/audio-balance.txt`; `python qa_numbers.py > ../qa/spoken-numbers-balance.txt` (new)
+  - `node render.mjs --thumb [--candB]`, then `python3 qa_bounds.py textlog-thumb.json`
+  - `python qa_thumbs.py` (feed check and decision appended to measures.txt)
+- Fixes:
+  - "Three times the calories?" overflowed the caption box → split at the measured "the" (1.77 s).
+  - Syrup threads read as legs → four thin, lightly outlined threads, shorter drips.
+  - Props small and bottom-heavy → USDA ×1.4, drain ×1.2 about the counter, bigger ladder and can.
+  - Periwinkle stage → lime everywhere, CTA included.
+  - Peach hop crossed "≈ 20 kcal" → lift 160 → 40 px, labels fade out first (frames 462–468).
+  - Bounds: 820 runs out on the first render → repositioned chips/kinetics, narrower caps, ladder values right-aligned at x 895, falling can text hidden until landing → 0 out.
+  - Strict freeze 0.63 s at 18.47 s → idle breathing and arm motion → 0.
+  - Drain whoosh (12.20 s) on the tail of "seventy-three" → 12.30 s → no foley on any number.
+  - Fine-scan and number-window scripts fixed (empty cuts, first new cut; RMS onset after a pause).
+  - SOURCES.md wording on 145.3(m) corrected to what the regulation says, with the inference labelled.
+- Verification (final MP4):
+  - Streams and decode: 900 frames / 30.000 s / H.264 High yuv420p 1080×1920 / AAC LC 48 kHz stereo; full decode clean.
+  - Loudness: −15.0 LUFS, −1.5 dBFS true peak, LRA 3.0.
+  - Black/freeze: 0 black; 0 freeze (default and strict).
+  - Bounds: captions 0 of 1 157 runs outside x 100–900 / y 280–460; labels 0 of 4 077 and CTA 0 of 91 outside x 100–940 / y 480–1450; both thumbnail candidates 0 out.
+  - Sync: 26/26 caption lines within ±0.25 s on the voice stem (15 by gap onset or the bracket test; 11 by fine scans, −0.02 to +0.04 s). base.en full-mix table 24/26 (its two outliers start words over silence; stem onsets match).
+  - ASR: small.en verbatim on the full file apart from punctuation, digits and "Cal Meter"; base.en the same with "calmetre"; the 2.7 s hook verbatim; the 29.2 s cut hears the CTA's "Track" as "Check"; takes verbatim on small.en (base.en: "and heavy syrup", "sear up").
+  - Audio balance: voice-to-background median 23.1 dB; 0 tight windows; spoken numbers 18.5–26.3 dB; no foley on numbers; no clipping.
+  - Visual: every 6th frame reviewed (5 sheets) on the final render; label hand-offs (`qa/label-handoffs.png`), contact sheet and transition strip from the final MP4.
+  - No human watch/listen.
+- Output: `production/30s/2026-12-18-english-41/nutriai-30s-english41-01.mp4` (sha256 45db795a…, 15710206 bytes) and `nutriai-30s-english41-thumbnail.png` (sha256 23fc1864…).
+- Unresolved: none blocking. Accepted limits: bowls pass behind the caption box at ~frame 162; a short sparse stretch at frames 588–600 before the payoff can drops; spoken-number ratios lower than english-40's. Next step: none requested.

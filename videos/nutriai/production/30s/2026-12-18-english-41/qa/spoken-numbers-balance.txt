@@ -1,0 +1,8 @@
+Spoken numbers: voice vs background (mix - voice) on the pre-master stems. Start from small.en cuts of the voice stem every 0.02 s (where the previous word stops
+appearing first), end = last frame above -40 dBFS before the next >= 60 ms pause; not from full-mix word timestamps.
+"three times (the calories)"    1.40- 2.59s  voice  -18.3 dBFS  background  -41.4 dBFS (peak  -32.5)  ratio  23.1 dB  foley: none
+"one (canned half)"             4.76- 5.06s  voice  -15.3 dBFS  background  -41.6 dBFS (peak  -32.1)  ratio  26.3 dB  foley: none
+"twenty-four"                   8.52- 9.85s  voice  -20.2 dBFS  background  -43.1 dBFS (peak  -31.1)  ratio  22.9 dB  foley: none
+"seventy-three"                11.26-12.24s  voice  -22.6 dBFS  background  -41.1 dBFS (peak  -31.0)  ratio  18.5 dB  foley: none
+"twenty"                       14.83-15.35s  voice  -24.2 dBFS  background  -44.7 dBFS (peak  -31.6)  ratio  20.6 dB  foley: none
+"fifty-three"                  18.31-19.04s  voice  -24.0 dBFS  background  -43.0 dBFS (peak  -32.4)  ratio  19.0 dB  foley: none

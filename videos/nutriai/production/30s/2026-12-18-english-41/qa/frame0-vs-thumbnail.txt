@@ -1,0 +1,3 @@
+pre-encode frame0 vs thumbnail rows 900-1920 mean abs diff 0.000 ; whole frame 9.083 (headline size only; differing rows 508-854)
+MP4 frame0 vs pre-encode frame0 mean abs diff 1.595
+thumbnail file: RGB (1080, 1920)

@@ -1,0 +1,32 @@
+CalMeter english-41 (batch 41): canned yellow peach halves by packing medium. All inputs: USDA SR28 / FDC SR Legacy (see sr28-peach-rows.txt, fdc-peach-key-values.json). Computed 2026-12-18.
+
+1. Per 100 g (USDA values) and Atwater check with each row's own factors (protein 3.36, fat 8.37, carbohydrate 3.60-3.75 kcal/g):
+   fresh yellow peach, raw (FDC 169928)                    energy    39 kcal (Atwater  39.5)  water  88.87 g  sugars  8.39 g  carbohydrate  9.54 g
+   canned, water pack, solids and liquids (FDC 169929)     energy    24 kcal (Atwater  24.0)  water  93.13 g  sugars  4.81 g  carbohydrate  6.11 g
+   canned, juice pack, solids and liquids (FDC 169930)     energy    44 kcal (Atwater  45.2)  water  87.49 g  sugars 10.27 g  carbohydrate 11.57 g
+   canned, light syrup pack, solids and liquids (FDC 169111) energy    54 kcal (Atwater  55.7)  water  84.72 g  sugars 13.25 g  carbohydrate 14.55 g
+   canned, heavy syrup pack, solids and liquids (FDC 169112) energy    74 kcal (Atwater  77.1)  water  79.28 g  sugars 18.64 g  carbohydrate 19.94 g
+   canned, heavy syrup, drained (FDC 168181)               energy    72 kcal (Atwater  72.4)  water  80.62 g  sugars 14.66 g  carbohydrate 18.43 g
+
+2. One canned half WITH its liquid: USDA lists "1 half, with liquid = 98 g" for every pack (water, juice, light syrup, heavy syrup).
+   canned, water pack, solids and liquids (FDC 169929)     98 g x 0.24 = 23.52 kcal; sugars  4.71 g
+   canned, juice pack, solids and liquids (FDC 169930)     98 g x 0.44 = 43.12 kcal; sugars 10.06 g
+   canned, light syrup pack, solids and liquids (FDC 169111) 98 g x 0.54 = 52.92 kcal; sugars 12.98 g
+   canned, heavy syrup pack, solids and liquids (FDC 169112) 98 g x 0.74 = 72.52 kcal; sugars 18.27 g
+   Heavy syrup / water pack = 72.52 / 23.52 = 3.08  -> "about three times"; spoken "about twenty-four" (23.5) and "about seventy-three" (72.5).
+
+3. Draining a heavy-syrup half. USDA "Peaches, canned, heavy syrup, drained": "1 half = 73 g".
+   Drained half: 73 g x 0.72 = 52.56 kcal ("about fifty-three"); sugars 10.70 g.
+   Liquid poured off per half: 98 - 73 = 25 g; energy 72.52 - 52.56 = 19.96 kcal ("about twenty"); i.e. 28 % of the half-with-syrup.
+   Implied energy density of the poured-off syrup: 19.96 kcal / 25 g = 80 kcal per 100 g (heavy syrup is 18-22 deg Brix by 21 CFR 145.170; 20 % sugar x ~4 kcal/g ~ 80 kcal/100 g: consistent).
+   Drained heavy-syrup half vs water-pack half with its liquid: 52.56 / 23.52 = 2.23 ("more than twice").
+
+4. "The fruit soaked up sugar" (per 100 g of fruit):
+   fresh yellow peach: sugars 8.39 g, energy 39 kcal; drained heavy-syrup fruit: sugars 14.66 g, energy 72 kcal
+   sugars +75 %, energy +85 %. Heavy syrup with fruit (solids and liquids): 74 kcal, sugars 18.64 g, so the drained fruit is close to its syrup (72 vs 74 kcal / 100 g).
+   Water pack (solids and liquids) lists 24 kcal and 4.81 g sugars / 100 g, below fresh fruit (39 kcal, 8.39 g): the added water carries no sugar. Not claimed: how much sugar leaves the fruit into the water (USDA has no drained water-pack row).
+
+5. Payoff ladder (per half with liquid, 98 g): water ~24, juice ~43, light syrup ~53, heavy syrup ~73 kcal (sections above).
+
+Assumptions: USDA averages of commercial canned yellow peach halves (commercial canning varieties, 21 CFR 145.170); each pack row is a separate sample set, so the halves are "the same" by fruit and portion, not literally the same peach. Liquid share per half (25 g) is from two USDA measures (98 g with liquid, 73 g drained). Energy values are calculated by USDA (n = 0); water has n = 5 to 529. Brands and can sizes vary; "juice pack" may be fruit juice(s).
+Not claimed: health effects; that syrup is "bad"; vitamin or fibre differences; glycaemic effects; how much sugar diffuses out in water pack; rinsing; any brand.
