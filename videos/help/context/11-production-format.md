@@ -539,3 +539,15 @@ icon should be taken from play store or app store"
 - A thin prop (scissors) vanishes at 160 px; draw it wide with a strong colour accent (red handle loops) and recheck the right edge under the hook zoom.
 - Vosk misheard "saris" as "cyrus" ("sheets" recognised). Names outside the model's vocabulary ("Goonj" → "goons") stay as they are; correct them
   in the captions from the script.
+
+## Update 2026-12-18 (batch 41) — english-41 lessons
+- Topic gate: donated furniture matched to households (Furniture Bank, Toronto: partner agencies assess needs, families measure living space,
+  doorways and elevators, pick what fits in a showroom, items inspected twice; donor rule: standard sizes, clean, undamaged) now covered by
+  english-41. Replace future "furniture bank / donated sofa or bed / furniture poverty" proposals or change the donor question substantially.
+- A front-view object in front of a doorway hides the size relation; two dimension arrows (long red over the object, short yellow across the
+  opening) make "will it fit?" readable at 160 px.
+- A doorway drawn as a dark opening reads as a frame or a cupboard; give it a lit room beyond and an open door leaf with a knob.
+- Every scene needs its anchor at the slide-in: a grid that only starts on a later word leaves an empty stage at the cut. Start the first
+  icons with the slide-in and check the transition sheet before calling the render final.
+- Vosk heard "rips" as "reps" and dropped "choose"; use the source's own words ("clean and undamaged") when a key word fails the ASR test.
+  Big numbers: speak them via a `tts` spelling and caption the digits; the caption tool falls back to character timing for that sentence.
