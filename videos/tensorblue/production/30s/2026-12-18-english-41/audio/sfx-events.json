@@ -1,0 +1,200 @@
+{
+ "sfx": [
+  {
+   "t": 0,
+   "type": "blip",
+   "hi": true
+  },
+  {
+   "t": 2.334,
+   "type": "reject"
+  },
+  {
+   "t": 3.359,
+   "type": "wipe"
+  },
+  {
+   "t": 3.829,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 4.853,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 5.35,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 5.49,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 7.437,
+   "type": "pop"
+  },
+  {
+   "t": 8.267,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 9.802,
+   "type": "drop"
+  },
+  {
+   "t": 9.862,
+   "type": "reject"
+  },
+  {
+   "t": 10.942,
+   "type": "paper"
+  },
+  {
+   "t": 13.109,
+   "type": "rewind"
+  },
+  {
+   "t": 13.975,
+   "type": "pop"
+  },
+  {
+   "t": 14.273,
+   "type": "tick"
+  },
+  {
+   "t": 14.703,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 15.71,
+   "type": "reject"
+  },
+  {
+   "t": 16.21,
+   "type": "fall",
+   "soft": true
+  },
+  {
+   "t": 16.563,
+   "type": "confirm"
+  },
+  {
+   "t": 17.403,
+   "type": "rewind"
+  },
+  {
+   "t": 17.892,
+   "type": "type",
+   "soft": true
+  },
+  {
+   "t": 18.122,
+   "type": "stamp"
+  },
+  {
+   "t": 18.392,
+   "type": "unpop"
+  },
+  {
+   "t": 19.434,
+   "type": "pop"
+  },
+  {
+   "t": 19.654,
+   "type": "paper"
+  },
+  {
+   "t": 21.49,
+   "type": "wipe"
+  },
+  {
+   "t": 21.76,
+   "type": "slide",
+   "soft": true
+  },
+  {
+   "t": 22.718,
+   "type": "paper"
+  },
+  {
+   "t": 24.671,
+   "type": "confirm"
+  },
+  {
+   "t": 26.65,
+   "type": "clack",
+   "soft": true
+  },
+  {
+   "t": 26.95,
+   "type": "tap"
+  },
+  {
+   "t": 27.178,
+   "type": "type",
+   "soft": true
+  }
+ ],
+ "cues": {
+  "searched": 0.219,
+  "js1": 0.681,
+  "so1": 1.719,
+  "java1": 2.394,
+  "results1": 2.731,
+  "two": 3.6,
+  "requests2": 3.775,
+  "out2": 4.338,
+  "java2": 4.913,
+  "then2": 5.35,
+  "js2": 5.55,
+  "newer": 6.618,
+  "back3": 7.242,
+  "first": 7.517,
+  "older": 8.367,
+  "slow": 8.905,
+  "landed": 9.742,
+  "top": 10.33,
+  "responses": 11.042,
+  "order": 12.492,
+  "fix5": 13.149,
+  "number": 14.035,
+  "each": 14.323,
+  "and5": 15.198,
+  "ignore": 15.323,
+  "answers": 15.71,
+  "latest": 16.623,
+  "fix6": 17.443,
+  "cancel": 18.142,
+  "old6": 18.667,
+  "request6": 18.879,
+  "abort": 19.754,
+  "stops": 20.542,
+  "fetch": 21.029,
+  "building": 21.73,
+  "search7": 22.113,
+  "only": 22.838,
+  "newest": 23.288,
+  "update": 24.326,
+  "screen": 24.751,
+  "follow": 27,
+  "tb": 27.278,
+  "scenes": [
+   0,
+   3.479,
+   6.421,
+   9.508000000000001,
+   13.029,
+   17.323,
+   21.61,
+   26.6,
+   30.01
+  ],
+  "ctaAt": 26.6
+ }
+}

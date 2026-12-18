@@ -1,0 +1,494 @@
+{
+ "model": "small.en",
+ "transcript": "You searched for JavaScript, so why are these Java results? Two requests went out, Java then JavaScript. The newer one came back first. The older one was slow and landed on top. Responses can arrive out of order. Fix one, number each request, and ignore answers that aren't the latest. Fix two, cancel the old request. Abort controller stops the fetch. Building search, only the newest request may update the screen. Follow TensorBlue for software explained simply.",
+ "reference": "You searched for JavaScript. So why are these Java results? Two requests went out: java, then JavaScript. The newer one came back first. The older one was slow, and landed on top. Responses can arrive out of order. Fix one: number each request, and ignore answers that aren't the latest. Fix two: cancel the old request. Abort controller stops the fetch. Building search? Only the newest request may update the screen. Follow Tensorblue for software explained simply.",
+ "wer": 0.0,
+ "matched_words": 77,
+ "scripted_words": 77,
+ "mean_abs_start_drift_s": 0.07,
+ "max_abs_start_drift_s": 0.62,
+ "low_confidence_words": [
+  {
+   "w": "then",
+   "t0": 5.24,
+   "t1": 5.54,
+   "p": 0.57
+  },
+  {
+   "w": "and",
+   "t0": 9.24,
+   "t1": 9.76,
+   "p": 0.515
+  },
+  {
+   "w": "Follow",
+   "t0": 26.38,
+   "t1": 27.22,
+   "p": 0.54
+  }
+ ],
+ "words": [
+  {
+   "w": "You",
+   "t0": 0.0,
+   "t1": 0.24,
+   "p": 0.866
+  },
+  {
+   "w": "searched",
+   "t0": 0.24,
+   "t1": 0.48,
+   "p": 0.953
+  },
+  {
+   "w": "for",
+   "t0": 0.48,
+   "t1": 0.74,
+   "p": 0.999
+  },
+  {
+   "w": "JavaScript,",
+   "t0": 0.74,
+   "t1": 1.24,
+   "p": 0.849
+  },
+  {
+   "w": "so",
+   "t0": 1.7,
+   "t1": 1.9,
+   "p": 0.986
+  },
+  {
+   "w": "why",
+   "t0": 1.9,
+   "t1": 2.1,
+   "p": 0.992
+  },
+  {
+   "w": "are",
+   "t0": 2.1,
+   "t1": 2.24,
+   "p": 0.998
+  },
+  {
+   "w": "these",
+   "t0": 2.24,
+   "t1": 2.4,
+   "p": 0.995
+  },
+  {
+   "w": "Java",
+   "t0": 2.4,
+   "t1": 2.72,
+   "p": 0.882
+  },
+  {
+   "w": "results?",
+   "t0": 2.72,
+   "t1": 3.12,
+   "p": 0.988
+  },
+  {
+   "w": "Two",
+   "t0": 3.62,
+   "t1": 3.78,
+   "p": 0.972
+  },
+  {
+   "w": "requests",
+   "t0": 3.78,
+   "t1": 4.12,
+   "p": 0.997
+  },
+  {
+   "w": "went",
+   "t0": 4.12,
+   "t1": 4.34,
+   "p": 0.997
+  },
+  {
+   "w": "out,",
+   "t0": 4.34,
+   "t1": 4.6,
+   "p": 0.999
+  },
+  {
+   "w": "Java",
+   "t0": 4.94,
+   "t1": 5.24,
+   "p": 0.983
+  },
+  {
+   "w": "then",
+   "t0": 5.24,
+   "t1": 5.54,
+   "p": 0.57
+  },
+  {
+   "w": "JavaScript.",
+   "t0": 5.54,
+   "t1": 6.1,
+   "p": 0.966
+  },
+  {
+   "w": "The",
+   "t0": 6.48,
+   "t1": 6.64,
+   "p": 0.996
+  },
+  {
+   "w": "newer",
+   "t0": 6.64,
+   "t1": 6.8,
+   "p": 0.995
+  },
+  {
+   "w": "one",
+   "t0": 6.8,
+   "t1": 7.0,
+   "p": 0.995
+  },
+  {
+   "w": "came",
+   "t0": 7.0,
+   "t1": 7.22,
+   "p": 0.999
+  },
+  {
+   "w": "back",
+   "t0": 7.22,
+   "t1": 7.48,
+   "p": 0.999
+  },
+  {
+   "w": "first.",
+   "t0": 7.48,
+   "t1": 7.82,
+   "p": 0.997
+  },
+  {
+   "w": "The",
+   "t0": 8.28,
+   "t1": 8.38,
+   "p": 0.998
+  },
+  {
+   "w": "older",
+   "t0": 8.38,
+   "t1": 8.6,
+   "p": 0.999
+  },
+  {
+   "w": "one",
+   "t0": 8.6,
+   "t1": 8.8,
+   "p": 0.995
+  },
+  {
+   "w": "was",
+   "t0": 8.8,
+   "t1": 8.94,
+   "p": 0.999
+  },
+  {
+   "w": "slow",
+   "t0": 8.94,
+   "t1": 9.24,
+   "p": 0.999
+  },
+  {
+   "w": "and",
+   "t0": 9.24,
+   "t1": 9.76,
+   "p": 0.515
+  },
+  {
+   "w": "landed",
+   "t0": 9.76,
+   "t1": 10.06,
+   "p": 0.999
+  },
+  {
+   "w": "on",
+   "t0": 10.06,
+   "t1": 10.34,
+   "p": 0.999
+  },
+  {
+   "w": "top.",
+   "t0": 10.34,
+   "t1": 10.62,
+   "p": 0.995
+  },
+  {
+   "w": "Responses",
+   "t0": 11.42,
+   "t1": 11.7,
+   "p": 0.983
+  },
+  {
+   "w": "can",
+   "t0": 11.7,
+   "t1": 11.88,
+   "p": 0.999
+  },
+  {
+   "w": "arrive",
+   "t0": 11.88,
+   "t1": 12.2,
+   "p": 0.995
+  },
+  {
+   "w": "out",
+   "t0": 12.2,
+   "t1": 12.42,
+   "p": 0.999
+  },
+  {
+   "w": "of",
+   "t0": 12.42,
+   "t1": 12.54,
+   "p": 0.993
+  },
+  {
+   "w": "order.",
+   "t0": 12.54,
+   "t1": 12.82,
+   "p": 1.0
+  },
+  {
+   "w": "Fix",
+   "t0": 13.36,
+   "t1": 13.36,
+   "p": 0.983
+  },
+  {
+   "w": "one,",
+   "t0": 13.36,
+   "t1": 13.74,
+   "p": 0.842
+  },
+  {
+   "w": "number",
+   "t0": 14.1,
+   "t1": 14.26,
+   "p": 0.999
+  },
+  {
+   "w": "each",
+   "t0": 14.26,
+   "t1": 14.52,
+   "p": 0.999
+  },
+  {
+   "w": "request,",
+   "t0": 14.52,
+   "t1": 14.96,
+   "p": 0.997
+  },
+  {
+   "w": "and",
+   "t0": 15.28,
+   "t1": 15.34,
+   "p": 0.998
+  },
+  {
+   "w": "ignore",
+   "t0": 15.34,
+   "t1": 15.64,
+   "p": 0.998
+  },
+  {
+   "w": "answers",
+   "t0": 15.64,
+   "t1": 16.12,
+   "p": 0.995
+  },
+  {
+   "w": "that",
+   "t0": 16.12,
+   "t1": 16.4,
+   "p": 0.999
+  },
+  {
+   "w": "aren't",
+   "t0": 16.4,
+   "t1": 16.52,
+   "p": 0.997
+  },
+  {
+   "w": "the",
+   "t0": 16.52,
+   "t1": 16.68,
+   "p": 0.999
+  },
+  {
+   "w": "latest.",
+   "t0": 16.68,
+   "t1": 17.0,
+   "p": 0.998
+  },
+  {
+   "w": "Fix",
+   "t0": 17.56,
+   "t1": 17.64,
+   "p": 0.988
+  },
+  {
+   "w": "two,",
+   "t0": 17.64,
+   "t1": 18.02,
+   "p": 0.99
+  },
+  {
+   "w": "cancel",
+   "t0": 18.32,
+   "t1": 18.4,
+   "p": 0.998
+  },
+  {
+   "w": "the",
+   "t0": 18.4,
+   "t1": 18.7,
+   "p": 0.999
+  },
+  {
+   "w": "old",
+   "t0": 18.7,
+   "t1": 18.88,
+   "p": 0.999
+  },
+  {
+   "w": "request.",
+   "t0": 18.88,
+   "t1": 19.3,
+   "p": 0.999
+  },
+  {
+   "w": "Abort",
+   "t0": 19.9,
+   "t1": 20.04,
+   "p": 0.941
+  },
+  {
+   "w": "controller",
+   "t0": 20.04,
+   "t1": 20.4,
+   "p": 0.812
+  },
+  {
+   "w": "stops",
+   "t0": 20.4,
+   "t1": 20.8,
+   "p": 0.998
+  },
+  {
+   "w": "the",
+   "t0": 20.8,
+   "t1": 21.08,
+   "p": 0.999
+  },
+  {
+   "w": "fetch.",
+   "t0": 21.08,
+   "t1": 21.32,
+   "p": 0.981
+  },
+  {
+   "w": "Building",
+   "t0": 21.88,
+   "t1": 22.06,
+   "p": 0.991
+  },
+  {
+   "w": "search,",
+   "t0": 22.06,
+   "t1": 22.4,
+   "p": 0.991
+  },
+  {
+   "w": "only",
+   "t0": 22.92,
+   "t1": 23.08,
+   "p": 0.993
+  },
+  {
+   "w": "the",
+   "t0": 23.08,
+   "t1": 23.3,
+   "p": 0.999
+  },
+  {
+   "w": "newest",
+   "t0": 23.3,
+   "t1": 23.62,
+   "p": 0.999
+  },
+  {
+   "w": "request",
+   "t0": 23.62,
+   "t1": 24.04,
+   "p": 0.998
+  },
+  {
+   "w": "may",
+   "t0": 24.04,
+   "t1": 24.32,
+   "p": 0.998
+  },
+  {
+   "w": "update",
+   "t0": 24.32,
+   "t1": 24.64,
+   "p": 0.999
+  },
+  {
+   "w": "the",
+   "t0": 24.64,
+   "t1": 24.8,
+   "p": 0.999
+  },
+  {
+   "w": "screen.",
+   "t0": 24.8,
+   "t1": 25.12,
+   "p": 0.999
+  },
+  {
+   "w": "Follow",
+   "t0": 26.38,
+   "t1": 27.22,
+   "p": 0.54
+  },
+  {
+   "w": "TensorBlue",
+   "t0": 27.22,
+   "t1": 27.88,
+   "p": 0.822
+  },
+  {
+   "w": "for",
+   "t0": 27.88,
+   "t1": 28.1,
+   "p": 0.992
+  },
+  {
+   "w": "software",
+   "t0": 28.1,
+   "t1": 28.52,
+   "p": 0.968
+  },
+  {
+   "w": "explained",
+   "t0": 28.52,
+   "t1": 29.06,
+   "p": 0.998
+  },
+  {
+   "w": "simply.",
+   "t0": 29.06,
+   "t1": 29.42,
+   "p": 0.982
+  }
+ ]
+}

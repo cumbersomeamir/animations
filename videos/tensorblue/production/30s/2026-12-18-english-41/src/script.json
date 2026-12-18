@@ -1,0 +1,64 @@
+{
+ "duration": 30.0,
+ "lead": 0.1,
+ "lang_code": "a",
+ "voices": [
+  [
+   "af_bella",
+   0.7
+  ],
+  [
+   "am_puck",
+   0.3
+  ]
+ ],
+ "speed": 0.98,
+ "language": "en-us",
+ "pronunciation_overrides": {
+  "Tensorblue": "tˈɛnsəɹblˌu (not in the misaki lexicon; accepted CTA)"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "text": "You searched for JavaScript. So why are these Java results?",
+   "after": 0.22,
+   "at": 0.1
+  },
+  {
+   "id": "L2",
+   "text": "Two requests went out: java, then JavaScript.",
+   "after": 0.22
+  },
+  {
+   "id": "L3",
+   "text": "The newer one came back first. The older one was slow,",
+   "after": 0.22
+  },
+  {
+   "id": "L4",
+   "text": "and landed on top. Responses can arrive out of order.",
+   "after": 0.22
+  },
+  {
+   "id": "L5",
+   "text": "Fix one: number each request, and ignore answers that aren't the latest.",
+   "after": 0.22
+  },
+  {
+   "id": "L6",
+   "text": "Fix two: cancel the old request. Abort controller stops the fetch.",
+   "after": 0.22
+  },
+  {
+   "id": "L7",
+   "text": "Building search? Only the newest request may update the screen.",
+   "after": 0.22
+  },
+  {
+   "id": "L8",
+   "text": "Follow Tensorblue for software explained simply.",
+   "after": 0.22,
+   "at": 27.0
+  }
+ ]
+}

@@ -457,6 +457,18 @@ Practical system design · useful new GitHub tools · research explained through
     - **Treat ASR homophones as passes, but say so.** "queue" is transcribed as "cue" by both models; the caption and headline show "queue", and the QA table reports it rather than normalising it away.
     - **Speak the source before the numbers.** "Android's three G example" is said before 5 s / 12 s so the figures are never presented as universal.
   - Notes: `54-production-30s-english40-01.md`.
+- **2026-12-18 brief (batch41) — english-41:**
+  - **Topic kept** after the history check: how an app stops a slow old search response from replacing newer results. No episode covers out-of-order client responses, request IDs for stale answers or AbortController (hits were only a CDN stale copy in round 01, idempotency "request IDs" in feedback-01, stale DNS in english-09, undo-send in english-13, Snowflake sequence numbers in english-24, the typing indicator in english-26 and stale-while-revalidate in english-28). The closest, english-07, is a server-side database race fixed with a conditional UPDATE; this narration says "Responses can arrive out of order" rather than leading with "race condition".
+  - **Story:** typed "javascript", got Java results: "java" went out first and was slow, "javascript" came back first, and the late "java" answer landed on top. Proof card: React's `useEffect` "network responses may arrive in a different order than you sent them". Fix 1: number each request and ignore answers that aren't the latest (React: "ignore stale responses"). Fix 2: cancel the old request; MDN card "AbortController.abort() … able to abort fetch requests". Payoff: only the newest request may update the screen.
+  - **Branding: tensorblue.com is back up on 18 Dec** (HTTP 200; www 308). Homepage HTML, the three stylesheets and the logo are byte-identical to the 14 Dec copy; the logo SHA256 equals the committed asset.
+  - **Test (Node built-ins only, no new packages):** a local server with our delays (java 900 ms, javascript 200 ms) and a client using fetch: naive ends on javascript/java; request IDs ignore #1 (latest 2); AbortController rejects #1 with AbortError and the server never answers it. The scene reads the result and stops if any order differs.
+  - **Frame zero:** **TYPED JAVASCRIPT / GOT JAVA?** with one large app card (field "javascript", Java results, amber #1 chip). Candidate A beat B (the wide race: card, lanes, blocks and server too small at 160 px).
+  - **Practices added:**
+    - **Rewinds replay the broken timeline.** When a fix shot rewinds demo time, draw the uncorrected strategy until the replay starts; otherwise the first frames show the fix's result (IGNORED, a vanished block) before the narration explains it.
+    - **Keep keyframes monotonic when they are built from word times.** A rewind end computed from the shot start landed after a hold computed from a word, and demo time jumped; tie both to the same word.
+    - **Break code ligatures on code cards.** JetBrains Mono merges `!==` into one glyph; draw each character in its own monospace cell.
+    - **Name decorative colour hits in the extent check.** Status LEDs on a prop count as green-400; recolour them for one check run to show that every vital green item is inside the safe width, then restore the file byte for byte.
+  - Notes: `55-production-30s-english41-01.md`.
 
 ### References (from the user's sheet; borrow spacing, strong type, clean physical forms, purposeful wipes, before/after staging — never their characters or claims)
 - https://www.instagram.com/p/De9jkaXhMo0/

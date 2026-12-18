@@ -1,0 +1,232 @@
+{
+ "node": "v22.23.5",
+ "plan": {
+  "typed": [
+   {
+    "at": 0,
+    "q": "java"
+   },
+   {
+    "at": 300,
+    "q": "javascript"
+   }
+  ],
+  "delayMs": {
+   "java": 900,
+   "javascript": 200
+  }
+ },
+ "catalog": {
+  "java": [
+   "Java tutorial",
+   "Java classes",
+   "Java streams"
+  ],
+  "javascript": [
+   "JavaScript tutorial",
+   "JavaScript arrays",
+   "JavaScript promises"
+  ]
+ },
+ "runs": {
+  "naive": {
+   "client": [
+    {
+     "ev": "send",
+     "id": 1,
+     "q": "java"
+    },
+    {
+     "ev": "send",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "arrive",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "show",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "arrive",
+     "id": 1,
+     "q": "java"
+    },
+    {
+     "ev": "show",
+     "id": 1,
+     "q": "java"
+    }
+   ],
+   "screen": {
+    "field": "javascript",
+    "resultsFor": "java",
+    "results": [
+     "Java tutorial",
+     "Java classes",
+     "Java streams"
+    ],
+    "correct": false
+   },
+   "server": [
+    {
+     "ev": "server-got",
+     "id": 1,
+     "q": "java"
+    },
+    {
+     "ev": "server-got",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "server-answered",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "server-answered",
+     "id": 1,
+     "q": "java"
+    }
+   ]
+  },
+  "ids": {
+   "client": [
+    {
+     "ev": "send",
+     "id": 1,
+     "q": "java"
+    },
+    {
+     "ev": "send",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "arrive",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "show",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "arrive",
+     "id": 1,
+     "q": "java"
+    },
+    {
+     "ev": "ignore",
+     "id": 1,
+     "q": "java",
+     "latest": 2
+    }
+   ],
+   "screen": {
+    "field": "javascript",
+    "resultsFor": "javascript",
+    "results": [
+     "JavaScript tutorial",
+     "JavaScript arrays",
+     "JavaScript promises"
+    ],
+    "correct": true
+   },
+   "server": [
+    {
+     "ev": "server-got",
+     "id": 1,
+     "q": "java"
+    },
+    {
+     "ev": "server-got",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "server-answered",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "server-answered",
+     "id": 1,
+     "q": "java"
+    }
+   ]
+  },
+  "abort": {
+   "client": [
+    {
+     "ev": "send",
+     "id": 1,
+     "q": "java"
+    },
+    {
+     "ev": "abort",
+     "id": 1
+    },
+    {
+     "ev": "send",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "rejected",
+     "id": 1,
+     "q": "java",
+     "error": "AbortError"
+    },
+    {
+     "ev": "arrive",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "show",
+     "id": 2,
+     "q": "javascript"
+    }
+   ],
+   "screen": {
+    "field": "javascript",
+    "resultsFor": "javascript",
+    "results": [
+     "JavaScript tutorial",
+     "JavaScript arrays",
+     "JavaScript promises"
+    ],
+    "correct": true
+   },
+   "server": [
+    {
+     "ev": "server-got",
+     "id": 1,
+     "q": "java"
+    },
+    {
+     "ev": "server-saw-cancel",
+     "id": 1,
+     "q": "java"
+    },
+    {
+     "ev": "server-got",
+     "id": 2,
+     "q": "javascript"
+    },
+    {
+     "ev": "server-answered",
+     "id": 2,
+     "q": "javascript"
+    }
+   ]
+  }
+ }
+}

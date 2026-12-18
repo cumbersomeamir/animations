@@ -1,0 +1,245 @@
+{
+ "captions": [
+  {
+   "lines": [
+    "You searched for JavaScript."
+   ],
+   "t0": 0.04,
+   "tEnd": 1.66,
+   "frame": 19,
+   "box": {
+    "x0": 124,
+    "x1": 872,
+    "y0": 344,
+    "y1": 396,
+    "n": 12091
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "So why are these",
+    "Java results?"
+   ],
+   "t0": 1.66,
+   "tEnd": 3.54,
+   "frame": 68,
+   "box": {
+    "x0": 279,
+    "x1": 721,
+    "y0": 313,
+    "y1": 415,
+    "n": 12773
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Two requests went out:",
+    "java, then JavaScript."
+   ],
+   "t0": 3.54,
+   "tEnd": 6.48,
+   "frame": 124,
+   "box": {
+    "x0": 197,
+    "x1": 800,
+    "y0": 315,
+    "y1": 428,
+    "n": 18847
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The newer one",
+    "came back first."
+   ],
+   "t0": 6.48,
+   "tEnd": 8.17,
+   "frame": 212,
+   "box": {
+    "x0": 291,
+    "x1": 706,
+    "y0": 320,
+    "y1": 422,
+    "n": 12654
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "The older one was slow,"
+   ],
+   "t0": 8.17,
+   "tEnd": 9.57,
+   "frame": 263,
+   "box": {
+    "x0": 188,
+    "x1": 809,
+    "y0": 346,
+    "y1": 394,
+    "n": 9704
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "and landed on top."
+   ],
+   "t0": 9.57,
+   "tEnd": 10.98,
+   "frame": 305,
+   "box": {
+    "x0": 259,
+    "x1": 737,
+    "y0": 345,
+    "y1": 394,
+    "n": 7925
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Responses can arrive",
+    "out of order."
+   ],
+   "t0": 10.98,
+   "tEnd": 13.09,
+   "frame": 347,
+   "box": {
+    "x0": 222,
+    "x1": 778,
+    "y0": 312,
+    "y1": 417,
+    "n": 14187
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Fix one:",
+    "number each request,"
+   ],
+   "t0": 13.09,
+   "tEnd": 15.14,
+   "frame": 411,
+   "box": {
+    "x0": 216,
+    "x1": 782,
+    "y0": 312,
+    "y1": 428,
+    "n": 12226
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "and ignore answers",
+    "that aren't the latest."
+   ],
+   "t0": 15.14,
+   "tEnd": 17.38,
+   "frame": 472,
+   "box": {
+    "x0": 230,
+    "x1": 766,
+    "y0": 311,
+    "y1": 416,
+    "n": 17289
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Fix two:",
+    "cancel the old request."
+   ],
+   "t0": 17.38,
+   "tEnd": 19.69,
+   "frame": 539,
+   "box": {
+    "x0": 204,
+    "x1": 793,
+    "y0": 312,
+    "y1": 428,
+    "n": 12706
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "AbortController",
+    "stops the fetch."
+   ],
+   "t0": 19.69,
+   "tEnd": 21.67,
+   "frame": 609,
+   "box": {
+    "x0": 297,
+    "x1": 702,
+    "y0": 315,
+    "y1": 428,
+    "n": 13693
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Building search?"
+   ],
+   "t0": 21.67,
+   "tEnd": 22.78,
+   "frame": 668,
+   "box": {
+    "x0": 287,
+    "x1": 713,
+    "y0": 343,
+    "y1": 396,
+    "n": 7562
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Only the newest request",
+    "may update the screen."
+   ],
+   "t0": 22.78,
+   "tEnd": 26.95,
+   "frame": 701,
+   "box": {
+    "x0": 185,
+    "x1": 816,
+    "y0": 313,
+    "y1": 426,
+    "n": 20506
+   },
+   "pass": true
+  },
+  {
+   "lines": [
+    "Follow Tensorblue for",
+    "software explained simply."
+   ],
+   "t0": 26.94,
+   "tEnd": 29.7,
+   "frame": 826,
+   "box": {
+    "x0": 153,
+    "x1": 844,
+    "y0": 312,
+    "y1": 428,
+    "n": 21189
+   },
+   "pass": true
+  }
+ ],
+ "signature": "n/a (end card is in the stage area)",
+ "top": [],
+ "band": [],
+ "headline": [],
+ "headlineWorstPropPixels": 0,
+ "pass": true,
+ "checkedFrames": 90
+}
