@@ -1,0 +1,137 @@
+[
+ {
+  "line": "V1",
+  "text": "NUCLEAR / CLOCK",
+  "cue": [
+   0.0,
+   3.23
+  ],
+  "speech": [
+   0.083,
+   2.984
+  ],
+  "lead_s": 0.083,
+  "tail_s": 0.246,
+  "ok": true
+ },
+ {
+  "line": "V2",
+  "text": "Top clocks tick with light / that makes electrons jump.",
+  "cue": [
+   3.25,
+   6.39
+  ],
+  "speech": [
+   3.351,
+   6.162
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.228,
+  "ok": true
+ },
+ {
+  "line": "V3",
+  "text": "But outer electrons get / nudged by stray fields.",
+  "cue": [
+   6.41,
+   9.39
+  ],
+  "speech": [
+   6.511,
+   9.166
+  ],
+  "lead_s": 0.101,
+  "tail_s": 0.224,
+  "ok": true
+ },
+ {
+  "line": "V4",
+  "text": "The nucleus, about 100,000 / times smaller,",
+  "cue": [
+   9.41,
+   12.345
+  ],
+  "speech": [
+   9.513,
+   12.182
+  ],
+  "lead_s": 0.103,
+  "tail_s": 0.163,
+  "ok": true
+ },
+ {
+  "line": "V4",
+  "text": "is far harder to nudge.",
+  "cue": [
+   12.365,
+   14.12
+  ],
+  "speech": [
+   12.549,
+   13.893
+  ],
+  "lead_s": 0.184,
+  "tail_s": 0.227,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "Thorium's nucleus flips with / ultraviolet laser light,",
+  "cue": [
+   14.14,
+   17.55
+  ],
+  "speech": [
+   14.245,
+   17.378
+  ],
+  "lead_s": 0.105,
+  "tail_s": 0.172,
+  "ok": true
+ },
+ {
+  "line": "V5",
+  "text": "tuned to a millionth / of an electron volt.",
+  "cue": [
+   17.57,
+   20.27
+  ],
+  "speech": [
+   17.774,
+   20.042
+  ],
+  "lead_s": 0.204,
+  "tail_s": 0.229,
+  "ok": true
+ },
+ {
+  "line": "V6",
+  "text": "In Vienna, a thorium clock ran / on its own for over 24 hours.",
+  "cue": [
+   20.29,
+   24.69
+  ],
+  "speech": [
+   20.39,
+   24.457
+  ],
+  "lead_s": 0.1,
+  "tail_s": 0.233,
+  "ok": true
+ },
+ {
+  "line": "V7",
+  "text": "Follow Media Diet for the / physics behind the headlines.",
+  "cue": [
+   24.71,
+   28.213
+  ],
+  "speech": [
+   24.843,
+   27.867
+  ],
+  "lead_s": 0.133,
+  "tail_s": 0.346,
+  "ok": true
+ }
+]

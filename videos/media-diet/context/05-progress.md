@@ -870,3 +870,32 @@ Read context in numbered order, storyboard, implement, render, inspect, fix and 
   `SKIP_FRAMES=1 bash build/build.sh` → `node build/thumb.mjs <scratch>/thumbnail-english40-01.png` → JPEG q2. Candidates: `src/index.html?hook=A|B`.
 - Unresolved: not yet watched or listened to by a human. Dependencies live in ../2026-12-02-english-29 (git-ignored), symlinked.
   Earlier outputs untouched. Session account differs from the account assigned in CLAUDE.md (noted, CLAUDE.md unchanged).
+
+## Checkpoint 2026-12-18 — english-41 / batch 41 (topic + sources recorded; rendering on disk)
+- Start state: disk intact (checkout at remote tip ea1e06d; batch 40 complete); nothing rendering. Dependencies symlinked from episode 29.
+- Topic: Physics World's 2026 Breakthrough of the Year (17 Dec 2026, one day old at research time): the first nuclear clocks (PTB /
+  TU Wien; Tsinghua). Mechanism and numbers: nucleus ~100,000× smaller than an atom and far less affected by electromagnetic noise
+  (Physics World); laser matched to thorium-229 within a millionth of an electron volt; Vienna clock stable for over 24 h without
+  intervention (PTB release / Nature, 7 Oct 2026). Repeat check: no clock / timekeeping / metrology episode. Set aside: Gemini Live
+  Duplex 1 (benchmark, no physical mechanism), NASA X-59 50th flight (close to english-32), MetOp-SG-B1, D-Wave, WeRide, chip
+  investments, older stories. Record context/56; SOURCES.md; log row in context/11 (in progress).
+- Frame zero: A (atom cut-away, violet beam on the nucleus) vs B (bench: beam through a glowing crystal before a 24-hour dial), hook
+  "NUCLEAR" / "CLOCK" (150 px), 160-px grid → B (focal contrast 8.9 vs 6.5). HOOKV default 'B'.
+- Script 76 words / 26.18 s (Whisper-exact per take; gaps 0.28 s, speech ends 27.91 s). Cuts 3.25 · 6.41 · 9.41 · 14.14 · 17.57 ·
+  20.29 · 24.71. Stem check before render: music 14.4–17.4 dB under speech.
+- Commands (in production/30s/2026-12-18-english-41): `.cache/venv/bin/python build/voice.py src/timeline.json audio/narration` →
+  starts set → `build/cues.py` → `build/audio.py`; film.js = header + english-29 renderer core + episode body (english-40 desk-mat fix
+  kept); `TMPDIR=<scratch>/tmp bash build/render_chunks.sh …` (4 workers, ~34 frames/min). Next: continuity/spike scans,
+  `SKIP_FRAMES=1 bash build/build.sh`, QA, thumbnail, push.
+
+## Checkpoint 2026-12-18 — english-41 / batch 41 delivered
+- Render: 900 frames in one pass (4 workers, ~26 min); continuity 0 flagged at 15 chunk starts; spike scan 0 one-frame spikes; large
+  non-cut change only at frames 392–423 (field ribbons sweeping across the S4 close-up), inspected frame by frame: correct motion.
+- `SKIP_FRAMES=1 bash build/build.sh` (one run): H.264 High yuv420p 1080×1920 30 fps, 900 frames, 30.000 s video/audio/container,
+  AAC 48 kHz; full decode clean; −15.2 LUFS, −1.8 dBTP, LRA 2.5 LU; text bounds 0 violations; caption sync 9/9; Whisper recall 1.0
+  (full pass word-for-word); stems: music 14.4–17.4 dB under speech. Contact sheets inspected (representative + ±2 frames at cuts).
+- Thumbnail: `node build/thumb.mjs <scratch>/thumbnail-english41-01.png` → JPEG q2; PNG = f0000 = candidate B (diff 0.0); JPEG vs MP4
+  frame 0 1.74/255.
+- Output: production/30s/2026-12-18-english-41/media-diet-30s-english41-01.mp4 (SHA-256 be062882…d8b45b, 12,893,361 bytes) and
+  thumbnail-english41-01.jpg (SHA-256 740e9fbb…0290a7). QA.md, BRIEF-SCRIPT-STORYBOARD.md (= context/56), context/11 row delivered.
+- Unresolved: not watched or listened to by a human. Next: commit + push to claude-video/media-diet, verify blobs against remote.

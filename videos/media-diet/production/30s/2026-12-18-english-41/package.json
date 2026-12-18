@@ -1,0 +1,17 @@
+{
+  "name": "media-diet-30s-english41-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Media Diet 30 s English explainer: nuclear clock — atomic clocks lock light to electron jumps that stray fields nudge; a nucleus is about 100,000 times smaller and far harder to nudge; thorium-229 flips with ultraviolet laser light tuned to a millionth of an electron volt; the Vienna clock ran on its own for over 24 hours (Physics World, 17 Dec 2026; PTB, Nature 7 Oct 2026)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "bash build/build.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/space-grotesk": "5.2.10",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7"
+  }
+}
