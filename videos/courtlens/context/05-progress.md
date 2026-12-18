@@ -4,6 +4,99 @@ Rounds are listed newest first. Earlier rounds are preserved verbatim from previ
 Context files: 06-style-test.md + 07-test-progress.md (2026-11-01 15 s style test), 08-series-format.md (durable
 series format from 2026-11-02, newest direction), episodes/ (per-episode briefs; 2026-11-03 hindi-03 is Hindi).
 
+## Round 2026-12-18 (english-41, batch 41): "No paper bill, no complaint?": a digital receipt is still proof
+
+### Status
+- **Confirmed before edits:**
+  - CLAUDE.md and this file reread; remote fetched; clean and in sync at b9c8892
+  - **no batch-41 folder or file locally or remotely**; no render active
+- **Topic:**
+  - **Not a repeat:** episodes 01–40 never cover a digital receipt as proof, the IT Act's recognition of electronic
+    records, or who admits a consumer complaint.
+    - Nearest neighbours are different questions: episode 16 (where/how to file, limitation), episode 23 (DigiLocker
+      licence at a police check), episodes 10/32 (issuing a bill), episodes 01/04/38 (defective-goods refunds).
+    - Filing location, e-filing and the time limit are not repeated.
+  - **The brief's own question is answered (no),** limited to what the primary sources say:
+    - IT Act 2000 **s.4**: a writing requirement is satisfied by an electronic record accessible for later reference
+    - CPA 2019 **s.2(7)(i)** + Expl. (b): a buyer for consideration paid or promised, online or offline, is a consumer
+    - CPA 2019 **s.36(2)**: the District Commission admits or rejects a complaint, after hearing the complainant
+    - **payoff (INTERPRETATION):** keep the e-bill and the payment message; digital proof is still proof
+  - **Not claimed:** any outcome; document-attachment rules; the BSA 2023 (official text unreachable).
+  - Record: `context/episodes/2026-12-18-english41-digital-receipt-proof.md`.
+- CHECKPOINT: sources, narration, audio lines, timeline, scene, notes and the winning thumbnail (commit below).
+
+### Verified facts (details: `production/30s/2026-12-18-english-41/notes/LEGAL-SOURCES.md`)
+- **IT Act 2000** (Gazette No. 27, 9 June 2000, via cca.gov.in, sha256 4e0dd7be…5f1514; Maharashtra Police copy
+  matches, sha256 e806047c…3873e):
+  - s.4: "such requirement shall be deemed to have been satisfied if such information or matter is— (a) rendered or
+    made available in an electronic form; and (b) accessible so as to be usable for a subsequent reference"
+  - s.2(1)(t): "electronic record" includes data "stored, received or sent in an electronic form"
+  - s.1(4) exclusions (negotiable instruments, powers of attorney, trusts, wills, immovable-property contracts,
+    notified classes) do not include bills or receipts
+- **CPA 2019** (DoCA PDF, sha256 0ae7f82a…d50756):
+  - s.2(7)(i) consumer = buys goods "for a consideration which has been paid or promised"; excludes resale/commercial
+    purpose; Expl. (b) "includes offline or online transactions through electronic means"
+  - s.36(2): "the District Commission may, by order, admit the complaint … or reject the same", not without hearing
+    the complainant; s.36(3) deemed admitted if not decided in time
+  - s.38(9): civil-court powers incl. production of documents and evidence on affidavits; s.49(1)/s.59(1) apply
+    ss.35–39 to the State/National Commissions
+- **SECONDARY only, not narrated:** BSA 2023 s.61/s.63 commentary. India Code served its script-only shell (sha256
+  ff3cc0f5…a4a6c) and the e-Gazette host reset the connection.
+
+### Creative decisions
+- **Hook:** "No paper bill, no complaint?" (large two-line headline, min size 76; ink x 110–890 on the thumbnail).
+- **One concrete example** carries every beat: a ₹3,499 mixer that cracks within a week, and an e-bill on a phone that
+  the store stamps REJECTED. Amounts are stylised; no brand, store or payment app is shown; no map.
+- **Script:** the first line-3 draft pushed speech to 27.3 s, so it was shortened (26.1 s total). Per-line ASR is
+  word-perfect except the brand ("Courtlands").
+- **Thumbnail A/B at 160 px** (vs episodes 39–40):
+  - A = phone e-bill stamped REJECTED, cracked mixer bottom left (winner)
+  - B = paper bill ✓ beside a smaller e-bill with ✕
+  - A wins on subject contrast (RMS 0.223 vs 0.195), red focal mass (455 vs 168 px) and a single focal point;
+    headline contrast 0.90 each. Exported PNG == A render (max diff 0).
+  - A's stamp was enlarged (s 0.6 → 0.86) with a stronger glow first.
+- **Beats:**
+  1. frame zero
+  2. rewind; mixer cracks; DAY 7; store counter; envelope → e-bill; REJECTED slams
+  3. IT ACT card; paper BILL = e-bill (stamp knocked off); IN WRITING ✓
+  4. CPA card; shield COVERED; rupee token ✓; online ✓ / offline ✓
+  5. shop ✕ vs Commission; COMPLAINT flies over; ADMITTED ✓
+  6. e-bill ✓ + PAID message ✓; glow; DIGITAL PROOF pill
+  7. CTA
+- **Stills review fixes (before the full render):** the IT-scene bill and phone, the Commission complaint sheet and
+  ADMITTED stamp, and the payoff phone and bubble were enlarged; the payoff props moved up, clear of the pill.
+- **Sound:** original pad (chords on v2c, store, v3, v4, v5, v6, digital, v9) + synthesized SFX. Mix gain 5.8 dB
+  (a 6.0 dB test measured −15.8 LUFS; 5.8 dB measured −16.0, TP −2.4).
+
+### Exact commands (S = session scratchpad)
+```bash
+cd videos/courtlens/production/30s/2026-12-18-english-41/src
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python tts.py --model-dir $S/tts --lines narration.json --out ../audio/lines
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python align.py ../audio/lines narration.json $S/asr
+VARIANT=A node render.cjs thumb $S/cand41 candA.png; VARIANT=B node render.cjs thumb $S/cand41 candB.png
+python3 -I $S/thumbcmp.py $S/cand41/grid.png $S/cand41/candA.png $S/cand41/candB.png <ep40 ep39 thumbs>
+node render.cjs stills $S/st41b <times>; python3 -I $S/sheet38.py $S/st41b $S/st41b/sheet.png
+node render.cjs thumb .. courtlens-30s-english41-01-thumbnail.png      # = A (default); pixel-identical to candA.png
+SKIP_TTS=1 PY=$S/tts/venv/bin/python WORK=$S/build41 PYTHONDONTWRITEBYTECODE=1 ./build.sh
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python qa.py ../courtlens-30s-english41-01.mp4 timeline.json ../audio/lines ../qa
+PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-english41-01.mp4 narration.json timeline.json $S/asr ../qa/asr_check.json
+$S/tts/venv/bin/python capcheck.py ../courtlens-30s-english41-01.mp4 ../courtlens-30s-english41-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
+```
+
+### Verification
+- Pending the full render and QA.
+
+### Unresolved
+- Listening is ASR-only. Nobody watched or listened in real time.
+- **IT Act s.4 after the 2008 amendment:** checked against the 2000 Gazette text and Indian Kanoon (SECONDARY);
+  India Code's consolidated copy was unreachable.
+- **BSA 2023:** official text unreachable; not narrated.
+- **Hook size:** the large hook is kept, pending the user's view.
+- **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
+
+### Next
+- Full render, QA, delivery commit and push.
+
 ## Round 2026-12-16 (english-40, batch 40): "No cash, only UPI?": rupee notes are legal tender for a restaurant bill
 
 ### Status
