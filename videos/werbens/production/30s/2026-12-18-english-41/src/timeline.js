@@ -6,8 +6,9 @@
 // Camera grammar for this episode: the column — one vertical line from the balloon down to a ground station; the camera only rides up
 // and down that line (and in or out along it), never sideways: frame 0 at the capsule → pull back and tilt down to the Earth →
 // the capsule and the balloon's lines (the name) → crane down to the station (the in-house broadcast, the weather delays) → crane back
-// up to the capsule → fall with the jumper (faster than sound, the live streams) → crane down to the station's TV wall (50 countries) →
-// pull out to the whole column for the payoff → CTA.
+// up to the capsule → fall with the jumper (faster than sound, the live streams) → cut down the column to the station's TV wall on
+// "TV stations" (50 countries) → cut out to the whole column on "Be the event" for the payoff → CTA. The two cuts replace cranes that
+// dragged the falling figure through the caption band.
 export const FPS = 30;
 export const DURATION = 30;
 export const FRAMES = FPS * DURATION; // 900
@@ -33,12 +34,12 @@ export const T = {
   craneUp: [11.45, 12.45], chip2012: [12.02, 13.72], jump: 13.77, follow: [13.95, 20.1], mach: [14.8, 16.1], boom: 15.4,
   // proof 2 (L6): phones pop round the falling figure from "peak"; the count climbs 1M → 8M+ on "8 million"; YOUTUBE RECORD chip on "YouTube"
   phones: [16.38, 18.3], count: [16.94, 17.6], labStreams: [16.94, 18.72], chipYT: [18.82, 20.1],
-  // proof 3 (L7): crane down to the station; the TV wall powers up on "TV stations"; screens light one by one on "50 countries" (count
+  // proof 3 (L7): cut down to the station on "TV stations" (frame 610); the TV wall powers up on "TV stations"; screens light one by one on "50 countries" (count
   // 1 → 50); the dish beams the feed to the wall on "carried"
-  craneTV: [20.1, 20.95], wallOn: [20.43, 20.9], screens: [21.58, 22.42], lab50: [21.58, 23.0], carried: 22.42,
-  // payoff (L8): every screen flips to AD on "ad break"; on "Be the event" they flip back to the jump (a wave), the parachute opens, the
-  // camera pulls out to the whole column and BE THE EVENT
-  ads: [24.1, 24.32], event: [24.84, 25.14], chute: [24.84, 25.25], payPull: [24.62, 25.95], labEvent: [24.84, 26.5],
+  cutTV: 20.333, wallOn: [20.43, 20.9], screens: [21.58, 22.42], lab50: [21.58, 23.0], carried: 22.42,
+  // payoff (L8): every screen flips to AD on "ad break"; on "Be" the camera cuts out to the whole column (frame 742); on "event" the
+  // screens flip back to the jump (a wave), the parachute opens and BE THE EVENT
+  ads: [24.1, 24.32], event: [24.84, 25.14], chute: [24.84, 25.25], cutPay: 24.733, labEvent: [24.84, 26.5],
   // CTA: the column sinks; app.werbens.com logo tile pops up; wordmark on "Werbens"
   ctaClear: [26.55, 26.9], tile: [26.7, 27.05], lockup: 27.5,
 };
@@ -53,7 +54,7 @@ export const CAPTIONS = [
   { line: "L3", from: 0, to: 5, br: 3 }, { line: "L3", from: 5, to: 9 },
   { line: "L4", from: 0, to: 2 }, { line: "L4", from: 2, to: 6 },
   { line: "L5", from: 0, to: 2 }, { line: "L5", from: 2, to: 5, br: 4 }, { line: "L5", from: 5, to: 10, br: 7 },
-  { line: "L6", from: 0, to: 2 }, { line: "L6", from: 2, to: 7, br: 5 }, { line: "L6", from: 7, to: 11 },
+  { line: "L6", from: 0, to: 7, br: 5 }, { line: "L6", from: 7, to: 11 },
   { line: "L7", from: 0, to: 3 }, { line: "L7", from: 3, to: 7, br: 5 },
   { line: "L8", from: 0, to: 6, br: 3 }, { line: "L8", from: 6, to: 9 },
   { line: "L9", from: 0, to: 7, br: 2 },
@@ -81,10 +82,10 @@ export const SFX = [
   ...Array.from({ length: 10 }, (_, i) => ({ t: T.phones[0] + 0.19 * i + 0.02, type: "pop", gain: 0.006, pan: (i % 2 ? 0.4 : -0.4) })),
   ...Array.from({ length: 8 }, (_, i) => ({ t: T.count[0] + (T.count[1] - T.count[0]) * (i / 7) + 0.01, type: "tick", freq: 1319 * Math.pow(2, i / 12), gain: 0.006 })),
   { t: T.labStreams[0] + 0.05, type: "shimmer", dur: 0.5, gain: 0.01 }, { t: T.chipYT[0] + 0.05, type: "tag", gain: 0.03 },
-  { t: T.craneTV[0], type: "whoosh", dur: 0.85, gain: 0.012 }, { t: T.craneTV[1] - 0.05, type: "settle", gain: 0.016 }, { t: T.wallOn[0] + 0.03, type: "tvOn", gain: 0.024 },
+  { t: T.cutTV - 0.28, type: "whoosh", dur: 0.32, gain: 0.012 }, { t: T.cutTV + 0.02, type: "settle", gain: 0.016 }, { t: T.wallOn[0] + 0.03, type: "tvOn", gain: 0.024 },
   ...Array.from({ length: 10 }, (_, i) => ({ t: T.screens[0] + 0.085 * i + 0.02, type: "tick", freq: 1568 * Math.pow(2, (i % 5) / 12), gain: 0.006, pan: -0.45 + 0.1 * i })),
   { t: T.carried + 0.03, type: "glow", gain: 0.016 }, ...[0, 1, 2].map((i) => ({ t: T.carried + 0.12 * i + 0.1, type: "tick", freq: [1760, 2093, 2637][i], gain: 0.006 })),
   { t: T.ads[0], type: "flip", gain: 0.02 }, { t: T.event[0] + 0.02, type: "flip", gain: 0.02 }, { t: T.chute[0] + 0.08, type: "flagSnap", gain: 0.022 },
-  { t: T.payPull[0], type: "whoosh", dur: 1.2, gain: 0.012 }, { t: T.labEvent[0] + 0.06, type: "shimmer", dur: 0.6, gain: 0.012 },
+  { t: T.cutPay - 0.28, type: "whoosh", dur: 0.32, gain: 0.012 }, { t: T.labEvent[0] + 0.06, type: "shimmer", dur: 0.6, gain: 0.012 },
   { t: T.ctaClear[0], type: "slide", dur: 0.35, gain: 0.1 }, { t: T.tile[1], type: "tileLand", gain: 0.5 },
 ];

@@ -447,3 +447,16 @@
   - Particles (bubbles) need a screen-space guard against the caption band, not only a rise limit; camera moves carry in-flight
     particles across the band.
   Next: batch 41.
+
+- 2026-12-18 English-41 IN PROGRESS (`production/30s/2026-12-18-english-41/`; record context/57). Facts: the brief's topic (how Red
+  Bull Stratos turned a live event into a marketing story) is not in context/11 rows 01–42 or anywhere in the workspace (git grep), so
+  it is used. Sources (scratchpad `e41/dl-*`, quoted in context/57 §4): YouTube Official Blog 14 Oct 2012 (more than 8 million
+  concurrent livestreams at peak, the most ever on YouTube); Sports Video Group 16 Oct 2012 (Red Bull Media House production; 80 TV
+  outlets in 50 countries; weather delays "only added to the buzz", Oct 9 → 11 → 14); Mashable; Wikipedia "Red Bull Stratos", "Felix
+  Baumgartner" (FAI 1,357.6 km/h, 38,969.4 m). phys.org (AP) 403, not retried. Brand: app.werbens.com HTTP 200 again (2026-12-18
+  10:33 UTC); readout byte-identical to the 2026-12-14 snapshot; live logo = committed logo (sha256 816c1761).
+  Decisions: camera grammar "the column" (balloon → capsule → station; the camera only rides up and down it); generic capsule, can (no
+  logo) and suited figure with no face; frame 0 = A (the capsule straight on) over B (three-quarter view) at 160 px
+  (`qa/thumbnail-phone-grid.png`, re-rendered after the stills passes). Narration 9 lines, 76 words, ends 29.27 s; new overrides
+  Stratos, Baumgartner. Stills passes st1–st4 fixed (context/57 §10); DOM QA 0 issues; WIP commit 2f16176 pushed.
+  Next: review render 1 (cut sheets, caption-band crops), fix, mux, full QA, docs, final commit/push, send.

@@ -107,7 +107,7 @@ const TICK_TEX = canvasTex(128, 128, (k) => { k.fillStyle = "#7FE7DC"; k.beginPa
 const DATE_X = [-0.115, 0, 0.115], DATE_Z = 0.25;
 const dates = DATE_X.map((x, i) => { const g = new THREE.Group(); g.position.set(x, 0.002, DATE_Z); g.rotation.x = -0.22; stage.add(g); g.add(box(0.07, 0.084, 0.008, M.white, 0, 0.042, -0.002, 0.004));
   const f = plane(0.066, 0.079, DATE_TEX[i], { transparent: false }); f.position.set(0, 0.042, 0.0025); g.add(f);
-  const st = plane(0.06, 0.06, i < 2 ? X_TEX : TICK_TEX, { depthWrite: false }); st.position.set(0, 0.04, 0.006); st.renderOrder = 7; g.add(st); g.userData.stamp = st; g.visible = false; return g; });
+  const st = i < 2 ? plane(0.06, 0.06, X_TEX, { depthWrite: false }) : plane(0.032, 0.032, TICK_TEX, { depthWrite: false }); if (i < 2) st.position.set(0, 0.04, 0.006); else st.position.set(0.03, 0.08, 0.007); /* the tick sits on the corner so the 14 stays readable */ st.renderOrder = 7; g.add(st); g.userData.stamp = st; g.visible = false; return g; });
 
 // --- the column: the capsule (generic rounded shell on a base, a framed open door, a step, a camera on a boom), its lines and the balloon
 const CAP_Y = 1.8, STEP_Y = CAP_Y + 0.024, STEP_Z = 0.222;

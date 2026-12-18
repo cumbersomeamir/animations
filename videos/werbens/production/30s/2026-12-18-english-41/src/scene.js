@@ -157,7 +157,7 @@ const TICK_TEX = canvasTex(128, 128, (k) => { k.fillStyle = "#7FE7DC"; k.beginPa
 const DATE_X = [-0.115, 0, 0.115], DATE_Z = 0.25;
 const dates = DATE_X.map((x, i) => { const g = new THREE.Group(); g.position.set(x, 0.002, DATE_Z); g.rotation.x = -0.22; stage.add(g); g.add(box(0.07, 0.084, 0.008, M.white, 0, 0.042, -0.002, 0.004));
   const f = plane(0.066, 0.079, DATE_TEX[i], { transparent: false }); f.position.set(0, 0.042, 0.0025); g.add(f);
-  const st = plane(0.06, 0.06, i < 2 ? X_TEX : TICK_TEX, { depthWrite: false }); st.position.set(0, 0.04, 0.006); st.renderOrder = 7; g.add(st); g.userData.stamp = st; g.visible = false; return g; });
+  const st = i < 2 ? plane(0.06, 0.06, X_TEX, { depthWrite: false }) : plane(0.032, 0.032, TICK_TEX, { depthWrite: false }); if (i < 2) st.position.set(0, 0.04, 0.006); else st.position.set(0.03, 0.08, 0.007); /* the tick sits on the corner so the 14 stays readable */ st.renderOrder = 7; g.add(st); g.userData.stamp = st; g.visible = false; return g; });
 
 // --- the column: the capsule (generic rounded shell on a base, a framed open door, a step, a camera on a boom), its lines and the balloon
 const CAP_Y = 1.8, STEP_Y = CAP_Y + 0.024, STEP_Z = 0.222;
@@ -296,7 +296,7 @@ const MEDIA = K([0, 0.44, 1.5], [0, 0.17, -0.05]), MEDIAb = push(MEDIA, 0.96);
 const DELAY = K([0, 0.32, 1.45], [0, 0.12, 0.08]), DELAYb = push(DELAY, 0.97);
 const JUMP = K([0, 2.02, 1.25], [0, 1.94, 0.1]), JUMPb = push(JUMP, 0.97);
 const WALLV = K([0, 0.33, 1.45], [0, 0.19, -0.3]), WALLVb = push(WALLV, 0.97);
-const PAY = K([0, 2.684, 8.9], [0, 2.684, 0]), PAYb = push(PAY, 0.985); // the whole column: balloon top ~700 px, station ~1800 px; the label sits over the sky above
+const PAY = K([0, 2.784, 8.9], [0, 2.784, 0]), PAYb = push(PAY, 0.985); // the whole column: balloon top ~700 px, station ~1800 px; the label sits over the sky above
 const CTAV = K([0, 0.28, 1.3], [0, 0.098, 0]), CTAV2 = K([0, 0.28, 1.26], [0, 0.098, 0]);
 // the jumper's feet (stage space): on the step until "jumped"; a short hop out, then a fall that speeds up and settles to a slow drift
 // (the camera follows, so the speed reads from the streaks and clouds rushing past)
@@ -309,7 +309,9 @@ function fallPos(t) {
   return v3(0, STEP_Y - s, STEP_Z + 0.03 + 0.07 * (1 - Math.exp(-(t - FALL0) / 0.7))); }
 const FOLLOW = (t) => { const p = fallPos(t); return K([0, p.y + 0.2, p.z + 1.35], [0, p.y + 0.08, p.z]); };
 const CAMS = [[0, F0], [0.25, F0], [1.0, HOOK], [2.85, HOOKb], [3.45, NAME], [6.3, NAMEb], [7.2, MEDIA], [9.25, MEDIAb], [9.6, DELAY], [11.45, DELAYb], [12.45, JUMP], [13.9, JUMPb],
-  [14.45, FOLLOW], [20.1, FOLLOW], [20.95, WALLV], [24.62, WALLVb], [25.95, PAY], [26.55, PAYb], [27.0, CTAV], [30, CTAV2]];
+  [14.45, FOLLOW], [20.31, FOLLOW], [20.32, WALLV], [24.72, WALLVb], [24.725, PAY], [26.55, PAYb], [27.0, CTAV], [30, CTAV2]];
+// two cuts on the spoken word (no crane past the figure through the caption band): to the TV wall at frame 610 ("TV stations"),
+// to the whole column at frame 742 ("Be the event")
 function cameraAt(t) { if (THUMB || t <= 0) return { pos: v3(...F0[0]), tgt: v3(...F0[1]) };
   let i = CAMS.findIndex((k) => k[0] > t); if (i < 0) i = CAMS.length; if (i === 0) i = 1;
   const a = CAMS[Math.min(i - 1, CAMS.length - 1)], b = CAMS[Math.min(i, CAMS.length - 1)], u = a === b ? 0 : E.inOut(clamp((t - a[0]) / (b[0] - a[0])));
@@ -443,7 +445,7 @@ function frame(t) {
   { const el = $("lStreams"), n = Math.max(1, Math.min(8, 1 + Math.floor(7 * ramp(t, ...T.count, E.lin) + 1e-6))), s = n + "M+ STREAMS"; if (el.textContent !== s) el.textContent = s; }
   { const el = $("l50"), n = Math.max(1, litScreens(t)), s = n === 1 ? "1 COUNTRY" : n + " COUNTRIES"; if (el.textContent !== s) el.textContent = s; }
   const lab = (id, w, y = LAB_Y) => hudAt($(id), [500, y], THUMB ? 0 : win(t, ...w, 0.18, 0.15), 0.85 + 0.15 * Math.min(1, pop(t, w[0], 0.3)));
-  lab("lName", T.nameLab, 1388); lab("lHouse", T.house, 1420); lab("lStreams", T.labStreams, 1430); lab("l50", T.lab50, 1430); lab("lEvent", T.labEvent, 622);
+  lab("lName", T.nameLab, 1388); lab("lHouse", T.house, 1420); lab("lStreams", T.labStreams, 1430); lab("l50", T.lab50, 1430); lab("lEvent", T.labEvent, 618);
   const wd = THUMB ? 0 : ramp(t, T.lockup - 0.35, T.lockup + 0.15); $("lockup").style.opacity = String(wd); $("lockup").style.transform = `translate(-50%, ${(1 - E.out(wd)) * 20}px)`;
   const tgl = THUMB ? 0 : ramp(t, T.lockup + 0.1, T.lockup + 0.5); $("tagline").style.opacity = String(tgl); $("tagline").style.transform = `translate(-50%, ${(1 - E.out(tgl)) * 14}px)`;
   captions(t);
