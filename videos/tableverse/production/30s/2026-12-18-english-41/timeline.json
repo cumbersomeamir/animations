@@ -1,0 +1,673 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1-hook",
+      "from": 0,
+      "to": 54,
+      "name": "Close: a raccoon scratches its head at a brass carriage plaque that says IV — \"WHAT'S IV?\"; pull back to the dark night train"
+    },
+    {
+      "id": "S2-setup",
+      "from": 54,
+      "to": 126,
+      "name": "The moonlit station: the night train with three dark carriages, an IV plaque on each, three raccoons with crates of lanterns"
+    },
+    {
+      "id": "S3-ivy",
+      "from": 126,
+      "to": 216,
+      "name": "Close: the red raccoon reads \"Ivy?\", fetches an armful of ivy and stuffs it in — leaves everywhere"
+    },
+    {
+      "id": "S4-six",
+      "from": 216,
+      "to": 306,
+      "name": "Medium: the teal raccoon sees VI, hangs six lanterns — the rail snaps, a lantern bonks him"
+    },
+    {
+      "id": "S5-proof",
+      "from": 306,
+      "to": 522,
+      "name": "A pop-up card: V is five (five lanterns); the I hops in front and takes one away; 1, 2, 3, 4 — IV is four"
+    },
+    {
+      "id": "S6-load",
+      "from": 522,
+      "to": 612,
+      "name": "Three raccoons hang four lanterns each: three carriages, three groups of four, the windows glow"
+    },
+    {
+      "id": "S7-depart",
+      "from": 612,
+      "to": 666,
+      "name": "All aboard: the raccoons hop in and wave from the windows, the engine toots and starts to roll"
+    },
+    {
+      "id": "S8-payoff",
+      "from": 666,
+      "to": 810,
+      "name": "Two cards: IV (I before V: one less, four lanterns) and VI (I after V: one more, six lanterns), over the lit train as it rolls away"
+    },
+    {
+      "id": "S9-cta",
+      "from": 810,
+      "to": 900,
+      "name": "Page turns to the TableVerse card"
+    }
+  ],
+  "vo": {
+    "v01": 2,
+    "v02": 60,
+    "v03": 130,
+    "v04": 188,
+    "v05": 232,
+    "v06": 281,
+    "v07": 310,
+    "v08": 368,
+    "c1": 422,
+    "c2": 439,
+    "c3": 456,
+    "c4": 473,
+    "v09": 492,
+    "v10": 524,
+    "v11": 614,
+    "p1": 674,
+    "p2": 741,
+    "v12": 838
+  },
+  "vo_clip": {},
+  "captions": [
+    [
+      [
+        "Each carriage needs",
+        "IV lanterns."
+      ],
+      60,
+      122
+    ],
+    [
+      [
+        "Ivy?"
+      ],
+      130,
+      182
+    ],
+    [
+      [
+        "Not ivy, silly!"
+      ],
+      188,
+      216
+    ],
+    [
+      [
+        "6?"
+      ],
+      232,
+      270
+    ],
+    [
+      [
+        "Oops! Too many!"
+      ],
+      281,
+      306
+    ],
+    [
+      [
+        "V is 5."
+      ],
+      310,
+      364
+    ],
+    [
+      [
+        "I before V?",
+        "Take 1 away!"
+      ],
+      368,
+      420
+    ],
+    [
+      [
+        "1"
+      ],
+      422,
+      439
+    ],
+    [
+      [
+        "1, 2"
+      ],
+      439,
+      456
+    ],
+    [
+      [
+        "1, 2, 3"
+      ],
+      456,
+      473
+    ],
+    [
+      [
+        "1, 2, 3, 4!"
+      ],
+      473,
+      490
+    ],
+    [
+      [
+        "IV is 4!"
+      ],
+      492,
+      522
+    ],
+    [
+      [
+        "3 raccoons hang",
+        "4 lanterns each!"
+      ],
+      524,
+      606
+    ],
+    [
+      [
+        "All aboard!"
+      ],
+      614,
+      662
+    ],
+    [
+      [
+        "I before V: 4!"
+      ],
+      674,
+      741
+    ],
+    [
+      [
+        "I before V: 4!",
+        "I after V: 6!"
+      ],
+      741,
+      806
+    ],
+    [
+      [
+        "Play and learn tables",
+        "with TableVerse."
+      ],
+      838,
+      900
+    ]
+  ],
+  "sfx": [
+    [
+      "crickets",
+      0,
+      {
+        "dur": 806
+      }
+    ],
+    [
+      "whoosh",
+      46,
+      {}
+    ],
+    [
+      "steam",
+      118,
+      {
+        "short": 1
+      }
+    ],
+    [
+      "click",
+      127,
+      {}
+    ],
+    [
+      "patter",
+      146,
+      {
+        "dur": 8
+      }
+    ],
+    [
+      "rustle",
+      154,
+      {
+        "dur": 6
+      }
+    ],
+    [
+      "patter",
+      160,
+      {
+        "dur": 12
+      }
+    ],
+    [
+      "rustle",
+      172,
+      {
+        "dur": 8
+      }
+    ],
+    [
+      "leafburst",
+      180,
+      {}
+    ],
+    [
+      "hmm",
+      218,
+      {
+        "dur": 12
+      }
+    ],
+    [
+      "swish",
+      222,
+      {}
+    ],
+    [
+      "clink",
+      248,
+      {
+        "pitch": 0.9
+      }
+    ],
+    [
+      "clink",
+      252,
+      {
+        "pitch": 0.97
+      }
+    ],
+    [
+      "clink",
+      256,
+      {
+        "pitch": 1.04
+      }
+    ],
+    [
+      "clink",
+      260,
+      {
+        "pitch": 1.11
+      }
+    ],
+    [
+      "clink",
+      264,
+      {
+        "pitch": 1.1800000000000002
+      }
+    ],
+    [
+      "clink",
+      268,
+      {
+        "pitch": 1.25
+      }
+    ],
+    [
+      "crack",
+      270,
+      {}
+    ],
+    [
+      "bonk",
+      276,
+      {
+        "quiet": 1
+      }
+    ],
+    [
+      "pop",
+      306,
+      {
+        "pitch": 0.8
+      }
+    ],
+    [
+      "pop",
+      334,
+      {
+        "pitch": 1,
+        "quiet": 1
+      }
+    ],
+    [
+      "pop",
+      338,
+      {
+        "pitch": 1.06,
+        "quiet": 1
+      }
+    ],
+    [
+      "pop",
+      342,
+      {
+        "pitch": 1.12,
+        "quiet": 1
+      }
+    ],
+    [
+      "pop",
+      346,
+      {
+        "pitch": 1.18,
+        "quiet": 1
+      }
+    ],
+    [
+      "pop",
+      350,
+      {
+        "pitch": 1.24,
+        "quiet": 1
+      }
+    ],
+    [
+      "boing",
+      349,
+      {}
+    ],
+    [
+      "thud",
+      360,
+      {}
+    ],
+    [
+      "flick",
+      387,
+      {}
+    ],
+    [
+      "tick",
+      421,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      422,
+      {
+        "step": 0
+      }
+    ],
+    [
+      "tick",
+      438,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      439,
+      {
+        "step": 1
+      }
+    ],
+    [
+      "tick",
+      455,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      456,
+      {
+        "step": 2
+      }
+    ],
+    [
+      "tick",
+      472,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "chime",
+      473,
+      {
+        "step": 3
+      }
+    ],
+    [
+      "ding",
+      519,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "clink",
+      536,
+      {
+        "pitch": 1,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      541,
+      {
+        "pitch": 1.03,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      546,
+      {
+        "pitch": 1.06,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      551,
+      {
+        "pitch": 1.09,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      556,
+      {
+        "pitch": 1.1,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      561,
+      {
+        "pitch": 1.1300000000000001,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      566,
+      {
+        "pitch": 1.1600000000000001,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      571,
+      {
+        "pitch": 1.1900000000000002,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      576,
+      {
+        "pitch": 1.2,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      581,
+      {
+        "pitch": 1.23,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      586,
+      {
+        "pitch": 1.26,
+        "quiet": 1
+      }
+    ],
+    [
+      "clink",
+      591,
+      {
+        "pitch": 1.29,
+        "quiet": 1
+      }
+    ],
+    [
+      "glow",
+      596,
+      {
+        "pitch": 1.2
+      }
+    ],
+    [
+      "click",
+      600,
+      {}
+    ],
+    [
+      "hop",
+      636,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "hop",
+      641,
+      {
+        "pitch": 1.08
+      }
+    ],
+    [
+      "hop",
+      646,
+      {
+        "pitch": 1.16
+      }
+    ],
+    [
+      "toot",
+      654,
+      {}
+    ],
+    [
+      "steam",
+      658,
+      {
+        "short": 1
+      }
+    ],
+    [
+      "chug",
+      662,
+      {
+        "dur": 12,
+        "quiet": 1
+      }
+    ],
+    [
+      "rise",
+      664,
+      {
+        "dur": 6
+      }
+    ],
+    [
+      "ding",
+      730,
+      {
+        "pitch": 1
+      }
+    ],
+    [
+      "rise",
+      731,
+      {
+        "dur": 6
+      }
+    ],
+    [
+      "ding",
+      794,
+      {
+        "pitch": 1.12
+      }
+    ],
+    [
+      "confetti",
+      796,
+      {
+        "dur": 14
+      }
+    ],
+    [
+      "toot",
+      799,
+      {
+        "far": 1
+      }
+    ],
+    [
+      "page",
+      810,
+      {
+        "dur": 18
+      }
+    ],
+    [
+      "pop",
+      822,
+      {
+        "pitch": 0.75
+      }
+    ],
+    [
+      "sparkle",
+      826,
+      {}
+    ]
+  ],
+  "pause": [
+    0,
+    0
+  ]
+}

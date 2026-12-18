@@ -1,0 +1,98 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0 (Apache-2.0)",
+  "voice": "af_bella*0.7 + am_puck*0.3",
+  "lang": "en-us",
+  "speed": 0.98,
+  "clips": {
+    "v01": {
+      "text": "The night train has no lights!",
+      "seconds": 1.439,
+      "frames": 43.2
+    },
+    "v02": {
+      "text": "Each carriage needs eye vee lanterns.",
+      "seconds": 1.901,
+      "frames": 57.0
+    },
+    "v03": {
+      "text": "Ivy?",
+      "seconds": 0.475,
+      "frames": 14.3
+    },
+    "v04": {
+      "text": "Not ivy, silly!",
+      "seconds": 0.934,
+      "frames": 28.0
+    },
+    "v05": {
+      "text": "Six?",
+      "seconds": 0.533,
+      "frames": 16.0
+    },
+    "v06": {
+      "text": "Oops! Too many!",
+      "seconds": 0.824,
+      "frames": 24.7
+    },
+    "v07": {
+      "text": "V is five.",
+      "seconds": 0.739,
+      "frames": 22.2
+    },
+    "v08": {
+      "text": "I before V? Take one away!",
+      "seconds": 1.654,
+      "frames": 49.6
+    },
+    "c1": {
+      "text": "One!",
+      "seconds": 0.41,
+      "frames": 12.3
+    },
+    "c2": {
+      "text": "Two!",
+      "seconds": 0.466,
+      "frames": 14.0
+    },
+    "c3": {
+      "text": "Three!",
+      "seconds": 0.502,
+      "frames": 15.1
+    },
+    "c4": {
+      "text": "Four!",
+      "seconds": 0.493,
+      "frames": 14.8
+    },
+    "v09": {
+      "text": "Eye vee is four!",
+      "seconds": 0.828,
+      "frames": 24.8
+    },
+    "v10": {
+      "text": "Three raccoons hang four lanterns each!",
+      "seconds": 1.936,
+      "frames": 58.1
+    },
+    "v11": {
+      "text": "All aboard!",
+      "seconds": 0.685,
+      "frames": 20.5
+    },
+    "p1": {
+      "text": "I before V? One less: four!",
+      "seconds": 1.859,
+      "frames": 55.8
+    },
+    "p2": {
+      "text": "I after V? One more: six!",
+      "seconds": 1.725,
+      "frames": 51.8
+    },
+    "v12": {
+      "text": "Play and learn tables with Table Verse.",
+      "seconds": 2.0,
+      "frames": 60.0
+    }
+  }
+}

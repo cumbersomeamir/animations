@@ -889,10 +889,70 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   decoded frame 0 PSNR 37.3 dB; the level marker sits on 3, 2, 1, 0, −1, −2, −3 in turn (code + stills). Machine-only
   listening; frame-based viewing; no OCR.
 
+## 2026-12-18 batch english-41 — "Not Ivy, IV!" (delivered)
+Brief (verbatim), checks, topic decision, cover comparison, history table, script, sources:
+39-episode-not-ivy-iv.md.
+- Checks: batch 40 complete on the remote (d13d7d1 = local HEAD = origin after a fetch, with its MP4 + thumbnail); no
+  2026-12-18-english-41 path on the remote. Delivery history verified on the branch: 29 tracked episode MP4s
+  (feedback-01, english13-01 … english40-01) + the unrelated first test output/tableverse-30s.mp4.
+- Topic decision: proposal "three raccoons each load four lanterns onto a night train" (3 × 4 = 12 equal groups) =
+  feedback-01's "Four Groups of Three" (4 × 3, then 3 groups of 4) and batch 22's 3 × 4 = 12; the equal-groups proposal
+  was replaced in batches 17, 22, 24, 25, 27, 31, 35, 37, 38, 39, 40 → new verified same-genre topic: reading Roman
+  numerals — I = 1, V = 5; I before V takes one away (IV = 4), I after V adds one (VI = 6) (England NC Y3 statutory
+  "… using Roman numerals from I to XII"; Y4 statutory "read Roman numerals to 100 (I to C) …"; Y5 "read Roman numerals
+  to 1000 (M) …"; CCSS has none). Never taught before (searched "roman", "numeral": only ordinary digits and code).
+  Three raccoons, four lanterns each and the night train stay (groups visible: four lanterns on each carriage's four
+  hooks in the raccoon's colour, the windows glow, a "4" over each carriage; count shown not taught). Caveats: raccoons
+  in batch 29 (party, pictogram), trains in batches 23 (clock) and 28 (area), lanterns on wagons in batch 34 — new
+  question, mechanism and setting here. A 24-hour-clock idea was dropped (too close to batch 23's train + clock).
+- Cover: A (close on the puzzled red raccoon under the gold "IV" plaque, "WHAT'S / IV?") vs B (the dark train + three
+  raccoons with unlit lanterns, "NO / LIGHTS!") on a 160 px grid with english-38…40 (qa/cover_grid160.png) + measured
+  on the final code (subject 6.6 % vs 16.2 %; luma Δ 56 vs 44; ΔE76 29.7 vs 25.2) → A only. Frame 0 is the film's
+  opening shot.
+- Creative: new cut-paper raccoons (mask, striped tail, neckerchiefs red/teal/yellow, dizzy eyes, an ivy crown), paper
+  lanterns (dim/lit), ivy leaves and bunches, train wheels, steam puffs (src/raccoon.mjs; src/penguin.mjs removed); the
+  moonlit station page, the night train (plaques, lantern rails with four hooks, windows that light, an engine with a
+  headlamp), crates, the thought bubble, the proof card, the "4" badges, two stacked payoff cards over the train rolling
+  away (src/scene.mjs). Gags: head scratching, "Ivy?" (light bulb, scamper, tug, ivy toss, a puff of leaves, ivy out of
+  every window, an ivy crown kept all film), "Six?" (letters swap in a thought bubble, six lanterns on four hooks, the
+  rail snaps, a bonk, dizzy stars), the I hopping in and kicking a lantern to the dizzy raccoon, "All aboard!" (hops in,
+  waving at the windows, whistle, steam). B-flat-major score at 100 bpm (a rest for "Ivy?", a stop at the snap, thin/bare
+  bars under the count chimes, three groups of four rising notes). New SFX: steam, rustle, leafburst, swish, flick,
+  toot (+ quiet options for clink and chug).
+- New tools: src/craft.mjs spacedText/spacedWidth (Fredoka kerns "IV" into an "N" shape: IV/VI are drawn letter by
+  letter with a 0.13 em gap in label, measure and the headline); qa/sfx_vo_overlap.py (every SFX's audible span vs the
+  narration spans; flags one-word lines); qa/asr_clip_windows.py (each line cut from the MP4 with its neighbouring gaps
+  and transcribed alone).
+- Fixes during the batch: "IV" read as "N" → letter gap; proof card too wide → narrower, centred, camera eased; the
+  kicked lantern flew off-frame → it flies to the bonked teal raccoon; loading shot too wide → closer, bigger lanterns,
+  "4" badges; payoff side-by-side cards too small and a tiny far train shown while the real one was still in view →
+  stacked IV/VI cards with large lanterns over the real train rolling away (far train removed); weak ivy gag → ivy out of
+  the windows; SFX moved off "Ivy?", "Six?", "All aboard!", "V is five." and the payoff's "less"/"more" (sound plan
+  re-timed: ivy run, six tosses, snap/bonk, five pops after "V is five.", I hop, kick, board after the line, short
+  chug); "Three!"/"Four!" ran together (0.03 s) → counts on an even 17-frame beat (422/439/456/473), v09 f492; full
+  re-render.
+- Commands: see production/30s/2026-12-18-english-41/README.md (run_qa.sh, sfx_vo_overlap.py, cut_check.py with cuts
+  126,216,306,522,612,666,810 and beat 18, asr_windows.py, asr_clip_windows.py, stems_check.py). Render ≈ 66–69 s (4
+  workers).
+- Paths: production/30s/2026-12-18-english-41/ — tableverse-30s-english41-01.mp4 (sha256 76f3a83042281e69b90b6f9f513a4f97489b9abbd6bfff7803b19e7d9a1f61de, 20 121 125 bytes) +
+  tableverse-30s-english41-01-thumbnail.png (= frame 0, candidate A; sha256 b60e80e6…17bb, 2 263 599 bytes); src/,
+  audio/, qa/, README.md.
+- Verified: 30.000 s, 900 frames, H.264 High yuv420p (BT.709 tags), AAC LC 48 kHz stereo 193 kb/s, full decode of the
+  final file 0 errors, −16.5 LUFS, −2.2 dBTP, LRA 2.7 LU; stems VO −17.0 / SFX −26.7 / music −27.3 LUFS, VO 14.7–26.5 dB
+  above the music in every clip; all 18 clips transcribe to the script alone; the whole-file transcript is the full
+  script except "Six?" (v05), which long-form Whisper skips in the mix AND the clean VO stem (no SFX on it; heard as
+  "6." in its own window of the delivered MP4); VO-stem onsets +0.007…+0.034 s after plan; no clip overlaps; VO stem
+  silent in every gap; captions x 208–792 / y 294–450; 7 hard cuts on the 18-frame grid (20.3–171.3×), the pull-back,
+  card pop-ins and page turn smooth ramps; thumbnail = candidate-A still byte for byte, vs decoded frame 0 PSNR 37.2 dB;
+  five lanterns under V, the I to its left, four left after one goes; IV card 4 + empty slot, VI card 6 (code +
+  frames). Machine-only listening; frame-based viewing; no OCR.
+
 ## Unresolved / next
-- Await user review of english20-01 … english40-01 (all attached in chat and pushed). No further episode started.
-- Briefs 20–40 each repeated covered maths; replacements are documented in context/18–38. Any next brief must also differ
-  from batch 40's negative-numbers subject (a melting ice stage on a polar sea, a thermometer counted back through zero
+- Await user review of english20-01 … english41-01 (all attached in chat and pushed). No further episode started.
+- Briefs 20–41 each repeated covered maths; replacements are documented in context/18–39. Any next brief must also differ
+  from batch 41's Roman-numerals subject (a moonlit station, a night train whose plaques ask for IV lanterns, three
+  raccoons, "Ivy?" and an ivy toss, "Six?" and a snapped lantern rail, V is five, I before V takes one away, IV = 4 and
+  VI = 6, three raccoons hanging four lanterns each, all aboard), batch 40's negative-numbers subject (a melting ice stage on a polar sea, a thermometer counted back through zero
   2, 1, 0, −1, −2, −3, "Is zero the bottom?", a sweating sun, a sneezing snow cloud tickled with a feather, six
   penguins with two ice bricks each, a showtime), batch 39's coordinates subject (a lost little owl, a moonlit nest-box frame as the grid, (4, 3) vs (3, 4), a
   grumpy squirrel in the wrong box, four mice sewing three stars each on a kite, "along, then up"), batch 38's
@@ -907,8 +967,9 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   equation text before the payoff.
 - "Uh-oh" transcribes as "Oh" in the english-34 full mix (clean in stems); if a human listen finds it unclear, re-time
   or re-voice v06 and remux (picture unaffected).
-- Start the next episode from english-40's src/render.mjs (same as english-39's) (carries english-32's BT.709 colour-matrix fix). Camera note:
-  english-39's and english-40's scene.mjs clamp fx continuously to the page ([BOOK.x + 540/z, BOOK.x + BOOK.w − 540/z], 540 when the
+- Start the next episode from english-41's src/render.mjs (same as english-39's/40's) (carries english-32's BT.709 colour-matrix fix);
+  english-41's craft.mjs adds the IV/VI letter gap (spacedText). Camera note:
+  english-39's, english-40's and english-41's scene.mjs clamp fx continuously to the page ([BOOK.x + 540/z, BOOK.x + BOOK.w − 540/z], 540 when the
   page is narrower than the screen), so the old "keep fx at 540 when z crosses 1.06" snap no longer applies there; earlier
   episodes' scenes still need it. Run QA cut_check with the actual SHOTS list; every hard cut must be a multiple of the
   beat. bookArt is only 1920 tall: keep fy + 960/z ≤ 1920.
@@ -917,3 +978,6 @@ Brief (verbatim), checks, topic decision, cover comparison, history table, scrip
   re-transcription and an excerpt transcription before treating it as a mix problem.
 - SFX that coincide with a short spoken word can hide it from the whole-file ASR (english-40: six hop-on pops on
   "Showtime!"); keep dense SFX clusters off one-word lines.
+- Keep SFX off one-word lines from the start: run qa/sfx_vo_overlap.py (english-41) after every audio build. Long-form
+  Whisper can still skip a lone one-word question with no SFX on it (english-41: "Six?" missing from both the mix and
+  the clean VO stem); confirm with qa/asr_clip_windows.py on the delivered MP4 before treating it as a mix problem.

@@ -1,0 +1,34 @@
+bonk       f 276   9.20-  9.40s overlaps v06    9.37- 10.19 by  0.03s 
+flick      f 387  12.90- 13.00s overlaps v08   12.27- 13.92 by  0.10s 
+tick       f 421  14.03- 14.14s overlaps c1    14.07- 14.48 by  0.08s (count chime, by design)
+chime      f 422  14.07- 15.65s overlaps c1    14.07- 14.48 by  0.41s (count chime, by design)
+chime      f 422  14.07- 15.65s overlaps c2    14.63- 15.10 by  0.47s (count chime, by design)
+chime      f 422  14.07- 15.65s overlaps c3    15.20- 15.70 by  0.45s (count chime, by design)
+tick       f 438  14.60- 14.71s overlaps c2    14.63- 15.10 by  0.07s (count chime, by design)
+chime      f 439  14.63- 16.21s overlaps c2    14.63- 15.10 by  0.47s (count chime, by design)
+chime      f 439  14.63- 16.21s overlaps c3    15.20- 15.70 by  0.50s (count chime, by design)
+chime      f 439  14.63- 16.21s overlaps c4    15.77- 16.26 by  0.45s (count chime, by design)
+tick       f 455  15.17- 15.28s overlaps c3    15.20- 15.70 by  0.08s (count chime, by design)
+chime      f 456  15.20- 16.78s overlaps c3    15.20- 15.70 by  0.50s (count chime, by design)
+chime      f 456  15.20- 16.78s overlaps c4    15.77- 16.26 by  0.49s (count chime, by design)
+chime      f 456  15.20- 16.78s overlaps v09   16.40- 17.23 by  0.38s 
+tick       f 472  15.73- 15.84s overlaps c4    15.77- 16.26 by  0.08s (count chime, by design)
+chime      f 473  15.77- 17.35s overlaps c4    15.77- 16.26 by  0.49s (count chime, by design)
+chime      f 473  15.77- 17.35s overlaps v09   16.40- 17.23 by  0.83s 
+ding       f 519  17.30- 18.88s overlaps v10   17.47- 19.40 by  1.41s 
+clink      f 536  17.87- 18.02s overlaps v10   17.47- 19.40 by  0.15s 
+clink      f 541  18.03- 18.18s overlaps v10   17.47- 19.40 by  0.15s 
+clink      f 546  18.20- 18.35s overlaps v10   17.47- 19.40 by  0.15s 
+clink      f 551  18.37- 18.51s overlaps v10   17.47- 19.40 by  0.15s 
+clink      f 556  18.53- 18.67s overlaps v10   17.47- 19.40 by  0.14s 
+clink      f 561  18.70- 18.85s overlaps v10   17.47- 19.40 by  0.15s 
+clink      f 566  18.87- 19.01s overlaps v10   17.47- 19.40 by  0.15s 
+clink      f 571  19.03- 19.18s overlaps v10   17.47- 19.40 by  0.14s 
+clink      f 576  19.20- 19.35s overlaps v10   17.47- 19.40 by  0.15s 
+clink      f 581  19.37- 19.51s overlaps v10   17.47- 19.40 by  0.04s 
+rise       f 664  22.15- 22.48s overlaps p1    22.47- 24.32 by  0.02s 
+ding       f 730  24.33- 25.91s overlaps p2    24.70- 26.43 by  1.21s 
+rise       f 731  24.39- 24.72s overlaps p2    24.70- 26.43 by  0.02s 
+ding       f 794  26.47- 28.05s overlaps v12   27.93- 29.93 by  0.11s 
+sparkle    f 826  27.53- 28.69s overlaps v12   27.93- 29.93 by  0.76s 
+one-word-line overlaps (excluding count chimes): 0
