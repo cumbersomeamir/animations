@@ -253,3 +253,12 @@ Live feedback "only color theme and logo needs to be changed, take from app.werb
 set (teal / mint / white; amber from the palette as an accent on the radio dial, one sponsor bar, the apron band and the coins), the
 unchanged logo SVG on the CTA tile and the thumbnail (context/56 §3). If the site stays down, the next batch should say so again and
 keep using the last verified snapshot.
+
+## Re-check for english-41 (batch41, 2026-12-18)
+Re-loaded with the batch-31 check script (scratchpad `appweb-dl-1218`, 2026-12-18 10:33 UTC) and once with curl: **HTTP 200** again,
+redirect to `/app`. The script's readout (`app-info.json`: colour table, fonts Manrope / Space Grotesk, logo URL
+`/app/werbens-logo.svg`) is byte-identical to the 2026-12-14 snapshot, and the live logo downloaded today (sha256 816c1761552aa2aa…)
+is byte-identical to the committed `assets/brand/app-werbens-logo.svg`. Nothing changed. Live feedback "only color theme and logo
+needs to be changed, take from app.werbens.com" applied: dark-navy theme, app palette in the scene (teal / mint / white; amber from the
+palette as an accent on the LIVE dots, tally lights and the crosses on the date tiles), the unchanged logo SVG on the CTA tile and the
+thumbnail (context/57 §3).

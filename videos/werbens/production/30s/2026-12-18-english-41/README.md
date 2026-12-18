@@ -35,7 +35,7 @@ it. The lesson: don't just buy the ad break — be the event.
     phones, streaks, gusts, signal dashes and sparks; one dynamic chip.
   - `scene_frame.part.js`: two frame-0 candidates (`CAND=A|B`; A is the default); the camera only rides up and down the column (and
     in or out along it); the jumper's poses (stand → lean → dive → flat → upright under the canopy) and a fall curve that follows him;
-    the phones orbit him; the wall lights one screen per country and flips to AD and back; the payoff pulls out to the whole column;
+    the phones orbit him; the wall lights one screen per country and flips to AD and back; two cuts on the spoken word (to the TV wall, then out to the whole column for the payoff);
     bands guard the caption area; the column sinks before the CTA.
   - `timeline.js`, `narration.js` (spoken forms via `say`: "thirty-nine", "twenty twelve", "eight million", "fifty"; new phoneme
     overrides for "Stratos" and "Baumgartner"), `tts.mjs`, `words.mjs`, `words_fix.mjs`, `asr_mix.mjs`, `audio.mjs` (new foley: `air`,

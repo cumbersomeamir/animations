@@ -448,15 +448,40 @@
     particles across the band.
   Next: batch 41.
 
-- 2026-12-18 English-41 IN PROGRESS (`production/30s/2026-12-18-english-41/`; record context/57). Facts: the brief's topic (how Red
-  Bull Stratos turned a live event into a marketing story) is not in context/11 rows 01–42 or anywhere in the workspace (git grep), so
-  it is used. Sources (scratchpad `e41/dl-*`, quoted in context/57 §4): YouTube Official Blog 14 Oct 2012 (more than 8 million
-  concurrent livestreams at peak, the most ever on YouTube); Sports Video Group 16 Oct 2012 (Red Bull Media House production; 80 TV
-  outlets in 50 countries; weather delays "only added to the buzz", Oct 9 → 11 → 14); Mashable; Wikipedia "Red Bull Stratos", "Felix
-  Baumgartner" (FAI 1,357.6 km/h, 38,969.4 m). phys.org (AP) 403, not retried. Brand: app.werbens.com HTTP 200 again (2026-12-18
-  10:33 UTC); readout byte-identical to the 2026-12-14 snapshot; live logo = committed logo (sha256 816c1761).
-  Decisions: camera grammar "the column" (balloon → capsule → station; the camera only rides up and down it); generic capsule, can (no
-  logo) and suited figure with no face; frame 0 = A (the capsule straight on) over B (three-quarter view) at 160 px
-  (`qa/thumbnail-phone-grid.png`, re-rendered after the stills passes). Narration 9 lines, 76 words, ends 29.27 s; new overrides
-  Stratos, Baumgartner. Stills passes st1–st4 fixed (context/57 §10); DOM QA 0 issues; WIP commit 2f16176 pushed.
-  Next: review render 1 (cut sheets, caption-band crops), fix, mux, full QA, docs, final commit/push, send.
+- 2026-12-18 English-41 DELIVERED (`production/30s/2026-12-18-english-41/`; record context/57). Facts: the brief's topic (how Red
+  Bull Stratos turned a live event into a marketing story) is not in context/11 rows 01–42 or anywhere in the workspace (`git grep`;
+  the only hit is English-34's own search-term list), so it was used. Sources (scratchpad `e41/dl-*`, quoted in context/57 §4):
+  YouTube Official Blog 14 Oct 2012 (more than 8 million concurrent livestreams at peak, the most ever on YouTube); Sports Video Group
+  16 Oct 2012 (Red Bull Media House production with partners; 80 TV outlets in 50 countries; weather delays "only added to the buzz",
+  Oct 9 → 11 → 14); Mashable 15 Oct 2012; Wikipedia "Red Bull Stratos", "Felix Baumgartner" (FAI 1,357.6 km/h, 38,969.4 m).
+  phys.org (AP) 403, not retried. Brand: app.werbens.com HTTP 200 again (2026-12-18 10:33 UTC); readout byte-identical to the
+  2026-12-14 snapshot; live logo = committed logo (sha256 816c1761). Narration 9 lines, 76 words, ends 29.27 s; new phoneme overrides
+  "Stratos" and "Baumgartner"; WORD_FIX pins in L1, L2, L4–L9.
+  Decisions: camera grammar "the column" (balloon → capsule → ground station; the camera rides up and down it; three cuts — to the TV
+  wall on "TV stations", to the whole column on "Be", to the CTA after the column sinks — where a move would have crossed the caption
+  band or the lens); a generic capsule, a can with no logo and a suited figure with no face (Baumgartner is named once, for the
+  documented jump; the treatment stays factual); frame 0 = A (the capsule straight on, the figure in the door) over B (three-quarter
+  view) at 160 px (`qa/thumbnail-phone-grid.png`, candidates re-rendered after the stills passes).
+  Render 3 is the delivered file `werbens-30s-english41-01.mp4`, sha256 2a790508, 9,714,602 bytes.
+  - Render 1 was superseded after the frame and band review: the crane to the TV wall dragged the falling figure through the caption
+    band; the payoff pull-out hid the figure under the canopy behind the pill and ran the balloon under BE THE EVENT; the OCT 14 tick
+    covered the date; "At peak," was a 0.40 s caption. Fixes: two cuts on the spoken word, a lower payoff framing, a corner tick, a
+    merged caption group, the mix rebuilt for the moved whooshes.
+  - Render 2 was superseded: the camera move into the CTA flew through the sinking balloon (about 3 frames). Fix: hold the payoff shot
+    while the column sinks onto the rising tile, then cut to the CTA at frame 807. Two short caption groups (0.62 s, 0.70 s) merged.
+  - Frame 0 and the thumbnail were unchanged across renders; renders 2 and 3 share the same mix.
+  QA: 30.000000 s, 900 frames, H.264 High 1080×1920 yuv420p, AAC 48 kHz stereo; 0 decode errors; −15.0 LUFS / −1.9 dBFS / LRA 2.2;
+  0 NaN/Inf in mix and stems (voice −21.0, music −31.8, foley −36.8 LUFS); DOM every frame 0 issues; caption coverage complete (17
+  groups); ASR: per-line pass word for word for L1–L8, full pass "whether" for "Weather", app name "Warbins" (known). Thumbnail
+  byte-identical to candidate A; frame 0 PSNR 43.6 dB above the logo row. All 43 earlier MP4s match their committed blobs. Left as
+  is: the capsule behind the caption pill in the column cranes, the jump shot and the start of the fall (legible over the plain
+  shell). Not done: human listening, real-time viewing, phone playback.
+  Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
+  `CAND=A|B node src/render.mjs --thumb --stills 0 --out build/candX`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
+  `node src/qa_caption_cover.mjs`, `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english41-01.mp4` (see build.sh).
+  Lessons:
+  - In a vertical "column" grammar every crane drags objects through the caption band; plan cuts on the spoken word for the moves
+    that pass a small focal figure, and keep cranes for moves past large plain shapes.
+  - A camera move into the CTA must not fly through the props that are sinking away; hold the shot and cut once they are gone.
+  - Check caption groups' on-screen times (`capwin.mjs`) before the first full render; merge any group under about 0.8 s.
+  Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.

@@ -1,0 +1,96 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        2.92
+      ],
+      "script": "A live stream from 39 kilometers up.",
+      "heard": "a live stream from 39 kilometers up.",
+      "words": "6/6"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        2.8,
+        6.53
+      ],
+      "script": "The mission wore a drink brand's name: Red Bull Stratos.",
+      "heard": "The Mission wore a drink brand's name. Red Bull Stratos.",
+      "words": "10/10"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        6.35,
+        9.36
+      ],
+      "script": "Red Bull's own media house produced the live show.",
+      "heard": "Red Bull's own media house produced the live show.",
+      "words": "9/9"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        9.25,
+        11.6
+      ],
+      "script": "Weather delays only built the buzz.",
+      "heard": "Weather delays only built the buzz.",
+      "words": "6/6"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        11.5,
+        16.11
+      ],
+      "script": "In 2012, Felix Baumgartner jumped, and fell faster than sound.",
+      "heard": "In 2012, Felix Baumgartner jumped and fell faster than sound.",
+      "words": "9/9"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        16.05,
+        20.32
+      ],
+      "script": "At peak, over 8 million live streams: a YouTube record then.",
+      "heard": "At peak over 8 million live streams. A YouTube record then.",
+      "words": "10/10"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        20.25,
+        23.17
+      ],
+      "script": "TV stations in 50 countries carried it.",
+      "heard": "TV stations in 50 countries carried it.",
+      "words": "6/6"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        23.1,
+        25.84
+      ],
+      "script": "Don't just buy the ad break. Be the event.",
+      "heard": "Don't just buy the ad break. Be the event.",
+      "words": "9/9"
+    },
+    {
+      "id": "L9",
+      "window_s": [
+        26.8,
+        29.57
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "a live stream from 39 kilometers up. The Mission wore a drink brand's name, Red Bull Stratos. Red Bull's own media house produced the live show, whether delays only built the buzz. In 2012, Felix Baumgartner jumped and fell faster than sound. At peak over 8 million live streams, a YouTube record then. TV stations in 50 countries carried it. Don't just buy the ad break. Be the event. Follow Warbins to decode how brands sell."
+}
