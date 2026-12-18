@@ -1,0 +1,17 @@
+ALL MATCH
+chunks 13
+script:   Full battery indoors. In the cold, it can cut out as you talk. Cold slows the chemistry, so internal resistance rises. Talking draws more current; that resistance drops the voltage. Chill a fresh AA to minus twenty: its resistance more than doubles. Voltage sags below what the radio needs. The charge isn't lost. Keep spares in an inner pocket. Warm again, they work again. Download Meshline for private nearby messages, even offline.
+captions: Full battery indoors. In the cold, it can cut out as you talk. Cold slows the chemistry, so internal resistance rises. Talking draws more current; that resistance drops the voltage. Chill a fresh AA to minus twenty: its resistance more than doubles. Voltage sags below what the radio needs. The charge isn't lost. Keep spares in an inner pocket. Warm again, they work again. Download Meshline for private nearby messages, even offline.
+l1a 0.20-1.80 Full battery indoors.
+l1b 1.84-4.29 In the cold, it can / cut out as you talk.
+l2a 4.34-8.26 Cold slows the chemistry, / so internal resistance rises.
+l3a 8.31-10.13 Talking draws / more current;
+l3b 10.17-12.40 that resistance / drops the voltage.
+l4a 12.45-15.01 Chill a fresh AA / to minus twenty:
+l4b 15.05-16.95 its resistance / more than doubles.
+l5a 17.00-19.88 Voltage sags below / what the radio needs.
+l5b 19.92-21.55 The charge isn't lost.
+l6a 21.60-23.42 Keep spares in / an inner pocket.
+l6b 23.46-25.31 Warm again, / they work again.
+l7a 25.56-28.36 Download Meshline for / private nearby messages,
+l7b 28.40-29.85 even offline.

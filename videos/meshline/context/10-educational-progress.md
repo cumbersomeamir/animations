@@ -183,3 +183,7 @@
 
 ## Production 2026-12-16-english-40 (English, why they hear you less than you hear them): complete
 - See `53-production-30s-english40-01.md`; output sha256 `85d5d593d3266f692fab77de5cc3d73b31b5bf1fe90b5fc7ef55cceaadaeac82`; thumbnail = frame-zero composition (candidate A of two).
+
+
+## Production 2026-12-18-english-41 (English, why a radio battery sags in the cold): complete
+- See `54-production-30s-english41-01.md`; output sha256 `62584c46353b3757edca0f7cb7fb635cf6f908ed5d4029abf34e36753cc85a74`; thumbnail = frame-zero composition (candidate B of two).

@@ -52,3 +52,4 @@
 | Production 30s batch 2026-12-14-english-38 (English, why rain fades a satellite dish but barely touches nearby radio) + thumbnail | Original code in `production/30s/2026-12-14-english-38/`; see its `LICENSE-NOTES.md` | Original work / Apache-2.0 voice model |
 | Production 30s batch 2026-12-15-english-39 (English, why the same radio hears less in a city) + thumbnail | Original code in `production/30s/2026-12-15-english-39/`; see its `LICENSE-NOTES.md` | Original work / Apache-2.0 voice model |
 | Production 30s batch 2026-12-16-english-40 (English, why they hear you less than you hear them) + thumbnail | Original code in `production/30s/2026-12-16-english-40/`; see its `LICENSE-NOTES.md` | Original work / Apache-2.0 voice model |
+| Production 30s batch 2026-12-18-english-41 (English, why a radio battery sags in the cold) + thumbnail | Original code in `production/30s/2026-12-18-english-41/`; see its `LICENSE-NOTES.md` | Original work / Apache-2.0 voice model |

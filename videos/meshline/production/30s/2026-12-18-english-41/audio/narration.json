@@ -1,0 +1,49 @@
+{
+ "voice": {
+  "name": "Meshline blend",
+  "blend": {
+   "af_bella": 0.7,
+   "am_puck": 0.3
+  },
+  "speed": 0.98,
+  "lang": "en-us",
+  "note": "Agreed Meshline English voice: local Kokoro-82M ONNX (Apache-2.0). No imitation of any person/character."
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.25,
+   "text": "Full battery indoors. In the cold, it can cut out as you talk."
+  },
+  {
+   "id": "l2",
+   "start": 4.388,
+   "text": "Cold slows the chemistry, so internal resistance rises."
+  },
+  {
+   "id": "l3",
+   "start": 8.364,
+   "text": "Talking draws more current; that resistance drops the voltage."
+  },
+  {
+   "id": "l4",
+   "start": 12.5,
+   "text": "Chill a fresh AA to minus twenty: its resistance more than doubles."
+  },
+  {
+   "id": "l5",
+   "start": 17.054,
+   "text": "Voltage sags below what the radio needs. The charge isn't lost."
+  },
+  {
+   "id": "l6",
+   "start": 21.652,
+   "text": "Keep spares in an inner pocket. Warm again, they work again."
+  },
+  {
+   "id": "l7",
+   "start": 25.614,
+   "text": "Download Meshline for private nearby messages, even offline."
+  }
+ ]
+}

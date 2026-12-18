@@ -1,0 +1,72 @@
+{
+ "reference": "Full battery indoors. In the cold, it can cut out as you talk. Cold slows the chemistry, so internal resistance rises. Talking draws more current; that resistance drops the voltage. Chill a fresh AA to minus twenty: its resistance more than doubles. Voltage sags below what the radio needs. The charge isn't lost. Keep spares in an inner pocket. Warm again, they work again. Download Meshline for private nearby messages, even offline.",
+ "asr": "Full battery indoors. In the cold, it can cut out as you talk. Cold slows the chemistry, so internal resistance rises. Talking draws more current. That resistance drops the voltage. Chill a fresh AA to minus 20. It's resistance more than doubles. Voltage sags below what the radio needs. The charge isn't lost. Keep spares in an inner pocket. Warm again, they work again. Download Meshline for private nearby messages, even offline.",
+ "wer": 0.028,
+ "segments": [
+  [
+   0.0,
+   1.8,
+   "Full battery indoors."
+  ],
+  [
+   1.8,
+   4.28,
+   "In the cold, it can cut out as you talk."
+  ],
+  [
+   4.28,
+   8.24,
+   "Cold slows the chemistry, so internal resistance rises."
+  ],
+  [
+   8.24,
+   10.08,
+   "Talking draws more current."
+  ],
+  [
+   10.08,
+   12.4,
+   "That resistance drops the voltage."
+  ],
+  [
+   12.4,
+   14.88,
+   "Chill a fresh AA to minus 20."
+  ],
+  [
+   14.88,
+   16.96,
+   "It's resistance more than doubles."
+  ],
+  [
+   16.96,
+   19.8,
+   "Voltage sags below what the radio needs."
+  ],
+  [
+   19.8,
+   21.56,
+   "The charge isn't lost."
+  ],
+  [
+   21.56,
+   23.44,
+   "Keep spares in an inner pocket."
+  ],
+  [
+   23.44,
+   25.48,
+   "Warm again, they work again."
+  ],
+  [
+   25.48,
+   28.44,
+   "Download Meshline for private nearby messages,"
+  ],
+  [
+   28.44,
+   29.52,
+   "even offline."
+  ]
+ ]
+}

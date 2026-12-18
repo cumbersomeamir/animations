@@ -1,0 +1,376 @@
+{
+ "l1": [
+  {
+   "w": "Full",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "battery",
+   "start": 0.18,
+   "end": 0.42
+  },
+  {
+   "w": "indoors.",
+   "start": 0.42,
+   "end": 0.96
+  },
+  {
+   "w": "In",
+   "start": 1.64,
+   "end": 1.7
+  },
+  {
+   "w": "the",
+   "start": 1.7,
+   "end": 1.78
+  },
+  {
+   "w": "cold,",
+   "start": 1.78,
+   "end": 2.04
+  },
+  {
+   "w": "it",
+   "start": 2.28,
+   "end": 2.36
+  },
+  {
+   "w": "can",
+   "start": 2.36,
+   "end": 2.48
+  },
+  {
+   "w": "cut",
+   "start": 2.48,
+   "end": 2.72
+  },
+  {
+   "w": "out",
+   "start": 2.72,
+   "end": 2.9
+  },
+  {
+   "w": "as",
+   "start": 2.9,
+   "end": 3.1
+  },
+  {
+   "w": "you",
+   "start": 3.1,
+   "end": 3.22
+  },
+  {
+   "w": "talk.",
+   "start": 3.22,
+   "end": 3.46
+  }
+ ],
+ "l2": [
+  {
+   "w": "Cold",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "slows",
+   "start": 0.2,
+   "end": 0.42
+  },
+  {
+   "w": "the",
+   "start": 0.42,
+   "end": 0.8
+  },
+  {
+   "w": "chemistry,",
+   "start": 0.8,
+   "end": 1.18
+  },
+  {
+   "w": "so",
+   "start": 1.78,
+   "end": 1.86
+  },
+  {
+   "w": "internal",
+   "start": 1.86,
+   "end": 2.18
+  },
+  {
+   "w": "resistance",
+   "start": 2.18,
+   "end": 2.54
+  },
+  {
+   "w": "rises.",
+   "start": 2.54,
+   "end": 3.14
+  }
+ ],
+ "l3": [
+  {
+   "w": "Talking",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "w": "draws",
+   "start": 0.26,
+   "end": 0.46
+  },
+  {
+   "w": "more",
+   "start": 0.46,
+   "end": 0.9
+  },
+  {
+   "w": "current,",
+   "start": 0.9,
+   "end": 1.2
+  },
+  {
+   "w": "that",
+   "start": 1.86,
+   "end": 1.9
+  },
+  {
+   "w": "resistance",
+   "start": 1.9,
+   "end": 2.22
+  },
+  {
+   "w": "drops",
+   "start": 2.22,
+   "end": 2.8
+  },
+  {
+   "w": "the",
+   "start": 2.8,
+   "end": 3.04
+  },
+  {
+   "w": "voltage.",
+   "start": 3.04,
+   "end": 3.42
+  }
+ ],
+ "l4": [
+  {
+   "w": "Chill",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "a",
+   "start": 0.16,
+   "end": 0.28
+  },
+  {
+   "w": "fresh",
+   "start": 0.28,
+   "end": 0.54
+  },
+  {
+   "w": "AA",
+   "start": 0.54,
+   "end": 0.86
+  },
+  {
+   "w": "to",
+   "start": 0.86,
+   "end": 1.28
+  },
+  {
+   "w": "minus",
+   "start": 1.28,
+   "end": 1.46
+  },
+  {
+   "w": "20.",
+   "start": 1.46,
+   "end": 1.86
+  },
+  {
+   "w": "Its",
+   "start": 2.6,
+   "end": 2.6
+  },
+  {
+   "w": "resistance",
+   "start": 2.6,
+   "end": 2.88
+  },
+  {
+   "w": "more",
+   "start": 2.88,
+   "end": 3.38
+  },
+  {
+   "w": "than",
+   "start": 3.38,
+   "end": 3.56
+  },
+  {
+   "w": "doubles.",
+   "start": 3.56,
+   "end": 3.78
+  }
+ ],
+ "l5": [
+  {
+   "w": "Voltage",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "sags",
+   "start": 0.36,
+   "end": 0.78
+  },
+  {
+   "w": "below",
+   "start": 0.78,
+   "end": 1.12
+  },
+  {
+   "w": "what",
+   "start": 1.12,
+   "end": 1.44
+  },
+  {
+   "w": "the",
+   "start": 1.44,
+   "end": 1.56
+  },
+  {
+   "w": "radio",
+   "start": 1.56,
+   "end": 1.76
+  },
+  {
+   "w": "needs.",
+   "start": 1.76,
+   "end": 2.2
+  },
+  {
+   "w": "The",
+   "start": 2.9,
+   "end": 2.92
+  },
+  {
+   "w": "charge",
+   "start": 2.92,
+   "end": 3.1
+  },
+  {
+   "w": "isn't",
+   "start": 3.1,
+   "end": 3.6
+  },
+  {
+   "w": "lost.",
+   "start": 3.6,
+   "end": 3.9
+  }
+ ],
+ "l6": [
+  {
+   "w": "Keep",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "spares",
+   "start": 0.18,
+   "end": 0.58
+  },
+  {
+   "w": "in",
+   "start": 0.58,
+   "end": 0.74
+  },
+  {
+   "w": "an",
+   "start": 0.74,
+   "end": 0.82
+  },
+  {
+   "w": "inner",
+   "start": 0.82,
+   "end": 0.92
+  },
+  {
+   "w": "pocket.",
+   "start": 0.92,
+   "end": 1.38
+  },
+  {
+   "w": "Warm",
+   "start": 1.86,
+   "end": 2.02
+  },
+  {
+   "w": "again,",
+   "start": 2.02,
+   "end": 2.32
+  },
+  {
+   "w": "they",
+   "start": 2.32,
+   "end": 2.64
+  },
+  {
+   "w": "work",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "w": "again.",
+   "start": 2.8,
+   "end": 3.1
+  }
+ ],
+ "l7": [
+  {
+   "w": "Download",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "Meshline",
+   "start": 0.32,
+   "end": 0.9
+  },
+  {
+   "w": "for",
+   "start": 0.9,
+   "end": 1.14
+  },
+  {
+   "w": "private",
+   "start": 1.14,
+   "end": 1.46
+  },
+  {
+   "w": "nearby",
+   "start": 1.46,
+   "end": 1.7
+  },
+  {
+   "w": "messages,",
+   "start": 1.7,
+   "end": 2.26
+  },
+  {
+   "w": "even",
+   "start": 2.84,
+   "end": 3.14
+  },
+  {
+   "w": "offline.",
+   "start": 3.14,
+   "end": 3.4
+  }
+ ]
+}

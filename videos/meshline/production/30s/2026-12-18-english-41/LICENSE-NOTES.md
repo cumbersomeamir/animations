@@ -1,0 +1,21 @@
+# Licence notes: batch 2026-12-18-english-41
+- **Visuals:** original Canvas2D code (`src/cold.mjs`). Art direction comes from the Transit Map STYLE.md (lemomo-ai/lemo-opuscar), which was read only; nothing from it was copied or executed.
+  - Code-drawn shapes only:
+    - an upright AA-style cell with a + nub, a label band with four charge segments, ion dots, a resistor zigzag and frost marks;
+    - a thermometer, wires with moving current dots, a generic unbranded walkie-talkie (RX/TX screen, push-to-talk, voice arcs);
+    - a voltage gauge with a dashed "radio needs" line, a stitched pocket outline, falling snow dots, tags and a two-row readout.
+  - No real brand, device, chart or document artwork was copied. The handbook graph is not reproduced; only two read-off values appear as text.
+- **Palette and signature icon:** `videos/meshline/assets/icon.png` (an approved app asset).
+- **Fonts:** Inter / Inter Display (OFL-1.1), from `videos/meshline/project/fonts`.
+- **Voice:** Kokoro-82M ONNX (Apache-2.0), approved Meshline English blend 0.7 af_bella + 0.3 am_puck, speed 0.98, en-us, run locally. It imitates no person.
+- **Music and SFX:** synthesised from scratch (`audio/mix_e41.py` plus `education/pilot-01/audio/mix.py` helpers). Push-to-talk bursts and fizzes are filtered noise and sine tones. No samples or recordings, and no real device sound is imitated.
+- **ASR check:** faster-whisper 1.1.1 (MIT) with Systran faster-whisper-base.en and faster-whisper-small (MIT), local, QA only.
+- **Tools:** `@napi-rs/canvas` 1.0.11 (MIT), FFmpeg 6.1, numpy, scipy, Pillow (grid comparison and RGB export only).
+- **Research documents:**
+  - Sources: Energizer Alkaline Manganese Dioxide Handbook and Application Manual; Energizer Cylindrical Primary Lithium (L91/L92) Handbook; 3M PELTOR LiteCom BRS technical datasheet (publicly downloadable manufacturer documents).
+  - Only short attributed quotes appear in `research/claims.md`. On screen: source names, two resistance values read from a figure, and two current maxima.
+  - Brand names appear only as source attributions, not as endorsements or as Meshline features.
+- **Thumbnail:** `meshline-30s-english41-01-thumbnail.png` (1080x1920).
+  - Rendered by the same scene code (`node src/render.mjs --thumb <file>`) with the official icon. No stock art.
+  - The losing frame-zero candidate A was not exported. It appears only as a 160 px tile in `qa/frame0-candidates-phone-grid.png`, which also shows earlier Meshline thumbnails as feed neighbours.
+- **CTA button:** "Download free · Android" is plain text on a code-drawn blue pill (listing facts: price 0, Android). No store badge or third-party logo.

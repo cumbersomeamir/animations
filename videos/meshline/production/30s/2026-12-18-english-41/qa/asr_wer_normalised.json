@@ -1,0 +1,13 @@
+{
+ "script_words": 72,
+ "normalisation": "lowercase; punctuation stripped; hyphens split; digits 20 -> twenty; its/it's treated as one homophone; 's -> is",
+ "whisper_base_en": {
+  "asr": "Full battery indoors. In the cold, it can cut out as you talk. Cold slows the chemistry, so internal resistance rises. Talking draws more current. That resistance drops the voltage. Chill a fresh AA to minus 20. It's resistance more than doubles. Voltage sags below what the radio needs. The charge isn't lost. Keep spares in an inner pocket. Warm again, they work again. Download Meshline for private nearby messages, even offline.",
+  "wer": 0.0
+ },
+ "whisper_small": {
+  "asr": "Full battery indoors. In the cold, it can cut out as you talk. Cold slows the chemistry, so internal resistance rises. Talking draws more current. That resistance drops the voltage. Chill a fresh AA to minus 20. It's resistance more than doubles. Voltage sags below what the radio needs. The charge isn't lost. Keep spares in an inner pocket. Warm again, they work again. Download MeshLine for private nearby messages, even offline.",
+  "wer": 0.0
+ },
+ "audio_pcm_sha256_prefix": "dae76997743bbca4"
+}
