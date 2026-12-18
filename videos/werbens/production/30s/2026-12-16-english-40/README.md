@@ -34,8 +34,9 @@ repeated it in every episode, and kept listeners coming back with stories that n
     lines; listener pawns and a radio-mother pawn; bubble sprites (plain and "named" ones with a soap bar inside); sound rings; a
     ribbon; one dynamic chip.
   - `scene_frame.part.js`: two frame-0 candidates (`CAND=A|B`; A is the default); the set morphs radio → TV → radio → TV (`setState`,
-    the soap bar hops across each swap); the camera trucks along the sideboard and moves in and out; 24 named bubbles drive the ×N
-    counter; the chip counts 1937 → 2009 and the radio turns into a TV as it passes 1952; the stage sinks before the CTA.
+    the soap bar hops across each swap); the camera trucks along the sideboard and moves in and out, with one wide shot (pull back and
+    payoff) that holds the whole show card and all four listeners; props that would be clipped by a frame edge leave the shot instead;
+    24 named bubbles drive the ×N counter; a caption-band guard fades bubbles out before they rise into the caption band; the chip counts 1937 → 2009 and the radio turns into a TV as it passes 1952; the stage sinks before the CTA.
   - `timeline.js`, `narration.js` (spoken forms via `say`: "nineteen thirties", "P and G's", "seventy-two"; one new phoneme override
     for "G's"), `tts.mjs`, `words.mjs`, `words_fix.mjs`, `asr_mix.mjs`, `audio.mjs` (new foley: `bubble`, `tune`), `qa_dom.mjs`,
     `qa_caption_cover.mjs`.

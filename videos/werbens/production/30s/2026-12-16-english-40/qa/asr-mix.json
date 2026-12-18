@@ -1,0 +1,96 @@
+{
+  "model": "onnx-community/whisper-base.en_timestamped",
+  "lines": [
+    {
+      "id": "L1",
+      "window_s": [
+        0,
+        2.83
+      ],
+      "script": "Why is a TV drama called a soap opera?",
+      "heard": "Why is a TV drama called a soap opera?",
+      "words": "9/9"
+    },
+    {
+      "id": "L2",
+      "window_s": [
+        2.7,
+        7.2
+      ],
+      "script": "In the 1930s, soap makers paid for daily radio dramas.",
+      "heard": "in the 1930s soap makers paid for daily radio dramas.",
+      "words": "10/10"
+    },
+    {
+      "id": "L3",
+      "window_s": [
+        7.1,
+        10.49
+      ],
+      "script": "One was even called Oxydol's Own Ma Perkins.",
+      "heard": "one was even called Oxidol's own, Ma Perkins.",
+      "words": "7/8"
+    },
+    {
+      "id": "L4",
+      "window_s": [
+        10.4,
+        14.34
+      ],
+      "script": "Each episode usually named the soap at least two dozen times.",
+      "heard": "Each episode usually named the soap at least two dozen times.",
+      "words": "11/11"
+    },
+    {
+      "id": "L5",
+      "window_s": [
+        14.25,
+        17.85
+      ],
+      "script": "The story never ended, so listeners came back each day.",
+      "heard": "The story never ended, so listeners came back each day.",
+      "words": "10/10"
+    },
+    {
+      "id": "L6",
+      "window_s": [
+        17.75,
+        21.53
+      ],
+      "script": "P&G's Guiding Light ran for 72 years.",
+      "heard": "P&G's guiding light ran for 72 years.",
+      "words": "7/7"
+    },
+    {
+      "id": "L7",
+      "window_s": [
+        21.45,
+        23.64
+      ],
+      "script": "The name stuck: soap opera.",
+      "heard": "The name stuck, soap opera.",
+      "words": "5/5"
+    },
+    {
+      "id": "L8",
+      "window_s": [
+        23.55,
+        26.61
+      ],
+      "script": "Give people a story to come back for, and sign it.",
+      "heard": "Give people a story to come back for and sign it.",
+      "words": "11/11"
+    },
+    {
+      "id": "L9",
+      "window_s": [
+        26.8,
+        29.57
+      ],
+      "script": "Follow Werbens to decode how brands sell.",
+      "heard": "Follow Warbins to decode how brands sell.",
+      "words": "6/7"
+    }
+  ],
+  "full": "Why is a TV drama called a soap opera? In the 1930s, soap makers paid for daily radio dramas. One was even called Oxidol's Own, Ma Perkins. Each episode usually named the soap at least two dozen times. The story never ended, so listeners came back each day. P&G's Guiding Light ran for 72 years. The name stuck, soap opera. Give people a story to come back for and sign it. Follow Wurbens to decode how brands sell."
+}

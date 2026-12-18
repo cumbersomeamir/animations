@@ -407,21 +407,43 @@
   long render, since a container restart can kill it.
   Next: wait for the next brief; no open work. Re-read CLAUDE.md and this file first.
 
-- 2026-12-16 English-40 WIP (`production/30s/2026-12-16-english-40/`; record context/56). Facts: the brief's topic "How the Guinness
-  Book of Records turned pub arguments into brand recall" repeats #36 English-34 (context/50) → replaced by a same-genre topic no
-  delivered episode covers: why TV dramas are called soap operas (soap makers paid for 1930s daily radio dramas; "Oxydol's Own Ma
-  Perkins" 1933–1960; the product name repeated at least two dozen times per episode; "to be continued"; P&G's Guiding Light 1937–2009,
-  72 years). Sources (scratchpad `e40/dl-*`, quoted in context/56 §4): Wikipedia "Soap opera", "Ma Perkins", "Guiding Light",
-  "Oxydol", "Procter & Gamble Productions"; St. James Encyclopedia of Popular Culture "Ma Perkins" (encyclopedia.com). otrr.org (406),
-  time.com (406), a VOA museum PDF (404) not readable, not retried. Brand: app.werbens.com HTTP 402 (DEPLOYMENT_DISABLED) on
-  2026-12-16 08:49 GMT → the 2026-12-14 snapshot and the committed logo (sha256 816c1761) were used. Narration 9 lines, 78 words, ends
-  29.27 s; new override "P and G's" `dʒˌiːtˌɪkˈɛs` → `dʒˈiːz`; WORD_FIX pins in L2–L4, L6, L8, L9.
+- 2026-12-16 English-40 DELIVERED (`production/30s/2026-12-16-english-40/`; record context/56). Facts: the brief's topic "How the
+  Guinness Book of Records turned pub arguments into brand recall" repeats #36 English-34 (context/50) → replaced by a same-genre topic
+  no delivered episode covers: why TV dramas are called soap operas (soap makers paid for 1930s daily radio dramas; "Oxydol's Own Ma
+  Perkins" 1933–1960; the product name repeated at least two dozen times per episode; "to be continued"; P&G's Guiding Light
+  1937–2009, 72 years). Sources (scratchpad `e40/dl-*`, quoted in context/56 §4): Wikipedia "Soap opera", "Ma Perkins", "Guiding
+  Light", "Oxydol", "Procter & Gamble Productions"; St. James Encyclopedia of Popular Culture "Ma Perkins" (encyclopedia.com).
+  otrr.org (406), time.com (406), a VOA museum PDF (404) not readable, not retried. Brand: app.werbens.com HTTP 402
+  (DEPLOYMENT_DISABLED) on 2026-12-16 → the 2026-12-14 snapshot and the committed logo (sha256 816c1761) were used. Narration 9 lines,
+  78 words, ends 29.27 s; new override "P and G's" `dʒˌiːtˌɪkˈɛs` → `dʒˈiːz`; WORD_FIX pins in L2–L4, L6, L8, L9.
   Decisions: camera grammar "the set" (one radio on a sideboard that turns into a TV and back; sponsors left, show card right,
-  weekday strip front, listeners at the front corners); generic radio/TV/soap bars (no Oxydol or P&G logo, box or packaging; no real
-  actor); frame 0 = A (the whole radio with the soap bar on top) over B (low and close on the soap bar) at 160 px
-  (`qa/thumbnail-phone-grid.png`). Audio built (−15.0 LUFS, −2.0 dBFS; stems voice −20.9 / music −31.6 / foley −37.4 LUFS; 0 NaN/Inf);
-  caption coverage complete (18 groups).
+  weekday strip front, listeners at the front corners; one wide shot for the pull back and the payoff that holds the whole card and
+  all four listeners; props that would be clipped by a frame edge leave the shot); generic radio/TV/soap bars (no Oxydol or P&G logo,
+  box or packaging; no real actor); frame 0 = A (the whole radio with the soap bar on top) over B (low and close on the soap bar) at
+  160 px (`qa/thumbnail-phone-grid.png`, rebuilt from the final scene; A still wins).
+  Render 3 is the delivered file `werbens-30s-english40-01.mp4`, sha256 16515196, 9,942,104 bytes.
+  - Render 1 was superseded after the frame review: the card was clipped at the frame edge in the pull back and payoff; the outer
+    listeners were cut; sponsor-bar and card slivers showed at the frame edges; ×N sat over the flat weekday tiles; the antenna tips
+    and payoff bubbles came near the caption pill. Fixes: the wide shot, the bar exit, the card slide-out and tile fold in the dial
+    shot, a narrower bubble spread, shorter antennas.
+  - Render 2 was superseded after the caption-band crops: the hook bubbles crossed the pill at 0.6–0.8 s and 3.4–3.8 s. Fix: a
+    screen-space bubble guard (fades above y 540 px from 0.3–0.5 s).
+  - Frame 0, the thumbnail and the audio were unchanged across renders.
+  QA: 30.000000 s, 900 frames, H.264 High 1080×1920 yuv420p, AAC 48 kHz stereo; 0 decode errors; −15.0 LUFS / −1.8 dBFS / LRA 2.1;
+  0 NaN/Inf in mix and stems (voice −20.9, music −31.6, foley −37.4 LUFS); DOM every frame 0 issues; caption coverage complete (18
+  groups); ASR: both passes word for word apart from punctuation, "Oxidol's" (spelling) and the app name ("Warbins"/"Wurbens",
+  known). Thumbnail byte-identical to the final candidate A; frame 0 PSNR 40.9 dB above the logo row. All 42 earlier MP4s match their
+  committed blobs. Left as is: the soap hop at 20.0 s touches y 445 for about 3 frames, below the pill; the "M" tile touches the
+  left edge in the card close-up; one near-empty frame at 26.70 s before the CTA tile. Not done: human listening, real-time viewing,
+  phone playback.
   Commands: `python3 -I src/assemble.py`, `node src/tts.mjs && node src/words.mjs && node src/words_fix.mjs`, `node src/audio.mjs`,
   `CAND=A|B node src/render.mjs --thumb --stills 0 --out build/candX`, `node src/render.mjs --video`, then mux + `bash qa.sh`,
   `node src/qa_caption_cover.mjs`, `node src/qa_dom.mjs 1`, `node src/asr_mix.mjs werbens-30s-english40-01.mp4` (see build.sh).
-  Next: DOM check on every frame, WIP push, full render, frame review, QA, docs, final commit + push.
+  Caption-band crops for the review: `crop=1080:560:0:220` every 3–6 frames (the DOM check does not see 3D objects).
+  Lessons:
+  - Re-render the 160 px candidates after the stills passes, so the comparison image matches what ships.
+  - In portrait, a prop at the side of the set is either fully in frame or out of the shot: plan a wide shot that holds everything,
+    and move props out of shots they would only clip.
+  - Particles (bubbles) need a screen-space guard against the caption band, not only a rise limit; camera moves carry in-flight
+    particles across the band.
+  Next: batch 41.
