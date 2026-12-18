@@ -1,0 +1,13 @@
+{
+  "name": "aarambh-30s-english41-01",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Aarambh English 30 s english-41 #01: Ellen Swallow Richards and the salt map of Massachusetts water.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@fontsource/fraunces": "5.3.0",
+    "@fontsource/inter": "5.3.0",
+    "@napi-rs/canvas": "1.0.11"
+  }
+}

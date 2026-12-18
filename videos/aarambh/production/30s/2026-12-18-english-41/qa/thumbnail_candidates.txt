@@ -1,0 +1,24 @@
+Frame-0 / thumbnail candidates, english-41 #01 (Ellen Swallow Richards and the salt map of Massachusetts water; see context/55). Both
+rendered by `node src/render.mjs --candidates` (build/cand, not committed); compared at phone-grid size (160 px wide) beside the last four
+episodes' covers (ep40, ep39, ep38, ep37): qa/thumbnail_phone_grid.png (grid41.py in the session scratchpad).
+
+A - "SEWAGE IN / CLEAR WATER?": an illustrated glass of clear water, centred and lit, on the green desk.
+B - "A MAP / OF SALT": the east half of the 1890 "Normal Chlorine" map (Examinations by the State Board of Health of the Water Supplies
+    and Inland Waters of Massachusetts, 1887-1890, Part I; Internet Archive b2499649x) as a large taped print.
+Both truthful. A asks the question the video answers (the 1887-90 survey used the salt, chlorine, in water to detect sewage that clear
+water hides; the report, p. 682: excess chlorine above the normal level indicates sewage pollution). A's glass is an illustration and is
+labelled as such where it carries the hook (scene 1). B is the real primary-source map.
+
+Measured at 160 px (subject region x 20..140, y 60..200):
+  first render (B's print overlapped the headline)                    A mean 94.4 sd 41.9    B (overlap, rejected)
+  revised (B cropped to [1250,60,1150,1180], print raised to y 800)   A mean 94.4 sd 41.9    B mean 145.7 sd 39.9
+
+Decision: A.
+- One strong focal point: a single glass, readable as an object at thumbnail size; B's map is fine line work and place names that turn
+  into grey texture at 160 px.
+- Tension: "sewage" next to visibly clean water is a contradiction the viewer wants resolved; B's "a map of salt" is a curiosity
+  without stakes.
+- Spare large text: two short lines at full size in both; A's question mark ends on the hook.
+- Distinct from the last four covers (ep40 archival photo print, ep39 glowing jar at night, ep38 portrait + brass oil cup, ep37 atoms
+  and a broken mirror): the only plain single-object still life on the green desk; B would repeat the taped-print layout of ep40.
+B is not wasted: the same map is the proof scene at 14.96 s ("They mapped that natural level, line by line.").

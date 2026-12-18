@@ -1,0 +1,61 @@
+{
+ "voice": "Kokoro-82M ONNX v1.0, Meshline/Recall blend 0.7 af_bella + 0.3 am_puck, en-us, speed 0.98",
+ "language": "English narration and English captions",
+ "phoneme_overrides": {},
+ "sentences": [
+  {
+   "id": "S1",
+   "start": 0.05,
+   "text": "How do you find sewage in clear water? Measure its salt.",
+   "tts": "How do you find sewage in clear water? Measure its salt."
+  },
+  {
+   "id": "S2",
+   "start": 3.58,
+   "text": "In 1887, Ellen Swallow Richards helped lead a water survey.",
+   "tts": "In eighteen eighty-seven, Ellen Swallow Richards helped lead a water survey."
+  },
+  {
+   "id": "S3",
+   "start": 8.3,
+   "text": "The lab measured the salt in over 20,000 samples.",
+   "tts": "The lab measured the salt in over twenty thousand samples."
+  },
+  {
+   "id": "S4",
+   "start": 11.63,
+   "text": "Sea salt blows inland, fading away from the coast.",
+   "tts": "Sea salt blows inland, fading away from the coast."
+  },
+  {
+   "id": "S5",
+   "start": 14.96,
+   "text": "They mapped that natural level, line by line.",
+   "tts": "They mapped that natural level, line by line."
+  },
+  {
+   "id": "S6",
+   "start": 17.93,
+   "text": "Water saltier than normal pointed to sewage.",
+   "tts": "Water saltier than normal pointed to sewage."
+  },
+  {
+   "id": "S7",
+   "start": 20.9,
+   "text": "It led to America's first state water standards.",
+   "tts": "It led to America's first state water standards."
+  },
+  {
+   "id": "S8",
+   "start": 23.7,
+   "text": "Lesson: learn what's normal, so problems stand out.",
+   "tts": "Lesson: learn what's normal, so problems stand out."
+  },
+  {
+   "id": "S9",
+   "start": 27.05,
+   "text": "Download Aarambh to support livelihood tools.",
+   "tts": "Download Aa-rumbh, to support livelihood tools."
+  }
+ ]
+}

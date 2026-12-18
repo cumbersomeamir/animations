@@ -1,0 +1,10 @@
+small.en, no prompt:
+How do you find sewage in clear water? Measure its salt. In 1887, Ellen Swallow Richards helped lead a water survey. The lab measured the salt in over 20,000 samples. See salt blows inland, fading away from the coast. They mapped that natural level, line by line. Water saltier than normal pointed to sewage. It led to America's first state water standards. Lesson, learn what's normal, so problems stand out. Download R.U.M.B to support Livelihood tools.
+
+small.en, prompt "Aarambh, Ellen Swallow Richards, Massachusetts.":
+How do you find sewage in clear water? Measure its salt. In 1887, Ellen Swallow Richards helped lead a water survey. The lab measured the salt in over 20,000 samples. See salt blows inland, fading away from the coast. They mapped that natural level, line by line. Water saltier than normal pointed to sewage. It led to America's first state water standards. Lesson, learn what's normal, so problems stand out. Download Aarambh to support Livelihood tools. For more information, visit Aarambh.com
+
+Note: without a prompt, small.en is word for word except "See salt" (homophone of "Sea salt"; tiny.en hears "Sea salt") and the app
+name ("R.U.M.B"). With the name prompt the app name is right; its trailing "For more information, visit Aarambh.com" is a Whisper
+hallucination on the music tail after the CTA (it is not in the narration, script or the no-prompt pass, and the narration ends at
+29.82 s). tiny.en hears "than" as "the" in S6 ("Water saltier, the normal"); small.en hears "than normal".

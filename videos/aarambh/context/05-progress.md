@@ -398,3 +398,19 @@
 - **Commands:** rebuild per the batch `README.md`; QA `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
 - **Open:** a human listen; the portrait's Commons record (HTTP 429, unconfirmed).
 - **Read first next time:** 25 (incl. both addenda), then 11 and 54.
+
+## 2026-12-18: english-41 #01 (English; twenty-second under the 2026-11-17 feedback addendum)
+- **Pre-flight:** batch 40 complete and pushed (`7ddb1d7`; record 54); no batch-41 folder existed; CTA md5 unchanged.
+- **Topic check:** not a repeat (no Richards, survey or chlorine episode; ep20 Snow and ep18 Nightingale are different stories). Kept as briefed: Ellen Swallow Richards and the 1887–1890 Massachusetts water survey (MIT News, SHI, MIT Libraries, the 1890 report, Hunt 1912).
+- **Accuracy decisions:**
+  - "helped lead" (MIT: led; 1890 preface: co-directed with Drown); "over 20,000 samples" (MIT); "first state water standards" (SHI, MIT); the salt/chlorine mechanism from the 1890 report pp. 681–682.
+  - The Lowell plant claim is left out; the glass, specks, sea diagram, gauge and drops are illustrations.
+- **Thumbnail:** A "SEWAGE IN / CLEAR WATER?" (glass) vs B "A MAP / OF SALT" (1890 map) at 160 px beside ep40–ep37; A won (`qa/thumbnail_candidates.txt`, `qa/thumbnail_phone_grid.png`).
+- **Deliverables:**
+  - `videos/aarambh/production/30s/2026-12-18-english-41/aarambh-30s-english41-01.mp4` (sha256 `9e64f321eb8b3f5af905a8ce9322fcbc3ce62e5d197016eb2f9dd87fe12640b8`).
+  - The thumbnail = frame 0 (sha256 `d320ea08acf68d9476aee8ccf602b3dadb960fa258289ada7fd8c8bf8e2b7348`).
+- **QA:** 30.000 s; 900/900 frames decoded, no errors; −15.0 LUFS / −2.0 dBTP; frame 0 = thumbnail (1.39/255); captions x 126–874, y 300–460, padding true; small.en word for word apart from "See salt" (homophone) and the app name without a prompt; sync table 26 events.
+- **Fixes:** first TTS draft too long (S2, S7 shortened); S8 reworded after ASR heard "no normal"; a 744 px caption split; cover B re-cropped; lab halo reduced; sea fading bar moved under the panel; rings added on the map's 2.16 and .10.
+- **Commands:** rebuild per the batch `README.md`; QA `node src/render.mjs --capbounds && bash tools/qa.sh && python tools/sync_table.py`.
+- **Open:** a human listen.
+- **Read first next time:** 25 (incl. both addenda), then 11 and 55.
