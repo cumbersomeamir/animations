@@ -1,0 +1,417 @@
+{
+  "file": "production/30s/2026-12-18-english-41/recall-30s-english41-01.mp4",
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900",
+    "bit_rate": "4997466"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "30.000000",
+    "bit_rate": "192140"
+  },
+  "container_duration": "30.000000",
+  "size_bytes": 19495702,
+  "full_decode_stderr": "",
+  "loudness": {
+    "integrated_lufs": -14.6,
+    "lra_lu": 2.6,
+    "true_peak_dbfs": -1.6
+  },
+  "decoded_audio_peak": 0.8336257338523865,
+  "clipped_samples": 0,
+  "asr": {
+    "model": "faster-whisper base.en (int8, CPU)",
+    "transcript": "who winds this watch. You do just by moving your arm. Inside, a heavy half moon rotor turns freely on a center pivot. Gravity pulls its heavy edge down. So when you swing your arm, the watch turns around it. That motion drives tiny gears that wind the main spring tighter. In many watches, reversing wheels make both directions wind. Off your wrist, the wound spring gently unwinds, keeping it ticking overnight. Download Recall to turn your study material into lessons.",
+    "wer": 0.025,
+    "words": [
+      {
+        "w": "who",
+        "t": 0.0
+      },
+      {
+        "w": "winds",
+        "t": 0.14
+      },
+      {
+        "w": "this",
+        "t": 0.34
+      },
+      {
+        "w": "watch.",
+        "t": 0.56
+      },
+      {
+        "w": "You",
+        "t": 1.68
+      },
+      {
+        "w": "do",
+        "t": 1.7
+      },
+      {
+        "w": "just",
+        "t": 1.84
+      },
+      {
+        "w": "by",
+        "t": 2.18
+      },
+      {
+        "w": "moving",
+        "t": 2.4
+      },
+      {
+        "w": "your",
+        "t": 2.6
+      },
+      {
+        "w": "arm.",
+        "t": 2.8
+      },
+      {
+        "w": "Inside,",
+        "t": 3.96
+      },
+      {
+        "w": "a",
+        "t": 4.7
+      },
+      {
+        "w": "heavy",
+        "t": 4.82
+      },
+      {
+        "w": "half",
+        "t": 5.0
+      },
+      {
+        "w": "moon",
+        "t": 5.26
+      },
+      {
+        "w": "rotor",
+        "t": 5.5
+      },
+      {
+        "w": "turns",
+        "t": 5.74
+      },
+      {
+        "w": "freely",
+        "t": 6.3
+      },
+      {
+        "w": "on",
+        "t": 6.56
+      },
+      {
+        "w": "a",
+        "t": 6.94
+      },
+      {
+        "w": "center",
+        "t": 7.02
+      },
+      {
+        "w": "pivot.",
+        "t": 7.22
+      },
+      {
+        "w": "Gravity",
+        "t": 8.12
+      },
+      {
+        "w": "pulls",
+        "t": 8.34
+      },
+      {
+        "w": "its",
+        "t": 8.82
+      },
+      {
+        "w": "heavy",
+        "t": 9.06
+      },
+      {
+        "w": "edge",
+        "t": 9.3
+      },
+      {
+        "w": "down.",
+        "t": 9.62
+      },
+      {
+        "w": "So",
+        "t": 10.48
+      },
+      {
+        "w": "when",
+        "t": 10.52
+      },
+      {
+        "w": "you",
+        "t": 10.64
+      },
+      {
+        "w": "swing",
+        "t": 10.74
+      },
+      {
+        "w": "your",
+        "t": 10.96
+      },
+      {
+        "w": "arm,",
+        "t": 11.18
+      },
+      {
+        "w": "the",
+        "t": 11.8
+      },
+      {
+        "w": "watch",
+        "t": 11.86
+      },
+      {
+        "w": "turns",
+        "t": 12.06
+      },
+      {
+        "w": "around",
+        "t": 12.44
+      },
+      {
+        "w": "it.",
+        "t": 12.78
+      },
+      {
+        "w": "That",
+        "t": 13.44
+      },
+      {
+        "w": "motion",
+        "t": 13.54
+      },
+      {
+        "w": "drives",
+        "t": 13.76
+      },
+      {
+        "w": "tiny",
+        "t": 14.16
+      },
+      {
+        "w": "gears",
+        "t": 14.62
+      },
+      {
+        "w": "that",
+        "t": 15.02
+      },
+      {
+        "w": "wind",
+        "t": 15.46
+      },
+      {
+        "w": "the",
+        "t": 15.6
+      },
+      {
+        "w": "main",
+        "t": 15.8
+      },
+      {
+        "w": "spring",
+        "t": 15.94
+      },
+      {
+        "w": "tighter.",
+        "t": 16.2
+      },
+      {
+        "w": "In",
+        "t": 17.16
+      },
+      {
+        "w": "many",
+        "t": 17.18
+      },
+      {
+        "w": "watches,",
+        "t": 17.3
+      },
+      {
+        "w": "reversing",
+        "t": 18.24
+      },
+      {
+        "w": "wheels",
+        "t": 18.48
+      },
+      {
+        "w": "make",
+        "t": 18.98
+      },
+      {
+        "w": "both",
+        "t": 19.34
+      },
+      {
+        "w": "directions",
+        "t": 19.58
+      },
+      {
+        "w": "wind.",
+        "t": 20.08
+      },
+      {
+        "w": "Off",
+        "t": 21.3
+      },
+      {
+        "w": "your",
+        "t": 21.32
+      },
+      {
+        "w": "wrist,",
+        "t": 21.46
+      },
+      {
+        "w": "the",
+        "t": 22.02
+      },
+      {
+        "w": "wound",
+        "t": 22.1
+      },
+      {
+        "w": "spring",
+        "t": 22.28
+      },
+      {
+        "w": "gently",
+        "t": 22.7
+      },
+      {
+        "w": "unwinds,",
+        "t": 23.24
+      },
+      {
+        "w": "keeping",
+        "t": 24.26
+      },
+      {
+        "w": "it",
+        "t": 24.56
+      },
+      {
+        "w": "ticking",
+        "t": 24.78
+      },
+      {
+        "w": "overnight.",
+        "t": 24.98
+      },
+      {
+        "w": "Download",
+        "t": 25.36
+      },
+      {
+        "w": "Recall",
+        "t": 26.58
+      },
+      {
+        "w": "to",
+        "t": 27.18
+      },
+      {
+        "w": "turn",
+        "t": 27.72
+      },
+      {
+        "w": "your",
+        "t": 27.9
+      },
+      {
+        "w": "study",
+        "t": 28.06
+      },
+      {
+        "w": "material",
+        "t": 28.26
+      },
+      {
+        "w": "into",
+        "t": 28.62
+      },
+      {
+        "w": "lessons.",
+        "t": 29.0
+      }
+    ],
+    "word_timestamps_error": null
+  },
+  "caption_non_latin_chars": [],
+  "caption_ink_px": {
+    "left": 211.4638671875,
+    "right": 868.5361328125,
+    "top": 341.5,
+    "bottom": 572.38
+  },
+  "caption_max_lines": 2,
+  "top_230_violations": [],
+  "label_region_violations": [],
+  "overlay_overlaps": [],
+  "layout_frames_logged": 900,
+  "motion": {
+    "mean_frame_diff": 2.441,
+    "min_frame_diff": 0.0,
+    "longest_static_run_frames": 16,
+    "max_frame_diff": 106.07,
+    "max_diff_at_s": 13.3
+  },
+  "luma_min_mean_max": [
+    47.2,
+    98.6,
+    158.0
+  ],
+  "checks": {
+    "h264": true,
+    "aac": true,
+    "1080x1920": true,
+    "30fps": true,
+    "900_frames": true,
+    "video_30.000s": true,
+    "audio_30.000s": true,
+    "container_30.000s": true,
+    "yuv420p": true,
+    "audio_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1dBTP": true,
+    "no_clipping": true,
+    "asr_wer_le_0.1": true,
+    "captions_english_only": true,
+    "layout_logged_every_frame": true,
+    "caption_ink_y_230_1500": true,
+    "caption_ink_x_100_900": true,
+    "caption_max_2_lines": true,
+    "top_0_230_clear": true,
+    "labels_in_central_region": true,
+    "no_overlay_overlaps": true,
+    "no_static_run_over_2s": true,
+    "no_black_frames": true
+  },
+  "all_checks_pass": true
+}

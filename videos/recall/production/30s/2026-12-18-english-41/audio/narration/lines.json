@@ -1,0 +1,71 @@
+{
+  "voice": "af_bella:0.7+am_puck:0.3",
+  "speed": 0.98,
+  "model": "Kokoro-82M v1.0 ONNX (onnx-community, Apache-2.0)",
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Who winds this watch?",
+      "file": "l01.wav",
+      "duration": 1.049,
+      "sr": 24000,
+      "words_per_s": 3.81
+    },
+    {
+      "id": "l02",
+      "text": "You do, just by moving your arm.",
+      "file": "l02.wav",
+      "duration": 1.626,
+      "sr": 24000,
+      "words_per_s": 4.3
+    },
+    {
+      "id": "l03",
+      "text": "Inside, a heavy half-moon rotor turns freely on a center pivot.",
+      "file": "l03.wav",
+      "duration": 3.828,
+      "sr": 24000,
+      "words_per_s": 2.87
+    },
+    {
+      "id": "l04",
+      "text": "Gravity pulls its heavy edge down, so when you swing your arm, the watch turns around it.",
+      "file": "l04.wav",
+      "duration": 4.938,
+      "sr": 24000,
+      "words_per_s": 3.44
+    },
+    {
+      "id": "l05",
+      "text": "That motion drives tiny gears that wind the mainspring tighter.",
+      "file": "l05.wav",
+      "duration": 3.367,
+      "sr": 24000,
+      "words_per_s": 2.97
+    },
+    {
+      "id": "l06",
+      "text": "In many watches, reversing wheels make both directions wind.",
+      "file": "l06.wav",
+      "duration": 3.699,
+      "sr": 24000,
+      "words_per_s": 2.43
+    },
+    {
+      "id": "l07",
+      "text": "Off your wrist, the wound spring gently unwinds, keeping it ticking overnight.",
+      "file": "l07.wav",
+      "duration": 4.546,
+      "sr": 24000,
+      "words_per_s": 2.64
+    },
+    {
+      "id": "l08",
+      "text": "Download Recall to turn your study material into lessons.",
+      "file": "l08.wav",
+      "duration": 3.283,
+      "sr": 24000,
+      "words_per_s": 2.74
+    }
+  ]
+}

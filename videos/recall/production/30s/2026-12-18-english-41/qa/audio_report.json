@@ -1,0 +1,229 @@
+{
+  "duration_s": 30.0,
+  "integrated_lufs": -14.58,
+  "true_peak_dbtp_est": -1.6,
+  "sample_peak_dbfs": -1.61,
+  "lines": [
+    {
+      "id": "l01",
+      "start": 0.05,
+      "end": 1.099,
+      "text": "Who winds this watch?",
+      "words": 4,
+      "words_per_s": 3.81,
+      "voice_over_bed_db": 20.6
+    },
+    {
+      "id": "l02",
+      "start": 1.6,
+      "end": 3.226,
+      "text": "You do, just by moving your arm.",
+      "words": 7,
+      "words_per_s": 4.3,
+      "voice_over_bed_db": 18.8
+    },
+    {
+      "id": "l03",
+      "start": 4.0,
+      "end": 7.828,
+      "text": "Inside, a heavy half-moon rotor turns freely on a center pivot.",
+      "words": 11,
+      "words_per_s": 2.87,
+      "voice_over_bed_db": 16.8
+    },
+    {
+      "id": "l04",
+      "start": 8.2,
+      "end": 13.138,
+      "text": "Gravity pulls its heavy edge down, so when you swing your arm, the watch turns around it.",
+      "words": 17,
+      "words_per_s": 3.44,
+      "voice_over_bed_db": 17.1
+    },
+    {
+      "id": "l05",
+      "start": 13.45,
+      "end": 16.817,
+      "text": "That motion drives tiny gears that wind the mainspring tighter.",
+      "words": 10,
+      "words_per_s": 2.97,
+      "voice_over_bed_db": 18.5
+    },
+    {
+      "id": "l06",
+      "start": 17.1,
+      "end": 20.799,
+      "text": "In many watches, reversing wheels make both directions wind.",
+      "words": 9,
+      "words_per_s": 2.43,
+      "voice_over_bed_db": 16.8
+    },
+    {
+      "id": "l07",
+      "start": 21.2,
+      "end": 25.746,
+      "text": "Off your wrist, the wound spring gently unwinds, keeping it ticking overnight.",
+      "words": 12,
+      "words_per_s": 2.64,
+      "voice_over_bed_db": 16.6
+    },
+    {
+      "id": "l08",
+      "start": 26.45,
+      "end": 29.733,
+      "text": "Download Recall to turn your study material into lessons.",
+      "words": 9,
+      "words_per_s": 2.74,
+      "voice_over_bed_db": 17.7
+    }
+  ],
+  "narration_words": 79,
+  "speech_s": 26.34,
+  "overall_words_per_s": 2.63,
+  "bpm": null,
+  "sfx_events": [
+    {
+      "t": 0,
+      "beat": 0.0,
+      "sfx": "rotor whirr (follows the rotor's speed)"
+    },
+    {
+      "t": 0.0,
+      "sfx": "music: warm pad, chord per story beat (F maj7, D m9, Bb maj7, G m7, C sus, F maj7, Bb 6/9), sparse varied plucks; no loop"
+    },
+    {
+      "t": 0.196,
+      "beat": 0.39,
+      "sfx": "pawl ticks over a ratchet tooth"
+    },
+    {
+      "t": 1.3,
+      "beat": 2.6,
+      "sfx": "cut to the caf\u00e9"
+    },
+    {
+      "t": 1.858,
+      "beat": 3.72,
+      "sfx": "footsteps"
+    },
+    {
+      "t": 2.85,
+      "beat": 5.7,
+      "sfx": "wrist lifted to look"
+    },
+    {
+      "t": 3.8,
+      "beat": 7.6,
+      "sfx": "cut to the cut-away"
+    },
+    {
+      "t": 4.0,
+      "beat": 8.0,
+      "sfx": "caseback lifts away"
+    },
+    {
+      "t": 5.42,
+      "beat": 10.84,
+      "sfx": "rotor tag"
+    },
+    {
+      "t": 5.67,
+      "beat": 11.34,
+      "sfx": "the rotor flicked round"
+    },
+    {
+      "t": 7.16,
+      "beat": 14.32,
+      "sfx": "pivot tag"
+    },
+    {
+      "t": 7.95,
+      "beat": 15.9,
+      "sfx": "cut"
+    },
+    {
+      "t": 8.15,
+      "beat": 16.3,
+      "sfx": "gravity arrow (falling tone)"
+    },
+    {
+      "t": 10.69,
+      "beat": 21.38,
+      "sfx": "the arm swings"
+    },
+    {
+      "t": 11.91,
+      "beat": 23.82,
+      "sfx": "turn arc"
+    },
+    {
+      "t": 13.15,
+      "beat": 26.3,
+      "sfx": "cut to the gears"
+    },
+    {
+      "t": 14.56,
+      "beat": 29.12,
+      "sfx": "gears tag"
+    },
+    {
+      "t": 15.71,
+      "beat": 31.42,
+      "sfx": "mainspring wound tighter"
+    },
+    {
+      "t": 16.8,
+      "beat": 33.6,
+      "sfx": "cut to the reversing wheels"
+    },
+    {
+      "t": 18.21,
+      "beat": 36.42,
+      "sfx": "reversing wheels tag"
+    },
+    {
+      "t": 20.13,
+      "beat": 40.26,
+      "sfx": "both directions wind"
+    },
+    {
+      "t": 20.95,
+      "beat": 41.9,
+      "sfx": "cut"
+    },
+    {
+      "t": 21.333,
+      "beat": 42.67,
+      "sfx": "balance ticks"
+    },
+    {
+      "t": 21.95,
+      "beat": 43.9,
+      "sfx": "the watch comes to rest"
+    },
+    {
+      "t": 22.08,
+      "beat": 44.16,
+      "sfx": "the spring unwinds gently"
+    },
+    {
+      "t": 23.15,
+      "beat": 46.3,
+      "sfx": "unwinds tag"
+    },
+    {
+      "t": 26.75,
+      "beat": 53.5,
+      "sfx": "Recall mark"
+    },
+    {
+      "t": 27.1,
+      "beat": 54.2,
+      "sfx": "smile"
+    }
+  ],
+  "music": "original subtle score synthesised in mix.py: warm pad changing chord per story beat + sparse, irregular plucks (no repeating loop)",
+  "ducking": "music -11 dB, foley -6 dB under voice",
+  "unused_scale": 1.436,
+  "voice_gain": 1.0
+}

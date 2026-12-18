@@ -1,0 +1,492 @@
+{
+ "fps": 30,
+ "frames": 900,
+ "duration": 30.0,
+ "language": "en",
+ "narration": [
+  {
+   "id": "l01",
+   "start": 0.05
+  },
+  {
+   "id": "l02",
+   "start": 1.6
+  },
+  {
+   "id": "l03",
+   "start": 4.0
+  },
+  {
+   "id": "l04",
+   "start": 8.2
+  },
+  {
+   "id": "l05",
+   "start": 13.45
+  },
+  {
+   "id": "l06",
+   "start": 17.1
+  },
+  {
+   "id": "l07",
+   "start": 21.2
+  },
+  {
+   "id": "l08",
+   "start": 26.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook_giant",
+   "t0": 0,
+   "t1": 1.5
+  },
+  {
+   "id": "cafe_react",
+   "t0": 1.5,
+   "t1": 3.95
+  },
+  {
+   "id": "giant_parts",
+   "t0": 3.95,
+   "t1": 8.1
+  },
+  {
+   "id": "giant_gravity",
+   "t0": 8.1,
+   "t1": 13.3
+  },
+  {
+   "id": "giant_wind",
+   "t0": 13.3,
+   "t1": 16.95
+  },
+  {
+   "id": "giant_both",
+   "t0": 16.95,
+   "t1": 21.1
+  },
+  {
+   "id": "giant_rest",
+   "t0": 21.1,
+   "t1": 26.45
+  },
+  {
+   "id": "cafe_cta",
+   "t0": 26.45,
+   "t1": 30.0
+  }
+ ],
+ "cues": {
+  "winds1": 0.15,
+  "watch1": 0.53,
+  "you2": 1.6,
+  "do2": 1.7,
+  "just2": 1.86,
+  "moving2": 2.4,
+  "arm2": 2.8,
+  "inside3": 4.0,
+  "heavy3": 4.82,
+  "half3": 5.0,
+  "rotor3": 5.5,
+  "turns3": 5.82,
+  "freely3": 6.24,
+  "center3": 7.02,
+  "pivot3": 7.26,
+  "gravity4": 8.2,
+  "pulls4": 8.5,
+  "heavy4": 9.06,
+  "edge4": 9.26,
+  "down4": 9.64,
+  "so4": 10.36,
+  "swing4": 10.74,
+  "arm4": 11.18,
+  "watch4": 11.86,
+  "turns4": 12.06,
+  "around4": 12.46,
+  "that5": 13.45,
+  "motion5": 13.55,
+  "drives5": 13.73,
+  "gears5": 14.61,
+  "thatb5": 15.03,
+  "wind5": 15.45,
+  "mainspring5": 15.81,
+  "tighter5": 16.25,
+  "in6": 17.1,
+  "many6": 17.18,
+  "watches6": 17.3,
+  "reversing6": 18.26,
+  "wheels6": 18.54,
+  "both6": 19.36,
+  "directions6": 19.58,
+  "wind6": 20.18,
+  "off7": 21.2,
+  "wrist7": 21.46,
+  "the7": 22.04,
+  "wound7": 22.1,
+  "spring7": 22.28,
+  "gently7": 22.7,
+  "unwinds7": 23.2,
+  "keeping7": 24.34,
+  "ticking7": 24.8,
+  "overnight7": 24.98,
+  "cta": 26.45,
+  "smile2": 27.0,
+  "end": 29.0
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 1.5,
+   "lines": [
+    [
+     [
+      "WHO WINDS",
+      0
+     ]
+    ],
+    [
+     [
+      "THIS WATCH?",
+      1
+     ]
+    ]
+   ],
+   "title": true
+  },
+  {
+   "start": 1.6,
+   "end": 3.95,
+   "lines": [
+    [
+     [
+      "You do,",
+      1
+     ]
+    ],
+    [
+     [
+      "just by moving your arm.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 4.0,
+   "end": 5.760000000000001,
+   "lines": [
+    [
+     [
+      "Inside, a heavy",
+      0
+     ]
+    ],
+    [
+     [
+      "half-moon ",
+      0
+     ],
+     [
+      "rotor",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 5.760000000000001,
+   "end": 8.1,
+   "lines": [
+    [
+     [
+      "turns freely",
+      0
+     ]
+    ],
+    [
+     [
+      "on a center ",
+      0
+     ],
+     [
+      "pivot.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 8.2,
+   "end": 10.299999999999999,
+   "lines": [
+    [
+     [
+      "Gravity",
+      1
+     ],
+     [
+      " pulls its",
+      0
+     ]
+    ],
+    [
+     [
+      "heavy edge down,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 10.299999999999999,
+   "end": 13.3,
+   "lines": [
+    [
+     [
+      "so when you swing your arm,",
+      0
+     ]
+    ],
+    [
+     [
+      "the watch ",
+      0
+     ],
+     [
+      "turns around it.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 13.45,
+   "end": 14.969999999999999,
+   "lines": [
+    [
+     [
+      "That motion drives",
+      0
+     ]
+    ],
+    [
+     [
+      "tiny ",
+      0
+     ],
+     [
+      "gears",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 14.969999999999999,
+   "end": 16.95,
+   "lines": [
+    [
+     [
+      "that wind the ",
+      0
+     ],
+     [
+      "mainspring",
+      1
+     ]
+    ],
+    [
+     [
+      "tighter.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 17.1,
+   "end": 18.200000000000003,
+   "lines": [
+    [
+     [
+      "In many watches,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 18.200000000000003,
+   "end": 21.1,
+   "lines": [
+    [
+     [
+      "reversing wheels",
+      1
+     ]
+    ],
+    [
+     [
+      "make both directions wind.",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 21.2,
+   "end": 21.98,
+   "lines": [
+    [
+     [
+      "Off your wrist,",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 21.98,
+   "end": 24.28,
+   "lines": [
+    [
+     [
+      "the wound spring",
+      0
+     ]
+    ],
+    [
+     [
+      "gently ",
+      0
+     ],
+     [
+      "unwinds,",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 24.28,
+   "end": 26.45,
+   "lines": [
+    [
+     [
+      "keeping it ticking",
+      0
+     ]
+    ],
+    [
+     [
+      "overnight.",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "start": 26.45,
+   "end": 30.0,
+   "lines": [
+    [
+     [
+      "Download ",
+      0
+     ],
+     [
+      "Recall",
+      1
+     ],
+     [
+      " to turn your",
+      0
+     ]
+    ],
+    [
+     [
+      "study material into lessons.",
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "music_sections": [
+  [
+   0,
+   3.95,
+   [
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   3.95,
+   8.1,
+   [
+    50,
+    53,
+    57,
+    60,
+    64
+   ]
+  ],
+  [
+   8.1,
+   13.3,
+   [
+    48,
+    53,
+    55,
+    58
+   ]
+  ],
+  [
+   13.3,
+   16.95,
+   [
+    46,
+    50,
+    53,
+    57
+   ]
+  ],
+  [
+   16.95,
+   21.1,
+   [
+    48,
+    52,
+    55,
+    60
+   ]
+  ],
+  [
+   21.1,
+   26.45,
+   [
+    45,
+    48,
+    52,
+    57
+   ]
+  ],
+  [
+   26.45,
+   30.0,
+   [
+    46,
+    50,
+    53,
+    55,
+    62
+   ]
+  ]
+ ]
+}
