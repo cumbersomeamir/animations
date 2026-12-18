@@ -1,0 +1,111 @@
+{
+  "spec": {
+    "format_duration": 30.0,
+    "size_bytes": 25819985,
+    "video": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_read_frames": "900",
+      "duration": "30.000000",
+      "color_space": "bt709"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "30.000000"
+    },
+    "pass": true
+  },
+  "full_decode": {
+    "returncode": 0,
+    "errors": "",
+    "pass": true
+  },
+  "loudness": {
+    "integrated_lufs": -16.0,
+    "lra_lu": 2.9,
+    "true_peak_dbfs": -2.5
+  },
+  "narration_timing": [
+    {
+      "id": "l1",
+      "planned_start": 0.05,
+      "measured_start": 0.053,
+      "offset_ms": 3.0,
+      "end": 1.571,
+      "similarity": 0.983
+    },
+    {
+      "id": "l2",
+      "planned_start": 1.75,
+      "measured_start": 1.753,
+      "offset_ms": 3.0,
+      "end": 6.205,
+      "similarity": 0.97
+    },
+    {
+      "id": "l3",
+      "planned_start": 6.6,
+      "measured_start": 6.603,
+      "offset_ms": 3.0,
+      "end": 11.533,
+      "similarity": 0.962
+    },
+    {
+      "id": "l4",
+      "planned_start": 11.95,
+      "measured_start": 11.953,
+      "offset_ms": 3.0,
+      "end": 16.15,
+      "similarity": 0.962
+    },
+    {
+      "id": "l5",
+      "planned_start": 16.55,
+      "measured_start": 16.553,
+      "offset_ms": 3.0,
+      "end": 20.41,
+      "similarity": 0.963
+    },
+    {
+      "id": "l6",
+      "planned_start": 20.8,
+      "measured_start": 20.803,
+      "offset_ms": 3.0,
+      "end": 25.004,
+      "similarity": 0.967
+    },
+    {
+      "id": "l7",
+      "planned_start": 26.95,
+      "measured_start": 26.953,
+      "offset_ms": 3.0,
+      "end": 29.901,
+      "similarity": 0.95
+    }
+  ],
+  "narration_pass": true,
+  "cta": {
+    "starts": 26.953,
+    "ends": 29.901,
+    "final_seconds_window": 3.05,
+    "pass": true
+  },
+  "captions": {
+    "count": 12,
+    "non_overlapping": true
+  },
+  "top_safe_zone": {
+    "frames_checked": 180,
+    "darkest_pixel": 204,
+    "pass": true
+  },
+  "all_pass": true
+}

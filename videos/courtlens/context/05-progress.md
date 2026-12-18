@@ -23,7 +23,14 @@ series format from 2026-11-02, newest direction), episodes/ (per-episode briefs;
     - **payoff (INTERPRETATION):** keep the e-bill and the payment message; digital proof is still proof
   - **Not claimed:** any outcome; document-attachment rules; the BSA 2023 (official text unreachable).
   - Record: `context/episodes/2026-12-18-english41-digital-receipt-proof.md`.
-- CHECKPOINT: sources, narration, audio lines, timeline, scene, notes and the winning thumbnail (commit below).
+- CHECKPOINT (commit 966f416, pushed): sources, narration, audio lines, timeline, scene, notes and the winning
+  thumbnail.
+- DELIVERED:
+  - `production/30s/2026-12-18-english-41/courtlens-30s-english41-01.mp4`
+    sha256 `7bb4a872fa2528e4d215a12fc1b424bf7a378a0addd09edde16da85ccfd24f2a` (25819985 bytes)
+  - `courtlens-30s-english41-01-thumbnail.png`
+    sha256 `4a35f6b1f29cabf54deaf3cc91ad8458955ad05a49ba63ff3c6ea82e3ba8b73c`
+  - QA: `production/30s/2026-12-18-english-41/qa/QA.md`
 
 ### Verified facts (details: `production/30s/2026-12-18-english-41/notes/LEGAL-SOURCES.md`)
 - **IT Act 2000** (Gazette No. 27, 9 June 2000, via cca.gov.in, sha256 4e0dd7be…5f1514; Maharashtra Police copy
@@ -83,8 +90,21 @@ PYTHONDONTWRITEBYTECODE=1 $S/tts/venv/bin/python asr_check.py ../courtlens-30s-e
 $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english41-01.mp4 ../courtlens-30s-english41-01-thumbnail.png ../qa/frame-zero.jpg 230 600 580 655
 ```
 
-### Verification
-- Pending the full render and QA.
+### Verification (final MP4, all PASS)
+- **Format:** 30.000 s; H.264 High 1080x1920 yuv420p 30 fps, 900 frames; AAC-LC 48 kHz stereo; full decode clean.
+- **Audio:**
+  - −16.0 LUFS, LRA 2.9, true peak −2.5 dBFS
+  - music bed present from frame 0 (−34.7 dB), in the hook gap (−35.7 dB) and the payoff→CTA gap (−33.1 dB);
+    silent at the end (−91.0 dB)
+  - 7/7 lines at +3 ms (similarity 0.950–0.983); CTA 26.95–29.90 s
+- **ASR:** WER 0.013 (only "Courtlens" → "Courtlands"); no words outside caption windows.
+- **Captions:**
+  - hook ink x 110–890, y 337–496 (intended large)
+  - regular captions x 104–893, y 305–449, with no ink at y 452–470 in any frame
+  - y<280 clear (darkest 204)
+- **Frame zero:** vs the thumbnail, mean abs diff 1.62/255 (p99 9.0); the thumbnail is pixel-identical to the A render.
+- **Render:** 900/900 frames in one pass (105.1 s); the contact sheet and 35 transition frames were reviewed with no
+  defects found (≈0.3 s empty stages at 11.9 s and 16.5 s sit inside crossfades).
 
 ### Unresolved
 - Listening is ASR-only. Nobody watched or listened in real time.
@@ -95,7 +115,8 @@ $S/tts/venv/bin/python capcheck.py ../courtlens-30s-english41-01.mp4 ../courtlen
 - **Earlier checkpoints:** batches 25, 26, 28 and 33 remain open as recorded.
 
 ### Next
-- Full render, QA, delivery commit and push.
+- Await the next batch request. No automation and no further episode unless asked. `$S/build41/frames` is deleted
+  after delivery.
 
 ## Round 2026-12-16 (english-40, batch 40): "No cash, only UPI?": rupee notes are legal tender for a restaurant bill
 
