@@ -49,8 +49,8 @@ export const SCREENS = 50, WALL_COLS = 10;
 export const PHONES = 30;
 // caption groups: word index ranges into each line (br = index of the first word of line 2); the first group waits for the headline
 export const CAPTIONS = [
-  { line: "L1", from: 0, to: 4, t0: 0.42 }, { line: "L1", from: 4, to: 7 },
-  { line: "L2", from: 0, to: 3 }, { line: "L2", from: 3, to: 7 }, { line: "L2", from: 7, to: 10 },
+  { line: "L1", from: 0, to: 7, br: 4, t0: 0.42 },
+  { line: "L2", from: 0, to: 7, br: 3 }, { line: "L2", from: 7, to: 10 },
   { line: "L3", from: 0, to: 5, br: 3 }, { line: "L3", from: 5, to: 9 },
   { line: "L4", from: 0, to: 2 }, { line: "L4", from: 2, to: 6 },
   { line: "L5", from: 0, to: 2 }, { line: "L5", from: 2, to: 5, br: 4 }, { line: "L5", from: 5, to: 10, br: 7 },
