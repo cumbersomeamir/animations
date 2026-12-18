@@ -30,9 +30,9 @@ function fallPos(t) {
   return v3(0, STEP_Y - s, STEP_Z + 0.03 + 0.07 * (1 - Math.exp(-(t - FALL0) / 0.7))); }
 const FOLLOW = (t) => { const p = fallPos(t); return K([0, p.y + 0.2, p.z + 1.35], [0, p.y + 0.08, p.z]); };
 const CAMS = [[0, F0], [0.25, F0], [1.0, HOOK], [2.85, HOOKb], [3.45, NAME], [6.3, NAMEb], [7.2, MEDIA], [9.25, MEDIAb], [9.6, DELAY], [11.45, DELAYb], [12.45, JUMP], [13.9, JUMPb],
-  [14.45, FOLLOW], [20.31, FOLLOW], [20.32, WALLV], [24.72, WALLVb], [24.725, PAY], [26.55, PAYb], [27.0, CTAV], [30, CTAV2]];
-// two cuts on the spoken word (no crane past the figure through the caption band): to the TV wall at frame 610 ("TV stations"),
-// to the whole column at frame 742 ("Be the event")
+  [14.45, FOLLOW], [20.31, FOLLOW], [20.32, WALLV], [24.72, WALLVb], [24.725, PAY], [26.55, PAYb], [26.88, PAYb], [26.89, CTAV], [27.0, CTAV], [30, CTAV2]];
+// three cuts (no camera move past the column through the caption band or the lens): to the TV wall at frame 610 ("TV stations"),
+// to the whole column at frame 742 ("Be the event"), and to the CTA at frame 807 once the column has sunk
 function cameraAt(t) { if (THUMB || t <= 0) return { pos: v3(...F0[0]), tgt: v3(...F0[1]) };
   let i = CAMS.findIndex((k) => k[0] > t); if (i < 0) i = CAMS.length; if (i === 0) i = 1;
   const a = CAMS[Math.min(i - 1, CAMS.length - 1)], b = CAMS[Math.min(i, CAMS.length - 1)], u = a === b ? 0 : E.inOut(clamp((t - a[0]) / (b[0] - a[0])));
