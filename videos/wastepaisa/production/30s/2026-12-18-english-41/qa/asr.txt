@@ -1,0 +1,29 @@
+english-41 episode 01 · ASR checks (no listening possible in this cloud session)
+
+1) Clean narration WAVs (before the mix), faster-whisper small:
+L1 | This doormat used to tie lobster traps together.
+L2 | In 2009, whale safety rules retired that floating rope.
+L3 | Lobster men swapped it for vouchers by the pound.          (word split only)
+L4 | rope maker custom cordage made about 700 mats from it.
+L5 | and the main Floatrope company bought them to resell.      ("Maine" written as its homophone "main"; hyphen dropped)
+L6 | Money in, vouchers worth $1.40 a pound.
+L7 | and the mats were set to retail from $40.
+L8 | The maker's costs and profit weren't published.           (apostrophe position only)
+L9 | Join Waste Pisa and put your scrap to use.                (the app's brand spelling)
+
+2) Final export (muxed MP4 audio, 16 kHz mono), faster-whisper small:
+This doormat used to tie lobster traps together. In 2009, whale safety rules retired that floating rope. Lobster men swapped it for vouchers by the pound. Rope maker Custom Courage made about 700 mats from it, and the main Floatrope company bought them to resell. Money in, vouchers worth $1.40 a pound, and the mats were set to retail from $40. The maker's costs and profit weren't published. Join Waste PISAW and put your scrap to use.
+-> matches the script apart from "Custom Courage" (the clean L4 WAV gave "custom cordage" and Vosk hears "custom cordage" on the export;
+   the name is on screen and in the caption), "main" for "Maine" (homophone), word splits, apostrophes and the app's brand spelling.
+
+3) Final export, Vosk en-us 0.22 lgraph, per line (accuracy, planned/heard onset and offset in s):
+L1 acc 1.00 on 0.10/0.12 off 2.87/2.85 | this doormat used to tie lobster traps together
+L2 acc 0.91 on 3.29/3.29 off 7.48/7.49 | in two thousand nine wales safety rules retired that floating rope  ("whale" written "wales")
+L3 acc 0.88 on 7.90/7.90 off 10.54/10.54 | lobsterman swapped it for vouchers by the pound  (singular spelling only)
+L4 acc 1.00 on 11.00/10.97 off 14.74/14.72 | rope maker custom cordage made about seven hundred mats from it
+L5 acc 0.80 on 15.04/15.04 off 17.68/17.68 | and the main float trope company bought them to resell  ("Maine" homophone; "Float-Rope" split)
+L6 acc 0.89 on 18.17/18.14 off 21.19/21.17 | money in vouchers worth one dollar forty pound  ("a" dropped)
+L7 acc 1.00 on 21.49/21.52 off 24.14/24.16 | and the mats were set to retail from forty dollars
+L8 acc 0.71 on 24.58/24.55 off 26.75/26.77 | the makers cost and profit weren't published  (apostrophe; "costs" heard as "cost")
+L9 acc 0.89 on 27.20/27.20 off 29.68/29.69 | join waste python and put your scrap to use  (brand out of vocabulary)
+mean 0.897; every onset and offset within 0.03 s of plan. Full word list: qa/asr-english-vosk.json.

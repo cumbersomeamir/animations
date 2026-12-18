@@ -1,0 +1,135 @@
+{
+ "engine": "vosk-model-en-us-0.22-lgraph",
+ "mp4": "wastepaisa-30s-english41-01.mp4",
+ "window": "[start-0.15, end+0.25]",
+ "mean_word_acc": 0.897,
+ "lines": [
+  {
+   "id": "L1",
+   "ref": "This doormat used to tie lobster traps together.",
+   "heard": "this doormat used to tie lobster traps together",
+   "word_acc": 1.0,
+   "plan_on": 0.1,
+   "heard_on": 0.12,
+   "plan_off": 2.87,
+   "heard_off": 2.85,
+   "missed": []
+  },
+  {
+   "id": "L2",
+   "ref": "In two thousand nine, whale safety rules retired that floating rope.",
+   "heard": "in two thousand nine wales safety rules retired that floating rope",
+   "word_acc": 0.909,
+   "plan_on": 3.29,
+   "heard_on": 3.29,
+   "plan_off": 7.478,
+   "heard_off": 7.49,
+   "missed": [
+    [
+     "whale"
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "ref": "Lobstermen swapped it for vouchers by the pound.",
+   "heard": "lobsterman swapped it for vouchers by the pound",
+   "word_acc": 0.875,
+   "plan_on": 7.9,
+   "heard_on": 7.9,
+   "plan_off": 10.545,
+   "heard_off": 10.54,
+   "missed": [
+    [
+     "lobstermen"
+    ]
+   ]
+  },
+  {
+   "id": "L4",
+   "ref": "Rope maker Custom Cordage made about seven hundred mats from it,",
+   "heard": "rope maker custom cordage made about seven hundred mats from it",
+   "word_acc": 1.0,
+   "plan_on": 11.0,
+   "heard_on": 10.97,
+   "plan_off": 14.742,
+   "heard_off": 14.72,
+   "missed": []
+  },
+  {
+   "id": "L5",
+   "ref": "and the Maine Float-Rope Company bought them to resell.",
+   "heard": "and the main float trope company bought them to resell",
+   "word_acc": 0.8,
+   "plan_on": 15.04,
+   "heard_on": 15.04,
+   "plan_off": 17.685,
+   "heard_off": 17.68,
+   "missed": [
+    [
+     "maine"
+    ],
+    [
+     "rope"
+    ]
+   ]
+  },
+  {
+   "id": "L6",
+   "ref": "Money in: vouchers worth one dollar forty a pound,",
+   "heard": "money in vouchers worth one dollar forty pound",
+   "word_acc": 0.889,
+   "plan_on": 18.17,
+   "heard_on": 18.14,
+   "plan_off": 21.19,
+   "heard_off": 21.17,
+   "missed": [
+    [
+     "a"
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "ref": "and the mats were set to retail from forty dollars.",
+   "heard": "and the mats were set to retail from forty dollars",
+   "word_acc": 1.0,
+   "plan_on": 21.49,
+   "heard_on": 21.52,
+   "plan_off": 24.135,
+   "heard_off": 24.16,
+   "missed": []
+  },
+  {
+   "id": "L8",
+   "ref": "The makers' costs and profit weren't published.",
+   "heard": "the makers cost and profit weren't published",
+   "word_acc": 0.714,
+   "plan_on": 24.58,
+   "heard_on": 24.55,
+   "plan_off": 26.752,
+   "heard_off": 26.77,
+   "missed": [
+    [
+     "makers'",
+     "costs"
+    ]
+   ]
+  },
+  {
+   "id": "L9",
+   "ref": "Join WastePaisa and put your scrap to use.",
+   "heard": "join waste python and put your scrap to use",
+   "word_acc": 0.889,
+   "plan_on": 27.2,
+   "heard_on": 27.2,
+   "plan_off": 29.685,
+   "heard_off": 29.69,
+   "missed": [
+    [
+     "paisa"
+    ]
+   ]
+  }
+ ]
+}

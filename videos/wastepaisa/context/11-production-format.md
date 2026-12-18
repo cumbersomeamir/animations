@@ -225,6 +225,12 @@ Approved by the user on 11 Nov 2026 for every following educational episode. App
     offcuts into protective inserts, which was not a repeat but could not be verified: no maker and buyer of offcut inserts with any money
     figure was found; mushroompackaging.com homepage, process page and RBW case study for maker, buyer, $1,350 design fee and $2k–$9k
     tool, Wikipedia "Shives" for hurd as a fibre by-product; per-part price, costs and profit not published, none invented).
+    Retired lobster float rope (the floating groundline that tied Maine lobster traps together, retired by 2009 federal whale-safety
+    rules) swapped by the pound for buyback vouchers and woven into doormats by rope maker Custom Cordage for reseller Maine Float-Rope
+    Co. (english-41; replaced the brief's retired climbing rope into woven doormats, which was not a repeat but could not be verified:
+    the one readable seller, Rock+Run's £45 mat, names no maker, rope source or buyer and gives no cost; Bangor Daily News 18 Mar 2009 for
+    the rule, maker, buyer, about 700 mats and "$40 and up" retail, Lincoln County News 29 Sep 2009 for $1.40/lb vouchers and about $2/lb
+    sinking rope; makers' costs and profit not published, none invented).
   - **Thumbnail procedure (english-29 brief, 2026-12-02):** build two frame-zero candidates, compare them at 160 px in a phone grid beside
     recent thumbnails, export only the winner. Aim for one dominant subject, a bold silhouette, tonal separation, depth, a restrained brand
     palette, and a 2–5 word hook at ~170–210 px type. The opening scene must pay off the thumbnail.

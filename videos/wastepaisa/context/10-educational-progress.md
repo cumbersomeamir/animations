@@ -1244,6 +1244,50 @@ S11 paper-cut motion in Tinku's scrap shop (new source, new render; the 15 s pil
   - Wikipedia "Shives": hemp hurd is the woody inner part of the stalk, a by-product of fibre production.
   - Episode record: `context/53-english-40-01.md`. No automation.
 
+## english-41 (2026-12-18-english-41) episode 01: COMPLETE (English)
+- **Topic (brief replaced: unverifiable, not repeated):**
+  - The brief asked how retired climbing rope becomes woven doormats. No rope or doormat episode existed, but no named maker selling
+    climbing-rope mats to a named buyer, with any cost, could be verified (Rock+Run lists a £45 floor mat "handcrafted in the UK from
+    retired climbing ropes" with no maker, rope source or cost named; Edelrid publishes a DIY guide, 40 m of rope per mat; Harborside
+    Rope Works' pages are gone (410/404); the Money for Old Rope scheme pages returned 403/402 and no doormat output was confirmed).
+  - Substitute, same genre (retired rope woven into doormats): in 2009 new federal whale-safety rules retired the floating rope that
+    tied Maine lobster traps together. Maker: rope maker Custom Cordage (Waldoboro) made about 700 mats from it. Buyer: the Maine
+    Float-Rope Co. bought them to resell (Bangor Daily News, 18 Mar 2009).
+  - Spine:
+    - This doormat used to tie lobster traps together. In 2009, whale-safety rules retired that floating rope; lobstermen swapped it for
+      vouchers by the pound.
+    - Rope maker Custom Cordage made about 700 mats from it, and the Maine Float-Rope Company bought them to resell.
+  - Money, kept apart:
+    - Money in for lobstermen: vouchers of $1.40 a pound, credited toward new sinking rope that cost about $2 a pound (Lincoln County
+      News, 29 Sep 2009).
+    - Money in for the mat sellers: the mats were expected to retail from $40 (BDN). The makers' costs, the price per mat between maker
+      and reseller, and profit weren't published. No assumed prices.
+- **Start state:** english-40 pushed (de797ec); no active render; scratchpad toolchain still present.
+- **Thumbnail (english-29 procedure):**
+  - Two frame-zero candidates:
+    - A: a big woven rope doormat lying on the floor with a lobster trap tied on by the same rope, dark stage, hook "THIS MAT / WAS TRAP ROPE".
+    - B: the woven doormat flat-on on the orange disc with a lobster buoy on its rope, hook "LOBSTER ROPE / DOORMATS".
+  - Compared at 160 px in a phone grid with e37–e40. B won: the mat is the biggest, cleanest silhouette and separates from the orange,
+    the buoy says lobster, and the hook names material and product; A's flattened mat and small trap read weaker.
+  - Only B was exported. The opening shot pays it off: a glint runs round the mat's rope border, the buoy sways, and "WAS TRAP ROPE"
+    stamps on at the end of the line.
+- **Output:** `videos/wastepaisa/production/30s/2026-12-18-english-41/wastepaisa-30s-english41-01.mp4`,
+  SHA-256 `7c156d2bbcab30aa90a3e7f27a499ee42b67d9d21c5c193d585a848c64edffdb`; thumbnail `wastepaisa-30s-english41-01-thumbnail.png`.
+- **Specs:** 30.000 s · 1080×1920 · H.264 yuv420p 30/1 · 900 frames · AAC-LC 48 kHz stereo (1,440,000 samples) · clean decode ·
+  −15.0 LUFS / −1.4 dBTP · no clipping.
+- **Checks:**
+  - Caption ink x 107.0–893.0, y 298.0–452.0; 21 groups in order; hook caption at frame 0; frame 0 matches the thumbnail (subject-region
+    diff ≈ 1.9–2.1/255).
+  - Vosk mean 0.897 (misses are spellings: "wales", "lobsterman", "main", "float trope", a dropped "a", "makers cost", the app's brand).
+    Whisper matches the script apart from "Custom Courage" on the export (clean WAV and Vosk: "cordage"), "main" and the brand.
+  - 63 decoded frames across every cut. Every figure pops at its final value (no counting up).
+  - ASR, meters and decoded frames only: no listening in the cloud.
+- **Research:**
+  - Bangor Daily News, 18 Mar 2009 (rule, Custom Cordage, about 700 mats, Maine Float-Rope Co. buys and resells, "$40 and up");
+    Lincoln County News, 29 Sep 2009 ($1.40 per pound, sinking rope about $2 a pound, federally funded buyback); The New England Trading
+    Company page (March 2009 federal rule, right whales, credit vouchers toward sinking rope).
+  - Episode record: `context/54-english-41-01.md`. No automation.
+
 ## Next action
 User review of pilot 01. If approved, research and claim-map episode 02 ("The magnet test")
 from the list in context 08, reusing the rig, lab and audio pipeline with new staging. Make no app posts

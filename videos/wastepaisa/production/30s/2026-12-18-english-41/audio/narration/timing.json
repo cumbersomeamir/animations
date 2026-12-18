@@ -1,0 +1,86 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX via kokoro-onnx 0.6.1",
+  "voice": "af_bella*0.7 + am_puck*0.3 (Meshline)",
+  "speed": 0.98,
+  "lang": "en-us",
+  "speech_seconds": 26.312,
+  "words": 74,
+  "lines": [
+    {
+      "id": "L1",
+      "text": "This doormat used to tie lobster traps together.",
+      "start": 0.1,
+      "phonemes": "ðɪs dˈɔːɹmæt jˈuːzd tə tˈaɪ lˈɑːbstɚ tɹˈæps təɡˈɛðɚ.",
+      "duration": 2.77,
+      "end": 2.87
+    },
+    {
+      "id": "L2",
+      "text": "In 2009, whale-safety rules retired that floating rope.",
+      "tts": "In two thousand nine, whale safety rules retired that floating rope.",
+      "start": 3.29,
+      "phonemes": "ɪn tˈuː θˈaʊzənd nˈaɪn, wˈeɪl sˈeɪfti ɹˈuːlz ɹᵻtˈaɪɚd ðæt flˈoʊɾɪŋ ɹˈoʊp.",
+      "duration": 4.188,
+      "end": 7.478
+    },
+    {
+      "id": "L3",
+      "text": "Lobstermen swapped it for vouchers by the pound.",
+      "start": 7.9,
+      "phonemes": "lˈɑːbstɚmˌɛn swˈɑːpt ɪt fɔːɹ vˈaʊtʃɚz baɪ ðə pˈaʊnd.",
+      "duration": 2.645,
+      "end": 10.545
+    },
+    {
+      "id": "L4",
+      "text": "Rope maker Custom Cordage made about 700 mats from it,",
+      "tts": "Rope maker Custom Cordage made about seven hundred mats from it,",
+      "start": 11.0,
+      "phonemes": "ɹˈoʊp mˈeɪkɚ kˈʌstəm kˈɔːɹdɪdʒ mˌeɪd ɐbˌaʊt sˈɛvən hˈʌndɹɪd mˈæts fɹʌm ɪt,",
+      "duration": 3.742,
+      "end": 14.742
+    },
+    {
+      "id": "L5",
+      "text": "and the Maine Float-Rope Company bought them to resell.",
+      "start": 15.04,
+      "phonemes": "ænd ðə mˈeɪn flˈoʊtɹˈoʊp kˈʌmpəni bˈɔːt ðˌɛm tə ɹiːsˈɛl.",
+      "duration": 2.645,
+      "end": 17.685
+    },
+    {
+      "id": "L6",
+      "text": "Money in: vouchers worth $1.40 a pound,",
+      "tts": "Money in: vouchers worth one dollar forty a pound,",
+      "start": 18.17,
+      "phonemes": "mˈʌni ˈɪn: vˈaʊtʃɚz wˈɜːθ wˈʌn dˈɑːlɚ fˈɔːɹɾi ɐ pˈaʊnd,",
+      "duration": 3.02,
+      "end": 21.19
+    },
+    {
+      "id": "L7",
+      "text": "and the mats were set to retail from $40.",
+      "tts": "and the mats were set to retail from forty dollars.",
+      "start": 21.49,
+      "phonemes": "ænd ðə mˈæts wɜː sˈɛt tə ɹˈiːteɪl fɹʌm fˈɔːɹɾi dˈɑːlɚz.",
+      "duration": 2.645,
+      "end": 24.135
+    },
+    {
+      "id": "L8",
+      "text": "The makers' costs and profit weren't published.",
+      "start": 24.58,
+      "phonemes": "ðə mˈeɪkɚz kˈɔsts ænd pɹˈɑːfɪt wˌɜːnt pˈʌblɪʃt.",
+      "duration": 2.172,
+      "end": 26.752
+    },
+    {
+      "id": "L9",
+      "text": "Join WastePaisa and put your scrap to use.",
+      "start": 27.2,
+      "phonemes": "dʒˈɔɪn wˈeɪst pˈaɪsɑː ænd pˌʊt jʊɹ skɹˈæp tə jˈuːz.",
+      "duration": 2.485,
+      "end": 29.685
+    }
+  ]
+}

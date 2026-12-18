@@ -1,0 +1,53 @@
+{
+ "sfx_cues": [
+  [
+   0.5,
+   "a glint runs round the mat border (short and low: it lands inside line 1)"
+  ],
+  [
+   2.98,
+   "down to the sea floor: traps and floating rope (between lines 1 and 2)"
+  ],
+  [
+   7.55,
+   "to the rope buyback and scale (between lines 2 and 3)"
+  ],
+  [
+   10.66,
+   "the weaving frame lands (between lines 3 and 4)"
+  ],
+  [
+   14.76,
+   "to the buyer (between lines 4 and 5)"
+  ],
+  [
+   17.78,
+   "to money in (between lines 5 and 6)"
+  ],
+  [
+   21.24,
+   "the shoppers side opens (between lines 6 and 7)"
+  ],
+  [
+   24.25,
+   "cost-per-mat ticket and the costs section (between lines 7 and 8)"
+  ],
+  [
+   27.05,
+   "WastePaisa icon pops"
+  ]
+ ],
+ "samples": 1440000,
+ "loudnorm_first_pass": {
+  "input_i": "-17.24",
+  "input_tp": "-3.08",
+  "input_lra": "3.20",
+  "input_thresh": "-27.82",
+  "output_i": "-15.10",
+  "output_tp": "-1.50",
+  "output_lra": "3.20",
+  "output_thresh": "-25.66",
+  "normalization_type": "dynamic",
+  "target_offset": "0.10"
+ }
+}
